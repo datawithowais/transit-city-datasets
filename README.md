@@ -38,6 +38,22 @@ Raw feeds are not included in this repository. Download them from the Mobility D
 
 ## Kaggle
 
+Published on Kaggle (each notebook runs on its dataset):
+
+| Network | Dataset | Notebook |
+|---|---|---|
+| Paris Metro | [dataset](https://www.kaggle.com/datasets/awaisakhan/paris-metro-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/paris-metro-in-10-charts-gtfs-service-analysis) |
+| New York Subway | [dataset](https://www.kaggle.com/datasets/awaisakhan/new-york-subway-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/new-york-subway-in-10-charts-gtfs-analysis) |
+| Tokyo Toei Subway | [dataset](https://www.kaggle.com/datasets/awaisakhan/tokyo-toei-subway-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/tokyo-toei-subway-in-10-charts-gtfs-analysis) |
+| Madrid Metro | [dataset](https://www.kaggle.com/datasets/awaisakhan/madrid-metro-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/madrid-metro-in-10-charts-gtfs-analysis) |
+| Berlin U-Bahn | [dataset](https://www.kaggle.com/datasets/awaisakhan/berlin-u-bahn-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/berlin-u-bahn-in-10-charts-gtfs-analysis) |
+| Santiago Metro | [dataset](https://www.kaggle.com/datasets/awaisakhan/santiago-metro-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/santiago-metro-in-10-charts-gtfs-analysis) |
+| Bangkok rail transit | [dataset](https://www.kaggle.com/datasets/awaisakhan/bangkok-rail-transit-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/bangkok-rail-transit-in-10-charts-gtfs-analysis) |
+| Kuala Lumpur rail transit | [dataset](https://www.kaggle.com/datasets/awaisakhan/kuala-lumpur-rail-transit-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/kuala-lumpur-rail-in-10-charts-gtfs-analysis) |
+| Karachi bus network | [dataset](https://www.kaggle.com/datasets/awaisakhan/karachi-bus-network-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/karachi-bus-network-in-8-charts-gtfs-analysis) |
+| Islamabad CDA Metro | [dataset](https://www.kaggle.com/datasets/awaisakhan/islamabad-cda-metro-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/islamabad-cda-metro-in-9-charts-gtfs-analysis) |
+| Peshawar BRT | [dataset](https://www.kaggle.com/datasets/awaisakhan/peshawar-brt-gtfs-service-data) | [notebook](https://www.kaggle.com/code/awaisakhan/peshawar-brt-in-8-charts-gtfs-analysis) |
+
 `notebooks/TITLES.csv` lists, for each pack, the Kaggle dataset title (at most 50 characters), the notebook title and the input path Kaggle will create from the title. The notebooks find their data under `/kaggle/input` automatically and fall back to the local pack folder.
 
 ## Licence
