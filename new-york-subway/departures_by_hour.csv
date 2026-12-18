@@ -1,0 +1,1049 @@
+line,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+1,0,towards Van Cortlandt Park-242 St,3,3,3,3
+1,0,towards Van Cortlandt Park-242 St,4,3,3,3
+1,0,towards Van Cortlandt Park-242 St,5,3,3,3
+1,0,towards Van Cortlandt Park-242 St,6,7,5,3
+1,0,towards Van Cortlandt Park-242 St,7,9,7,3
+1,0,towards Van Cortlandt Park-242 St,8,16,7,5
+1,0,towards Van Cortlandt Park-242 St,9,16,8,5
+1,0,towards Van Cortlandt Park-242 St,10,12,9,7
+1,0,towards Van Cortlandt Park-242 St,11,11,10,10
+1,0,towards Van Cortlandt Park-242 St,12,10,10,10
+1,0,towards Van Cortlandt Park-242 St,13,10,10,10
+1,0,towards Van Cortlandt Park-242 St,14,10,10,10
+1,0,towards Van Cortlandt Park-242 St,15,11,10,10
+1,0,towards Van Cortlandt Park-242 St,16,13,10,10
+1,0,towards Van Cortlandt Park-242 St,17,15,10,9
+1,0,towards Van Cortlandt Park-242 St,18,15,10,8
+1,0,towards Van Cortlandt Park-242 St,19,15,10,8
+1,0,towards Van Cortlandt Park-242 St,20,13,10,7
+1,0,towards Van Cortlandt Park-242 St,21,12,10,8
+1,0,towards Van Cortlandt Park-242 St,22,10,9,6
+1,0,towards Van Cortlandt Park-242 St,23,6,8,5
+1,0,towards Van Cortlandt Park-242 St,24,5,7,4
+1,0,towards Van Cortlandt Park-242 St,25,3,4,4
+1,0,towards Van Cortlandt Park-242 St,26,3,3,3
+1,1,towards South Ferry,3,3,3,3
+1,1,towards South Ferry,4,4,3,3
+1,1,towards South Ferry,5,7,6,3
+1,1,towards South Ferry,6,9,7,4
+1,1,towards South Ferry,7,15,8,5
+1,1,towards South Ferry,8,16,7,6
+1,1,towards South Ferry,9,13,9,7
+1,1,towards South Ferry,10,11,10,9
+1,1,towards South Ferry,11,10,10,10
+1,1,towards South Ferry,12,10,10,10
+1,1,towards South Ferry,13,10,10,10
+1,1,towards South Ferry,14,11,10,10
+1,1,towards South Ferry,15,12,10,10
+1,1,towards South Ferry,16,15,10,10
+1,1,towards South Ferry,17,15,10,8
+1,1,towards South Ferry,18,15,10,7
+1,1,towards South Ferry,19,14,10,8
+1,1,towards South Ferry,20,12,10,7
+1,1,towards South Ferry,21,9,10,6
+1,1,towards South Ferry,22,6,7,5
+1,1,towards South Ferry,23,5,7,4
+1,1,towards South Ferry,24,3,3,3
+1,1,towards South Ferry,25,3,3,3
+1,1,towards South Ferry,26,3,3,3
+2,0,towards Wakefield-241 St,3,3,3,3
+2,0,towards Wakefield-241 St,4,3,3,3
+2,0,towards Wakefield-241 St,5,4,3,3
+2,0,towards Wakefield-241 St,6,6,5,4
+2,0,towards Wakefield-241 St,7,10,6,4
+2,0,towards Wakefield-241 St,8,9,8,5
+2,0,towards Wakefield-241 St,9,9,7,5
+2,0,towards Wakefield-241 St,10,7,8,5
+2,0,towards Wakefield-241 St,11,8,7,7
+2,0,towards Wakefield-241 St,12,7,8,7
+2,0,towards Wakefield-241 St,13,7,7,8
+2,0,towards Wakefield-241 St,14,8,8,7
+2,0,towards Wakefield-241 St,15,10,7,8
+2,0,towards Wakefield-241 St,16,9,8,7
+2,0,towards Wakefield-241 St,17,8,7,8
+2,0,towards Wakefield-241 St,18,9,8,6
+2,0,towards Wakefield-241 St,19,9,7,5
+2,0,towards Wakefield-241 St,20,9,5,5
+2,0,towards Wakefield-241 St,21,7,5,5
+2,0,towards Wakefield-241 St,22,6,5,5
+2,0,towards Wakefield-241 St,23,4,5,4
+2,0,towards Wakefield-241 St,24,4,3,3
+2,0,towards Wakefield-241 St,25,3,3,3
+2,0,towards Wakefield-241 St,26,3,3,3
+2,1,towards Flatbush Av-Brooklyn College,3,3,3,3
+2,1,towards Flatbush Av-Brooklyn College,4,4,3,3
+2,1,towards Flatbush Av-Brooklyn College,5,6,5,3
+2,1,towards Flatbush Av-Brooklyn College,6,11,7,4
+2,1,towards Flatbush Av-Brooklyn College,7,11,8,5
+2,1,towards Flatbush Av-Brooklyn College,8,9,7,5
+2,1,towards Flatbush Av-Brooklyn College,9,8,8,6
+2,1,towards Flatbush Av-Brooklyn College,10,7,7,8
+2,1,towards Flatbush Av-Brooklyn College,11,8,8,7
+2,1,towards Flatbush Av-Brooklyn College,12,7,7,8
+2,1,towards Flatbush Av-Brooklyn College,13,8,8,7
+2,1,towards Flatbush Av-Brooklyn College,14,7,7,8
+2,1,towards Flatbush Av-Brooklyn College,15,8,8,7
+2,1,towards Flatbush Av-Brooklyn College,16,10,7,7
+2,1,towards Flatbush Av-Brooklyn College,17,9,8,5
+2,1,towards Flatbush Av-Brooklyn College,18,8,5,5
+2,1,towards Flatbush Av-Brooklyn College,19,8,5,5
+2,1,towards Flatbush Av-Brooklyn College,20,6,5,5
+2,1,towards Flatbush Av-Brooklyn College,21,5,5,5
+2,1,towards Flatbush Av-Brooklyn College,22,6,5,4
+2,1,towards Flatbush Av-Brooklyn College,23,4,4,4
+2,1,towards Flatbush Av-Brooklyn College,24,3,3,3
+2,1,towards Flatbush Av-Brooklyn College,25,3,3,3
+2,1,towards Flatbush Av-Brooklyn College,26,3,3,3
+3,0,towards Harlem-148 St,3,3,3,3
+3,0,towards Harlem-148 St,4,3,3,3
+3,0,towards Harlem-148 St,5,5,3,3
+3,0,towards Harlem-148 St,6,7,7,3
+3,0,towards Harlem-148 St,7,8,5,4
+3,0,towards Harlem-148 St,8,8,5,5
+3,0,towards Harlem-148 St,9,8,6,6
+3,0,towards Harlem-148 St,10,7,6,6
+3,0,towards Harlem-148 St,11,8,6,6
+3,0,towards Harlem-148 St,12,7,6,6
+3,0,towards Harlem-148 St,13,8,6,6
+3,0,towards Harlem-148 St,14,7,6,6
+3,0,towards Harlem-148 St,15,8,6,6
+3,0,towards Harlem-148 St,16,10,6,6
+3,0,towards Harlem-148 St,17,10,6,6
+3,0,towards Harlem-148 St,18,7,6,6
+3,0,towards Harlem-148 St,19,9,6,6
+3,0,towards Harlem-148 St,20,7,6,6
+3,0,towards Harlem-148 St,21,7,5,5
+3,0,towards Harlem-148 St,22,3,5,5
+3,0,towards Harlem-148 St,23,2,2,2
+3,0,towards Harlem-148 St,24,3,2,2
+3,0,towards Harlem-148 St,25,3,3,3
+3,0,towards Harlem-148 St,26,3,3,3
+3,1,towards New Lots Av,3,3,3,3
+3,1,towards New Lots Av,4,3,3,3
+3,1,towards New Lots Av,5,7,4,3
+3,1,towards New Lots Av,6,6,5,3
+3,1,towards New Lots Av,7,11,5,4
+3,1,towards New Lots Av,8,8,5,5
+3,1,towards New Lots Av,9,9,5,5
+3,1,towards New Lots Av,10,7,6,6
+3,1,towards New Lots Av,11,8,6,6
+3,1,towards New Lots Av,12,7,6,6
+3,1,towards New Lots Av,13,8,6,6
+3,1,towards New Lots Av,14,7,6,6
+3,1,towards New Lots Av,15,8,6,6
+3,1,towards New Lots Av,16,8,6,6
+3,1,towards New Lots Av,17,8,6,6
+3,1,towards New Lots Av,18,9,6,6
+3,1,towards New Lots Av,19,8,6,6
+3,1,towards New Lots Av,20,6,6,6
+3,1,towards New Lots Av,21,5,6,6
+3,1,towards New Lots Av,22,3,3,3
+3,1,towards New Lots Av,23,3,3,3
+3,1,towards New Lots Av,24,3,3,3
+3,1,towards New Lots Av,25,3,3,3
+3,1,towards New Lots Av,26,3,3,3
+4,0,towards Woodlawn,3,3,3,3
+4,0,towards Woodlawn,4,3,3,3
+4,0,towards Woodlawn,5,7,3,3
+4,0,towards Woodlawn,6,6,4,4
+4,0,towards Woodlawn,7,13,7,4
+4,0,towards Woodlawn,8,11,7,4
+4,0,towards Woodlawn,9,11,8,5
+4,0,towards Woodlawn,10,8,7,6
+4,0,towards Woodlawn,11,7,8,8
+4,0,towards Woodlawn,12,8,7,7
+4,0,towards Woodlawn,13,7,8,8
+4,0,towards Woodlawn,14,8,7,7
+4,0,towards Woodlawn,15,11,8,8
+4,0,towards Woodlawn,16,10,7,7
+4,0,towards Woodlawn,17,13,8,8
+4,0,towards Woodlawn,18,9,8,7
+4,0,towards Woodlawn,19,10,7,5
+4,0,towards Woodlawn,20,10,5,5
+4,0,towards Woodlawn,21,7,5,5
+4,0,towards Woodlawn,22,8,5,5
+4,0,towards Woodlawn,23,4,6,4
+4,0,towards Woodlawn,24,4,4,4
+4,0,towards Woodlawn,25,3,3,3
+4,0,towards Woodlawn,26,3,3,3
+4,1,towards Crown Hts-Utica Av,3,3,3,3
+4,1,towards Crown Hts-Utica Av,4,5,3,3
+4,1,towards Crown Hts-Utica Av,5,9,4,3
+4,1,towards Crown Hts-Utica Av,6,10,7,4
+4,1,towards Crown Hts-Utica Av,7,14,8,5
+4,1,towards Crown Hts-Utica Av,8,10,7,5
+4,1,towards Crown Hts-Utica Av,9,8,8,6
+4,1,towards Crown Hts-Utica Av,10,7,7,7
+4,1,towards Crown Hts-Utica Av,11,8,8,8
+4,1,towards Crown Hts-Utica Av,12,8,7,7
+4,1,towards Crown Hts-Utica Av,13,8,8,8
+4,1,towards Crown Hts-Utica Av,14,8,7,7
+4,1,towards Crown Hts-Utica Av,15,11,8,8
+4,1,towards Crown Hts-Utica Av,16,14,7,7
+4,1,towards Crown Hts-Utica Av,17,9,8,8
+4,1,towards Crown Hts-Utica Av,18,10,7,5
+4,1,towards Crown Hts-Utica Av,19,9,5,5
+4,1,towards Crown Hts-Utica Av,20,8,5,5
+4,1,towards Crown Hts-Utica Av,21,6,5,5
+4,1,towards Crown Hts-Utica Av,22,5,5,4
+4,1,towards Crown Hts-Utica Av,23,4,4,3
+4,1,towards Crown Hts-Utica Av,24,4,4,4
+4,1,towards Crown Hts-Utica Av,25,3,3,3
+4,1,towards Crown Hts-Utica Av,26,3,3,3
+5,0,towards Eastchester-Dyre Av,3,3,3,3
+5,0,towards Eastchester-Dyre Av,4,3,3,3
+5,0,towards Eastchester-Dyre Av,5,4,3,3
+5,0,towards Eastchester-Dyre Av,6,11,4,3
+5,0,towards Eastchester-Dyre Av,7,10,7,4
+5,0,towards Eastchester-Dyre Av,8,12,6,5
+5,0,towards Eastchester-Dyre Av,9,9,6,6
+5,0,towards Eastchester-Dyre Av,10,9,6,6
+5,0,towards Eastchester-Dyre Av,11,8,6,6
+5,0,towards Eastchester-Dyre Av,12,7,7,6
+5,0,towards Eastchester-Dyre Av,13,8,7,6
+5,0,towards Eastchester-Dyre Av,14,7,5,6
+5,0,towards Eastchester-Dyre Av,15,8,6,6
+5,0,towards Eastchester-Dyre Av,16,11,6,6
+5,0,towards Eastchester-Dyre Av,17,12,6,6
+5,0,towards Eastchester-Dyre Av,18,10,6,6
+5,0,towards Eastchester-Dyre Av,19,7,6,6
+5,0,towards Eastchester-Dyre Av,20,4,6,6
+5,0,towards Eastchester-Dyre Av,21,6,5,6
+5,0,towards Eastchester-Dyre Av,22,2,4,3
+5,0,towards Eastchester-Dyre Av,23,4,3,3
+5,0,towards Eastchester-Dyre Av,24,3,3,3
+5,0,towards Eastchester-Dyre Av,25,3,3,3
+5,0,towards Eastchester-Dyre Av,26,3,3,3
+5,1,towards Bowling Green,3,3,3,3
+5,1,towards Bowling Green,4,4,3,3
+5,1,towards Bowling Green,5,8,5,3
+5,1,towards Bowling Green,6,13,6,4
+5,1,towards Bowling Green,7,12,5,4
+5,1,towards Bowling Green,8,9,7,5
+5,1,towards Bowling Green,9,8,5,6
+5,1,towards Bowling Green,10,8,7,6
+5,1,towards Bowling Green,11,7,5,6
+5,1,towards Bowling Green,12,7,7,6
+5,1,towards Bowling Green,13,8,5,6
+5,1,towards Bowling Green,14,8,7,6
+5,1,towards Bowling Green,15,11,5,6
+5,1,towards Bowling Green,16,13,7,6
+5,1,towards Bowling Green,17,7,6,6
+5,1,towards Bowling Green,18,7,7,6
+5,1,towards Bowling Green,19,5,5,6
+5,1,towards Bowling Green,20,6,5,6
+5,1,towards Bowling Green,21,5,6,5
+5,1,towards Bowling Green,22,4,5,4
+5,1,towards Bowling Green,23,3,3,3
+5,1,towards Bowling Green,24,3,3,3
+5,1,towards Bowling Green,25,3,3,3
+5,1,towards Bowling Green,26,3,3,3
+6,0,towards Pelham Bay Park,3,3,3,3
+6,0,towards Pelham Bay Park,4,3,3,3
+6,0,towards Pelham Bay Park,5,4,3,3
+6,0,towards Pelham Bay Park,6,8,4,3
+6,0,towards Pelham Bay Park,7,14,8,4
+6,0,towards Pelham Bay Park,8,19,7,5
+6,0,towards Pelham Bay Park,9,18,8,6
+6,0,towards Pelham Bay Park,10,15,9,7
+6,0,towards Pelham Bay Park,11,15,10,9
+6,0,towards Pelham Bay Park,12,11,10,10
+6,0,towards Pelham Bay Park,13,7,10,10
+6,0,towards Pelham Bay Park,14,8,10,10
+6,0,towards Pelham Bay Park,15,7,10,10
+6,0,towards Pelham Bay Park,16,9,10,10
+6,0,towards Pelham Bay Park,17,7,10,10
+6,0,towards Pelham Bay Park,18,7,10,8
+6,0,towards Pelham Bay Park,19,8,10,8
+6,0,towards Pelham Bay Park,20,10,7,7
+6,0,towards Pelham Bay Park,21,12,8,8
+6,0,towards Pelham Bay Park,22,8,7,5
+6,0,towards Pelham Bay Park,23,6,6,4
+6,0,towards Pelham Bay Park,24,6,5,4
+6,0,towards Pelham Bay Park,25,4,4,4
+6,0,towards Pelham Bay Park,26,3,3,3
+6,1,towards Brooklyn Bridge-City Hall,3,3,3,3
+6,1,towards Brooklyn Bridge-City Hall,4,4,3,3
+6,1,towards Brooklyn Bridge-City Hall,5,8,5,3
+6,1,towards Brooklyn Bridge-City Hall,6,7,7,4
+6,1,towards Brooklyn Bridge-City Hall,7,8,8,5
+6,1,towards Brooklyn Bridge-City Hall,8,9,7,6
+6,1,towards Brooklyn Bridge-City Hall,9,9,9,8
+6,1,towards Brooklyn Bridge-City Hall,10,7,10,9
+6,1,towards Brooklyn Bridge-City Hall,11,8,10,10
+6,1,towards Brooklyn Bridge-City Hall,12,13,10,10
+6,1,towards Brooklyn Bridge-City Hall,13,16,10,10
+6,1,towards Brooklyn Bridge-City Hall,14,14,10,10
+6,1,towards Brooklyn Bridge-City Hall,15,18,10,10
+6,1,towards Brooklyn Bridge-City Hall,16,18,10,10
+6,1,towards Brooklyn Bridge-City Hall,17,16,10,8
+6,1,towards Brooklyn Bridge-City Hall,18,14,10,7
+6,1,towards Brooklyn Bridge-City Hall,19,12,8,7
+6,1,towards Brooklyn Bridge-City Hall,20,12,7,8
+6,1,towards Brooklyn Bridge-City Hall,21,8,7,5
+6,1,towards Brooklyn Bridge-City Hall,22,6,6,4
+6,1,towards Brooklyn Bridge-City Hall,23,6,5,4
+6,1,towards Brooklyn Bridge-City Hall,24,4,4,4
+6,1,towards Brooklyn Bridge-City Hall,25,3,3,3
+6,1,towards Brooklyn Bridge-City Hall,26,3,3,3
+6X,0,towards Pelham Bay Park,12,4,0,0
+6X,0,towards Pelham Bay Park,13,8,0,0
+6X,0,towards Pelham Bay Park,14,7,0,0
+6X,0,towards Pelham Bay Park,15,8,0,0
+6X,0,towards Pelham Bay Park,16,8,0,0
+6X,0,towards Pelham Bay Park,17,11,0,0
+6X,0,towards Pelham Bay Park,18,9,0,0
+6X,0,towards Pelham Bay Park,19,7,0,0
+6X,0,towards Pelham Bay Park,20,2,0,0
+6X,1,towards Brooklyn Bridge-City Hall,6,7,0,0
+6X,1,towards Brooklyn Bridge-City Hall,7,11,0,0
+6X,1,towards Brooklyn Bridge-City Hall,8,8,0,0
+6X,1,towards Brooklyn Bridge-City Hall,9,7,0,0
+6X,1,towards Brooklyn Bridge-City Hall,10,8,0,0
+6X,1,towards Brooklyn Bridge-City Hall,11,7,0,0
+6X,1,towards Brooklyn Bridge-City Hall,12,2,0,0
+7,0,towards Flushing-Main St,3,3,3,3
+7,0,towards Flushing-Main St,4,3,3,3
+7,0,towards Flushing-Main St,5,5,3,3
+7,0,towards Flushing-Main St,6,18,8,5
+7,0,towards Flushing-Main St,7,25,12,8
+7,0,towards Flushing-Main St,8,28,12,9
+7,0,towards Flushing-Main St,9,16,12,10
+7,0,towards Flushing-Main St,10,12,10,10
+7,0,towards Flushing-Main St,11,12,10,9
+7,0,towards Flushing-Main St,12,12,10,8
+7,0,towards Flushing-Main St,13,12,11,8
+7,0,towards Flushing-Main St,14,10,12,8
+7,0,towards Flushing-Main St,15,8,14,10
+7,0,towards Flushing-Main St,16,10,15,12
+7,0,towards Flushing-Main St,17,13,15,12
+7,0,towards Flushing-Main St,18,9,15,12
+7,0,towards Flushing-Main St,19,10,15,11
+7,0,towards Flushing-Main St,20,7,10,9
+7,0,towards Flushing-Main St,21,9,8,7
+7,0,towards Flushing-Main St,22,12,7,6
+7,0,towards Flushing-Main St,23,9,8,6
+7,0,towards Flushing-Main St,24,6,5,5
+7,0,towards Flushing-Main St,25,4,4,4
+7,0,towards Flushing-Main St,26,3,3,3
+7,1,towards 34 St-Hudson Yards,3,3,3,3
+7,1,towards 34 St-Hudson Yards,4,5,4,3
+7,1,towards 34 St-Hudson Yards,5,9,5,4
+7,1,towards 34 St-Hudson Yards,6,13,11,8
+7,1,towards 34 St-Hudson Yards,7,14,12,8
+7,1,towards 34 St-Hudson Yards,8,12,12,10
+7,1,towards 34 St-Hudson Yards,9,8,11,10
+7,1,towards 34 St-Hudson Yards,10,12,10,9
+7,1,towards 34 St-Hudson Yards,11,12,10,8
+7,1,towards 34 St-Hudson Yards,12,12,10,8
+7,1,towards 34 St-Hudson Yards,13,12,11,8
+7,1,towards 34 St-Hudson Yards,14,12,12,9
+7,1,towards 34 St-Hudson Yards,15,15,15,10
+7,1,towards 34 St-Hudson Yards,16,22,15,12
+7,1,towards 34 St-Hudson Yards,17,24,15,12
+7,1,towards 34 St-Hudson Yards,18,19,15,12
+7,1,towards 34 St-Hudson Yards,19,17,13,11
+7,1,towards 34 St-Hudson Yards,20,17,10,8
+7,1,towards 34 St-Hudson Yards,21,12,8,7
+7,1,towards 34 St-Hudson Yards,22,11,7,6
+7,1,towards 34 St-Hudson Yards,23,9,7,6
+7,1,towards 34 St-Hudson Yards,24,3,3,3
+7,1,towards 34 St-Hudson Yards,25,3,3,3
+7,1,towards 34 St-Hudson Yards,26,3,3,3
+7X,0,towards Flushing-Main St,14,2,0,0
+7X,0,towards Flushing-Main St,15,7,0,0
+7X,0,towards Flushing-Main St,16,10,0,0
+7X,0,towards Flushing-Main St,17,13,0,0
+7X,0,towards Flushing-Main St,18,10,0,0
+7X,0,towards Flushing-Main St,19,9,0,0
+7X,0,towards Flushing-Main St,20,8,0,0
+7X,0,towards Flushing-Main St,21,6,0,0
+7X,1,towards 34 St-Hudson Yards,6,9,0,0
+7X,1,towards 34 St-Hudson Yards,7,13,0,0
+7X,1,towards 34 St-Hudson Yards,8,13,0,0
+7X,1,towards 34 St-Hudson Yards,9,7,0,0
+A,0,towards Inwood-207 St,3,6,6,6
+A,0,towards Inwood-207 St,4,6,6,6
+A,0,towards Inwood-207 St,5,6,7,8
+A,0,towards Inwood-207 St,6,11,5,4
+A,0,towards Inwood-207 St,7,15,6,6
+A,0,towards Inwood-207 St,8,12,6,6
+A,0,towards Inwood-207 St,9,7,6,6
+A,0,towards Inwood-207 St,10,9,6,6
+A,0,towards Inwood-207 St,11,6,6,6
+A,0,towards Inwood-207 St,12,8,6,6
+A,0,towards Inwood-207 St,13,8,6,6
+A,0,towards Inwood-207 St,14,8,6,6
+A,0,towards Inwood-207 St,15,10,6,6
+A,0,towards Inwood-207 St,16,9,6,6
+A,0,towards Inwood-207 St,17,8,6,6
+A,0,towards Inwood-207 St,18,8,6,6
+A,0,towards Inwood-207 St,19,8,6,5
+A,0,towards Inwood-207 St,20,7,6,5
+A,0,towards Inwood-207 St,21,8,6,5
+A,0,towards Inwood-207 St,22,5,5,3
+A,0,towards Inwood-207 St,23,4,6,4
+A,0,towards Inwood-207 St,24,7,5,6
+A,0,towards Inwood-207 St,25,6,6,6
+A,0,towards Inwood-207 St,26,6,6,6
+A,1,towards Far Rockaway-Mott Av,3,6,6,6
+A,1,towards Far Rockaway-Mott Av,4,6,6,6
+A,1,towards Far Rockaway-Mott Av,5,7,6,6
+A,1,towards Far Rockaway-Mott Av,6,11,10,7
+A,1,towards Far Rockaway-Mott Av,7,9,6,7
+A,1,towards Far Rockaway-Mott Av,8,10,6,5
+A,1,towards Far Rockaway-Mott Av,9,10,6,5
+A,1,towards Far Rockaway-Mott Av,10,7,6,6
+A,1,towards Far Rockaway-Mott Av,11,8,6,6
+A,1,towards Far Rockaway-Mott Av,12,7,6,6
+A,1,towards Far Rockaway-Mott Av,13,8,6,6
+A,1,towards Far Rockaway-Mott Av,14,8,6,6
+A,1,towards Far Rockaway-Mott Av,15,8,6,6
+A,1,towards Far Rockaway-Mott Av,16,14,6,6
+A,1,towards Far Rockaway-Mott Av,17,13,6,6
+A,1,towards Far Rockaway-Mott Av,18,11,6,6
+A,1,towards Far Rockaway-Mott Av,19,9,6,6
+A,1,towards Far Rockaway-Mott Av,20,7,6,6
+A,1,towards Far Rockaway-Mott Av,21,5,6,5
+A,1,towards Far Rockaway-Mott Av,22,7,5,6
+A,1,towards Far Rockaway-Mott Av,23,5,5,4
+A,1,towards Far Rockaway-Mott Av,24,3,4,4
+A,1,towards Far Rockaway-Mott Av,25,6,6,6
+A,1,towards Far Rockaway-Mott Av,26,6,6,6
+B,0,towards Bedford Park Blvd,5,1,0,0
+B,0,towards Bedford Park Blvd,6,7,0,0
+B,0,towards Bedford Park Blvd,7,9,0,0
+B,0,towards Bedford Park Blvd,8,8,0,0
+B,0,towards Bedford Park Blvd,9,7,0,0
+B,0,towards Bedford Park Blvd,10,8,0,0
+B,0,towards Bedford Park Blvd,11,7,0,0
+B,0,towards Bedford Park Blvd,12,8,0,0
+B,0,towards Bedford Park Blvd,13,7,0,0
+B,0,towards Bedford Park Blvd,14,8,0,0
+B,0,towards Bedford Park Blvd,15,7,0,0
+B,0,towards Bedford Park Blvd,16,7,0,0
+B,0,towards Bedford Park Blvd,17,6,0,0
+B,0,towards Bedford Park Blvd,18,6,0,0
+B,0,towards Bedford Park Blvd,19,6,0,0
+B,0,towards Bedford Park Blvd,20,6,0,0
+B,0,towards Bedford Park Blvd,21,2,0,0
+B,1,towards Brighton Beach,5,4,0,0
+B,1,towards Brighton Beach,6,6,0,0
+B,1,towards Brighton Beach,7,6,0,0
+B,1,towards Brighton Beach,8,8,0,0
+B,1,towards Brighton Beach,9,6,0,0
+B,1,towards Brighton Beach,10,8,0,0
+B,1,towards Brighton Beach,11,7,0,0
+B,1,towards Brighton Beach,12,7,0,0
+B,1,towards Brighton Beach,13,8,0,0
+B,1,towards Brighton Beach,14,8,0,0
+B,1,towards Brighton Beach,15,8,0,0
+B,1,towards Brighton Beach,16,8,0,0
+B,1,towards Brighton Beach,17,8,0,0
+B,1,towards Brighton Beach,18,4,0,0
+B,1,towards Brighton Beach,19,6,0,0
+B,1,towards Brighton Beach,20,6,0,0
+B,1,towards Brighton Beach,21,2,0,0
+C,0,towards 168 St,5,2,1,0
+C,0,towards 168 St,6,7,3,0
+C,0,towards 168 St,7,6,5,3
+C,0,towards 168 St,8,7,5,6
+C,0,towards 168 St,9,5,5,5
+C,0,towards 168 St,10,8,5,4
+C,0,towards 168 St,11,8,5,5
+C,0,towards 168 St,12,7,5,5
+C,0,towards 168 St,13,7,5,5
+C,0,towards 168 St,14,8,5,5
+C,0,towards 168 St,15,7,5,5
+C,0,towards 168 St,16,6,5,5
+C,0,towards 168 St,17,6,5,5
+C,0,towards 168 St,18,5,5,5
+C,0,towards 168 St,19,7,5,5
+C,0,towards 168 St,20,7,5,5
+C,0,towards 168 St,21,6,5,5
+C,0,towards 168 St,22,2,2,2
+C,1,towards Euclid Av,5,4,2,0
+C,1,towards Euclid Av,6,6,3,1
+C,1,towards Euclid Av,7,6,5,3
+C,1,towards Euclid Av,8,6,5,5
+C,1,towards Euclid Av,9,7,5,5
+C,1,towards Euclid Av,10,8,5,5
+C,1,towards Euclid Av,11,7,5,5
+C,1,towards Euclid Av,12,8,5,5
+C,1,towards Euclid Av,13,7,5,5
+C,1,towards Euclid Av,14,7,5,5
+C,1,towards Euclid Av,15,6,5,5
+C,1,towards Euclid Av,16,6,5,5
+C,1,towards Euclid Av,17,6,5,5
+C,1,towards Euclid Av,18,7,5,5
+C,1,towards Euclid Av,19,6,5,5
+C,1,towards Euclid Av,20,6,5,5
+C,1,towards Euclid Av,21,7,5,5
+C,1,towards Euclid Av,22,1,1,1
+D,0,towards Norwood-205 St,3,3,3,3
+D,0,towards Norwood-205 St,4,3,3,3
+D,0,towards Norwood-205 St,5,5,3,3
+D,0,towards Norwood-205 St,6,7,4,4
+D,0,towards Norwood-205 St,7,10,5,5
+D,0,towards Norwood-205 St,8,7,5,5
+D,0,towards Norwood-205 St,9,7,6,5
+D,0,towards Norwood-205 St,10,9,4,5
+D,0,towards Norwood-205 St,11,7,6,5
+D,0,towards Norwood-205 St,12,8,4,5
+D,0,towards Norwood-205 St,13,8,6,5
+D,0,towards Norwood-205 St,14,7,4,5
+D,0,towards Norwood-205 St,15,7,6,5
+D,0,towards Norwood-205 St,16,8,4,5
+D,0,towards Norwood-205 St,17,8,5,5
+D,0,towards Norwood-205 St,18,7,5,5
+D,0,towards Norwood-205 St,19,8,6,5
+D,0,towards Norwood-205 St,20,6,5,5
+D,0,towards Norwood-205 St,21,5,4,6
+D,0,towards Norwood-205 St,22,4,5,5
+D,0,towards Norwood-205 St,23,5,5,4
+D,0,towards Norwood-205 St,24,3,4,4
+D,0,towards Norwood-205 St,25,3,3,3
+D,0,towards Norwood-205 St,26,3,3,3
+D,1,towards Coney Island-Stillwell Av,3,3,3,3
+D,1,towards Coney Island-Stillwell Av,4,3,3,3
+D,1,towards Coney Island-Stillwell Av,5,5,3,3
+D,1,towards Coney Island-Stillwell Av,6,6,5,5
+D,1,towards Coney Island-Stillwell Av,7,6,5,5
+D,1,towards Coney Island-Stillwell Av,8,10,5,5
+D,1,towards Coney Island-Stillwell Av,9,8,5,5
+D,1,towards Coney Island-Stillwell Av,10,8,5,5
+D,1,towards Coney Island-Stillwell Av,11,7,5,5
+D,1,towards Coney Island-Stillwell Av,12,8,5,5
+D,1,towards Coney Island-Stillwell Av,13,7,5,5
+D,1,towards Coney Island-Stillwell Av,14,8,5,5
+D,1,towards Coney Island-Stillwell Av,15,7,5,5
+D,1,towards Coney Island-Stillwell Av,16,9,5,5
+D,1,towards Coney Island-Stillwell Av,17,8,5,5
+D,1,towards Coney Island-Stillwell Av,18,7,5,5
+D,1,towards Coney Island-Stillwell Av,19,7,5,5
+D,1,towards Coney Island-Stillwell Av,20,6,5,5
+D,1,towards Coney Island-Stillwell Av,21,7,5,5
+D,1,towards Coney Island-Stillwell Av,22,5,5,5
+D,1,towards Coney Island-Stillwell Av,23,4,5,5
+D,1,towards Coney Island-Stillwell Av,24,3,3,3
+D,1,towards Coney Island-Stillwell Av,25,3,3,3
+D,1,towards Coney Island-Stillwell Av,26,3,3,3
+E,0,towards Jamaica Center-York College,3,3,3,3
+E,0,towards Jamaica Center-York College,4,3,3,3
+E,0,towards Jamaica Center-York College,5,4,3,3
+E,0,towards Jamaica Center-York College,6,6,4,3
+E,0,towards Jamaica Center-York College,7,12,5,3
+E,0,towards Jamaica Center-York College,8,15,5,4
+E,0,towards Jamaica Center-York College,9,11,5,5
+E,0,towards Jamaica Center-York College,10,11,5,5
+E,0,towards Jamaica Center-York College,11,10,5,5
+E,0,towards Jamaica Center-York College,12,9,5,5
+E,0,towards Jamaica Center-York College,13,8,5,5
+E,0,towards Jamaica Center-York College,14,10,5,5
+E,0,towards Jamaica Center-York College,15,10,5,5
+E,0,towards Jamaica Center-York College,16,13,5,5
+E,0,towards Jamaica Center-York College,17,14,5,5
+E,0,towards Jamaica Center-York College,18,12,5,5
+E,0,towards Jamaica Center-York College,19,12,5,5
+E,0,towards Jamaica Center-York College,20,11,5,5
+E,0,towards Jamaica Center-York College,21,8,5,5
+E,0,towards Jamaica Center-York College,22,7,5,5
+E,0,towards Jamaica Center-York College,23,5,4,4
+E,0,towards Jamaica Center-York College,24,5,5,3
+E,0,towards Jamaica Center-York College,25,3,3,3
+E,0,towards Jamaica Center-York College,26,3,3,3
+E,1,towards World Trade Center,3,3,3,3
+E,1,towards World Trade Center,4,3,3,3
+E,1,towards World Trade Center,5,6,3,3
+E,1,towards World Trade Center,6,10,5,3
+E,1,towards World Trade Center,7,15,5,4
+E,1,towards World Trade Center,8,13,5,5
+E,1,towards World Trade Center,9,10,5,5
+E,1,towards World Trade Center,10,10,5,5
+E,1,towards World Trade Center,11,10,5,5
+E,1,towards World Trade Center,12,8,5,5
+E,1,towards World Trade Center,13,9,5,5
+E,1,towards World Trade Center,14,10,5,5
+E,1,towards World Trade Center,15,13,5,5
+E,1,towards World Trade Center,16,14,5,5
+E,1,towards World Trade Center,17,12,5,5
+E,1,towards World Trade Center,18,12,5,5
+E,1,towards World Trade Center,19,12,5,5
+E,1,towards World Trade Center,20,9,5,5
+E,1,towards World Trade Center,21,6,5,4
+E,1,towards World Trade Center,22,6,5,5
+E,1,towards World Trade Center,23,5,5,3
+E,1,towards World Trade Center,24,3,3,3
+E,1,towards World Trade Center,25,3,3,3
+E,1,towards World Trade Center,26,3,3,3
+F,0,towards Jamaica-179 St,3,3,3,3
+F,0,towards Jamaica-179 St,4,4,3,3
+F,0,towards Jamaica-179 St,5,5,4,3
+F,0,towards Jamaica-179 St,6,9,4,3
+F,0,towards Jamaica-179 St,7,10,5,4
+F,0,towards Jamaica-179 St,8,12,5,5
+F,0,towards Jamaica-179 St,9,9,5,5
+F,0,towards Jamaica-179 St,10,9,6,5
+F,0,towards Jamaica-179 St,11,9,4,5
+F,0,towards Jamaica-179 St,12,9,6,5
+F,0,towards Jamaica-179 St,13,9,4,5
+F,0,towards Jamaica-179 St,14,9,6,5
+F,0,towards Jamaica-179 St,15,12,4,5
+F,0,towards Jamaica-179 St,16,14,6,5
+F,0,towards Jamaica-179 St,17,12,4,5
+F,0,towards Jamaica-179 St,18,11,5,5
+F,0,towards Jamaica-179 St,19,12,5,5
+F,0,towards Jamaica-179 St,20,9,5,5
+F,0,towards Jamaica-179 St,21,7,5,4
+F,0,towards Jamaica-179 St,22,6,5,4
+F,0,towards Jamaica-179 St,23,5,5,3
+F,0,towards Jamaica-179 St,24,3,3,3
+F,0,towards Jamaica-179 St,25,3,3,3
+F,0,towards Jamaica-179 St,26,3,3,3
+F,1,towards Coney Island-Stillwell Av,3,3,3,3
+F,1,towards Coney Island-Stillwell Av,4,2,3,3
+F,1,towards Coney Island-Stillwell Av,5,6,4,3
+F,1,towards Coney Island-Stillwell Av,6,11,5,3
+F,1,towards Coney Island-Stillwell Av,7,15,5,4
+F,1,towards Coney Island-Stillwell Av,8,13,5,4
+F,1,towards Coney Island-Stillwell Av,9,10,5,5
+F,1,towards Coney Island-Stillwell Av,10,10,5,5
+F,1,towards Coney Island-Stillwell Av,11,8,5,5
+F,1,towards Coney Island-Stillwell Av,12,9,5,5
+F,1,towards Coney Island-Stillwell Av,13,9,5,5
+F,1,towards Coney Island-Stillwell Av,14,8,5,5
+F,1,towards Coney Island-Stillwell Av,15,9,5,5
+F,1,towards Coney Island-Stillwell Av,16,10,5,5
+F,1,towards Coney Island-Stillwell Av,17,12,5,5
+F,1,towards Coney Island-Stillwell Av,18,12,5,5
+F,1,towards Coney Island-Stillwell Av,19,11,5,5
+F,1,towards Coney Island-Stillwell Av,20,9,4,5
+F,1,towards Coney Island-Stillwell Av,21,6,5,5
+F,1,towards Coney Island-Stillwell Av,22,7,6,4
+F,1,towards Coney Island-Stillwell Av,23,4,4,3
+F,1,towards Coney Island-Stillwell Av,24,4,3,3
+F,1,towards Coney Island-Stillwell Av,25,3,3,3
+F,1,towards Coney Island-Stillwell Av,26,3,3,3
+FX,0,towards Jamaica-179 St,7,2,0,0
+FX,1,towards Coney Island-Stillwell Av,16,2,0,0
+G,0,towards Court Sq,3,3,3,3
+G,0,towards Court Sq,4,3,4,3
+G,0,towards Court Sq,5,6,4,3
+G,0,towards Court Sq,6,8,5,4
+G,0,towards Court Sq,7,8,6,4
+G,0,towards Court Sq,8,8,6,4
+G,0,towards Court Sq,9,7,6,6
+G,0,towards Court Sq,10,8,8,7
+G,0,towards Court Sq,11,7,7,7
+G,0,towards Court Sq,12,8,8,8
+G,0,towards Court Sq,13,8,7,7
+G,0,towards Court Sq,14,7,8,8
+G,0,towards Court Sq,15,8,7,7
+G,0,towards Court Sq,16,7,8,8
+G,0,towards Court Sq,17,7,7,7
+G,0,towards Court Sq,18,8,7,7
+G,0,towards Court Sq,19,7,6,5
+G,0,towards Court Sq,20,8,5,5
+G,0,towards Court Sq,21,6,5,5
+G,0,towards Court Sq,22,5,5,4
+G,0,towards Court Sq,23,3,3,3
+G,0,towards Court Sq,24,3,3,3
+G,0,towards Court Sq,25,3,3,3
+G,0,towards Court Sq,26,3,3,3
+G,1,towards Church Av,3,3,3,3
+G,1,towards Church Av,4,3,3,3
+G,1,towards Church Av,5,4,3,3
+G,1,towards Church Av,6,5,4,3
+G,1,towards Church Av,7,9,6,3
+G,1,towards Church Av,8,8,6,4
+G,1,towards Church Av,9,7,6,5
+G,1,towards Church Av,10,8,7,6
+G,1,towards Church Av,11,7,7,7
+G,1,towards Church Av,12,8,8,7
+G,1,towards Church Av,13,7,7,8
+G,1,towards Church Av,14,8,8,7
+G,1,towards Church Av,15,8,7,8
+G,1,towards Church Av,16,7,8,7
+G,1,towards Church Av,17,7,7,8
+G,1,towards Church Av,18,8,8,7
+G,1,towards Church Av,19,8,6,7
+G,1,towards Church Av,20,7,6,5
+G,1,towards Church Av,21,8,5,5
+G,1,towards Church Av,22,5,5,5
+G,1,towards Church Av,23,5,4,4
+G,1,towards Church Av,24,3,4,3
+G,1,towards Church Av,25,3,3,3
+G,1,towards Church Av,26,3,3,3
+J,0,towards Jamaica Center-York College,3,3,3,3
+J,0,towards Jamaica Center-York College,4,3,3,3
+J,0,towards Jamaica Center-York College,5,3,3,3
+J,0,towards Jamaica Center-York College,6,6,4,3
+J,0,towards Jamaica Center-York College,7,7,5,4
+J,0,towards Jamaica Center-York College,8,11,6,4
+J,0,towards Jamaica Center-York College,9,8,6,4
+J,0,towards Jamaica Center-York College,10,7,7,6
+J,0,towards Jamaica Center-York College,11,8,7,6
+J,0,towards Jamaica Center-York College,12,7,8,6
+J,0,towards Jamaica Center-York College,13,8,7,6
+J,0,towards Jamaica Center-York College,14,7,8,6
+J,0,towards Jamaica Center-York College,15,8,7,6
+J,0,towards Jamaica Center-York College,16,7,8,7
+J,0,towards Jamaica Center-York College,17,6,7,8
+J,0,towards Jamaica Center-York College,18,7,7,6
+J,0,towards Jamaica Center-York College,19,6,6,6
+J,0,towards Jamaica Center-York College,20,6,5,6
+J,0,towards Jamaica Center-York College,21,6,5,5
+J,0,towards Jamaica Center-York College,22,6,4,4
+J,0,towards Jamaica Center-York College,23,4,4,4
+J,0,towards Jamaica Center-York College,24,4,4,4
+J,0,towards Jamaica Center-York College,25,3,3,3
+J,0,towards Jamaica Center-York College,26,3,3,3
+J,1,towards Broad St,3,3,3,3
+J,1,towards Broad St,4,3,3,3
+J,1,towards Broad St,5,4,5,3
+J,1,towards Broad St,6,7,5,4
+J,1,towards Broad St,7,6,6,4
+J,1,towards Broad St,8,7,6,5
+J,1,towards Broad St,9,8,7,5
+J,1,towards Broad St,10,8,7,6
+J,1,towards Broad St,11,7,8,6
+J,1,towards Broad St,12,8,7,6
+J,1,towards Broad St,13,7,8,6
+J,1,towards Broad St,14,8,7,6
+J,1,towards Broad St,15,8,8,8
+J,1,towards Broad St,16,10,7,8
+J,1,towards Broad St,17,7,7,6
+J,1,towards Broad St,18,6,6,6
+J,1,towards Broad St,19,6,5,6
+J,1,towards Broad St,20,6,4,4
+J,1,towards Broad St,21,5,4,4
+J,1,towards Broad St,22,4,4,4
+J,1,towards Broad St,23,4,4,4
+J,1,towards Broad St,24,3,3,3
+J,1,towards Broad St,25,3,3,3
+J,1,towards Broad St,26,3,3,3
+L,0,towards 8 Av,3,3,3,3
+L,0,towards 8 Av,4,4,4,3
+L,0,towards 8 Av,5,9,5,3
+L,0,towards 8 Av,6,12,7,4
+L,0,towards 8 Av,7,16,9,7
+L,0,towards 8 Av,8,19,11,9
+L,0,towards 8 Av,9,19,12,10
+L,0,towards 8 Av,10,15,13,11
+L,0,towards 8 Av,11,14,14,15
+L,0,towards 8 Av,12,12,15,15
+L,0,towards 8 Av,13,12,15,15
+L,0,towards 8 Av,14,12,15,15
+L,0,towards 8 Av,15,13,15,15
+L,0,towards 8 Av,16,16,15,15
+L,0,towards 8 Av,17,17,15,15
+L,0,towards 8 Av,18,16,15,12
+L,0,towards 8 Av,19,15,15,12
+L,0,towards 8 Av,20,15,13,12
+L,0,towards 8 Av,21,13,12,10
+L,0,towards 8 Av,22,9,9,6
+L,0,towards 8 Av,23,6,7,6
+L,0,towards 8 Av,24,4,4,4
+L,0,towards 8 Av,25,3,3,3
+L,0,towards 8 Av,26,3,3,3
+L,1,towards Canarsie-Rockaway Pkwy,3,3,3,3
+L,1,towards Canarsie-Rockaway Pkwy,4,3,3,3
+L,1,towards Canarsie-Rockaway Pkwy,5,4,3,3
+L,1,towards Canarsie-Rockaway Pkwy,6,10,6,3
+L,1,towards Canarsie-Rockaway Pkwy,7,14,8,4
+L,1,towards Canarsie-Rockaway Pkwy,8,20,9,7
+L,1,towards Canarsie-Rockaway Pkwy,9,18,12,10
+L,1,towards Canarsie-Rockaway Pkwy,10,17,13,11
+L,1,towards Canarsie-Rockaway Pkwy,11,15,13,12
+L,1,towards Canarsie-Rockaway Pkwy,12,12,14,15
+L,1,towards Canarsie-Rockaway Pkwy,13,12,15,15
+L,1,towards Canarsie-Rockaway Pkwy,14,12,15,15
+L,1,towards Canarsie-Rockaway Pkwy,15,12,15,15
+L,1,towards Canarsie-Rockaway Pkwy,16,15,15,15
+L,1,towards Canarsie-Rockaway Pkwy,17,17,15,15
+L,1,towards Canarsie-Rockaway Pkwy,18,17,15,14
+L,1,towards Canarsie-Rockaway Pkwy,19,15,15,12
+L,1,towards Canarsie-Rockaway Pkwy,20,15,15,12
+L,1,towards Canarsie-Rockaway Pkwy,21,15,12,11
+L,1,towards Canarsie-Rockaway Pkwy,22,11,11,9
+L,1,towards Canarsie-Rockaway Pkwy,23,7,9,6
+L,1,towards Canarsie-Rockaway Pkwy,24,6,6,6
+L,1,towards Canarsie-Rockaway Pkwy,25,4,4,4
+L,1,towards Canarsie-Rockaway Pkwy,26,3,3,3
+M,0,towards Delancey St-Essex St,3,3,3,3
+M,0,towards Delancey St-Essex St,4,3,3,3
+M,0,towards Delancey St-Essex St,5,8,4,3
+M,0,towards Delancey St-Essex St,6,7,8,4
+M,0,towards Delancey St-Essex St,7,7,5,4
+M,0,towards Delancey St-Essex St,8,9,6,6
+M,0,towards Delancey St-Essex St,9,8,8,5
+M,0,towards Delancey St-Essex St,10,7,7,5
+M,0,towards Delancey St-Essex St,11,7,8,6
+M,0,towards Delancey St-Essex St,12,8,7,6
+M,0,towards Delancey St-Essex St,13,7,8,6
+M,0,towards Delancey St-Essex St,14,8,7,6
+M,0,towards Delancey St-Essex St,15,7,8,6
+M,0,towards Delancey St-Essex St,16,8,7,8
+M,0,towards Delancey St-Essex St,17,8,8,6
+M,0,towards Delancey St-Essex St,18,8,7,6
+M,0,towards Delancey St-Essex St,19,6,6,6
+M,0,towards Delancey St-Essex St,20,6,5,6
+M,0,towards Delancey St-Essex St,21,6,4,4
+M,0,towards Delancey St-Essex St,22,6,4,4
+M,0,towards Delancey St-Essex St,23,4,4,4
+M,0,towards Delancey St-Essex St,24,3,4,3
+M,0,towards Delancey St-Essex St,25,3,3,3
+M,0,towards Delancey St-Essex St,26,3,3,3
+M,1,towards Middle Village-Metropolitan Av,3,3,3,3
+M,1,towards Middle Village-Metropolitan Av,4,3,3,3
+M,1,towards Middle Village-Metropolitan Av,5,8,3,3
+M,1,towards Middle Village-Metropolitan Av,6,7,7,3
+M,1,towards Middle Village-Metropolitan Av,7,10,5,4
+M,1,towards Middle Village-Metropolitan Av,8,8,6,5
+M,1,towards Middle Village-Metropolitan Av,9,7,7,4
+M,1,towards Middle Village-Metropolitan Av,10,8,7,5
+M,1,towards Middle Village-Metropolitan Av,11,7,8,6
+M,1,towards Middle Village-Metropolitan Av,12,8,7,6
+M,1,towards Middle Village-Metropolitan Av,13,7,8,6
+M,1,towards Middle Village-Metropolitan Av,14,8,7,6
+M,1,towards Middle Village-Metropolitan Av,15,7,8,6
+M,1,towards Middle Village-Metropolitan Av,16,7,7,8
+M,1,towards Middle Village-Metropolitan Av,17,9,8,7
+M,1,towards Middle Village-Metropolitan Av,18,7,7,6
+M,1,towards Middle Village-Metropolitan Av,19,7,7,6
+M,1,towards Middle Village-Metropolitan Av,20,4,5,6
+M,1,towards Middle Village-Metropolitan Av,21,3,5,5
+M,1,towards Middle Village-Metropolitan Av,22,6,4,4
+M,1,towards Middle Village-Metropolitan Av,23,4,5,5
+M,1,towards Middle Village-Metropolitan Av,24,4,4,3
+M,1,towards Middle Village-Metropolitan Av,25,3,3,3
+M,1,towards Middle Village-Metropolitan Av,26,3,3,3
+N,0,towards Astoria-Ditmars Blvd,3,3,3,3
+N,0,towards Astoria-Ditmars Blvd,4,3,3,3
+N,0,towards Astoria-Ditmars Blvd,5,5,4,4
+N,0,towards Astoria-Ditmars Blvd,6,7,5,5
+N,0,towards Astoria-Ditmars Blvd,7,10,5,5
+N,0,towards Astoria-Ditmars Blvd,8,8,5,5
+N,0,towards Astoria-Ditmars Blvd,9,6,5,5
+N,0,towards Astoria-Ditmars Blvd,10,8,5,5
+N,0,towards Astoria-Ditmars Blvd,11,8,5,5
+N,0,towards Astoria-Ditmars Blvd,12,7,5,5
+N,0,towards Astoria-Ditmars Blvd,13,7,5,5
+N,0,towards Astoria-Ditmars Blvd,14,7,5,5
+N,0,towards Astoria-Ditmars Blvd,15,10,5,5
+N,0,towards Astoria-Ditmars Blvd,16,8,5,5
+N,0,towards Astoria-Ditmars Blvd,17,7,5,5
+N,0,towards Astoria-Ditmars Blvd,18,6,5,5
+N,0,towards Astoria-Ditmars Blvd,19,5,5,5
+N,0,towards Astoria-Ditmars Blvd,20,5,5,5
+N,0,towards Astoria-Ditmars Blvd,21,5,5,5
+N,0,towards Astoria-Ditmars Blvd,22,5,6,6
+N,0,towards Astoria-Ditmars Blvd,23,4,3,3
+N,0,towards Astoria-Ditmars Blvd,24,3,3,3
+N,0,towards Astoria-Ditmars Blvd,25,3,3,3
+N,0,towards Astoria-Ditmars Blvd,26,3,3,3
+N,1,towards Coney Island-Stillwell Av,3,3,3,3
+N,1,towards Coney Island-Stillwell Av,4,3,3,3
+N,1,towards Coney Island-Stillwell Av,5,4,4,4
+N,1,towards Coney Island-Stillwell Av,6,6,4,4
+N,1,towards Coney Island-Stillwell Av,7,6,5,5
+N,1,towards Coney Island-Stillwell Av,8,8,5,5
+N,1,towards Coney Island-Stillwell Av,9,8,5,5
+N,1,towards Coney Island-Stillwell Av,10,7,5,5
+N,1,towards Coney Island-Stillwell Av,11,7,5,5
+N,1,towards Coney Island-Stillwell Av,12,8,5,5
+N,1,towards Coney Island-Stillwell Av,13,7,5,5
+N,1,towards Coney Island-Stillwell Av,14,8,5,5
+N,1,towards Coney Island-Stillwell Av,15,7,5,5
+N,1,towards Coney Island-Stillwell Av,16,9,5,5
+N,1,towards Coney Island-Stillwell Av,17,9,5,5
+N,1,towards Coney Island-Stillwell Av,18,7,5,5
+N,1,towards Coney Island-Stillwell Av,19,7,5,5
+N,1,towards Coney Island-Stillwell Av,20,5,5,5
+N,1,towards Coney Island-Stillwell Av,21,4,5,5
+N,1,towards Coney Island-Stillwell Av,22,6,6,6
+N,1,towards Coney Island-Stillwell Av,23,4,4,4
+N,1,towards Coney Island-Stillwell Av,24,3,3,3
+N,1,towards Coney Island-Stillwell Av,25,3,3,3
+N,1,towards Coney Island-Stillwell Av,26,3,3,3
+Q,0,towards 96 St,3,3,3,3
+Q,0,towards 96 St,4,4,3,3
+Q,0,towards 96 St,5,5,5,4
+Q,0,towards 96 St,6,8,6,4
+Q,0,towards 96 St,7,9,6,6
+Q,0,towards 96 St,8,9,6,6
+Q,0,towards 96 St,9,7,6,6
+Q,0,towards 96 St,10,8,7,7
+Q,0,towards 96 St,11,7,8,8
+Q,0,towards 96 St,12,8,7,7
+Q,0,towards 96 St,13,7,8,8
+Q,0,towards 96 St,14,8,7,7
+Q,0,towards 96 St,15,7,8,8
+Q,0,towards 96 St,16,9,7,7
+Q,0,towards 96 St,17,8,8,8
+Q,0,towards 96 St,18,10,8,7
+Q,0,towards 96 St,19,8,7,6
+Q,0,towards 96 St,20,8,6,5
+Q,0,towards 96 St,21,6,6,5
+Q,0,towards 96 St,22,5,5,5
+Q,0,towards 96 St,23,4,4,3
+Q,0,towards 96 St,24,3,3,3
+Q,0,towards 96 St,25,3,3,3
+Q,0,towards 96 St,26,3,3,3
+Q,1,towards Coney Island-Stillwell Av,3,3,3,3
+Q,1,towards Coney Island-Stillwell Av,4,3,3,3
+Q,1,towards Coney Island-Stillwell Av,5,4,3,3
+Q,1,towards Coney Island-Stillwell Av,6,7,5,4
+Q,1,towards Coney Island-Stillwell Av,7,7,6,5
+Q,1,towards Coney Island-Stillwell Av,8,10,6,5
+Q,1,towards Coney Island-Stillwell Av,9,8,6,6
+Q,1,towards Coney Island-Stillwell Av,10,7,6,6
+Q,1,towards Coney Island-Stillwell Av,11,8,7,7
+Q,1,towards Coney Island-Stillwell Av,12,7,8,8
+Q,1,towards Coney Island-Stillwell Av,13,8,7,7
+Q,1,towards Coney Island-Stillwell Av,14,7,8,8
+Q,1,towards Coney Island-Stillwell Av,15,8,7,7
+Q,1,towards Coney Island-Stillwell Av,16,8,8,8
+Q,1,towards Coney Island-Stillwell Av,17,9,7,7
+Q,1,towards Coney Island-Stillwell Av,18,9,8,8
+Q,1,towards Coney Island-Stillwell Av,19,9,7,7
+Q,1,towards Coney Island-Stillwell Av,20,8,8,6
+Q,1,towards Coney Island-Stillwell Av,21,8,6,5
+Q,1,towards Coney Island-Stillwell Av,22,5,6,5
+Q,1,towards Coney Island-Stillwell Av,23,6,6,5
+Q,1,towards Coney Island-Stillwell Av,24,3,3,3
+Q,1,towards Coney Island-Stillwell Av,25,3,3,3
+Q,1,towards Coney Island-Stillwell Av,26,3,3,3
+R,0,towards Forest Hills-71 Av,3,3,3,3
+R,0,towards Forest Hills-71 Av,4,3,3,3
+R,0,towards Forest Hills-71 Av,5,5,4,4
+R,0,towards Forest Hills-71 Av,6,7,5,5
+R,0,towards Forest Hills-71 Av,7,9,5,5
+R,0,towards Forest Hills-71 Av,8,8,5,5
+R,0,towards Forest Hills-71 Av,9,8,5,5
+R,0,towards Forest Hills-71 Av,10,8,5,5
+R,0,towards Forest Hills-71 Av,11,7,5,5
+R,0,towards Forest Hills-71 Av,12,8,5,5
+R,0,towards Forest Hills-71 Av,13,7,5,5
+R,0,towards Forest Hills-71 Av,14,8,5,5
+R,0,towards Forest Hills-71 Av,15,9,5,5
+R,0,towards Forest Hills-71 Av,16,8,5,5
+R,0,towards Forest Hills-71 Av,17,9,5,5
+R,0,towards Forest Hills-71 Av,18,8,5,5
+R,0,towards Forest Hills-71 Av,19,7,5,5
+R,0,towards Forest Hills-71 Av,20,7,5,5
+R,0,towards Forest Hills-71 Av,21,4,5,5
+R,0,towards Forest Hills-71 Av,22,6,6,6
+R,0,towards Forest Hills-71 Av,23,3,3,3
+R,0,towards Forest Hills-71 Av,24,3,3,3
+R,0,towards Forest Hills-71 Av,25,3,3,3
+R,0,towards Forest Hills-71 Av,26,3,3,3
+R,1,towards Bay Ridge-95 St,3,3,3,3
+R,1,towards Bay Ridge-95 St,4,3,3,3
+R,1,towards Bay Ridge-95 St,5,10,7,7
+R,1,towards Bay Ridge-95 St,6,8,5,5
+R,1,towards Bay Ridge-95 St,7,9,5,5
+R,1,towards Bay Ridge-95 St,8,8,5,5
+R,1,towards Bay Ridge-95 St,9,8,5,5
+R,1,towards Bay Ridge-95 St,10,7,5,5
+R,1,towards Bay Ridge-95 St,11,8,5,5
+R,1,towards Bay Ridge-95 St,12,7,5,5
+R,1,towards Bay Ridge-95 St,13,8,5,5
+R,1,towards Bay Ridge-95 St,14,7,5,5
+R,1,towards Bay Ridge-95 St,15,8,5,5
+R,1,towards Bay Ridge-95 St,16,10,5,5
+R,1,towards Bay Ridge-95 St,17,8,5,5
+R,1,towards Bay Ridge-95 St,18,7,5,5
+R,1,towards Bay Ridge-95 St,19,6,5,5
+R,1,towards Bay Ridge-95 St,20,7,5,5
+R,1,towards Bay Ridge-95 St,21,6,5,5
+R,1,towards Bay Ridge-95 St,22,3,4,4
+R,1,towards Bay Ridge-95 St,23,2,2,2
+R,1,towards Bay Ridge-95 St,24,3,3,3
+R,1,towards Bay Ridge-95 St,25,3,3,3
+R,1,towards Bay Ridge-95 St,26,3,3,3
+S,0,towards Times Sq-42 St,3,6,6,6
+S,0,towards Times Sq-42 St,4,6,6,6
+S,0,towards Times Sq-42 St,5,8,6,7
+S,0,towards Times Sq-42 St,6,20,14,14
+S,0,towards Times Sq-42 St,7,24,20,15
+S,0,towards Times Sq-42 St,8,29,22,15
+S,0,towards Times Sq-42 St,9,26,22,15
+S,0,towards Times Sq-42 St,10,24,22,15
+S,0,towards Times Sq-42 St,11,22,22,18
+S,0,towards Times Sq-42 St,12,21,22,21
+S,0,towards Times Sq-42 St,13,22,22,21
+S,0,towards Times Sq-42 St,14,22,22,21
+S,0,towards Times Sq-42 St,15,26,22,21
+S,0,towards Times Sq-42 St,16,26,22,21
+S,0,towards Times Sq-42 St,17,28,22,21
+S,0,towards Times Sq-42 St,18,27,22,21
+S,0,towards Times Sq-42 St,19,23,21,18
+S,0,towards Times Sq-42 St,20,22,15,15
+S,0,towards Times Sq-42 St,21,21,14,14
+S,0,towards Times Sq-42 St,22,19,13,13
+S,0,towards Times Sq-42 St,23,18,11,11
+S,0,towards Times Sq-42 St,24,5,6,8
+S,0,towards Times Sq-42 St,25,6,6,6
+S,0,towards Times Sq-42 St,26,6,6,6
+S,1,towards Grand Central-42 St,3,6,6,6
+S,1,towards Grand Central-42 St,4,6,6,6
+S,1,towards Grand Central-42 St,5,8,6,6
+S,1,towards Grand Central-42 St,6,20,14,15
+S,1,towards Grand Central-42 St,7,23,19,15
+S,1,towards Grand Central-42 St,8,28,22,15
+S,1,towards Grand Central-42 St,9,27,22,15
+S,1,towards Grand Central-42 St,10,23,22,15
+S,1,towards Grand Central-42 St,11,22,22,18
+S,1,towards Grand Central-42 St,12,22,22,21
+S,1,towards Grand Central-42 St,13,22,22,21
+S,1,towards Grand Central-42 St,14,21,22,21
+S,1,towards Grand Central-42 St,15,26,22,21
+S,1,towards Grand Central-42 St,16,26,22,21
+S,1,towards Grand Central-42 St,17,28,23,21
+S,1,towards Grand Central-42 St,18,27,22,21
+S,1,towards Grand Central-42 St,19,23,21,18
+S,1,towards Grand Central-42 St,20,24,15,15
+S,1,towards Grand Central-42 St,21,20,14,14
+S,1,towards Grand Central-42 St,22,20,13,13
+S,1,towards Grand Central-42 St,23,18,11,11
+S,1,towards Grand Central-42 St,24,5,6,7
+S,1,towards Grand Central-42 St,25,6,6,7
+S,1,towards Grand Central-42 St,26,6,6,6
+W,0,towards Astoria-Ditmars Blvd,7,6,0,0
+W,0,towards Astoria-Ditmars Blvd,8,6,0,0
+W,0,towards Astoria-Ditmars Blvd,9,6,0,0
+W,0,towards Astoria-Ditmars Blvd,10,6,0,0
+W,0,towards Astoria-Ditmars Blvd,11,6,0,0
+W,0,towards Astoria-Ditmars Blvd,12,6,0,0
+W,0,towards Astoria-Ditmars Blvd,13,6,0,0
+W,0,towards Astoria-Ditmars Blvd,14,6,0,0
+W,0,towards Astoria-Ditmars Blvd,15,6,0,0
+W,0,towards Astoria-Ditmars Blvd,16,8,0,0
+W,0,towards Astoria-Ditmars Blvd,17,6,0,0
+W,0,towards Astoria-Ditmars Blvd,18,5,0,0
+W,0,towards Astoria-Ditmars Blvd,19,7,0,0
+W,0,towards Astoria-Ditmars Blvd,20,6,0,0
+W,0,towards Astoria-Ditmars Blvd,21,5,0,0
+W,0,towards Astoria-Ditmars Blvd,22,2,0,0
+W,1,towards Whitehall St-South Ferry,6,4,0,0
+W,1,towards Whitehall St-South Ferry,7,6,0,0
+W,1,towards Whitehall St-South Ferry,8,7,0,0
+W,1,towards Whitehall St-South Ferry,9,8,0,0
+W,1,towards Whitehall St-South Ferry,10,5,0,0
+W,1,towards Whitehall St-South Ferry,11,6,0,0
+W,1,towards Whitehall St-South Ferry,12,6,0,0
+W,1,towards Whitehall St-South Ferry,13,6,0,0
+W,1,towards Whitehall St-South Ferry,14,6,0,0
+W,1,towards Whitehall St-South Ferry,15,6,0,0
+W,1,towards Whitehall St-South Ferry,16,6,0,0
+W,1,towards Whitehall St-South Ferry,17,6,0,0
+W,1,towards Whitehall St-South Ferry,18,7,0,0
+W,1,towards Whitehall St-South Ferry,19,6,0,0
+W,1,towards Whitehall St-South Ferry,20,6,0,0
+W,1,towards Whitehall St-South Ferry,21,3,0,0
+Z,0,towards Jamaica Center-York College,16,1,0,0
+Z,0,towards Jamaica Center-York College,17,5,0,0
+Z,1,towards Broad St,7,4,0,0
+Z,1,towards Broad St,8,2,0,0

@@ -1,0 +1,333 @@
+line,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+ARL,0,towards ARL Suvarnabhumi Airport,5,2,2,2
+ARL,0,towards ARL Suvarnabhumi Airport,6,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,7,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,8,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,9,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,10,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,11,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,12,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,13,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,14,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,15,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,16,5,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,17,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,18,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,19,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,20,6,5,5
+ARL,0,towards ARL Suvarnabhumi Airport,21,4,4,4
+ARL,0,towards ARL Suvarnabhumi Airport,22,4,4,4
+ARL,0,towards ARL Suvarnabhumi Airport,23,4,4,4
+ARL,1,towards ARL Phaya Thai,5,2,2,2
+ARL,1,towards ARL Phaya Thai,6,5,5,5
+ARL,1,towards ARL Phaya Thai,7,6,5,5
+ARL,1,towards ARL Phaya Thai,8,6,5,5
+ARL,1,towards ARL Phaya Thai,9,6,5,5
+ARL,1,towards ARL Phaya Thai,10,5,5,5
+ARL,1,towards ARL Phaya Thai,11,5,5,5
+ARL,1,towards ARL Phaya Thai,12,5,5,5
+ARL,1,towards ARL Phaya Thai,13,5,5,5
+ARL,1,towards ARL Phaya Thai,14,5,5,5
+ARL,1,towards ARL Phaya Thai,15,5,5,5
+ARL,1,towards ARL Phaya Thai,16,5,5,5
+ARL,1,towards ARL Phaya Thai,17,6,5,5
+ARL,1,towards ARL Phaya Thai,18,6,5,5
+ARL,1,towards ARL Phaya Thai,19,6,5,5
+ARL,1,towards ARL Phaya Thai,20,6,5,5
+ARL,1,towards ARL Phaya Thai,21,4,4,4
+ARL,1,towards ARL Phaya Thai,22,4,4,4
+ARL,1,towards ARL Phaya Thai,23,4,4,4
+Blue,0,towards MRT lak Song,5,24,24,24
+Blue,0,towards MRT lak Song,6,48,48,48
+Blue,0,towards MRT lak Song,7,36,36,36
+Blue,0,towards MRT lak Song,8,36,36,36
+Blue,0,towards MRT lak Song,9,36,36,36
+Blue,0,towards MRT lak Song,10,36,36,36
+Blue,0,towards MRT lak Song,11,36,36,36
+Blue,0,towards MRT lak Song,12,36,36,36
+Blue,0,towards MRT lak Song,13,36,36,36
+Blue,0,towards MRT lak Song,14,36,36,36
+Blue,0,towards MRT lak Song,15,36,36,36
+Blue,0,towards MRT lak Song,16,44,44,44
+Blue,0,towards MRT lak Song,17,56,56,56
+Blue,0,towards MRT lak Song,18,64,64,64
+Blue,0,towards MRT lak Song,19,56,56,56
+Blue,0,towards MRT lak Song,20,44,44,44
+Blue,0,towards MRT lak Song,21,36,36,36
+Blue,0,towards MRT lak Song,22,32,32,32
+Blue,0,towards MRT lak Song,23,28,28,28
+Blue,1,towards MRT Tao Poon,5,24,24,24
+Blue,1,towards MRT Tao Poon,6,48,48,48
+Blue,1,towards MRT Tao Poon,7,36,36,36
+Blue,1,towards MRT Tao Poon,8,36,36,36
+Blue,1,towards MRT Tao Poon,9,36,36,36
+Blue,1,towards MRT Tao Poon,10,36,36,36
+Blue,1,towards MRT Tao Poon,11,36,36,36
+Blue,1,towards MRT Tao Poon,12,36,36,36
+Blue,1,towards MRT Tao Poon,13,36,36,36
+Blue,1,towards MRT Tao Poon,14,36,36,36
+Blue,1,towards MRT Tao Poon,15,36,36,36
+Blue,1,towards MRT Tao Poon,16,44,44,44
+Blue,1,towards MRT Tao Poon,17,56,56,56
+Blue,1,towards MRT Tao Poon,18,64,64,64
+Blue,1,towards MRT Tao Poon,19,56,56,56
+Blue,1,towards MRT Tao Poon,20,44,44,44
+Blue,1,towards MRT Tao Poon,21,36,36,36
+Blue,1,towards MRT Tao Poon,22,32,32,32
+Blue,1,towards MRT Tao Poon,23,28,28,28
+Gold,0,towards BTS Khrung Thon Buri,6,8,8,8
+Gold,0,towards BTS Khrung Thon Buri,7,10,7,7
+Gold,0,towards BTS Khrung Thon Buri,8,10,8,8
+Gold,0,towards BTS Khrung Thon Buri,9,8,7,7
+Gold,0,towards BTS Khrung Thon Buri,10,7,8,8
+Gold,0,towards BTS Khrung Thon Buri,11,8,7,7
+Gold,0,towards BTS Khrung Thon Buri,12,7,10,10
+Gold,0,towards BTS Khrung Thon Buri,13,8,10,10
+Gold,0,towards BTS Khrung Thon Buri,14,7,10,10
+Gold,0,towards BTS Khrung Thon Buri,15,8,10,10
+Gold,0,towards BTS Khrung Thon Buri,16,7,10,10
+Gold,0,towards BTS Khrung Thon Buri,17,10,10,10
+Gold,0,towards BTS Khrung Thon Buri,18,10,10,10
+Gold,0,towards BTS Khrung Thon Buri,19,10,10,10
+Gold,0,towards BTS Khrung Thon Buri,20,8,8,8
+Gold,0,towards BTS Khrung Thon Buri,21,7,7,7
+Gold,0,towards BTS Khrung Thon Buri,22,5,5,5
+Gold,0,towards BTS Khrung Thon Buri,23,5,5,5
+Gold,1,towards BTS Khlong San,6,8,8,8
+Gold,1,towards BTS Khlong San,7,10,7,7
+Gold,1,towards BTS Khlong San,8,10,8,8
+Gold,1,towards BTS Khlong San,9,8,7,7
+Gold,1,towards BTS Khlong San,10,7,8,8
+Gold,1,towards BTS Khlong San,11,8,7,7
+Gold,1,towards BTS Khlong San,12,7,10,10
+Gold,1,towards BTS Khlong San,13,8,10,10
+Gold,1,towards BTS Khlong San,14,7,10,10
+Gold,1,towards BTS Khlong San,15,8,10,10
+Gold,1,towards BTS Khlong San,16,7,10,10
+Gold,1,towards BTS Khlong San,17,10,10,10
+Gold,1,towards BTS Khlong San,18,10,10,10
+Gold,1,towards BTS Khlong San,19,10,10,10
+Gold,1,towards BTS Khlong San,20,8,8,8
+Gold,1,towards BTS Khlong San,21,7,7,7
+Gold,1,towards BTS Khlong San,22,5,5,5
+Gold,1,towards BTS Khlong San,23,5,5,5
+Pink,0,towards MRT Lake Muang Thong Thani,6,15,15,15
+Pink,0,towards MRT Lake Muang Thong Thani,7,24,18,18
+Pink,0,towards MRT Lake Muang Thong Thani,8,15,15,15
+Pink,0,towards MRT Lake Muang Thong Thani,9,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,10,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,11,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,12,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,13,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,14,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,15,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,16,15,15,15
+Pink,0,towards MRT Lake Muang Thong Thani,17,24,18,18
+Pink,0,towards MRT Lake Muang Thong Thani,18,18,18,18
+Pink,0,towards MRT Lake Muang Thong Thani,19,15,15,15
+Pink,0,towards MRT Lake Muang Thong Thani,20,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,21,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,22,12,12,12
+Pink,0,towards MRT Lake Muang Thong Thani,23,12,12,12
+Pink,1,towards MRT Muang Thong Thani,6,15,15,15
+Pink,1,towards MRT Muang Thong Thani,7,24,18,18
+Pink,1,towards MRT Muang Thong Thani,8,15,15,15
+Pink,1,towards MRT Muang Thong Thani,9,12,12,12
+Pink,1,towards MRT Muang Thong Thani,10,12,12,12
+Pink,1,towards MRT Muang Thong Thani,11,12,12,12
+Pink,1,towards MRT Muang Thong Thani,12,12,12,12
+Pink,1,towards MRT Muang Thong Thani,13,12,12,12
+Pink,1,towards MRT Muang Thong Thani,14,12,12,12
+Pink,1,towards MRT Muang Thong Thani,15,12,12,12
+Pink,1,towards MRT Muang Thong Thani,16,15,15,15
+Pink,1,towards MRT Muang Thong Thani,17,24,18,18
+Pink,1,towards MRT Muang Thong Thani,18,18,18,18
+Pink,1,towards MRT Muang Thong Thani,19,15,15,15
+Pink,1,towards MRT Muang Thong Thani,20,12,12,12
+Pink,1,towards MRT Muang Thong Thani,21,12,12,12
+Pink,1,towards MRT Muang Thong Thani,22,12,12,12
+Pink,1,towards MRT Muang Thong Thani,23,12,12,12
+Purple,0,towards MRT Khlong Bang Phai,5,5,0,0
+Purple,0,towards MRT Khlong Bang Phai,6,11,7,7
+Purple,0,towards MRT Khlong Bang Phai,7,12,6,6
+Purple,0,towards MRT Khlong Bang Phai,8,11,6,6
+Purple,0,towards MRT Khlong Bang Phai,9,9,7,7
+Purple,0,towards MRT Khlong Bang Phai,10,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,11,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,12,7,7,7
+Purple,0,towards MRT Khlong Bang Phai,13,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,14,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,15,7,7,7
+Purple,0,towards MRT Khlong Bang Phai,16,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,17,13,6,6
+Purple,0,towards MRT Khlong Bang Phai,18,12,7,7
+Purple,0,towards MRT Khlong Bang Phai,19,13,6,6
+Purple,0,towards MRT Khlong Bang Phai,20,10,6,6
+Purple,0,towards MRT Khlong Bang Phai,21,7,6,6
+Purple,0,towards MRT Khlong Bang Phai,22,6,7,7
+Purple,0,towards MRT Khlong Bang Phai,23,5,5,5
+Purple,1,towards MRT Tao Poon,5,5,0,0
+Purple,1,towards MRT Tao Poon,6,11,7,7
+Purple,1,towards MRT Tao Poon,7,12,6,6
+Purple,1,towards MRT Tao Poon,8,11,6,6
+Purple,1,towards MRT Tao Poon,9,9,7,7
+Purple,1,towards MRT Tao Poon,10,7,6,6
+Purple,1,towards MRT Tao Poon,11,7,6,6
+Purple,1,towards MRT Tao Poon,12,7,7,7
+Purple,1,towards MRT Tao Poon,13,7,6,6
+Purple,1,towards MRT Tao Poon,14,7,6,6
+Purple,1,towards MRT Tao Poon,15,7,7,7
+Purple,1,towards MRT Tao Poon,16,7,6,6
+Purple,1,towards MRT Tao Poon,17,13,6,6
+Purple,1,towards MRT Tao Poon,18,12,7,7
+Purple,1,towards MRT Tao Poon,19,13,6,6
+Purple,1,towards MRT Tao Poon,20,10,6,6
+Purple,1,towards MRT Tao Poon,21,7,6,6
+Purple,1,towards MRT Tao Poon,22,6,7,7
+Purple,1,towards MRT Tao Poon,23,5,5,5
+Red,0,towards SRT Rangsit (Dark Red Line),5,5,5,5
+Red,0,towards SRT Rangsit (Dark Red Line),6,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),7,9,9,9
+Red,0,towards SRT Rangsit (Dark Red Line),8,9,9,9
+Red,0,towards SRT Rangsit (Dark Red Line),9,8,8,8
+Red,0,towards SRT Rangsit (Dark Red Line),10,7,7,7
+Red,0,towards SRT Rangsit (Dark Red Line),11,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),12,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),13,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),14,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),15,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),16,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),17,9,9,9
+Red,0,towards SRT Rangsit (Dark Red Line),18,9,9,9
+Red,0,towards SRT Rangsit (Dark Red Line),19,8,8,8
+Red,0,towards SRT Rangsit (Dark Red Line),20,7,7,7
+Red,0,towards SRT Rangsit (Dark Red Line),21,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),22,6,6,6
+Red,0,towards SRT Rangsit (Dark Red Line),23,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],5,5,5,5
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],6,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],7,9,9,9
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],8,9,9,9
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],9,8,8,8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],10,7,7,7
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],11,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],12,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],14,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],15,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],16,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],17,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],18,9,9,9
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],19,8,8,8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],20,7,7,7
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],21,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],22,6,6,6
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],23,6,6,6
+Silom,0,towards BTS Bang Wa,6,10,9,9
+Silom,0,towards BTS Bang Wa,7,18,9,9
+Silom,0,towards BTS Bang Wa,8,17,9,9
+Silom,0,towards BTS Bang Wa,9,10,12,12
+Silom,0,towards BTS Bang Wa,10,10,11,11
+Silom,0,towards BTS Bang Wa,11,10,12,12
+Silom,0,towards BTS Bang Wa,12,10,11,11
+Silom,0,towards BTS Bang Wa,13,10,11,11
+Silom,0,towards BTS Bang Wa,14,10,11,11
+Silom,0,towards BTS Bang Wa,15,10,11,11
+Silom,0,towards BTS Bang Wa,16,10,11,11
+Silom,0,towards BTS Bang Wa,17,18,11,11
+Silom,0,towards BTS Bang Wa,18,17,11,11
+Silom,0,towards BTS Bang Wa,19,18,11,11
+Silom,0,towards BTS Bang Wa,20,10,12,12
+Silom,0,towards BTS Bang Wa,21,10,9,9
+Silom,0,towards BTS Bang Wa,22,8,8,8
+Silom,0,towards BTS Bang Wa,23,7,7,7
+Silom,1,towards BTS National Stadium,6,10,9,9
+Silom,1,towards BTS National Stadium,7,18,9,9
+Silom,1,towards BTS National Stadium,8,17,9,9
+Silom,1,towards BTS National Stadium,9,10,12,12
+Silom,1,towards BTS National Stadium,10,10,11,11
+Silom,1,towards BTS National Stadium,11,10,12,12
+Silom,1,towards BTS National Stadium,12,10,11,11
+Silom,1,towards BTS National Stadium,13,10,11,11
+Silom,1,towards BTS National Stadium,14,10,11,11
+Silom,1,towards BTS National Stadium,15,10,11,11
+Silom,1,towards BTS National Stadium,16,10,11,11
+Silom,1,towards BTS National Stadium,17,18,11,11
+Silom,1,towards BTS National Stadium,18,17,11,11
+Silom,1,towards BTS National Stadium,19,18,11,11
+Silom,1,towards BTS National Stadium,20,10,12,12
+Silom,1,towards BTS National Stadium,21,10,9,9
+Silom,1,towards BTS National Stadium,22,8,8,8
+Silom,1,towards BTS National Stadium,23,7,7,7
+Sukhumvit,0,towards BTS Kheha,6,25,9,9
+Sukhumvit,0,towards BTS Kheha,7,45,9,9
+Sukhumvit,0,towards BTS Kheha,8,45,10,10
+Sukhumvit,0,towards BTS Kheha,9,25,10,10
+Sukhumvit,0,towards BTS Kheha,10,17,10,10
+Sukhumvit,0,towards BTS Kheha,11,18,12,12
+Sukhumvit,0,towards BTS Kheha,12,17,12,12
+Sukhumvit,0,towards BTS Kheha,13,19,12,12
+Sukhumvit,0,towards BTS Kheha,14,18,12,12
+Sukhumvit,0,towards BTS Kheha,15,17,12,12
+Sukhumvit,0,towards BTS Kheha,16,35,12,12
+Sukhumvit,0,towards BTS Kheha,17,44,12,12
+Sukhumvit,0,towards BTS Kheha,18,44,12,12
+Sukhumvit,0,towards BTS Kheha,19,45,12,12
+Sukhumvit,0,towards BTS Kheha,20,25,12,12
+Sukhumvit,0,towards BTS Kheha,21,19,9,9
+Sukhumvit,0,towards BTS Kheha,22,17,8,8
+Sukhumvit,0,towards BTS Kheha,23,15,7,7
+Sukhumvit,1,towards BTS Khu Khot,6,25,9,9
+Sukhumvit,1,towards BTS Khu Khot,7,45,9,9
+Sukhumvit,1,towards BTS Khu Khot,8,45,10,10
+Sukhumvit,1,towards BTS Khu Khot,9,25,10,10
+Sukhumvit,1,towards BTS Khu Khot,10,17,10,10
+Sukhumvit,1,towards BTS Khu Khot,11,18,12,12
+Sukhumvit,1,towards BTS Khu Khot,12,17,12,12
+Sukhumvit,1,towards BTS Khu Khot,13,19,12,12
+Sukhumvit,1,towards BTS Khu Khot,14,18,12,12
+Sukhumvit,1,towards BTS Khu Khot,15,17,12,12
+Sukhumvit,1,towards BTS Khu Khot,16,35,12,12
+Sukhumvit,1,towards BTS Khu Khot,17,44,12,12
+Sukhumvit,1,towards BTS Khu Khot,18,44,12,12
+Sukhumvit,1,towards BTS Khu Khot,19,45,12,12
+Sukhumvit,1,towards BTS Khu Khot,20,25,12,12
+Sukhumvit,1,towards BTS Khu Khot,21,19,9,9
+Sukhumvit,1,towards BTS Khu Khot,22,17,8,8
+Sukhumvit,1,towards BTS Khu Khot,23,15,7,7
+Yellow,0,towards MRT Samrong,6,6,6,6
+Yellow,0,towards MRT Samrong,7,12,12,12
+Yellow,0,towards MRT Samrong,8,12,12,12
+Yellow,0,towards MRT Samrong,9,6,6,6
+Yellow,0,towards MRT Samrong,10,6,6,6
+Yellow,0,towards MRT Samrong,11,6,6,6
+Yellow,0,towards MRT Samrong,12,6,6,6
+Yellow,0,towards MRT Samrong,13,6,6,6
+Yellow,0,towards MRT Samrong,14,6,6,6
+Yellow,0,towards MRT Samrong,15,6,6,6
+Yellow,0,towards MRT Samrong,16,6,6,6
+Yellow,0,towards MRT Samrong,17,12,12,12
+Yellow,0,towards MRT Samrong,18,12,12,12
+Yellow,0,towards MRT Samrong,19,12,12,12
+Yellow,0,towards MRT Samrong,20,6,6,6
+Yellow,0,towards MRT Samrong,21,6,6,6
+Yellow,0,towards MRT Samrong,22,6,6,6
+Yellow,0,towards MRT Samrong,23,6,6,6
+Yellow,1,towards MRT Lad Phrao,6,6,6,6
+Yellow,1,towards MRT Lad Phrao,7,12,12,12
+Yellow,1,towards MRT Lad Phrao,8,12,12,12
+Yellow,1,towards MRT Lad Phrao,9,6,6,6
+Yellow,1,towards MRT Lad Phrao,10,6,6,6
+Yellow,1,towards MRT Lad Phrao,11,6,6,6
+Yellow,1,towards MRT Lad Phrao,12,6,6,6
+Yellow,1,towards MRT Lad Phrao,13,6,6,6
+Yellow,1,towards MRT Lad Phrao,14,6,6,6
+Yellow,1,towards MRT Lad Phrao,15,6,6,6
+Yellow,1,towards MRT Lad Phrao,16,6,6,6
+Yellow,1,towards MRT Lad Phrao,17,12,12,12
+Yellow,1,towards MRT Lad Phrao,18,12,12,12
+Yellow,1,towards MRT Lad Phrao,19,12,12,12
+Yellow,1,towards MRT Lad Phrao,20,6,6,6
+Yellow,1,towards MRT Lad Phrao,21,6,6,6
+Yellow,1,towards MRT Lad Phrao,22,6,6,6
+Yellow,1,towards MRT Lad Phrao,23,6,6,6

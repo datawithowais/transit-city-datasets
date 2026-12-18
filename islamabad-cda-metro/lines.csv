@@ -1,0 +1,19 @@
+city,route,route_name,network_in_feed,women_only,length_method,unique_stops,median_stop_spacing_m,length_km,weekday_departures_busier_direction,first_departure_busier_direction,last_departure_busier_direction,median_headway_07_10_min,weekday_trips_both_directions,saturday_trips_both_directions,sunday_trips_both_directions,first_departure_any_direction,last_departure_any_direction,peak_buses_per_hour,peak_hour,peak_headway_min,median_runtime_min,p90_runtime_min,scheduled_speed_kmh,share_of_stop_times_marked_timepoint
+Islamabad,FR-01,Khanna Pul to Nust Metro Station,Feeder bus,False,straight line between stops,61,616.0,21.0,24.0,06:00,22:00,30.0,48.0,48.0,48.0,06:00,22:00,2.0,07:00,30.0,56.3,56.3,22.4,0.03
+Islamabad,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus,False,feed shape,30,680.0,11.8,17.0,06:00,22:00,60.0,33.0,33.0,33.0,06:00,22:00,1.0,06:00,60.0,43.0,43.0,16.5,0.07
+Islamabad,FR-04,PIMS Hospital to Aiwan e Sadar Colony,Feeder bus,False,feed shape,46,481.0,13.6,,,,,,,,,,,,,,,,
+Islamabad,FR-04A,Barakahu to Bari Imam,Feeder bus,False,straight line between stops,23,441.0,6.2,48.0,06:20,22:00,20.0,96.0,96.0,96.0,06:00,22:00,3.0,07:00,20.0,19.0,19.0,19.6,0.09
+Islamabad,FR-04B,Shuttle Service Terminal loop,Feeder bus,False,feed shape,20,266.0,8.0,,,,,,,,,,,,,,,,
+Islamabad,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus,False,feed shape,57,532.0,19.9,31.0,06:00,21:00,30.0,62.0,62.0,62.0,06:00,22:00,2.0,06:00,30.0,53.3,53.3,22.4,0.03
+Islamabad,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus,False,straight line between stops,66,385.0,12.6,97.0,06:00,22:00,10.0,194.0,194.0,194.0,06:00,22:00,6.0,06:00,10.0,48.0,48.0,15.7,0.03
+Islamabad,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,feed shape,49,503.0,17.5,49.0,06:00,22:00,20.0,95.0,95.0,95.0,06:00,22:00,3.0,06:00,20.0,45.0,45.0,23.3,0.04
+Islamabad,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus,False,straight line between stops,56,475.0,13.1,66.0,06:00,19:00,12.0,132.0,132.0,132.0,06:00,20:00,5.0,06:00,12.0,45.0,45.0,17.5,0.04
+Islamabad,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,feed shape,46,663.0,19.2,97.0,06:00,22:00,10.0,188.0,188.0,188.0,06:00,22:00,6.0,06:00,10.0,46.2,46.2,24.9,0.04
+Islamabad,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus,False,feed shape,39,544.0,16.0,24.0,07:00,20:45,30.0,48.0,48.0,48.0,06:00,20:45,3.0,07:00,20.0,35.0,35.0,27.4,0.05
+Islamabad,FR-14,Barakahu to Mandi Morh,Feeder bus,False,straight line between stops,41,726.0,20.4,81.0,06:00,22:00,12.0,157.0,157.0,157.0,06:00,22:00,5.0,06:00,12.0,55.0,55.0,22.3,0.05
+Islamabad,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus,False,feed shape,29,377.0,6.6,49.0,06:00,22:00,20.0,97.0,97.0,97.0,06:00,22:00,3.0,06:00,20.0,22.3,22.3,17.7,0.06
+Islamabad,FR-15,Gulberg to Rawat,Feeder bus,False,straight line between stops,27,1061.0,14.9,52.0,06:00,23:00,20.0,104.0,104.0,104.0,06:00,23:00,3.0,06:00,20.0,23.0,23.0,38.9,0.07
+Islamabad,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus,False,feed shape,64,467.0,15.5,14.0,07:00,20:00,60.0,28.0,28.0,28.0,06:00,20:00,1.0,07:00,60.0,44.0,44.0,21.1,0.03
+Islamabad,ST-02,PIMS to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,straight line between stops,45,603.0,17.9,,,,,0.0,18.0,18.0,,,,,,,,,
+Islamabad,FRB-1,Blue Line,Metro Bus,False,feed shape,32,1043.0,18.1,117.0,06:00,22:00,8.0,234.0,234.0,234.0,06:00,22:00,8.0,07:00,7.5,38.0,38.0,28.6,0.06
+Islamabad,FRG-1,Green Line,Metro Bus,False,feed shape,25,989.0,15.7,133.0,06:00,22:00,5.0,266.0,266.0,266.0,06:00,22:00,12.0,08:00,5.0,35.0,35.0,26.9,0.08

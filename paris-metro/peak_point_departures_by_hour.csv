@@ -1,0 +1,385 @@
+line,count_point,count_direction,clock_hour,weekday_departures,saturday_departures,sunday_departures
+1,Les Sablons,towards Pont de Neuilly,0,12,12,12
+1,Les Sablons,towards Pont de Neuilly,1,3,12,3
+1,Les Sablons,towards Pont de Neuilly,2,0,3,0
+1,Les Sablons,towards Pont de Neuilly,3,0,0,0
+1,Les Sablons,towards Pont de Neuilly,4,0,0,0
+1,Les Sablons,towards Pont de Neuilly,5,7,2,2
+1,Les Sablons,towards Pont de Neuilly,6,18,8,8
+1,Les Sablons,towards Pont de Neuilly,7,31,8,8
+1,Les Sablons,towards Pont de Neuilly,8,36,15,15
+1,Les Sablons,towards Pont de Neuilly,9,35,15,15
+1,Les Sablons,towards Pont de Neuilly,10,28,15,16
+1,Les Sablons,towards Pont de Neuilly,11,18,19,19
+1,Les Sablons,towards Pont de Neuilly,12,18,20,20
+1,Les Sablons,towards Pont de Neuilly,13,18,25,20
+1,Les Sablons,towards Pont de Neuilly,14,21,30,22
+1,Les Sablons,towards Pont de Neuilly,15,24,30,24
+1,Les Sablons,towards Pont de Neuilly,16,27,30,24
+1,Les Sablons,towards Pont de Neuilly,17,31,30,24
+1,Les Sablons,towards Pont de Neuilly,18,34,30,24
+1,Les Sablons,towards Pont de Neuilly,19,34,30,22
+1,Les Sablons,towards Pont de Neuilly,20,25,29,20
+1,Les Sablons,towards Pont de Neuilly,21,16,20,19
+1,Les Sablons,towards Pont de Neuilly,22,12,14,12
+1,Les Sablons,towards Pont de Neuilly,23,12,12,12
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,0,8,11,8
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,1,1,7,1
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,2,0,2,0
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,3,0,0,0
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,4,0,0,0
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,5,3,3,3
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,6,10,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,7,13,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,8,20,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,9,19,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,10,17,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,11,13,10,10
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,12,13,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,13,13,9,9
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,14,12,12,11
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,15,15,13,11
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,16,20,14,12
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,17,19,13,11
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,18,19,13,12
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,19,15,13,10
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,20,9,12,8
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,21,7,12,7
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,22,7,12,7
+10,Boulogne Jean Jaurès,towards Boulogne Pont de Saint-Cloud,23,7,12,7
+11,Serge Gainsbourg,towards Romainville - Carnot,0,15,15,9
+11,Serge Gainsbourg,towards Romainville - Carnot,1,8,8,1
+11,Serge Gainsbourg,towards Romainville - Carnot,2,1,1,0
+11,Serge Gainsbourg,towards Romainville - Carnot,3,0,0,0
+11,Serge Gainsbourg,towards Romainville - Carnot,4,0,0,0
+11,Serge Gainsbourg,towards Romainville - Carnot,5,3,3,3
+11,Serge Gainsbourg,towards Romainville - Carnot,6,11,8,7
+11,Serge Gainsbourg,towards Romainville - Carnot,7,23,10,10
+11,Serge Gainsbourg,towards Romainville - Carnot,8,30,12,12
+11,Serge Gainsbourg,towards Romainville - Carnot,9,30,14,12
+11,Serge Gainsbourg,towards Romainville - Carnot,10,22,13,12
+11,Serge Gainsbourg,towards Romainville - Carnot,11,15,13,12
+11,Serge Gainsbourg,towards Romainville - Carnot,12,16,14,13
+11,Serge Gainsbourg,towards Romainville - Carnot,13,16,13,15
+11,Serge Gainsbourg,towards Romainville - Carnot,14,17,16,15
+11,Serge Gainsbourg,towards Romainville - Carnot,15,25,20,15
+11,Serge Gainsbourg,towards Romainville - Carnot,16,29,23,17
+11,Serge Gainsbourg,towards Romainville - Carnot,17,29,24,18
+11,Serge Gainsbourg,towards Romainville - Carnot,18,29,24,18
+11,Serge Gainsbourg,towards Romainville - Carnot,19,29,24,18
+11,Serge Gainsbourg,towards Romainville - Carnot,20,23,22,16
+11,Serge Gainsbourg,towards Romainville - Carnot,21,15,16,13
+11,Serge Gainsbourg,towards Romainville - Carnot,22,15,15,12
+11,Serge Gainsbourg,towards Romainville - Carnot,23,15,15,12
+12,Corentin Celton,towards Mairie d'Issy,0,10,14,10
+12,Corentin Celton,towards Mairie d'Issy,1,3,8,3
+12,Corentin Celton,towards Mairie d'Issy,2,0,2,0
+12,Corentin Celton,towards Mairie d'Issy,3,0,0,0
+12,Corentin Celton,towards Mairie d'Issy,4,0,0,0
+12,Corentin Celton,towards Mairie d'Issy,5,3,1,2
+12,Corentin Celton,towards Mairie d'Issy,6,14,10,8
+12,Corentin Celton,towards Mairie d'Issy,7,16,13,11
+12,Corentin Celton,towards Mairie d'Issy,8,25,12,12
+12,Corentin Celton,towards Mairie d'Issy,9,24,13,12
+12,Corentin Celton,towards Mairie d'Issy,10,20,13,11
+12,Corentin Celton,towards Mairie d'Issy,11,17,13,12
+12,Corentin Celton,towards Mairie d'Issy,12,17,13,11
+12,Corentin Celton,towards Mairie d'Issy,13,17,13,12
+12,Corentin Celton,towards Mairie d'Issy,14,18,13,12
+12,Corentin Celton,towards Mairie d'Issy,15,17,19,13
+12,Corentin Celton,towards Mairie d'Issy,16,18,18,15
+12,Corentin Celton,towards Mairie d'Issy,17,22,19,15
+12,Corentin Celton,towards Mairie d'Issy,18,23,18,15
+12,Corentin Celton,towards Mairie d'Issy,19,22,19,15
+12,Corentin Celton,towards Mairie d'Issy,20,16,16,12
+12,Corentin Celton,towards Mairie d'Issy,21,12,14,10
+12,Corentin Celton,towards Mairie d'Issy,22,11,14,10
+12,Corentin Celton,towards Mairie d'Issy,23,10,13,10
+13,Pernety,towards Plaisance,0,11,12,13
+13,Pernety,towards Plaisance,1,3,8,3
+13,Pernety,towards Plaisance,2,0,1,0
+13,Pernety,towards Plaisance,3,0,0,0
+13,Pernety,towards Plaisance,4,0,0,0
+13,Pernety,towards Plaisance,5,0,0,0
+13,Pernety,towards Plaisance,6,17,13,12
+13,Pernety,towards Plaisance,7,34,12,12
+13,Pernety,towards Plaisance,8,36,16,15
+13,Pernety,towards Plaisance,9,33,20,15
+13,Pernety,towards Plaisance,10,28,20,15
+13,Pernety,towards Plaisance,11,21,20,15
+13,Pernety,towards Plaisance,12,20,20,15
+13,Pernety,towards Plaisance,13,21,20,15
+13,Pernety,towards Plaisance,14,20,20,18
+13,Pernety,towards Plaisance,15,22,20,17
+13,Pernety,towards Plaisance,16,29,21,17
+13,Pernety,towards Plaisance,17,33,27,17
+13,Pernety,towards Plaisance,18,36,27,17
+13,Pernety,towards Plaisance,19,32,26,17
+13,Pernety,towards Plaisance,20,22,22,15
+13,Pernety,towards Plaisance,21,15,18,14
+13,Pernety,towards Plaisance,22,14,14,13
+13,Pernety,towards Plaisance,23,13,15,13
+14,Porte de Clichy,towards Saint-Ouen,0,11,12,12
+14,Porte de Clichy,towards Saint-Ouen,1,2,12,3
+14,Porte de Clichy,towards Saint-Ouen,2,0,2,0
+14,Porte de Clichy,towards Saint-Ouen,3,0,0,0
+14,Porte de Clichy,towards Saint-Ouen,4,0,0,0
+14,Porte de Clichy,towards Saint-Ouen,5,7,7,7
+14,Porte de Clichy,towards Saint-Ouen,6,12,12,12
+14,Porte de Clichy,towards Saint-Ouen,7,23,17,15
+14,Porte de Clichy,towards Saint-Ouen,8,35,17,15
+14,Porte de Clichy,towards Saint-Ouen,9,39,17,15
+14,Porte de Clichy,towards Saint-Ouen,10,24,18,15
+14,Porte de Clichy,towards Saint-Ouen,11,18,17,15
+14,Porte de Clichy,towards Saint-Ouen,12,18,17,15
+14,Porte de Clichy,towards Saint-Ouen,13,18,17,15
+14,Porte de Clichy,towards Saint-Ouen,14,18,20,16
+14,Porte de Clichy,towards Saint-Ouen,15,19,21,17
+14,Porte de Clichy,towards Saint-Ouen,16,24,21,17
+14,Porte de Clichy,towards Saint-Ouen,17,37,21,18
+14,Porte de Clichy,towards Saint-Ouen,18,37,22,17
+14,Porte de Clichy,towards Saint-Ouen,19,30,21,17
+14,Porte de Clichy,towards Saint-Ouen,20,22,19,17
+14,Porte de Clichy,towards Saint-Ouen,21,14,17,17
+14,Porte de Clichy,towards Saint-Ouen,22,12,15,14
+14,Porte de Clichy,towards Saint-Ouen,23,12,15,13
+2,Victor Hugo,towards Porte Dauphine,0,10,11,10
+2,Victor Hugo,towards Porte Dauphine,1,2,7,2
+2,Victor Hugo,towards Porte Dauphine,2,0,2,0
+2,Victor Hugo,towards Porte Dauphine,3,0,0,0
+2,Victor Hugo,towards Porte Dauphine,4,0,0,0
+2,Victor Hugo,towards Porte Dauphine,5,1,1,0
+2,Victor Hugo,towards Porte Dauphine,6,12,10,7
+2,Victor Hugo,towards Porte Dauphine,7,26,12,8
+2,Victor Hugo,towards Porte Dauphine,8,31,14,9
+2,Victor Hugo,towards Porte Dauphine,9,30,14,11
+2,Victor Hugo,towards Porte Dauphine,10,21,13,10
+2,Victor Hugo,towards Porte Dauphine,11,20,14,11
+2,Victor Hugo,towards Porte Dauphine,12,20,14,11
+2,Victor Hugo,towards Porte Dauphine,13,20,14,11
+2,Victor Hugo,towards Porte Dauphine,14,20,17,14
+2,Victor Hugo,towards Porte Dauphine,15,21,21,16
+2,Victor Hugo,towards Porte Dauphine,16,28,21,16
+2,Victor Hugo,towards Porte Dauphine,17,28,22,16
+2,Victor Hugo,towards Porte Dauphine,18,28,21,15
+2,Victor Hugo,towards Porte Dauphine,19,19,18,13
+2,Victor Hugo,towards Porte Dauphine,20,14,14,11
+2,Victor Hugo,towards Porte Dauphine,21,12,12,10
+2,Victor Hugo,towards Porte Dauphine,22,11,12,9
+2,Victor Hugo,towards Porte Dauphine,23,10,12,10
+3,Havre - Caumartin,towards Opéra,0,8,12,8
+3,Havre - Caumartin,towards Opéra,1,0,7,0
+3,Havre - Caumartin,towards Opéra,2,0,0,0
+3,Havre - Caumartin,towards Opéra,3,0,0,0
+3,Havre - Caumartin,towards Opéra,4,0,0,0
+3,Havre - Caumartin,towards Opéra,5,4,4,3
+3,Havre - Caumartin,towards Opéra,6,16,11,8
+3,Havre - Caumartin,towards Opéra,7,24,12,8
+3,Havre - Caumartin,towards Opéra,8,30,11,8
+3,Havre - Caumartin,towards Opéra,9,30,12,10
+3,Havre - Caumartin,towards Opéra,10,20,12,10
+3,Havre - Caumartin,towards Opéra,11,16,12,10
+3,Havre - Caumartin,towards Opéra,12,17,12,11
+3,Havre - Caumartin,towards Opéra,13,17,12,10
+3,Havre - Caumartin,towards Opéra,14,19,15,13
+3,Havre - Caumartin,towards Opéra,15,23,17,13
+3,Havre - Caumartin,towards Opéra,16,27,17,14
+3,Havre - Caumartin,towards Opéra,17,30,17,13
+3,Havre - Caumartin,towards Opéra,18,30,18,13
+3,Havre - Caumartin,towards Opéra,19,25,17,11
+3,Havre - Caumartin,towards Opéra,20,15,13,10
+3,Havre - Caumartin,towards Opéra,21,12,12,8
+3,Havre - Caumartin,towards Opéra,22,8,12,8
+3,Havre - Caumartin,towards Opéra,23,8,12,8
+3B,Gambetta,towards Pelleport,0,7,12,7
+3B,Gambetta,towards Pelleport,1,2,6,2
+3B,Gambetta,towards Pelleport,2,0,2,0
+3B,Gambetta,towards Pelleport,3,0,0,0
+3B,Gambetta,towards Pelleport,4,0,0,0
+3B,Gambetta,towards Pelleport,5,6,4,4
+3B,Gambetta,towards Pelleport,6,11,10,7
+3B,Gambetta,towards Pelleport,7,16,10,7
+3B,Gambetta,towards Pelleport,8,19,11,8
+3B,Gambetta,towards Pelleport,9,16,10,7
+3B,Gambetta,towards Pelleport,10,14,8,8
+3B,Gambetta,towards Pelleport,11,14,9,8
+3B,Gambetta,towards Pelleport,12,14,10,9
+3B,Gambetta,towards Pelleport,13,14,11,11
+3B,Gambetta,towards Pelleport,14,14,11,12
+3B,Gambetta,towards Pelleport,15,17,11,12
+3B,Gambetta,towards Pelleport,16,17,11,12
+3B,Gambetta,towards Pelleport,17,18,10,12
+3B,Gambetta,towards Pelleport,18,20,11,11
+3B,Gambetta,towards Pelleport,19,11,12,8
+3B,Gambetta,towards Pelleport,20,8,12,8
+3B,Gambetta,towards Pelleport,21,7,12,7
+3B,Gambetta,towards Pelleport,22,7,12,7
+3B,Gambetta,towards Pelleport,23,7,12,7
+4,Étienne Marcel,towards Réaumur - Sébastopol,0,12,7,8
+4,Étienne Marcel,towards Réaumur - Sébastopol,1,1,6,1
+4,Étienne Marcel,towards Réaumur - Sébastopol,2,0,1,0
+4,Étienne Marcel,towards Réaumur - Sébastopol,3,0,0,0
+4,Étienne Marcel,towards Réaumur - Sébastopol,4,0,0,0
+4,Étienne Marcel,towards Réaumur - Sébastopol,5,3,2,3
+4,Étienne Marcel,towards Réaumur - Sébastopol,6,13,10,9
+4,Étienne Marcel,towards Réaumur - Sébastopol,7,25,15,11
+4,Étienne Marcel,towards Réaumur - Sébastopol,8,30,16,13
+4,Étienne Marcel,towards Réaumur - Sébastopol,9,30,16,14
+4,Étienne Marcel,towards Réaumur - Sébastopol,10,25,15,14
+4,Étienne Marcel,towards Réaumur - Sébastopol,11,20,16,14
+4,Étienne Marcel,towards Réaumur - Sébastopol,12,20,16,14
+4,Étienne Marcel,towards Réaumur - Sébastopol,13,20,21,14
+4,Étienne Marcel,towards Réaumur - Sébastopol,14,20,27,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,15,21,27,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,16,28,26,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,17,30,27,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,18,31,27,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,19,27,24,20
+4,Étienne Marcel,towards Réaumur - Sébastopol,20,25,16,18
+4,Étienne Marcel,towards Réaumur - Sébastopol,21,15,16,12
+4,Étienne Marcel,towards Réaumur - Sébastopol,22,15,16,12
+4,Étienne Marcel,towards Réaumur - Sébastopol,23,12,13,11
+5,Bastille,towards Quai de la Rapée,0,9,13,9
+5,Bastille,towards Quai de la Rapée,1,1,6,1
+5,Bastille,towards Quai de la Rapée,2,0,1,0
+5,Bastille,towards Quai de la Rapée,3,0,0,0
+5,Bastille,towards Quai de la Rapée,4,0,0,0
+5,Bastille,towards Quai de la Rapée,5,2,1,1
+5,Bastille,towards Quai de la Rapée,6,12,8,6
+5,Bastille,towards Quai de la Rapée,7,31,12,11
+5,Bastille,towards Quai de la Rapée,8,32,13,13
+5,Bastille,towards Quai de la Rapée,9,31,14,13
+5,Bastille,towards Quai de la Rapée,10,18,15,13
+5,Bastille,towards Quai de la Rapée,11,18,15,14
+5,Bastille,towards Quai de la Rapée,12,18,14,13
+5,Bastille,towards Quai de la Rapée,13,18,16,14
+5,Bastille,towards Quai de la Rapée,14,18,20,17
+5,Bastille,towards Quai de la Rapée,15,25,19,18
+5,Bastille,towards Quai de la Rapée,16,30,20,18
+5,Bastille,towards Quai de la Rapée,17,31,19,17
+5,Bastille,towards Quai de la Rapée,18,31,20,18
+5,Bastille,towards Quai de la Rapée,19,24,19,17
+5,Bastille,towards Quai de la Rapée,20,18,16,16
+5,Bastille,towards Quai de la Rapée,21,15,15,12
+5,Bastille,towards Quai de la Rapée,22,13,15,12
+5,Bastille,towards Quai de la Rapée,23,12,15,12
+6,Bir-Hakeim,towards Passy,0,12,12,12
+6,Bir-Hakeim,towards Passy,1,2,9,2
+6,Bir-Hakeim,towards Passy,2,0,2,0
+6,Bir-Hakeim,towards Passy,3,0,0,0
+6,Bir-Hakeim,towards Passy,4,0,0,0
+6,Bir-Hakeim,towards Passy,5,3,3,3
+6,Bir-Hakeim,towards Passy,6,12,9,9
+6,Bir-Hakeim,towards Passy,7,20,10,9
+6,Bir-Hakeim,towards Passy,8,29,13,13
+6,Bir-Hakeim,towards Passy,9,28,15,14
+6,Bir-Hakeim,towards Passy,10,23,16,14
+6,Bir-Hakeim,towards Passy,11,18,16,14
+6,Bir-Hakeim,towards Passy,12,18,15,14
+6,Bir-Hakeim,towards Passy,13,18,17,13
+6,Bir-Hakeim,towards Passy,14,18,19,14
+6,Bir-Hakeim,towards Passy,15,18,19,14
+6,Bir-Hakeim,towards Passy,16,25,20,17
+6,Bir-Hakeim,towards Passy,17,30,21,18
+6,Bir-Hakeim,towards Passy,18,30,21,18
+6,Bir-Hakeim,towards Passy,19,30,20,19
+6,Bir-Hakeim,towards Passy,20,25,18,19
+6,Bir-Hakeim,towards Passy,21,18,14,15
+6,Bir-Hakeim,towards Passy,22,12,12,12
+6,Bir-Hakeim,towards Passy,23,12,12,12
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,0,8,12,8
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,1,2,8,2
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,2,0,1,0
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,3,0,0,0
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,4,0,0,0
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,5,3,2,2
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,6,18,10,10
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,7,25,13,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,8,33,13,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,9,34,13,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,10,23,14,14
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,11,17,13,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,12,18,15,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,13,17,16,14
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,14,17,16,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,15,19,16,13
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,16,29,16,16
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,17,32,16,15
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,18,31,16,16
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,19,31,16,15
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,20,16,13,11
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,21,13,12,10
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,22,13,12,10
+7,Porte de la Villette,towards Aubervilliers - Pantin - Quatre Chemins,23,10,12,10
+7B,Louis Blanc,towards Jaurès,0,7,8,8
+7B,Louis Blanc,towards Jaurès,1,1,6,1
+7B,Louis Blanc,towards Jaurès,2,0,1,0
+7B,Louis Blanc,towards Jaurès,3,0,0,0
+7B,Louis Blanc,towards Jaurès,4,0,0,0
+7B,Louis Blanc,towards Jaurès,5,3,2,2
+7B,Louis Blanc,towards Jaurès,6,8,8,8
+7B,Louis Blanc,towards Jaurès,7,11,8,8
+7B,Louis Blanc,towards Jaurès,8,12,8,8
+7B,Louis Blanc,towards Jaurès,9,11,8,8
+7B,Louis Blanc,towards Jaurès,10,11,8,8
+7B,Louis Blanc,towards Jaurès,11,12,8,8
+7B,Louis Blanc,towards Jaurès,12,11,8,8
+7B,Louis Blanc,towards Jaurès,13,12,8,8
+7B,Louis Blanc,towards Jaurès,14,11,10,10
+7B,Louis Blanc,towards Jaurès,15,12,10,10
+7B,Louis Blanc,towards Jaurès,16,11,10,10
+7B,Louis Blanc,towards Jaurès,17,11,10,10
+7B,Louis Blanc,towards Jaurès,18,12,10,10
+7B,Louis Blanc,towards Jaurès,19,7,9,8
+7B,Louis Blanc,towards Jaurès,20,8,9,7
+7B,Louis Blanc,towards Jaurès,21,7,9,7
+7B,Louis Blanc,towards Jaurès,22,7,9,7
+7B,Louis Blanc,towards Jaurès,23,7,9,6
+8,Boucicaut,towards Lourmel,0,9,12,7
+8,Boucicaut,towards Lourmel,1,2,6,2
+8,Boucicaut,towards Lourmel,2,0,2,0
+8,Boucicaut,towards Lourmel,3,0,0,0
+8,Boucicaut,towards Lourmel,4,0,0,0
+8,Boucicaut,towards Lourmel,5,0,0,0
+8,Boucicaut,towards Lourmel,6,9,8,8
+8,Boucicaut,towards Lourmel,7,21,8,9
+8,Boucicaut,towards Lourmel,8,24,11,9
+8,Boucicaut,towards Lourmel,9,25,12,10
+8,Boucicaut,towards Lourmel,10,19,11,10
+8,Boucicaut,towards Lourmel,11,16,11,11
+8,Boucicaut,towards Lourmel,12,16,12,12
+8,Boucicaut,towards Lourmel,13,16,15,12
+8,Boucicaut,towards Lourmel,14,16,15,13
+8,Boucicaut,towards Lourmel,15,16,16,14
+8,Boucicaut,towards Lourmel,16,17,17,14
+8,Boucicaut,towards Lourmel,17,23,17,13
+8,Boucicaut,towards Lourmel,18,25,17,14
+8,Boucicaut,towards Lourmel,19,24,17,13
+8,Boucicaut,towards Lourmel,20,12,14,9
+8,Boucicaut,towards Lourmel,21,11,12,9
+8,Boucicaut,towards Lourmel,22,10,12,9
+8,Boucicaut,towards Lourmel,23,11,12,8
+9,Porte de Montreuil,towards Robespierre,0,10,13,10
+9,Porte de Montreuil,towards Robespierre,1,2,8,3
+9,Porte de Montreuil,towards Robespierre,2,0,2,0
+9,Porte de Montreuil,towards Robespierre,3,0,0,0
+9,Porte de Montreuil,towards Robespierre,4,0,0,0
+9,Porte de Montreuil,towards Robespierre,5,3,1,1
+9,Porte de Montreuil,towards Robespierre,6,11,9,7
+9,Porte de Montreuil,towards Robespierre,7,26,10,8
+9,Porte de Montreuil,towards Robespierre,8,32,13,9
+9,Porte de Montreuil,towards Robespierre,9,32,13,10
+9,Porte de Montreuil,towards Robespierre,10,18,14,13
+9,Porte de Montreuil,towards Robespierre,11,17,13,12
+9,Porte de Montreuil,towards Robespierre,12,17,14,13
+9,Porte de Montreuil,towards Robespierre,13,17,15,13
+9,Porte de Montreuil,towards Robespierre,14,17,16,14
+9,Porte de Montreuil,towards Robespierre,15,19,17,16
+9,Porte de Montreuil,towards Robespierre,16,27,18,15
+9,Porte de Montreuil,towards Robespierre,17,30,20,16
+9,Porte de Montreuil,towards Robespierre,18,30,20,16
+9,Porte de Montreuil,towards Robespierre,19,26,20,14
+9,Porte de Montreuil,towards Robespierre,20,19,17,13
+9,Porte de Montreuil,towards Robespierre,21,12,13,12
+9,Porte de Montreuil,towards Robespierre,22,12,14,12
+9,Porte de Montreuil,towards Robespierre,23,10,13,12

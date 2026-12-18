@@ -1,0 +1,50 @@
+{
+  "pack": "peshawar-brt",
+  "network_name": "Peshawar BRT",
+  "source": {
+    "publisher": "PakBus (https://pakbus.app/data)",
+    "feed_id": "mdb-3638",
+    "download_url": "https://pakbus.app/gtfs/pakbus.zip",
+    "downloaded_on": "2026-12-18",
+    "sha256": "10677193a36cc65d80f45a0da3ee99d5e515f5babd3fd3a184041f8458803143",
+    "feed_calendar_from": "20261216",
+    "feed_calendar_to": "20270115",
+    "licence": "No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.",
+    "population": "Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0",
+    "boundaries": "Kontur Boundaries / OpenStreetMap, ODbL 1.0"
+  },
+  "web_page": "https://datawithowais.github.io/pakistan-transit-open-data/peshawar.html",
+  "code": "https://github.com/datawithowais/transit-city-datasets",
+  "study_numbers": {
+    "city": "Peshawar",
+    "study_area": "Peshawar District",
+    "area_population_kontur": 3818000,
+    "routes": 10,
+    "distinct_alignments": 10,
+    "networks": 1,
+    "stop_records": 95,
+    "stop_locations": 95,
+    "stop_records_outside_area": 0,
+    "total_route_km": 127.3,
+    "route_km_distinct_alignments": 127.3,
+    "routes_with_straight_line_length": 10,
+    "median_stop_spacing_m": 638.0,
+    "stop_locations_2plus_routes_pct": 40.0,
+    "max_routes_at_one_location": 6,
+    "population_within_500m": 419000,
+    "share_within_500m_pct": 11.0,
+    "routes_with_timetable": 0,
+    "routes_with_stated_headway": 10,
+    "women_only_routes": 0,
+    "excluded_routes": 0
+  },
+  "added_in_this_pack": {},
+  "files": [
+    "lines.csv",
+    "stated_service_by_hour.csv",
+    "networks.csv",
+    "catchment.csv",
+    "stop_sharing.csv",
+    "fares_in_feed.csv"
+  ]
+}

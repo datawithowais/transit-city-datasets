@@ -1,0 +1,192 @@
+station_id,station_name,lat,lon,lines,n_lines,weekday_departures,weekday_peak_hour,weekday_peak_hour_departures,saturday_departures,sunday_departures
+name:mrt tha phra,MRT Tha Phra,13.72933,100.47424,Blue,1,945,18:00,76,945,945
+name:bts siam,BTS Siam,13.74561,100.5342,Silom; Sukhumvit,2,898,17:00,83,756,756
+name:mrt phetchaburi,MRT Phetchaburi,13.74933,100.56349,Blue,1,756,19:00,64,756,756
+name:mrt phra ram,MRT Phra Ram,13.75735,100.5653,Blue,1,756,19:00,63,756,756
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,13.72294,100.5597,Blue,1,756,19:00,64,756,756
+name:mrt ratchadaphisek,MRT Ratchadaphisek,13.79885,100.5746,Blue,1,756,18:00,61,756,756
+name:mrt phasi charoen,MRT Phasi Charoen,13.71293,100.43441,Blue,1,756,18:00,60,756,756
+name:mrt si lom,MRT Si Lom,13.72936,100.53735,Blue,1,756,19:00,63,756,756
+name:mrt sanam chai,MRT Sanam Chai,13.74346,100.49481,Blue,1,756,19:00,62,756,756
+name:mrt sam yot,MRT Sam Yot,13.74694,100.50317,Blue,1,756,18:00,62,756,756
+name:mrt wat mangkon,MRT wat Mangkon,13.74232,100.50969,Blue,1,756,19:00,62,756,756
+name:mrt sukhumvit,MRT Sukhumvit,13.73767,100.56147,Blue,1,756,19:00,65,756,756
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,13.76635,100.57044,Blue,1,756,19:00,63,756,756
+name:mrt sutthisan,MRT Sutthisan,13.79007,100.57413,Blue,1,756,19:00,64,756,756
+name:mrt phetkasem,MRT phetkasem,13.71544,100.44561,Blue,1,756,18:00,61,756,756
+name:mrt huai khwang,MRT Huai Khwang,13.77867,100.57358,Blue,1,756,18:00,61,756,756
+name:mrt phahon yothin,MRT Phahon Yothin,13.81315,100.5609,Blue,1,756,19:00,61,756,756
+name:mrt bangphai,MRT Bangphai,13.72461,100.46525,Blue,1,756,19:00,62,756,756
+name:mrt hua lamphong,MRT Hua Lamphong,13.73762,100.51711,Blue,1,756,19:00,63,756,756
+name:mrt lumphini,MRT Lumphini,13.72541,100.5465,Blue,1,756,19:00,63,756,756
+name:mrt lat phrao,MRT Lat Phrao,13.80645,100.57291,Blue,1,756,18:00,61,756,756
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,13.79778,100.54817,Blue,1,756,19:00,60,756,756
+name:mrt khlong toei,MRT Khlong Toei,13.72229,100.55399,Blue,1,756,18:00,62,756,756
+name:mrt chatuchak park,MRT Chatuchak Park,13.80277,100.55375,Blue,1,756,18:00,61,756,756
+name:mrt itsaraphap,MRT Itsaraphap,13.73929,100.4846,Blue,1,756,19:00,63,756,756
+name:mrt bang khae,MRT Bang Khae,13.71187,100.42237,Blue,1,756,18:00,61,756,756
+name:mrt sam yan,MRT Sam Yan,13.7325,100.52943,Blue,1,756,19:00,64,756,756
+name:mrt bang sue,MRT BANG SUE,13.80298,100.53914,Blue,1,756,19:00,61,756,756
+name:mrt bangwa,MRT Bangwa,13.72019,100.45721,Blue,1,756,18:00,61,756,756
+name:mrt tao poon,MRT Tao Poon,13.80613,100.5308,Blue; Purple,2,730,18:00,60,680,680
+name:bts bang bau,BTS Bang Bau,13.856,100.58517,Sukhumvit,1,624,21:00,39,384,384
+name:bts saphan mai,BTS Saphan Mai,13.89659,100.60914,Sukhumvit,1,624,22:00,40,384,384
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,13.92494,100.62581,Sukhumvit,1,624,22:00,40,384,384
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,13.87554,100.59672,Sukhumvit,1,624,22:00,39,384,384
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,13.86734,100.59185,Sukhumvit,1,624,16:00,38,384,384
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,13.81641,100.56196,Sukhumvit,1,624,07:00,41,384,384
+name:bts kasetsart university,BTS Kasetsart University,13.84242,100.57714,Sukhumvit,1,624,21:00,40,384,384
+name:bts phahon yothin,BTS Phahon Yothin,13.82424,100.56648,Sukhumvit,1,624,21:00,42,384,384
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,13.91074,100.61743,Sukhumvit,1,624,22:00,40,384,384
+name:bts phahonyothin,BTS Phahonyothin,13.88248,100.6008,Sukhumvit,1,624,22:00,40,384,384
+name:bts royal forest department,BTS Royal Forest Department,13.85032,100.58183,Sukhumvit,1,624,16:00,39,384,384
+name:bts sai yud,BTS Sai Yud,13.88845,100.6043,Sukhumvit,1,624,22:00,41,384,384
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,13.91791,100.6217,Sukhumvit,1,624,22:00,40,384,384
+name:bts sena nikhom,BTS Sena Nikhom,13.83649,100.57368,Sukhumvit,1,624,16:00,40,384,384
+name:bts ratchayothin,BTS Ratchayothin,13.82986,100.56977,Sukhumvit,1,624,21:00,41,384,384
+name:bts mo chit,BTS Mo Chit,13.80239,100.55373,Sukhumvit,1,548,07:00,50,384,384
+name:bts saphan khwai,BTS Saphan Khwai,13.79376,100.54972,Sukhumvit,1,472,17:00,45,384,384
+name:bts on nut,BTS On Nut,13.7056,100.60103,Sukhumvit,1,472,17:00,49,384,384
+name:bts phra khanong,BTS Phra Khanong,13.71516,100.59127,Sukhumvit,1,472,17:00,51,384,384
+name:bts punnawithi,BTS Punnawithi,13.68933,100.60903,Sukhumvit,1,472,17:00,47,384,384
+name:bts phloen chit,BTS Phloen Chit,13.74305,100.54881,Sukhumvit,1,472,17:00,52,384,384
+name:bts phaya thai,BTS Phaya Thai,13.75691,100.53382,Sukhumvit,1,472,17:00,50,384,384
+name:bts ratchathewi,BTS Ratchathewi,13.7519,100.53154,Sukhumvit,1,472,17:00,50,384,384
+name:bts phrom phong,BTS Phrom Phong,13.73042,100.56975,Sukhumvit,1,472,17:00,53,384,384
+name:bts asok,BTS Asok,13.73706,100.56033,Sukhumvit,1,472,17:00,52,384,384
+name:bts bearing,BTS Bearing,13.66116,100.60184,Sukhumvit,1,472,08:00,46,384,384
+name:bts chit lom,BTS Chit Lom,13.74407,100.54306,Sukhumvit,1,472,17:00,53,384,384
+name:bts nana,BTS Nana,13.74053,100.55544,Sukhumvit,1,472,17:00,53,384,384
+name:bts ekkamai,BTS Ekkamai,13.71958,100.58507,Sukhumvit,1,472,17:00,50,384,384
+name:bts ari,BTS Ari,13.77972,100.54464,Sukhumvit,1,472,17:00,46,384,384
+name:bts bang na,BTS Bang Na,13.66812,100.60466,Sukhumvit,1,472,08:00,46,384,384
+name:bts bang chak,BTS Bang Chak,13.69678,100.60537,Sukhumvit,1,472,17:00,48,384,384
+name:bts sanam pao,BTS Sanam Pao,13.77262,100.5421,Sukhumvit,1,472,17:00,47,384,384
+name:bts thong lo,BTS Thong Lo,13.72424,100.57853,Sukhumvit,1,472,17:00,52,384,384
+name:bts udom suk,BTS Udom Suk,13.67987,100.60948,Sukhumvit,1,472,17:00,47,384,384
+name:bts victory monument,BTS Victory Monument,13.76275,100.53709,Sukhumvit,1,472,17:00,49,384,384
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,13.86019,100.51299,Pink; Purple,2,464,07:00,38,364,364
+name:bts samrong,BTS Samrong,13.64618,100.59564,Sukhumvit,1,428,17:00,44,384,384
+name:bts wongwian yai,BTS Wongwian Yai,13.72109,100.49514,Silom,1,426,08:00,35,372,372
+name:bts talat phlu,BTS Talat Phlu,13.71422,100.47669,Silom,1,426,08:00,36,372,372
+name:bts wutthakat,BTS Wutthakat,13.71303,100.46902,Silom,1,426,08:00,35,372,372
+name:bts saint louis,BTS Saint Louis,13.72074,100.52664,Silom,1,426,08:00,35,372,372
+name:bts sala daeng,BTS Sala Daeng,13.72853,100.53434,Silom,1,426,08:00,35,372,372
+name:bts pho nimit,BTS Pho Nimit,13.71923,100.48593,Silom,1,426,08:00,35,372,372
+name:bts ratchadamri,BTS Ratchadamri,13.73945,100.53944,Silom,1,426,08:00,36,372,372
+name:bts saphan taksin,BTS Saphan Taksin,13.7188,100.51414,Silom,1,426,19:00,36,372,372
+name:bts chong nonsi,BTS Chong Nonsi,13.72379,100.52941,Silom,1,426,19:00,36,372,372
+name:bts krung thon buri,BTS Krung Thon Buri,13.7209,100.50261,Silom,1,426,08:00,35,372,372
+name:bts surasak,BTS Surasak,13.7192,100.52142,Silom,1,426,19:00,36,372,372
+name:mrt muang thong thani,MRT Muang Thong Thani,13.89745,100.54837,Pink,1,396,07:00,34,384,384
+name:bts chang erawan,BTS Chang Erawan,13.62144,100.59015,Sukhumvit,1,384,17:00,35,384,384
+name:bts pu chao,BTS Pu Chao,13.63746,100.59202,Sukhumvit,1,384,17:00,35,384,384
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,13.60859,100.59485,Sukhumvit,1,384,17:00,35,384,384
+name:bts phraek sa,BTS Phraek Sa,13.58428,100.6079,Sukhumvit,1,384,17:00,35,384,384
+name:bts pak nam,BTS Pak Nam,13.60207,100.5971,Sukhumvit,1,384,17:00,35,384,384
+name:bts sai luat,BTS Sai Luat,13.57775,100.60544,Sukhumvit,1,384,08:00,34,384,384
+name:bts srinagarindra,BTS Srinagarindra,13.59214,100.60893,Sukhumvit,1,384,17:00,34,384,384
+name:mrt fai chai,MRT Fai Chai,13.75522,100.46949,Blue,1,378,18:00,31,378,378
+name:mrt charan,MRT Charan,13.74007,100.47087,Blue,1,378,18:00,31,378,378
+name:mrt bang yi khan,MRT Bang Yi Khan,13.77741,100.48537,Blue,1,378,18:00,31,378,378
+name:mrt bang pho,MRT Bang Pho,13.80636,100.52102,Blue,1,378,18:00,31,378,378
+name:mrt bang o,MRT Bang O,13.79886,100.50974,Blue,1,378,18:00,31,378,378
+name:mrt bang khun non,MRT Bang Khun Non,13.76312,100.47336,Blue,1,378,18:00,32,378,378
+name:mrt sirindhorn,MRT Sirindhorn,13.78362,100.49299,Blue,1,378,18:00,31,378,378
+name:mrt bang phlat,MRT Bang Phlat,13.79234,100.50484,Blue,1,378,18:00,32,378,378
+name:mrt lak song,MRT lak Song,13.71085,100.40952,Blue,1,378,18:00,32,378,378
+name:mrt bang krasor,MRT Bang Krasor,13.86165,100.50466,Purple,1,326,07:00,25,226,226
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,13.87489,100.45599,Purple,1,326,07:00,26,226,226
+name:mrt ministry of public health,MRT Ministry of Public Health,13.84848,100.51472,Purple,1,326,08:00,25,226,226
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,13.87473,100.41936,Purple,1,326,07:00,25,226,226
+name:mrt talad bang yai,MRT Talad Bang Yai,13.88115,100.40928,Purple,1,326,07:00,26,226,226
+name:mrt bang phlu,MRT Bang Phlu,13.87585,100.43378,Purple,1,326,07:00,26,226,226
+name:mrt bang son,MRT Bang Son,13.82005,100.53243,Purple,1,326,07:00,26,226,226
+name:mrt wong sawang,MRT Wong Sawang,13.82982,100.5265,Purple,1,326,07:00,25,226,226
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,13.86595,100.49426,Purple,1,326,07:00,25,226,226
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,13.83954,100.51497,Purple,1,326,07:00,26,226,226
+name:mrt sai ma,MRT Sai Ma,13.87048,100.46668,Purple,1,326,07:00,25,226,226
+name:mrt bang rak yai,MRT Bang Rak Yai,13.87668,100.44492,Purple,1,326,08:00,25,226,226
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,13.87032,100.48024,Purple,1,326,07:00,25,226,226
+name:bts khu khot,BTS Khu Khot,13.93234,100.64656,Sukhumvit,1,312,06:00,25,192,192
+name:bts charoen nakhon,BTS Charoen Nakhon,13.72646,100.50904,Gold,1,286,07:00,20,300,300
+name:mrt yaek lam sali,MRT Yaek Lam Sali,13.76168,100.64563,Yellow,1,276,08:00,24,276,276
+name:mrt si rat,MRT Si Rat,13.90058,100.53999,Pink,1,276,18:00,24,276,276
+name:mrt si la salle,MRT Si La Salle,13.65496,100.64211,Yellow,1,276,08:00,24,276,276
+name:mrt si nut,MRT Si Nut,13.71097,100.64418,Yellow,1,276,08:00,24,276,276
+name:mrt si dan,MRT Si Dan,13.63305,100.63009,Yellow,1,276,08:00,24,276,276
+name:mrt national telecom,MRT National Telecom,13.88758,100.5756,Pink,1,276,08:00,24,276,276
+name:mrt pakkret bypass,MRT Pakkret Bypass,13.90653,100.51554,Pink,1,276,18:00,24,276,276
+name:mrt pakkret,MRT Pakkret,13.90629,100.50541,Pink,1,276,18:00,24,276,276
+name:mrt mahat thai,MRT Mahat Thai,13.77832,100.62318,Yellow,1,276,08:00,24,276,276
+name:mrt lat pla khao,MRT Lat Pla Khao,13.86281,100.61776,Pink,1,276,08:00,24,276,276
+name:mrt min buri market,MRT Min Buri Market,13.81251,100.72569,Pink,1,276,18:00,24,276,276
+name:mrt khu bon,MRT Khu Bon,13.84055,100.65876,Pink,1,276,18:00,24,276,276
+name:mrt lad phrao 83,MRT Lad Phrao 83,13.78364,100.61368,Yellow,1,276,08:00,24,276,276
+name:mrt bang chan,MRT Bang Chan,13.81272,100.70279,Pink,1,276,18:00,24,276,276
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,13.9042,100.52925,Pink,1,276,18:00,24,276,276
+name:mrt bang kapi,MRT Bang Kapi,13.76906,100.63973,Yellow,1,276,08:00,24,276,276
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,13.87484,100.59708,Pink,1,276,07:00,24,276,276
+name:mrt vacharaphol,MRT Vacharaphol,13.84927,100.64283,Pink,1,276,18:00,24,276,276
+name:mrt samakkhi,MRT Samakkhi,13.88928,100.51057,Pink,1,276,18:00,24,276,276
+name:mrt si thepha,MRT Si Thepha,13.62999,100.62256,Yellow,1,276,19:00,24,276,276
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,13.69076,100.64708,Yellow,1,276,08:00,24,276,276
+name:mrt si iam,MRT Si Iam,13.66765,100.64504,Yellow,1,276,08:00,24,276,276
+name:mrt si bearing,MRT Si Bearing,13.64344,100.63622,Yellow,1,276,08:00,24,276,276
+name:mrt si kritha,MRT Si Kritha,13.75026,100.64485,Yellow,1,276,08:00,24,276,276
+name:mrt sanambin nam,MRT Sanambin Nam,13.87407,100.51633,Pink,1,276,18:00,24,276,276
+name:mrt setthabutbamphen,MRT Setthabutbamphen,13.81268,100.71248,Pink,1,276,18:00,24,276,276
+name:mrt si udom,MRT Si Udom,13.67659,100.64605,Yellow,1,276,08:00,24,276,276
+name:mrt srinagarindra,MRT Srinagarindra,13.70106,100.64647,Yellow,1,276,08:00,24,276,276
+name:mrt thipphawan,MRT Thipphawan,13.63669,100.60993,Yellow,1,276,19:00,24,276,276
+name:mrt maiyalap,MRT Maiyalap,13.855,100.63224,Pink,1,276,18:00,24,276,276
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,13.82448,100.67707,Pink,1,276,18:00,24,276,276
+name:mrt nopparat,MRT Nopparat,13.81655,100.68549,Pink,1,276,18:00,24,276,276
+name:mrt hua mak,MRT Hua Mak,13.73604,100.64117,Yellow,1,276,08:00,24,276,276
+name:mrt kalantan,MRT Kalantan,13.72516,100.64179,Yellow,1,276,08:00,24,276,276
+name:mrt kak si,MRT Kak Si,13.88416,100.5826,Pink,1,276,08:00,24,276,276
+name:mrt lad phrao 71,MRT Lad Phrao 71,13.78708,100.60757,Yellow,1,276,08:00,24,276,276
+name:mrt khaerai,MRT Khaerai,13.86272,100.5206,Pink,1,276,18:00,24,276,276
+name:mrt lad phrao 101,MRT Lad Phrao 101,13.77457,100.62991,Yellow,1,276,08:00,24,276,276
+name:mrt chaeng watthana,MRT Chaeng Watthana,13.89331,100.56009,Pink,1,276,18:00,24,276,276
+name:mrt chok chai,MRT Chok Chai,13.79441,100.59442,Yellow,1,276,19:00,24,276,276
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,13.89078,100.56731,Pink,1,276,08:00,24,276,276
+name:mrt royal irrigation department,MRT Royal Irrigation Department,13.89851,100.50709,Pink,1,276,18:00,24,276,276
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,13.85833,100.62606,Pink,1,276,08:00,24,276,276
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,13.84521,100.65019,Pink,1,276,18:00,24,276,276
+name:mrt ram inthra,MRT Ram Inthra,13.87096,100.60256,Pink,1,276,08:00,24,276,276
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,13.83379,100.66745,Pink,1,276,18:00,24,276,276
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,13.87992,100.58927,Pink,1,276,07:00,24,276,276
+name:mrt phawana,MRT Phawana,13.80012,100.58418,Yellow,1,276,19:00,24,276,276
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,13.9109,100.54433,Pink,1,240,07:00,24,216,216
+name:bts bang wa,BTS Bang Wa,13.72077,100.45784,Silom,1,213,07:00,18,186,186
+name:bts national stadium,BTS National Stadium,13.7465,100.52909,Silom,1,213,07:00,18,186,186
+name:arl lat krabang,ARL Lat Krabang,13.72763,100.74842,ARL,1,192,07:00,12,178,178
+name:arl ratchaprarop,ARL Ratchaprarop,13.75488,100.54218,ARL,1,192,07:00,12,178,178
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,13.74294,100.60006,ARL,1,192,07:00,12,178,178
+name:arl hua mak,ARL Hua Mak,13.73799,100.64517,ARL,1,192,07:00,12,178,178
+name:arl ban thap chang,ARL Ban Thap Chang,13.7328,100.69075,ARL,1,192,07:00,12,178,178
+name:arl makkasan,ARL Makkasan,13.75083,100.56123,ARL,1,192,07:00,12,178,178
+name:bts kheha,BTS Kheha,13.56716,100.60793,Sukhumvit,1,192,20:00,15,192,192
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),13.96583,100.60534,Red,1,169,08:00,12,169,169
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],13.89845,100.58877,Red,1,169,08:00,12,169,169
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),13.88635,100.58184,Red,1,169,08:00,12,169,169
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),13.84171,100.55765,Red,1,169,08:00,12,169,169
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),13.8601,100.56748,Red,1,169,08:00,12,169,169
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),13.84945,100.56175,Red,1,169,07:00,12,169,169
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),13.91478,100.59791,Red,1,169,07:00,12,169,169
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),13.82624,100.54946,Red,1,169,08:00,12,169,169
+name:mrt khlong bang phai,MRT Khlong Bang Phai,13.8925,100.40827,Purple,1,163,17:00,13,113,113
+name:bts khlong san,BTS Khlong San,13.73034,100.50769,Gold,1,143,07:00,10,150,150
+name:bts khrung thon buri,BTS Khrung Thon Buri,13.7211,100.50369,Gold,1,143,07:00,10,150,150
+name:mrt min buri,MRT Min Buri,13.80844,100.73256,Pink,1,138,07:00,12,138,138
+name:mrt samrong,MRT Samrong,13.64503,100.59655,Yellow,1,138,07:00,12,138,138
+name:mrt lad phrao,MRT Lad Phrao,13.80694,100.5748,Yellow,1,138,07:00,12,138,138
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13.8047,100.54177,Red,1,131,07:00,9,131,131
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,13.91831,100.54565,Pink,1,120,07:00,12,108,108
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,13.69413,100.75127,ARL,1,96,07:00,6,89,89
+name:arl phaya thai,ARL Phaya Thai,13.75664,100.53498,ARL,1,96,07:00,6,89,89
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],13.82212,100.53424,Red,1,90,07:00,6,90,90
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],13.79218,100.47744,Red,1,90,07:00,6,90,90
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),13.99051,100.6022,Red,1,83,07:00,6,83,83
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],13.78924,100.44008,Red,1,45,07:00,3,45,45

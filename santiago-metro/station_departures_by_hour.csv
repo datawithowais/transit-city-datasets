@@ -1,0 +1,2387 @@
+station_id,station_name,hour,weekday_departures,saturday_departures,sunday_departures
+AG,Camino Agrícola,5,15,1,0
+AG,Camino Agrícola,6,25,14,2
+AG,Camino Agrícola,7,22,24,13
+AG,Camino Agrícola,8,23,25,18
+AG,Camino Agrícola,9,31,25,18
+AG,Camino Agrícola,10,35,25,18
+AG,Camino Agrícola,11,34,25,18
+AG,Camino Agrícola,12,34,25,18
+AG,Camino Agrícola,13,34,25,18
+AG,Camino Agrícola,14,34,25,18
+AG,Camino Agrícola,15,33,25,18
+AG,Camino Agrícola,16,34,25,18
+AG,Camino Agrícola,17,37,25,18
+AG,Camino Agrícola,18,24,25,18
+AG,Camino Agrícola,19,21,23,18
+AG,Camino Agrícola,20,19,23,18
+AG,Camino Agrícola,21,24,19,19
+AG,Camino Agrícola,22,21,20,19
+AG,Camino Agrícola,23,8,7,8
+AH,San Alberto Hurtado,5,14,0,0
+AH,San Alberto Hurtado,6,52,19,0
+AH,San Alberto Hurtado,7,65,28,19
+AH,San Alberto Hurtado,8,65,31,25
+AH,San Alberto Hurtado,9,64,33,24
+AH,San Alberto Hurtado,10,52,32,25
+AH,San Alberto Hurtado,11,47,30,25
+AH,San Alberto Hurtado,12,48,28,25
+AH,San Alberto Hurtado,13,46,29,25
+AH,San Alberto Hurtado,14,48,28,24
+AH,San Alberto Hurtado,15,48,28,25
+AH,San Alberto Hurtado,16,53,28,25
+AH,San Alberto Hurtado,17,66,28,25
+AH,San Alberto Hurtado,18,70,28,25
+AH,San Alberto Hurtado,19,61,28,24
+AH,San Alberto Hurtado,20,46,26,25
+AH,San Alberto Hurtado,21,36,23,25
+AH,San Alberto Hurtado,22,26,19,25
+AH,San Alberto Hurtado,23,8,6,8
+AL,Alcántara,5,9,0,0
+AL,Alcántara,6,52,20,0
+AL,Alcántara,7,71,27,19
+AL,Alcántara,8,72,31,24
+AL,Alcántara,9,65,32,25
+AL,Alcántara,10,53,34,25
+AL,Alcántara,11,47,29,25
+AL,Alcántara,12,48,28,25
+AL,Alcántara,13,46,28,24
+AL,Alcántara,14,48,28,26
+AL,Alcántara,15,48,28,24
+AL,Alcántara,16,52,28,25
+AL,Alcántara,17,69,28,25
+AL,Alcántara,18,69,28,24
+AL,Alcántara,19,62,28,26
+AL,Alcántara,20,46,28,24
+AL,Alcántara,21,35,22,25
+AL,Alcántara,22,25,20,25
+AL,Alcántara,23,8,5,8
+AN-NA,Santa Ana,5,21,0,0
+AN-NA,Santa Ana,6,66,36,0
+AN-NA,Santa Ana,7,91,49,31
+AN-NA,Santa Ana,8,93,51,36
+AN-NA,Santa Ana,9,79,49,36
+AN-NA,Santa Ana,10,67,51,37
+AN-NA,Santa Ana,11,66,49,37
+AN-NA,Santa Ana,12,66,51,36
+AN-NA,Santa Ana,13,64,49,36
+AN-NA,Santa Ana,14,66,51,36
+AN-NA,Santa Ana,15,66,49,38
+AN-NA,Santa Ana,16,66,51,36
+AN-NA,Santa Ana,17,80,49,36
+AN-NA,Santa Ana,18,86,51,36
+AN-NA,Santa Ana,19,86,48,37
+AN-NA,Santa Ana,20,72,48,37
+AN-NA,Santa Ana,21,55,43,37
+AN-NA,Santa Ana,22,44,40,36
+AN-NA,Santa Ana,23,15,16,14
+AV,Vespucio Norte,5,8,2,0
+AV,Vespucio Norte,6,18,13,2
+AV,Vespucio Norte,7,23,12,9
+AV,Vespucio Norte,8,24,13,9
+AV,Vespucio Norte,9,18,12,9
+AV,Vespucio Norte,10,16,13,9
+AV,Vespucio Norte,11,16,12,10
+AV,Vespucio Norte,12,16,13,9
+AV,Vespucio Norte,13,16,12,9
+AV,Vespucio Norte,14,16,13,9
+AV,Vespucio Norte,15,16,12,10
+AV,Vespucio Norte,16,16,13,9
+AV,Vespucio Norte,17,20,12,9
+AV,Vespucio Norte,18,21,13,9
+AV,Vespucio Norte,19,21,12,10
+AV,Vespucio Norte,20,17,13,9
+AV,Vespucio Norte,21,14,12,9
+AV,Vespucio Norte,22,11,10,8
+BA-BQ,Baquedano,5,24,0,0
+BA-BQ,Baquedano,6,90,33,0
+BA-BQ,Baquedano,7,115,53,35
+BA-BQ,Baquedano,8,118,56,42
+BA-BQ,Baquedano,9,105,58,44
+BA-BQ,Baquedano,10,86,58,42
+BA-BQ,Baquedano,11,81,55,42
+BA-BQ,Baquedano,12,82,53,44
+BA-BQ,Baquedano,13,80,53,42
+BA-BQ,Baquedano,14,82,53,44
+BA-BQ,Baquedano,15,81,53,42
+BA-BQ,Baquedano,16,84,53,43
+BA-BQ,Baquedano,17,109,53,43
+BA-BQ,Baquedano,18,116,53,42
+BA-BQ,Baquedano,19,104,52,44
+BA-BQ,Baquedano,20,82,49,42
+BA-BQ,Baquedano,21,59,41,45
+BA-BQ,Baquedano,22,47,38,43
+BA-BQ,Baquedano,23,16,14,15
+BE,Bellas Artes,5,14,0,0
+BE,Bellas Artes,6,37,15,0
+BE,Bellas Artes,7,45,24,15
+BE,Bellas Artes,8,45,24,18
+BE,Bellas Artes,9,41,26,18
+BE,Bellas Artes,10,35,24,18
+BE,Bellas Artes,11,34,26,18
+BE,Bellas Artes,12,33,24,18
+BE,Bellas Artes,13,34,26,18
+BE,Bellas Artes,14,33,24,18
+BE,Bellas Artes,15,34,26,18
+BE,Bellas Artes,16,34,24,18
+BE,Bellas Artes,17,39,26,18
+BE,Bellas Artes,18,46,24,18
+BE,Bellas Artes,19,44,25,18
+BE,Bellas Artes,20,34,21,18
+BE,Bellas Artes,21,24,20,19
+BE,Bellas Artes,22,22,20,19
+BE,Bellas Artes,23,8,7,8
+BIL,Francisco Bilbao,5,5,1,0
+BIL,Francisco Bilbao,6,25,13,0
+BIL,Francisco Bilbao,7,43,20,9
+BIL,Francisco Bilbao,8,43,26,16
+BIL,Francisco Bilbao,9,32,26,18
+BIL,Francisco Bilbao,10,25,26,18
+BIL,Francisco Bilbao,11,24,26,18
+BIL,Francisco Bilbao,12,25,26,16
+BIL,Francisco Bilbao,13,24,26,18
+BIL,Francisco Bilbao,14,24,26,18
+BIL,Francisco Bilbao,15,24,26,18
+BIL,Francisco Bilbao,16,24,26,18
+BIL,Francisco Bilbao,17,31,26,16
+BIL,Francisco Bilbao,18,43,26,18
+BIL,Francisco Bilbao,19,43,26,18
+BIL,Francisco Bilbao,20,41,20,18
+BIL,Francisco Bilbao,21,27,20,16
+BIL,Francisco Bilbao,22,20,18,17
+BIL,Francisco Bilbao,23,7,6,6
+BIO,Bío Bío,5,1,0,0
+BIO,Bío Bío,6,21,10,0
+BIO,Bío Bío,7,28,18,10
+BIO,Bío Bío,8,29,18,17
+BIO,Bío Bío,9,28,18,17
+BIO,Bío Bío,10,20,18,18
+BIO,Bío Bío,11,18,18,18
+BIO,Bío Bío,12,18,18,18
+BIO,Bío Bío,13,18,18,17
+BIO,Bío Bío,14,18,18,17
+BIO,Bío Bío,15,18,18,18
+BIO,Bío Bío,16,20,18,18
+BIO,Bío Bío,17,28,18,18
+BIO,Bío Bío,18,28,18,17
+BIO,Bío Bío,19,28,18,17
+BIO,Bío Bío,20,28,18,18
+BIO,Bío Bío,21,22,18,18
+BIO,Bío Bío,22,18,18,18
+BIO,Bío Bío,23,4,4,4
+BL,Blanqueado,5,13,0,0
+BL,Blanqueado,6,27,15,0
+BL,Blanqueado,7,22,24,16
+BL,Blanqueado,8,22,25,18
+BL,Blanqueado,9,34,25,18
+BL,Blanqueado,10,34,25,18
+BL,Blanqueado,11,34,25,18
+BL,Blanqueado,12,34,25,18
+BL,Blanqueado,13,32,25,18
+BL,Blanqueado,14,34,25,18
+BL,Blanqueado,15,34,25,18
+BL,Blanqueado,16,35,25,18
+BL,Blanqueado,17,36,25,18
+BL,Blanqueado,18,23,25,18
+BL,Blanqueado,19,23,24,18
+BL,Blanqueado,20,18,22,18
+BL,Blanqueado,21,24,19,19
+BL,Blanqueado,22,21,19,18
+BL,Blanqueado,23,8,8,8
+BR,Barrancas,5,14,0,0
+BR,Barrancas,6,26,15,1
+BR,Barrancas,7,22,24,15
+BR,Barrancas,8,23,25,18
+BR,Barrancas,9,33,25,18
+BR,Barrancas,10,34,25,18
+BR,Barrancas,11,34,25,18
+BR,Barrancas,12,34,25,18
+BR,Barrancas,13,32,25,18
+BR,Barrancas,14,34,25,18
+BR,Barrancas,15,34,25,18
+BR,Barrancas,16,35,25,18
+BR,Barrancas,17,35,25,18
+BR,Barrancas,18,25,25,18
+BR,Barrancas,19,21,24,18
+BR,Barrancas,20,19,22,18
+BR,Barrancas,21,23,19,18
+BR,Barrancas,22,22,19,18
+BR,Barrancas,23,8,8,9
+CA-PCA,Puente Cal y Canto,5,13,0,0
+CA-PCA,Puente Cal y Canto,6,55,32,0
+CA-PCA,Puente Cal y Canto,7,76,48,26
+CA-PCA,Puente Cal y Canto,8,77,46,36
+CA-PCA,Puente Cal y Canto,9,68,48,36
+CA-PCA,Puente Cal y Canto,10,58,46,37
+CA-PCA,Puente Cal y Canto,11,56,48,36
+CA-PCA,Puente Cal y Canto,12,56,46,37
+CA-PCA,Puente Cal y Canto,13,56,48,36
+CA-PCA,Puente Cal y Canto,14,56,46,37
+CA-PCA,Puente Cal y Canto,15,56,48,36
+CA-PCA,Puente Cal y Canto,16,57,46,37
+CA-PCA,Puente Cal y Canto,17,67,48,36
+CA-PCA,Puente Cal y Canto,18,70,46,37
+CA-PCA,Puente Cal y Canto,19,71,48,36
+CA-PCA,Puente Cal y Canto,20,63,46,37
+CA-PCA,Puente Cal y Canto,21,52,48,36
+CA-PCA,Puente Cal y Canto,22,45,43,35
+CA-PCA,Puente Cal y Canto,23,17,17,14
+CAR,Cardenal Caro,5,6,0,0
+CAR,Cardenal Caro,6,26,12,0
+CAR,Cardenal Caro,7,29,22,10
+CAR,Cardenal Caro,8,30,22,18
+CAR,Cardenal Caro,9,29,22,18
+CAR,Cardenal Caro,10,27,22,18
+CAR,Cardenal Caro,11,24,22,18
+CAR,Cardenal Caro,12,24,22,18
+CAR,Cardenal Caro,13,24,22,18
+CAR,Cardenal Caro,14,24,22,18
+CAR,Cardenal Caro,15,24,22,18
+CAR,Cardenal Caro,16,26,22,18
+CAR,Cardenal Caro,17,28,22,18
+CAR,Cardenal Caro,18,28,22,18
+CAR,Cardenal Caro,19,28,22,18
+CAR,Cardenal Caro,20,26,22,18
+CAR,Cardenal Caro,21,22,22,18
+CAR,Cardenal Caro,22,22,22,18
+CAR,Cardenal Caro,23,9,9,7
+CB,Cerro Blanco,5,7,1,0
+CB,Cerro Blanco,6,18,21,1
+CB,Cerro Blanco,7,23,24,14
+CB,Cerro Blanco,8,24,26,18
+CB,Cerro Blanco,9,31,24,19
+CB,Cerro Blanco,10,32,26,18
+CB,Cerro Blanco,11,32,24,18
+CB,Cerro Blanco,12,32,26,19
+CB,Cerro Blanco,13,32,24,18
+CB,Cerro Blanco,14,32,26,19
+CB,Cerro Blanco,15,32,24,18
+CB,Cerro Blanco,16,32,26,19
+CB,Cerro Blanco,17,36,24,18
+CB,Cerro Blanco,18,23,26,19
+CB,Cerro Blanco,19,21,24,18
+CB,Cerro Blanco,20,21,26,18
+CB,Cerro Blanco,21,27,24,19
+CB,Cerro Blanco,22,23,21,18
+CB,Cerro Blanco,23,7,8,6
+CCH,Conchalí,5,6,0,0
+CCH,Conchalí,6,26,12,0
+CCH,Conchalí,7,29,22,12
+CCH,Conchalí,8,30,22,18
+CCH,Conchalí,9,29,22,18
+CCH,Conchalí,10,27,22,18
+CCH,Conchalí,11,24,22,18
+CCH,Conchalí,12,24,22,18
+CCH,Conchalí,13,24,22,18
+CCH,Conchalí,14,24,22,18
+CCH,Conchalí,15,24,22,18
+CCH,Conchalí,16,26,22,18
+CCH,Conchalí,17,28,22,18
+CCH,Conchalí,18,28,22,18
+CCH,Conchalí,19,28,22,18
+CCH,Conchalí,20,26,22,18
+CCH,Conchalí,21,22,22,18
+CCH,Conchalí,22,22,22,17
+CCH,Conchalí,23,9,9,7
+CE,Cementerios,5,8,1,0
+CE,Cementerios,6,19,20,1
+CE,Cementerios,7,23,26,14
+CE,Cementerios,8,23,24,18
+CE,Cementerios,9,31,26,18
+CE,Cementerios,10,32,24,19
+CE,Cementerios,11,32,26,19
+CE,Cementerios,12,32,24,18
+CE,Cementerios,13,32,26,18
+CE,Cementerios,14,32,24,18
+CE,Cementerios,15,32,26,20
+CE,Cementerios,16,32,24,18
+CE,Cementerios,17,36,26,18
+CE,Cementerios,18,24,24,18
+CE,Cementerios,19,21,26,20
+CE,Cementerios,20,20,24,18
+CE,Cementerios,21,27,26,18
+CE,Cementerios,22,23,21,17
+CE,Cementerios,23,8,7,7
+CER,Cerrillos,6,13,5,0
+CER,Cerrillos,7,14,9,5
+CER,Cerrillos,8,14,9,9
+CER,Cerrillos,9,13,9,9
+CER,Cerrillos,10,9,9,8
+CER,Cerrillos,11,9,9,9
+CER,Cerrillos,12,9,9,9
+CER,Cerrillos,13,9,9,9
+CER,Cerrillos,14,9,9,9
+CER,Cerrillos,15,9,9,8
+CER,Cerrillos,16,12,9,9
+CER,Cerrillos,17,14,9,9
+CER,Cerrillos,18,14,9,9
+CER,Cerrillos,19,14,9,9
+CER,Cerrillos,20,14,9,8
+CER,Cerrillos,21,9,9,9
+CER,Cerrillos,22,9,9,9
+CER,Cerrillos,23,1,1,1
+CH-UCH,Universidad de Chile,5,18,0,0
+CH-UCH,Universidad de Chile,6,77,31,0
+CH-UCH,Universidad de Chile,7,100,50,29
+CH-UCH,Universidad de Chile,8,102,53,42
+CH-UCH,Universidad de Chile,9,94,55,43
+CH-UCH,Universidad de Chile,10,79,55,43
+CH-UCH,Universidad de Chile,11,69,52,43
+CH-UCH,Universidad de Chile,12,72,50,43
+CH-UCH,Universidad de Chile,13,72,50,42
+CH-UCH,Universidad de Chile,14,70,50,43
+CH-UCH,Universidad de Chile,15,72,50,43
+CH-UCH,Universidad de Chile,16,79,50,43
+CH-UCH,Universidad de Chile,17,96,50,43
+CH-UCH,Universidad de Chile,18,98,50,43
+CH-UCH,Universidad de Chile,19,89,50,43
+CH-UCH,Universidad de Chile,20,72,49,42
+CH-UCH,Universidad de Chile,21,57,43,43
+CH-UCH,Universidad de Chile,22,48,42,43
+CH-UCH,Universidad de Chile,23,17,15,15
+CM,Copa Lo Martinez,5,7,3,0
+CM,Copa Lo Martinez,6,20,18,2
+CM,Copa Lo Martinez,7,23,26,13
+CM,Copa Lo Martinez,8,24,24,18
+CM,Copa Lo Martinez,9,30,26,18
+CM,Copa Lo Martinez,10,32,24,19
+CM,Copa Lo Martinez,11,32,26,19
+CM,Copa Lo Martinez,12,32,24,18
+CM,Copa Lo Martinez,13,32,26,18
+CM,Copa Lo Martinez,14,32,24,19
+CM,Copa Lo Martinez,15,32,26,18
+CM,Copa Lo Martinez,16,34,24,19
+CM,Copa Lo Martinez,17,34,26,18
+CM,Copa Lo Martinez,18,24,24,19
+CM,Copa Lo Martinez,19,21,26,18
+CM,Copa Lo Martinez,20,22,24,19
+CM,Copa Lo Martinez,21,25,25,18
+CM,Copa Lo Martinez,22,23,21,18
+CM,Copa Lo Martinez,23,8,8,6
+CN,Ciudad del Niño,5,7,0,0
+CN,Ciudad del Niño,6,19,21,0
+CN,Ciudad del Niño,7,24,25,15
+CN,Ciudad del Niño,8,23,25,18
+CN,Ciudad del Niño,9,31,25,19
+CN,Ciudad del Niño,10,32,25,18
+CN,Ciudad del Niño,11,32,25,18
+CN,Ciudad del Niño,12,32,25,18
+CN,Ciudad del Niño,13,32,25,20
+CN,Ciudad del Niño,14,32,25,18
+CN,Ciudad del Niño,15,32,25,18
+CN,Ciudad del Niño,16,33,25,18
+CN,Ciudad del Niño,17,37,25,20
+CN,Ciudad del Niño,18,22,25,18
+CN,Ciudad del Niño,19,21,25,18
+CN,Ciudad del Niño,20,19,25,18
+CN,Ciudad del Niño,21,27,25,19
+CN,Ciudad del Niño,22,24,22,18
+CN,Ciudad del Niño,23,8,7,6
+COL,Cristóbal Colón,5,3,1,0
+COL,Cristóbal Colón,6,12,13,0
+COL,Cristóbal Colón,7,20,20,9
+COL,Cristóbal Colón,8,22,25,17
+COL,Cristóbal Colón,9,27,26,17
+COL,Cristóbal Colón,10,24,26,18
+COL,Cristóbal Colón,11,24,26,17
+COL,Cristóbal Colón,12,24,26,18
+COL,Cristóbal Colón,13,24,26,17
+COL,Cristóbal Colón,14,25,26,18
+COL,Cristóbal Colón,15,24,26,18
+COL,Cristóbal Colón,16,24,26,17
+COL,Cristóbal Colón,17,29,26,18
+COL,Cristóbal Colón,18,24,26,17
+COL,Cristóbal Colón,19,22,26,18
+COL,Cristóbal Colón,20,21,22,17
+COL,Cristóbal Colón,21,23,20,18
+COL,Cristóbal Colón,22,21,18,17
+COL,Cristóbal Colón,23,7,5,5
+CV,Carlos Valdovinos,5,15,1,0
+CV,Carlos Valdovinos,6,24,14,2
+CV,Carlos Valdovinos,7,23,23,14
+CV,Carlos Valdovinos,8,22,26,18
+CV,Carlos Valdovinos,9,31,24,18
+CV,Carlos Valdovinos,10,36,26,18
+CV,Carlos Valdovinos,11,34,24,18
+CV,Carlos Valdovinos,12,33,26,18
+CV,Carlos Valdovinos,13,33,24,18
+CV,Carlos Valdovinos,14,34,26,18
+CV,Carlos Valdovinos,15,34,24,18
+CV,Carlos Valdovinos,16,34,26,18
+CV,Carlos Valdovinos,17,38,24,18
+CV,Carlos Valdovinos,18,23,26,18
+CV,Carlos Valdovinos,19,21,23,18
+CV,Carlos Valdovinos,20,20,22,18
+CV,Carlos Valdovinos,21,22,20,19
+CV,Carlos Valdovinos,22,22,19,19
+CV,Carlos Valdovinos,23,8,8,7
+DE,Departamental,5,7,0,0
+DE,Departamental,6,18,22,0
+DE,Departamental,7,24,24,15
+DE,Departamental,8,23,26,18
+DE,Departamental,9,31,24,19
+DE,Departamental,10,32,26,18
+DE,Departamental,11,32,24,18
+DE,Departamental,12,32,26,19
+DE,Departamental,13,32,24,18
+DE,Departamental,14,32,26,19
+DE,Departamental,15,32,24,18
+DE,Departamental,16,32,26,19
+DE,Departamental,17,37,24,18
+DE,Departamental,18,22,26,19
+DE,Departamental,19,21,24,18
+DE,Departamental,20,19,26,18
+DE,Departamental,21,28,24,19
+DE,Departamental,22,24,21,18
+DE,Departamental,23,7,8,6
+DO,Dorsal,5,7,2,0
+DO,Dorsal,6,20,20,2
+DO,Dorsal,7,22,24,13
+DO,Dorsal,8,24,26,18
+DO,Dorsal,9,32,24,19
+DO,Dorsal,10,32,26,18
+DO,Dorsal,11,32,24,18
+DO,Dorsal,12,32,26,19
+DO,Dorsal,13,32,24,19
+DO,Dorsal,14,32,26,18
+DO,Dorsal,15,32,24,18
+DO,Dorsal,16,32,26,18
+DO,Dorsal,17,35,24,20
+DO,Dorsal,18,24,26,18
+DO,Dorsal,19,21,24,18
+DO,Dorsal,20,20,26,18
+DO,Dorsal,21,27,24,19
+DO,Dorsal,22,23,21,17
+DO,Dorsal,23,8,8,7
+DS,Del Sol,5,13,1,0
+DS,Del Sol,6,26,15,2
+DS,Del Sol,7,22,23,14
+DS,Del Sol,8,22,25,18
+DS,Del Sol,9,33,25,18
+DS,Del Sol,10,35,25,18
+DS,Del Sol,11,34,25,18
+DS,Del Sol,12,33,25,18
+DS,Del Sol,13,33,25,18
+DS,Del Sol,14,34,25,18
+DS,Del Sol,15,34,25,18
+DS,Del Sol,16,35,25,18
+DS,Del Sol,17,33,25,18
+DS,Del Sol,18,26,25,18
+DS,Del Sol,19,22,24,18
+DS,Del Sol,20,19,21,18
+DS,Del Sol,21,24,20,18
+DS,Del Sol,22,21,19,18
+DS,Del Sol,23,8,8,9
+EB,El Bosque,5,7,2,0
+EB,El Bosque,6,19,19,1
+EB,El Bosque,7,24,26,14
+EB,El Bosque,8,23,24,18
+EB,El Bosque,9,31,26,19
+EB,El Bosque,10,32,24,18
+EB,El Bosque,11,32,26,18
+EB,El Bosque,12,32,24,19
+EB,El Bosque,13,32,26,19
+EB,El Bosque,14,32,24,18
+EB,El Bosque,15,32,26,18
+EB,El Bosque,16,33,24,18
+EB,El Bosque,17,37,26,19
+EB,El Bosque,18,22,24,19
+EB,El Bosque,19,21,26,18
+EB,El Bosque,20,20,24,18
+EB,El Bosque,21,27,26,19
+EB,El Bosque,22,24,21,18
+EB,El Bosque,23,7,7,6
+EC,Ecuador,5,13,0,0
+EC,Ecuador,6,54,19,0
+EC,Ecuador,7,65,28,19
+EC,Ecuador,8,64,31,24
+EC,Ecuador,9,64,33,26
+EC,Ecuador,10,53,32,24
+EC,Ecuador,11,46,30,24
+EC,Ecuador,12,47,28,26
+EC,Ecuador,13,48,28,24
+EC,Ecuador,14,47,28,26
+EC,Ecuador,15,47,28,24
+EC,Ecuador,16,53,28,26
+EC,Ecuador,17,68,28,24
+EC,Ecuador,18,70,28,24
+EC,Ecuador,19,59,28,26
+EC,Ecuador,20,48,27,24
+EC,Ecuador,21,34,23,26
+EC,Ecuador,22,27,19,24
+EC,Ecuador,23,8,6,8
+ECO,Elisa Correa,5,6,0,0
+ECO,Elisa Correa,6,27,14,0
+ECO,Elisa Correa,7,41,21,9
+ECO,Elisa Correa,8,42,25,16
+ECO,Elisa Correa,9,32,26,18
+ECO,Elisa Correa,10,25,26,18
+ECO,Elisa Correa,11,24,26,18
+ECO,Elisa Correa,12,24,26,16
+ECO,Elisa Correa,13,24,26,18
+ECO,Elisa Correa,14,25,26,18
+ECO,Elisa Correa,15,24,26,18
+ECO,Elisa Correa,16,24,26,18
+ECO,Elisa Correa,17,32,26,16
+ECO,Elisa Correa,18,42,26,18
+ECO,Elisa Correa,19,43,24,18
+ECO,Elisa Correa,20,41,22,18
+ECO,Elisa Correa,21,26,20,16
+ECO,Elisa Correa,22,21,19,18
+ECO,Elisa Correa,23,7,5,5
+EI,Einstein,5,8,2,0
+EI,Einstein,6,18,20,1
+EI,Einstein,7,23,24,14
+EI,Einstein,8,23,26,18
+EI,Einstein,9,31,24,18
+EI,Einstein,10,32,26,19
+EI,Einstein,11,32,24,19
+EI,Einstein,12,32,26,18
+EI,Einstein,13,32,24,18
+EI,Einstein,14,32,26,19
+EI,Einstein,15,32,24,18
+EI,Einstein,16,32,26,19
+EI,Einstein,17,36,24,18
+EI,Einstein,18,23,26,19
+EI,Einstein,19,21,24,18
+EI,Einstein,20,21,26,19
+EI,Einstein,21,27,24,18
+EI,Einstein,22,22,22,17
+EI,Einstein,23,8,7,7
+EL,Estación Central,5,13,0,0
+EL,Estación Central,6,52,19,0
+EL,Estación Central,7,65,28,19
+EL,Estación Central,8,66,31,24
+EL,Estación Central,9,64,33,25
+EL,Estación Central,10,52,32,25
+EL,Estación Central,11,47,30,25
+EL,Estación Central,12,48,28,25
+EL,Estación Central,13,46,28,24
+EL,Estación Central,14,48,28,26
+EL,Estación Central,15,48,28,24
+EL,Estación Central,16,52,28,25
+EL,Estación Central,17,68,28,25
+EL,Estación Central,18,70,28,24
+EL,Estación Central,19,60,28,26
+EL,Estación Central,20,47,27,24
+EL,Estación Central,21,35,23,25
+EL,Estación Central,22,26,19,25
+EL,Estación Central,23,8,6,8
+EM,Escuela Militar,5,10,0,0
+EM,Escuela Militar,6,52,20,0
+EM,Escuela Militar,7,70,27,18
+EM,Escuela Militar,8,72,31,26
+EM,Escuela Militar,9,65,33,24
+EM,Escuela Militar,10,53,32,25
+EM,Escuela Militar,11,47,30,25
+EM,Escuela Militar,12,47,28,24
+EM,Escuela Militar,13,48,28,26
+EM,Escuela Militar,14,47,28,24
+EM,Escuela Militar,15,47,28,25
+EM,Escuela Militar,16,52,28,25
+EM,Escuela Militar,17,70,28,25
+EM,Escuela Militar,18,70,28,25
+EM,Escuela Militar,19,61,28,24
+EM,Escuela Militar,20,45,28,26
+EM,Escuela Militar,21,36,22,24
+EM,Escuela Militar,22,25,19,25
+EM,Escuela Militar,23,8,6,8
+EP,El Parrón,5,7,1,0
+EP,El Parrón,6,18,21,1
+EP,El Parrón,7,24,24,14
+EP,El Parrón,8,24,26,18
+EP,El Parrón,9,29,24,18
+EP,El Parrón,10,32,26,19
+EP,El Parrón,11,32,24,19
+EP,El Parrón,12,32,26,18
+EP,El Parrón,13,32,24,18
+EP,El Parrón,14,32,26,18
+EP,El Parrón,15,32,24,20
+EP,El Parrón,16,33,26,18
+EP,El Parrón,17,36,24,18
+EP,El Parrón,18,23,26,18
+EP,El Parrón,19,21,24,20
+EP,El Parrón,20,19,26,18
+EP,El Parrón,21,28,24,18
+EP,El Parrón,22,24,21,18
+EP,El Parrón,23,7,8,6
+ESN,Estadio Nacional,6,21,10,0
+ESN,Estadio Nacional,7,28,18,10
+ESN,Estadio Nacional,8,28,18,17
+ESN,Estadio Nacional,9,28,18,17
+ESN,Estadio Nacional,10,21,18,18
+ESN,Estadio Nacional,11,18,18,18
+ESN,Estadio Nacional,12,18,18,18
+ESN,Estadio Nacional,13,18,18,17
+ESN,Estadio Nacional,14,18,18,17
+ESN,Estadio Nacional,15,18,18,18
+ESN,Estadio Nacional,16,21,18,18
+ESN,Estadio Nacional,17,28,18,18
+ESN,Estadio Nacional,18,28,18,17
+ESN,Estadio Nacional,19,28,18,17
+ESN,Estadio Nacional,20,28,18,18
+ESN,Estadio Nacional,21,21,18,18
+ESN,Estadio Nacional,22,18,18,18
+ESN,Estadio Nacional,23,4,4,4
+ESP,Chile España,6,24,12,0
+ESP,Chile España,7,30,22,10
+ESP,Chile España,8,30,22,18
+ESP,Chile España,9,30,22,18
+ESP,Chile España,10,27,22,18
+ESP,Chile España,11,24,22,18
+ESP,Chile España,12,24,22,18
+ESP,Chile España,13,24,22,18
+ESP,Chile España,14,24,22,18
+ESP,Chile España,15,24,22,18
+ESP,Chile España,16,26,22,18
+ESP,Chile España,17,28,22,18
+ESP,Chile España,18,28,22,18
+ESP,Chile España,19,28,22,18
+ESP,Chile España,20,26,22,18
+ESP,Chile España,21,22,22,18
+ESP,Chile España,22,22,22,18
+ESP,Chile España,23,9,9,7
+FCV,Fernando Castillo Velasco,6,6,3,0
+FCV,Fernando Castillo Velasco,7,8,6,5
+FCV,Fernando Castillo Velasco,8,7,5,9
+FCV,Fernando Castillo Velasco,9,8,6,9
+FCV,Fernando Castillo Velasco,10,6,5,9
+FCV,Fernando Castillo Velasco,11,6,6,9
+FCV,Fernando Castillo Velasco,12,6,5,9
+FCV,Fernando Castillo Velasco,13,6,6,9
+FCV,Fernando Castillo Velasco,14,6,5,9
+FCV,Fernando Castillo Velasco,15,6,6,9
+FCV,Fernando Castillo Velasco,16,7,5,9
+FCV,Fernando Castillo Velasco,17,7,6,9
+FCV,Fernando Castillo Velasco,18,7,5,9
+FCV,Fernando Castillo Velasco,19,7,6,9
+FCV,Fernando Castillo Velasco,20,6,5,9
+FCV,Fernando Castillo Velasco,21,6,6,9
+FCV,Fernando Castillo Velasco,22,5,5,9
+FCV,Fernando Castillo Velasco,23,1,1,0
+FER,Ferrocarril,5,6,0,0
+FER,Ferrocarril,6,26,11,0
+FER,Ferrocarril,7,29,22,10
+FER,Ferrocarril,8,30,22,18
+FER,Ferrocarril,9,29,22,18
+FER,Ferrocarril,10,27,22,18
+FER,Ferrocarril,11,24,22,18
+FER,Ferrocarril,12,24,22,18
+FER,Ferrocarril,13,24,22,18
+FER,Ferrocarril,14,24,22,18
+FER,Ferrocarril,15,24,22,18
+FER,Ferrocarril,16,26,22,18
+FER,Ferrocarril,17,28,22,18
+FER,Ferrocarril,18,28,22,18
+FER,Ferrocarril,19,28,22,18
+FER,Ferrocarril,20,26,22,18
+FER,Ferrocarril,21,23,22,18
+FER,Ferrocarril,22,22,22,17
+FER,Ferrocarril,23,8,10,8
+FRA-FR,Franklin,5,7,0,0
+FRA-FR,Franklin,6,50,31,0
+FRA-FR,Franklin,7,76,43,25
+FRA-FR,Franklin,8,74,43,35
+FRA-FR,Franklin,9,66,43,36
+FRA-FR,Franklin,10,53,43,36
+FRA-FR,Franklin,11,50,43,36
+FRA-FR,Franklin,12,50,43,37
+FRA-FR,Franklin,13,50,43,36
+FRA-FR,Franklin,14,50,43,35
+FRA-FR,Franklin,15,50,43,36
+FRA-FR,Franklin,16,53,43,36
+FRA-FR,Franklin,17,67,43,38
+FRA-FR,Franklin,18,70,43,35
+FRA-FR,Franklin,19,70,43,35
+FRA-FR,Franklin,20,66,43,36
+FRA-FR,Franklin,21,50,43,37
+FRA-FR,Franklin,22,42,39,36
+FRA-FR,Franklin,23,11,12,10
+GL,Gruta de Lourdes,5,13,0,0
+GL,Gruta de Lourdes,6,26,14,0
+GL,Gruta de Lourdes,7,22,25,15
+GL,Gruta de Lourdes,8,23,25,18
+GL,Gruta de Lourdes,9,32,25,18
+GL,Gruta de Lourdes,10,34,25,18
+GL,Gruta de Lourdes,11,34,25,18
+GL,Gruta de Lourdes,12,34,25,18
+GL,Gruta de Lourdes,13,34,25,18
+GL,Gruta de Lourdes,14,34,25,18
+GL,Gruta de Lourdes,15,34,25,18
+GL,Gruta de Lourdes,16,33,25,18
+GL,Gruta de Lourdes,17,37,25,18
+GL,Gruta de Lourdes,18,23,25,18
+GL,Gruta de Lourdes,19,22,24,18
+GL,Gruta de Lourdes,20,19,22,18
+GL,Gruta de Lourdes,21,24,19,19
+GL,Gruta de Lourdes,22,21,19,19
+GL,Gruta de Lourdes,23,8,8,8
+GO,El Golf,5,10,0,0
+GO,El Golf,6,51,19,0
+GO,El Golf,7,72,28,19
+GO,El Golf,8,72,31,24
+GO,El Golf,9,64,33,25
+GO,El Golf,10,54,32,25
+GO,El Golf,11,45,31,25
+GO,El Golf,12,48,28,25
+GO,El Golf,13,48,28,24
+GO,El Golf,14,47,28,25
+GO,El Golf,15,47,28,25
+GO,El Golf,16,53,28,25
+GO,El Golf,17,68,28,25
+GO,El Golf,18,70,28,24
+GO,El Golf,19,63,28,26
+GO,El Golf,20,44,27,24
+GO,El Golf,21,35,21,25
+GO,El Golf,22,26,20,25
+GO,El Golf,23,8,6,8
+HM,Hernando de Magallanes,5,9,1,0
+HM,Hernando de Magallanes,6,51,19,1
+HM,Hernando de Magallanes,7,47,27,18
+HM,Hernando de Magallanes,8,48,31,24
+HM,Hernando de Magallanes,9,43,33,25
+HM,Hernando de Magallanes,10,53,32,25
+HM,Hernando de Magallanes,11,48,30,25
+HM,Hernando de Magallanes,12,47,28,25
+HM,Hernando de Magallanes,13,47,28,24
+HM,Hernando de Magallanes,14,48,28,25
+HM,Hernando de Magallanes,15,48,28,25
+HM,Hernando de Magallanes,16,49,28,25
+HM,Hernando de Magallanes,17,35,28,25
+HM,Hernando de Magallanes,18,34,28,24
+HM,Hernando de Magallanes,19,33,28,25
+HM,Hernando de Magallanes,20,44,28,25
+HM,Hernando de Magallanes,21,36,22,25
+HM,Hernando de Magallanes,22,25,20,25
+HM,Hernando de Magallanes,23,8,5,8
+HOS,Hospitales,5,7,0,0
+HOS,Hospitales,6,24,12,0
+HOS,Hospitales,7,29,22,10
+HOS,Hospitales,8,30,22,18
+HOS,Hospitales,9,30,22,18
+HOS,Hospitales,10,27,22,18
+HOS,Hospitales,11,24,22,18
+HOS,Hospitales,12,24,22,18
+HOS,Hospitales,13,24,22,18
+HOS,Hospitales,14,24,22,18
+HOS,Hospitales,15,24,22,18
+HOS,Hospitales,16,26,22,18
+HOS,Hospitales,17,28,22,18
+HOS,Hospitales,18,28,22,18
+HOS,Hospitales,19,28,22,18
+HOS,Hospitales,20,26,22,18
+HOS,Hospitales,21,22,22,18
+HOS,Hospitales,22,22,22,18
+HOS,Hospitales,23,9,9,7
+HSR,Hospital Sótero del Río,5,6,0,0
+HSR,Hospital Sótero del Río,6,27,14,0
+HSR,Hospital Sótero del Río,7,40,21,8
+HSR,Hospital Sótero del Río,8,44,25,18
+HSR,Hospital Sótero del Río,9,31,26,17
+HSR,Hospital Sótero del Río,10,25,26,18
+HSR,Hospital Sótero del Río,11,24,26,17
+HSR,Hospital Sótero del Río,12,25,26,18
+HSR,Hospital Sótero del Río,13,24,26,17
+HSR,Hospital Sótero del Río,14,24,26,18
+HSR,Hospital Sótero del Río,15,24,26,18
+HSR,Hospital Sótero del Río,16,24,26,17
+HSR,Hospital Sótero del Río,17,32,26,18
+HSR,Hospital Sótero del Río,18,41,26,17
+HSR,Hospital Sótero del Río,19,44,25,18
+HSR,Hospital Sótero del Río,20,40,22,17
+HSR,Hospital Sótero del Río,21,27,20,18
+HSR,Hospital Sótero del Río,22,21,17,16
+HSR,Hospital Sótero del Río,23,7,6,6
+IRA-IR,Irarrázaval,5,20,0,0
+IRA-IR,Irarrázaval,6,62,27,1
+IRA-IR,Irarrázaval,7,75,46,24
+IRA-IR,Irarrázaval,8,74,47,36
+IRA-IR,Irarrázaval,9,72,47,36
+IRA-IR,Irarrázaval,10,60,47,36
+IRA-IR,Irarrázaval,11,58,47,36
+IRA-IR,Irarrázaval,12,58,47,36
+IRA-IR,Irarrázaval,13,58,47,36
+IRA-IR,Irarrázaval,14,58,47,36
+IRA-IR,Irarrázaval,15,57,47,36
+IRA-IR,Irarrázaval,16,58,47,36
+IRA-IR,Irarrázaval,17,69,47,36
+IRA-IR,Irarrázaval,18,73,47,36
+IRA-IR,Irarrázaval,19,72,46,36
+IRA-IR,Irarrázaval,20,62,43,36
+IRA-IR,Irarrázaval,21,45,42,37
+IRA-IR,Irarrázaval,22,44,41,37
+IRA-IR,Irarrázaval,23,17,17,15
+ISU,Inés de Suárez,5,1,0,0
+ISU,Inés de Suárez,6,21,9,0
+ISU,Inés de Suárez,7,28,18,9
+ISU,Inés de Suárez,8,28,18,18
+ISU,Inés de Suárez,9,28,18,18
+ISU,Inés de Suárez,10,21,18,18
+ISU,Inés de Suárez,11,18,18,16
+ISU,Inés de Suárez,12,18,18,18
+ISU,Inés de Suárez,13,18,18,18
+ISU,Inés de Suárez,14,18,18,18
+ISU,Inés de Suárez,15,18,18,18
+ISU,Inés de Suárez,16,21,18,16
+ISU,Inés de Suárez,17,28,18,18
+ISU,Inés de Suárez,18,28,18,18
+ISU,Inés de Suárez,19,28,18,18
+ISU,Inés de Suárez,20,28,18,18
+ISU,Inés de Suárez,21,20,18,16
+ISU,Inés de Suárez,22,18,18,18
+ISU,Inés de Suárez,23,5,5,5
+LA,Unión Latinoamericana,5,12,0,0
+LA,Unión Latinoamericana,6,54,19,0
+LA,Unión Latinoamericana,7,65,28,19
+LA,Unión Latinoamericana,8,65,31,24
+LA,Unión Latinoamericana,9,64,33,26
+LA,Unión Latinoamericana,10,52,32,24
+LA,Unión Latinoamericana,11,47,30,25
+LA,Unión Latinoamericana,12,47,28,25
+LA,Unión Latinoamericana,13,48,28,24
+LA,Unión Latinoamericana,14,47,28,26
+LA,Unión Latinoamericana,15,47,28,24
+LA,Unión Latinoamericana,16,53,28,25
+LA,Unión Latinoamericana,17,68,28,25
+LA,Unión Latinoamericana,18,70,28,24
+LA,Unión Latinoamericana,19,60,28,26
+LA,Unión Latinoamericana,20,47,28,24
+LA,Unión Latinoamericana,21,35,21,25
+LA,Unión Latinoamericana,22,26,19,25
+LA,Unión Latinoamericana,23,8,7,8
+LC-LCI,La Cisterna,5,9,1,0
+LC-LCI,La Cisterna,6,41,28,1
+LC-LCI,La Cisterna,7,57,36,21
+LC-LCI,La Cisterna,8,58,36,29
+LC-LCI,La Cisterna,9,50,36,30
+LC-LCI,La Cisterna,10,43,36,29
+LC-LCI,La Cisterna,11,43,36,29
+LC-LCI,La Cisterna,12,43,36,30
+LC-LCI,La Cisterna,13,43,36,29
+LC-LCI,La Cisterna,14,43,36,30
+LC-LCI,La Cisterna,15,43,36,29
+LC-LCI,La Cisterna,16,43,36,30
+LC-LCI,La Cisterna,17,49,36,29
+LC-LCI,La Cisterna,18,53,36,30
+LC-LCI,La Cisterna,19,53,36,29
+LC-LCI,La Cisterna,20,50,36,29
+LC-LCI,La Cisterna,21,38,36,30
+LC-LCI,La Cisterna,22,35,32,30
+LC-LCI,La Cisterna,23,8,8,5
+LCR,Lo Cruzat,5,5,0,0
+LCR,Lo Cruzat,6,26,12,0
+LCR,Lo Cruzat,7,29,22,10
+LCR,Lo Cruzat,8,30,22,18
+LCR,Lo Cruzat,9,29,22,18
+LCR,Lo Cruzat,10,28,22,18
+LCR,Lo Cruzat,11,24,22,18
+LCR,Lo Cruzat,12,24,22,18
+LCR,Lo Cruzat,13,24,22,18
+LCR,Lo Cruzat,14,24,22,18
+LCR,Lo Cruzat,15,23,22,18
+LCR,Lo Cruzat,16,26,22,18
+LCR,Lo Cruzat,17,28,22,18
+LCR,Lo Cruzat,18,28,22,18
+LCR,Lo Cruzat,19,28,22,18
+LCR,Lo Cruzat,20,25,22,18
+LCR,Lo Cruzat,21,23,22,18
+LCR,Lo Cruzat,22,22,22,18
+LCR,Lo Cruzat,23,9,9,7
+LD,Los Dominicos,5,9,1,0
+LD,Los Dominicos,6,25,13,1
+LD,Los Dominicos,7,24,14,12
+LD,Los Dominicos,8,24,16,13
+LD,Los Dominicos,9,22,16,12
+LD,Los Dominicos,10,26,17,12
+LD,Los Dominicos,11,24,15,13
+LD,Los Dominicos,12,23,14,12
+LD,Los Dominicos,13,24,14,13
+LD,Los Dominicos,14,24,14,12
+LD,Los Dominicos,15,23,14,13
+LD,Los Dominicos,16,26,14,12
+LD,Los Dominicos,17,17,14,12
+LD,Los Dominicos,18,18,14,13
+LD,Los Dominicos,19,16,14,12
+LD,Los Dominicos,20,22,13,13
+LD,Los Dominicos,21,17,11,12
+LD,Los Dominicos,22,13,10,12
+LD,Los Dominicos,23,0,0,1
+LE-LEN,Los Leones,5,10,0,0
+LE-LEN,Los Leones,6,63,25,0
+LE-LEN,Los Leones,7,85,36,24
+LE-LEN,Los Leones,8,86,40,32
+LE-LEN,Los Leones,9,78,42,34
+LE-LEN,Los Leones,10,64,42,34
+LE-LEN,Los Leones,11,55,38,34
+LE-LEN,Los Leones,12,56,37,34
+LE-LEN,Los Leones,13,57,37,33
+LE-LEN,Los Leones,14,56,37,33
+LE-LEN,Los Leones,15,56,37,34
+LE-LEN,Los Leones,16,63,37,34
+LE-LEN,Los Leones,17,84,37,34
+LE-LEN,Los Leones,18,84,37,34
+LE-LEN,Los Leones,19,75,37,33
+LE-LEN,Los Leones,20,59,37,33
+LE-LEN,Los Leones,21,46,31,34
+LE-LEN,Los Leones,22,34,28,34
+LE-LEN,Los Leones,23,8,6,8
+LF,Bellavista de La Florida,5,15,2,0
+LF,Bellavista de La Florida,6,37,13,3
+LF,Bellavista de La Florida,7,43,24,12
+LF,Bellavista de La Florida,8,46,24,18
+LF,Bellavista de La Florida,9,40,26,18
+LF,Bellavista de La Florida,10,36,24,18
+LF,Bellavista de La Florida,11,34,26,18
+LF,Bellavista de La Florida,12,33,24,18
+LF,Bellavista de La Florida,13,33,26,18
+LF,Bellavista de La Florida,14,34,24,18
+LF,Bellavista de La Florida,15,34,26,18
+LF,Bellavista de La Florida,16,35,24,18
+LF,Bellavista de La Florida,17,39,26,18
+LF,Bellavista de La Florida,18,44,24,18
+LF,Bellavista de La Florida,19,43,25,18
+LF,Bellavista de La Florida,20,36,22,18
+LF,Bellavista de La Florida,21,24,19,19
+LF,Bellavista de La Florida,22,22,20,20
+LF,Bellavista de La Florida,23,8,7,7
+LGR,La Granja,5,2,0,0
+LGR,La Granja,6,22,14,0
+LGR,La Granja,7,22,22,12
+LGR,La Granja,8,22,22,22
+LGR,La Granja,9,22,22,22
+LGR,La Granja,10,22,22,22
+LGR,La Granja,11,22,22,22
+LGR,La Granja,12,22,22,22
+LGR,La Granja,13,22,22,22
+LGR,La Granja,14,22,22,22
+LGR,La Granja,15,22,22,22
+LGR,La Granja,16,22,22,22
+LGR,La Granja,17,22,22,22
+LGR,La Granja,18,22,22,22
+LGR,La Granja,19,22,22,22
+LGR,La Granja,20,22,22,22
+LGR,La Granja,21,22,22,22
+LGR,La Granja,22,22,22,22
+LGR,La Granja,23,2,2,2
+LH-HE,Los Héroes,5,19,0,0
+LH-HE,Los Héroes,6,82,40,0
+LH-HE,Los Héroes,7,114,53,33
+LH-HE,Los Héroes,8,115,56,44
+LH-HE,Los Héroes,9,103,58,43
+LH-HE,Los Héroes,10,84,57,43
+LH-HE,Los Héroes,11,78,55,43
+LH-HE,Los Héroes,12,80,53,44
+LH-HE,Los Héroes,13,80,53,44
+LH-HE,Los Héroes,14,78,53,42
+LH-HE,Los Héroes,15,80,53,43
+LH-HE,Los Héroes,16,85,53,43
+LH-HE,Los Héroes,17,107,53,44
+LH-HE,Los Héroes,18,112,53,44
+LH-HE,Los Héroes,19,103,53,42
+LH-HE,Los Héroes,20,84,52,43
+LH-HE,Los Héroes,21,65,48,44
+LH-HE,Los Héroes,22,49,40,43
+LH-HE,Los Héroes,23,15,14,14
+LIB,Los Libertadores,5,7,0,0
+LIB,Los Libertadores,6,25,11,0
+LIB,Los Libertadores,7,29,22,12
+LIB,Los Libertadores,8,30,22,18
+LIB,Los Libertadores,9,29,23,18
+LIB,Los Libertadores,10,28,22,18
+LIB,Los Libertadores,11,23,22,18
+LIB,Los Libertadores,12,24,22,18
+LIB,Los Libertadores,13,24,22,18
+LIB,Los Libertadores,14,24,22,18
+LIB,Los Libertadores,15,24,22,18
+LIB,Los Libertadores,16,26,22,18
+LIB,Los Libertadores,17,28,22,18
+LIB,Los Libertadores,18,28,22,18
+LIB,Los Libertadores,19,28,22,18
+LIB,Los Libertadores,20,25,22,18
+LIB,Los Libertadores,21,23,22,18
+LIB,Los Libertadores,22,22,22,17
+LIB,Los Libertadores,23,9,9,7
+LL,El Llano,5,7,0,0
+LL,El Llano,6,19,22,0
+LL,El Llano,7,24,24,15
+LL,El Llano,8,24,26,18
+LL,El Llano,9,31,24,19
+LL,El Llano,10,32,26,18
+LL,El Llano,11,32,24,18
+LL,El Llano,12,32,26,19
+LL,El Llano,13,32,24,19
+LL,El Llano,14,32,26,18
+LL,El Llano,15,32,24,18
+LL,El Llano,16,32,26,19
+LL,El Llano,17,39,24,18
+LL,El Llano,18,20,26,19
+LL,El Llano,19,21,24,18
+LL,El Llano,20,19,26,18
+LL,El Llano,21,28,24,19
+LL,El Llano,22,23,22,18
+LL,El Llano,23,8,7,6
+LM,La Moneda,5,11,0,0
+LM,La Moneda,6,53,19,0
+LM,La Moneda,7,70,28,19
+LM,La Moneda,8,72,31,24
+LM,La Moneda,9,64,33,26
+LM,La Moneda,10,52,33,24
+LM,La Moneda,11,47,29,24
+LM,La Moneda,12,48,28,26
+LM,La Moneda,13,46,28,24
+LM,La Moneda,14,48,28,26
+LM,La Moneda,15,48,28,24
+LM,La Moneda,16,51,28,25
+LM,La Moneda,17,69,28,25
+LM,La Moneda,18,70,28,24
+LM,La Moneda,19,61,28,26
+LM,La Moneda,20,46,27,24
+LM,La Moneda,21,35,23,26
+LM,La Moneda,22,26,19,24
+LM,La Moneda,23,8,6,8
+LME,Las Mercedes,5,3,0,0
+LME,Las Mercedes,6,14,14,0
+LME,Las Mercedes,7,20,21,8
+LME,Las Mercedes,8,22,25,17
+LME,Las Mercedes,9,24,26,18
+LME,Las Mercedes,10,25,26,18
+LME,Las Mercedes,11,24,26,17
+LME,Las Mercedes,12,24,26,18
+LME,Las Mercedes,13,25,26,17
+LME,Las Mercedes,14,24,26,18
+LME,Las Mercedes,15,24,26,18
+LME,Las Mercedes,16,24,26,17
+LME,Las Mercedes,17,29,26,18
+LME,Las Mercedes,18,24,26,17
+LME,Las Mercedes,19,22,24,18
+LME,Las Mercedes,20,22,22,17
+LME,Las Mercedes,21,23,20,18
+LME,Las Mercedes,22,20,19,17
+LME,Las Mercedes,23,8,5,5
+LO,Lo Ovalle,5,7,1,0
+LO,Lo Ovalle,6,30,20,0
+LO,Lo Ovalle,7,47,26,15
+LO,Lo Ovalle,8,46,24,18
+LO,Lo Ovalle,9,39,26,18
+LO,Lo Ovalle,10,32,24,19
+LO,Lo Ovalle,11,32,26,18
+LO,Lo Ovalle,12,32,24,19
+LO,Lo Ovalle,13,32,26,18
+LO,Lo Ovalle,14,32,24,19
+LO,Lo Ovalle,15,32,26,18
+LO,Lo Ovalle,16,32,24,19
+LO,Lo Ovalle,17,38,26,18
+LO,Lo Ovalle,18,42,24,19
+LO,Lo Ovalle,19,42,26,18
+LO,Lo Ovalle,20,39,24,19
+LO,Lo Ovalle,21,28,26,18
+LO,Lo Ovalle,22,24,21,18
+LO,Lo Ovalle,23,7,7,6
+LOR,Los Orientales,5,3,0,0
+LOR,Los Orientales,6,13,13,0
+LOR,Los Orientales,7,21,20,9
+LOR,Los Orientales,8,21,26,16
+LOR,Los Orientales,9,26,26,18
+LOR,Los Orientales,10,24,26,18
+LOR,Los Orientales,11,24,26,18
+LOR,Los Orientales,12,24,26,16
+LOR,Los Orientales,13,24,26,18
+LOR,Los Orientales,14,24,26,18
+LOR,Los Orientales,15,24,26,18
+LOR,Los Orientales,16,24,26,18
+LOR,Los Orientales,17,32,26,16
+LOR,Los Orientales,18,23,26,18
+LOR,Los Orientales,19,21,26,18
+LOR,Los Orientales,20,21,21,18
+LOR,Los Orientales,21,24,20,16
+LOR,Los Orientales,22,21,18,17
+LOR,Los Orientales,23,7,6,6
+LP,Las Parcelas,5,13,1,0
+LP,Las Parcelas,6,25,14,1
+LP,Las Parcelas,7,24,24,14
+LP,Las Parcelas,8,22,25,18
+LP,Las Parcelas,9,32,25,18
+LP,Las Parcelas,10,35,25,18
+LP,Las Parcelas,11,33,25,18
+LP,Las Parcelas,12,34,25,18
+LP,Las Parcelas,13,34,25,18
+LP,Las Parcelas,14,33,25,18
+LP,Las Parcelas,15,34,25,18
+LP,Las Parcelas,16,35,25,18
+LP,Las Parcelas,17,34,25,18
+LP,Las Parcelas,18,26,25,18
+LP,Las Parcelas,19,21,24,18
+LP,Las Parcelas,20,19,22,18
+LP,Las Parcelas,21,24,19,19
+LP,Las Parcelas,22,21,19,19
+LP,Las Parcelas,23,8,8,8
+LPR,Los Presidentes,5,3,0,0
+LPR,Los Presidentes,6,13,14,0
+LPR,Los Presidentes,7,21,20,8
+LPR,Los Presidentes,8,22,26,18
+LPR,Los Presidentes,9,25,26,18
+LPR,Los Presidentes,10,24,26,16
+LPR,Los Presidentes,11,24,26,18
+LPR,Los Presidentes,12,24,26,18
+LPR,Los Presidentes,13,25,26,18
+LPR,Los Presidentes,14,24,26,17
+LPR,Los Presidentes,15,24,26,17
+LPR,Los Presidentes,16,24,26,18
+LPR,Los Presidentes,17,32,26,18
+LPR,Los Presidentes,18,21,26,18
+LPR,Los Presidentes,19,22,26,16
+LPR,Los Presidentes,20,20,21,18
+LPR,Los Presidentes,21,26,20,18
+LPR,Los Presidentes,22,20,17,17
+LPR,Los Presidentes,23,7,6,5
+LQU,Los Quillayes,5,3,0,0
+LQU,Los Quillayes,6,14,14,0
+LQU,Los Quillayes,7,20,20,8
+LQU,Los Quillayes,8,22,25,18
+LQU,Los Quillayes,9,25,26,17
+LQU,Los Quillayes,10,24,26,18
+LQU,Los Quillayes,11,24,26,17
+LQU,Los Quillayes,12,24,26,18
+LQU,Los Quillayes,13,24,26,17
+LQU,Los Quillayes,14,24,26,18
+LQU,Los Quillayes,15,24,26,18
+LQU,Los Quillayes,16,25,26,17
+LQU,Los Quillayes,17,30,26,18
+LQU,Los Quillayes,18,24,26,17
+LQU,Los Quillayes,19,21,25,18
+LQU,Los Quillayes,20,22,22,17
+LQU,Los Quillayes,21,23,20,18
+LQU,Los Quillayes,22,21,19,17
+LQU,Los Quillayes,23,7,5,5
+LR,Las Rejas,5,14,0,0
+LR,Las Rejas,6,53,19,0
+LR,Las Rejas,7,65,28,19
+LR,Las Rejas,8,64,31,24
+LR,Las Rejas,9,64,33,25
+LR,Las Rejas,10,53,32,25
+LR,Las Rejas,11,46,30,25
+LR,Las Rejas,12,47,28,25
+LR,Las Rejas,13,48,28,25
+LR,Las Rejas,14,47,28,24
+LR,Las Rejas,15,48,28,25
+LR,Las Rejas,16,53,28,25
+LR,Las Rejas,17,67,28,25
+LR,Las Rejas,18,69,28,25
+LR,Las Rejas,19,61,28,25
+LR,Las Rejas,20,46,27,24
+LR,Las Rejas,21,36,22,25
+LR,Las Rejas,22,26,19,25
+LR,Las Rejas,23,8,7,8
+LS,Laguna Sur,5,13,1,0
+LS,Laguna Sur,6,38,13,1
+LS,Laguna Sur,7,45,25,15
+LS,Laguna Sur,8,44,24,18
+LS,Laguna Sur,9,42,26,18
+LS,Laguna Sur,10,34,24,18
+LS,Laguna Sur,11,34,26,18
+LS,Laguna Sur,12,34,24,18
+LS,Laguna Sur,13,34,26,18
+LS,Laguna Sur,14,34,24,18
+LS,Laguna Sur,15,34,26,18
+LS,Laguna Sur,16,33,24,18
+LS,Laguna Sur,17,40,26,18
+LS,Laguna Sur,18,44,24,18
+LS,Laguna Sur,19,45,25,18
+LS,Laguna Sur,20,33,21,18
+LS,Laguna Sur,21,26,20,18
+LS,Laguna Sur,22,21,19,19
+LS,Laguna Sur,23,8,8,8
+LTO,Las Torres,5,3,0,0
+LTO,Las Torres,6,13,14,0
+LTO,Las Torres,7,21,20,9
+LTO,Las Torres,8,21,26,16
+LTO,Las Torres,9,26,26,18
+LTO,Las Torres,10,24,26,18
+LTO,Las Torres,11,24,26,18
+LTO,Las Torres,12,24,26,16
+LTO,Las Torres,13,25,26,18
+LTO,Las Torres,14,24,26,18
+LTO,Las Torres,15,24,26,18
+LTO,Las Torres,16,24,26,18
+LTO,Las Torres,17,32,26,16
+LTO,Las Torres,18,22,26,18
+LTO,Las Torres,19,22,25,18
+LTO,Las Torres,20,20,21,18
+LTO,Las Torres,21,24,20,16
+LTO,Las Torres,22,21,19,18
+LTO,Las Torres,23,7,5,5
+LV,Lo Vial,5,7,0,0
+LV,Lo Vial,6,20,21,0
+LV,Lo Vial,7,22,26,15
+LV,Lo Vial,8,24,24,18
+LV,Lo Vial,9,31,26,18
+LV,Lo Vial,10,32,24,19
+LV,Lo Vial,11,32,26,19
+LV,Lo Vial,12,32,24,18
+LV,Lo Vial,13,32,26,18
+LV,Lo Vial,14,32,24,18
+LV,Lo Vial,15,32,26,20
+LV,Lo Vial,16,33,24,18
+LV,Lo Vial,17,38,26,18
+LV,Lo Vial,18,20,24,18
+LV,Lo Vial,19,22,26,19
+LV,Lo Vial,20,20,24,19
+LV,Lo Vial,21,27,26,18
+LV,Lo Vial,22,24,20,18
+LV,Lo Vial,23,7,8,6
+LVA,Lo Valledor,5,1,0,0
+LVA,Lo Valledor,6,21,10,0
+LVA,Lo Valledor,7,27,18,9
+LVA,Lo Valledor,8,28,18,18
+LVA,Lo Valledor,9,28,18,17
+LVA,Lo Valledor,10,21,18,18
+LVA,Lo Valledor,11,18,18,18
+LVA,Lo Valledor,12,18,18,17
+LVA,Lo Valledor,13,18,18,18
+LVA,Lo Valledor,14,18,18,17
+LVA,Lo Valledor,15,18,18,18
+LVA,Lo Valledor,16,21,18,18
+LVA,Lo Valledor,17,28,18,17
+LVA,Lo Valledor,18,28,18,18
+LVA,Lo Valledor,19,28,18,17
+LVA,Lo Valledor,20,28,18,18
+LVA,Lo Valledor,21,21,18,18
+LVA,Lo Valledor,22,18,17,18
+LVA,Lo Valledor,23,4,5,4
+MA,Mirador,5,15,1,0
+MA,Mirador,6,26,14,2
+MA,Mirador,7,21,24,14
+MA,Mirador,8,22,25,18
+MA,Mirador,9,32,25,18
+MA,Mirador,10,36,25,18
+MA,Mirador,11,33,25,18
+MA,Mirador,12,34,25,18
+MA,Mirador,13,34,25,18
+MA,Mirador,14,33,25,18
+MA,Mirador,15,34,25,18
+MA,Mirador,16,34,25,18
+MA,Mirador,17,36,25,18
+MA,Mirador,18,24,25,18
+MA,Mirador,19,22,23,18
+MA,Mirador,20,19,22,18
+MA,Mirador,21,23,20,19
+MA,Mirador,22,22,19,19
+MA,Mirador,23,8,8,7
+MAC,Macul,5,5,0,0
+MAC,Macul,6,26,14,0
+MAC,Macul,7,42,20,8
+MAC,Macul,8,44,26,18
+MAC,Macul,9,32,26,17
+MAC,Macul,10,24,26,18
+MAC,Macul,11,24,26,17
+MAC,Macul,12,24,26,18
+MAC,Macul,13,24,26,17
+MAC,Macul,14,25,26,18
+MAC,Macul,15,24,26,18
+MAC,Macul,16,24,26,17
+MAC,Macul,17,31,26,18
+MAC,Macul,18,43,26,17
+MAC,Macul,19,43,25,18
+MAC,Macul,20,42,21,17
+MAC,Macul,21,25,20,18
+MAC,Macul,22,20,18,16
+MAC,Macul,23,8,6,6
+MAT,Matta,5,6,0,0
+MAT,Matta,6,25,11,0
+MAT,Matta,7,30,22,10
+MAT,Matta,8,30,22,18
+MAT,Matta,9,30,22,18
+MAT,Matta,10,26,22,18
+MAT,Matta,11,24,22,18
+MAT,Matta,12,24,22,18
+MAT,Matta,13,24,22,18
+MAT,Matta,14,24,23,18
+MAT,Matta,15,24,22,18
+MAT,Matta,16,26,22,18
+MAT,Matta,17,28,22,18
+MAT,Matta,18,28,22,18
+MAT,Matta,19,28,22,18
+MAT,Matta,20,26,22,18
+MAT,Matta,21,22,22,18
+MAT,Matta,22,22,22,18
+MAT,Matta,23,9,9,7
+MEY,Monseñor Eyzaguirre,5,6,0,0
+MEY,Monseñor Eyzaguirre,6,25,12,0
+MEY,Monseñor Eyzaguirre,7,30,22,12
+MEY,Monseñor Eyzaguirre,8,30,22,18
+MEY,Monseñor Eyzaguirre,9,30,22,18
+MEY,Monseñor Eyzaguirre,10,26,22,18
+MEY,Monseñor Eyzaguirre,11,24,22,18
+MEY,Monseñor Eyzaguirre,12,24,22,18
+MEY,Monseñor Eyzaguirre,13,24,22,18
+MEY,Monseñor Eyzaguirre,14,24,22,18
+MEY,Monseñor Eyzaguirre,15,24,22,18
+MEY,Monseñor Eyzaguirre,16,26,22,18
+MEY,Monseñor Eyzaguirre,17,28,22,18
+MEY,Monseñor Eyzaguirre,18,28,22,18
+MEY,Monseñor Eyzaguirre,19,28,22,18
+MEY,Monseñor Eyzaguirre,20,26,22,18
+MEY,Monseñor Eyzaguirre,21,22,22,18
+MEY,Monseñor Eyzaguirre,22,21,22,17
+MEY,Monseñor Eyzaguirre,23,10,10,7
+MM,Manuel Montt,5,10,0,0
+MM,Manuel Montt,6,53,19,0
+MM,Manuel Montt,7,71,28,18
+MM,Manuel Montt,8,72,31,26
+MM,Manuel Montt,9,63,32,24
+MM,Manuel Montt,10,54,34,25
+MM,Manuel Montt,11,46,29,25
+MM,Manuel Montt,12,47,28,24
+MM,Manuel Montt,13,48,28,26
+MM,Manuel Montt,14,47,28,24
+MM,Manuel Montt,15,47,28,25
+MM,Manuel Montt,16,53,28,25
+MM,Manuel Montt,17,69,28,25
+MM,Manuel Montt,18,69,28,25
+MM,Manuel Montt,19,62,28,24
+MM,Manuel Montt,20,45,27,26
+MM,Manuel Montt,21,36,23,24
+MM,Manuel Montt,22,25,20,25
+MM,Manuel Montt,23,8,5,8
+MQ,Manquehue,5,9,1,0
+MQ,Manquehue,6,50,18,0
+MQ,Manquehue,7,60,27,19
+MQ,Manquehue,8,60,32,24
+MQ,Manquehue,9,55,32,25
+MQ,Manquehue,10,53,34,25
+MQ,Manquehue,11,47,29,25
+MQ,Manquehue,12,47,28,25
+MQ,Manquehue,13,48,28,24
+MQ,Manquehue,14,47,28,25
+MQ,Manquehue,15,47,28,25
+MQ,Manquehue,16,50,28,25
+MQ,Manquehue,17,52,28,25
+MQ,Manquehue,18,53,29,24
+MQ,Manquehue,19,47,28,26
+MQ,Manquehue,20,46,27,24
+MQ,Manquehue,21,35,21,25
+MQ,Manquehue,22,25,20,25
+MQ,Manquehue,23,8,6,8
+MT,Monte Tabor,5,13,1,0
+MT,Monte Tabor,6,27,14,2
+MT,Monte Tabor,7,22,24,14
+MT,Monte Tabor,8,23,25,18
+MT,Monte Tabor,9,32,25,18
+MT,Monte Tabor,10,34,25,18
+MT,Monte Tabor,11,34,25,18
+MT,Monte Tabor,12,34,25,18
+MT,Monte Tabor,13,34,25,18
+MT,Monte Tabor,14,34,25,18
+MT,Monte Tabor,15,33,25,18
+MT,Monte Tabor,16,35,25,18
+MT,Monte Tabor,17,33,25,18
+MT,Monte Tabor,18,27,25,18
+MT,Monte Tabor,19,21,25,18
+MT,Monte Tabor,20,19,21,18
+MT,Monte Tabor,21,23,19,18
+MT,Monte Tabor,22,22,19,18
+MT,Monte Tabor,23,8,8,9
+NP,Neptuno,5,6,1,0
+NP,Neptuno,6,35,18,0
+NP,Neptuno,7,40,29,0
+NP,Neptuno,8,41,30,0
+NP,Neptuno,9,34,32,0
+NP,Neptuno,10,28,33,0
+NP,Neptuno,11,46,28,0
+NP,Neptuno,12,48,27,0
+NP,Neptuno,13,48,28,0
+NP,Neptuno,14,46,28,0
+NP,Neptuno,15,48,28,0
+NP,Neptuno,16,32,28,0
+NP,Neptuno,17,33,28,0
+NP,Neptuno,18,35,28,0
+NP,Neptuno,19,26,28,0
+NP,Neptuno,20,24,26,0
+NP,Neptuno,21,35,20,0
+NP,Neptuno,22,26,19,0
+NP,Neptuno,23,9,6,0
+NU-NUB,Ñuble,5,16,0,0
+NU-NUB,Ñuble,6,58,22,1
+NU-NUB,Ñuble,7,72,43,23
+NU-NUB,Ñuble,8,72,43,36
+NU-NUB,Ñuble,9,70,43,36
+NU-NUB,Ñuble,10,56,43,36
+NU-NUB,Ñuble,11,52,43,34
+NU-NUB,Ñuble,12,51,43,36
+NU-NUB,Ñuble,13,51,43,36
+NU-NUB,Ñuble,14,52,43,36
+NU-NUB,Ñuble,15,52,43,36
+NU-NUB,Ñuble,16,55,43,34
+NU-NUB,Ñuble,17,67,43,36
+NU-NUB,Ñuble,18,73,43,36
+NU-NUB,Ñuble,19,72,41,36
+NU-NUB,Ñuble,20,63,41,36
+NU-NUB,Ñuble,21,44,37,35
+NU-NUB,Ñuble,22,40,37,37
+NU-NUB,Ñuble,23,13,13,12
+NUN-NUO,Ñuñoa,5,8,0,0
+NUN-NUO,Ñuñoa,6,45,22,0
+NUN-NUO,Ñuñoa,7,58,40,20
+NUN-NUO,Ñuñoa,8,58,40,35
+NUN-NUO,Ñuñoa,9,58,40,35
+NUN-NUO,Ñuñoa,10,47,40,36
+NUN-NUO,Ñuñoa,11,42,40,36
+NUN-NUO,Ñuñoa,12,42,40,36
+NUN-NUO,Ñuñoa,13,42,40,35
+NUN-NUO,Ñuñoa,14,42,40,35
+NUN-NUO,Ñuñoa,15,42,40,36
+NUN-NUO,Ñuñoa,16,46,40,36
+NUN-NUO,Ñuñoa,17,56,40,36
+NUN-NUO,Ñuñoa,18,56,40,35
+NUN-NUO,Ñuñoa,19,56,40,35
+NUN-NUO,Ñuñoa,20,55,40,36
+NUN-NUO,Ñuñoa,21,42,40,36
+NUN-NUO,Ñuñoa,22,40,40,36
+NUN-NUO,Ñuñoa,23,14,13,11
+OB,Observatorio,5,7,2,0
+OB,Observatorio,6,18,20,1
+OB,Observatorio,7,24,24,14
+OB,Observatorio,8,23,26,18
+OB,Observatorio,9,30,24,18
+OB,Observatorio,10,33,26,19
+OB,Observatorio,11,32,24,19
+OB,Observatorio,12,32,26,18
+OB,Observatorio,13,32,24,18
+OB,Observatorio,14,32,26,18
+OB,Observatorio,15,32,24,20
+OB,Observatorio,16,33,26,18
+OB,Observatorio,17,34,24,18
+OB,Observatorio,18,24,26,18
+OB,Observatorio,19,21,24,19
+OB,Observatorio,20,20,26,19
+OB,Observatorio,21,26,24,18
+OB,Observatorio,22,25,21,18
+OB,Observatorio,23,7,8,6
+PAC,Presidente Pedro Aguirre Cerda,5,1,0,0
+PAC,Presidente Pedro Aguirre Cerda,6,21,8,0
+PAC,Presidente Pedro Aguirre Cerda,7,28,18,8
+PAC,Presidente Pedro Aguirre Cerda,8,28,18,18
+PAC,Presidente Pedro Aguirre Cerda,9,28,18,18
+PAC,Presidente Pedro Aguirre Cerda,10,21,18,18
+PAC,Presidente Pedro Aguirre Cerda,11,18,18,16
+PAC,Presidente Pedro Aguirre Cerda,12,18,18,18
+PAC,Presidente Pedro Aguirre Cerda,13,18,18,18
+PAC,Presidente Pedro Aguirre Cerda,14,18,18,18
+PAC,Presidente Pedro Aguirre Cerda,15,18,18,18
+PAC,Presidente Pedro Aguirre Cerda,16,20,18,16
+PAC,Presidente Pedro Aguirre Cerda,17,27,18,18
+PAC,Presidente Pedro Aguirre Cerda,18,28,18,18
+PAC,Presidente Pedro Aguirre Cerda,19,28,18,18
+PAC,Presidente Pedro Aguirre Cerda,20,28,18,18
+PAC,Presidente Pedro Aguirre Cerda,21,21,18,16
+PAC,Presidente Pedro Aguirre Cerda,22,18,18,18
+PAC,Presidente Pedro Aguirre Cerda,23,5,5,5
+PAL,Parque Almagro,5,6,0,0
+PAL,Parque Almagro,6,25,11,0
+PAL,Parque Almagro,7,30,22,11
+PAL,Parque Almagro,8,30,22,18
+PAL,Parque Almagro,9,30,22,18
+PAL,Parque Almagro,10,26,22,18
+PAL,Parque Almagro,11,24,22,18
+PAL,Parque Almagro,12,24,22,18
+PAL,Parque Almagro,13,24,22,18
+PAL,Parque Almagro,14,24,22,18
+PAL,Parque Almagro,15,24,22,18
+PAL,Parque Almagro,16,25,22,18
+PAL,Parque Almagro,17,28,22,18
+PAL,Parque Almagro,18,28,23,18
+PAL,Parque Almagro,19,29,22,18
+PAL,Parque Almagro,20,27,22,18
+PAL,Parque Almagro,21,21,22,18
+PAL,Parque Almagro,22,22,22,18
+PAL,Parque Almagro,23,9,9,6
+PB,Parque Bustamante,5,14,0,0
+PB,Parque Bustamante,6,26,14,1
+PB,Parque Bustamante,7,23,25,15
+PB,Parque Bustamante,8,22,25,18
+PB,Parque Bustamante,9,32,25,18
+PB,Parque Bustamante,10,35,25,18
+PB,Parque Bustamante,11,33,25,18
+PB,Parque Bustamante,12,34,25,18
+PB,Parque Bustamante,13,34,25,18
+PB,Parque Bustamante,14,34,25,18
+PB,Parque Bustamante,15,33,25,18
+PB,Parque Bustamante,16,34,25,18
+PB,Parque Bustamante,17,39,25,18
+PB,Parque Bustamante,18,22,25,18
+PB,Parque Bustamante,19,22,24,18
+PB,Parque Bustamante,20,17,22,18
+PB,Parque Bustamante,21,24,20,19
+PB,Parque Bustamante,22,22,18,19
+PB,Parque Bustamante,23,8,8,7
+PDG,Príncipe de Gales,5,3,0,0
+PDG,Príncipe de Gales,6,13,14,0
+PDG,Príncipe de Gales,7,21,20,8
+PDG,Príncipe de Gales,8,21,25,18
+PDG,Príncipe de Gales,9,26,26,17
+PDG,Príncipe de Gales,10,24,26,18
+PDG,Príncipe de Gales,11,24,26,17
+PDG,Príncipe de Gales,12,24,26,18
+PDG,Príncipe de Gales,13,24,26,17
+PDG,Príncipe de Gales,14,24,26,18
+PDG,Príncipe de Gales,15,24,26,18
+PDG,Príncipe de Gales,16,24,26,17
+PDG,Príncipe de Gales,17,31,26,18
+PDG,Príncipe de Gales,18,24,26,17
+PDG,Príncipe de Gales,19,22,26,18
+PDG,Príncipe de Gales,20,20,21,17
+PDG,Príncipe de Gales,21,24,20,18
+PDG,Príncipe de Gales,22,21,18,16
+PDG,Príncipe de Gales,23,7,6,6
+PE,Pedrero,5,15,1,0
+PE,Pedrero,6,24,14,2
+PE,Pedrero,7,22,24,14
+PE,Pedrero,8,23,25,18
+PE,Pedrero,9,31,25,18
+PE,Pedrero,10,35,25,18
+PE,Pedrero,11,34,25,18
+PE,Pedrero,12,34,25,18
+PE,Pedrero,13,34,25,18
+PE,Pedrero,14,33,25,18
+PE,Pedrero,15,34,25,18
+PE,Pedrero,16,35,25,18
+PE,Pedrero,17,36,25,18
+PE,Pedrero,18,24,25,18
+PE,Pedrero,19,21,24,18
+PE,Pedrero,20,20,21,18
+PE,Pedrero,21,22,20,19
+PE,Pedrero,22,22,19,19
+PE,Pedrero,23,8,8,7
+PEG-PZE,Plaza Egaña,5,6,0,0
+PEG-PZE,Plaza Egaña,6,44,23,0
+PEG-PZE,Plaza Egaña,7,64,36,19
+PEG-PZE,Plaza Egaña,8,66,43,35
+PEG-PZE,Plaza Egaña,9,55,42,35
+PEG-PZE,Plaza Egaña,10,45,43,36
+PEG-PZE,Plaza Egaña,11,42,42,35
+PEG-PZE,Plaza Egaña,12,42,43,36
+PEG-PZE,Plaza Egaña,13,43,42,35
+PEG-PZE,Plaza Egaña,14,42,43,36
+PEG-PZE,Plaza Egaña,15,42,42,36
+PEG-PZE,Plaza Egaña,16,43,43,35
+PEG-PZE,Plaza Egaña,17,53,42,36
+PEG-PZE,Plaza Egaña,18,63,43,35
+PEG-PZE,Plaza Egaña,19,64,42,36
+PEG-PZE,Plaza Egaña,20,61,38,35
+PEG-PZE,Plaza Egaña,21,43,36,36
+PEG-PZE,Plaza Egaña,22,36,34,34
+PEG-PZE,Plaza Egaña,23,17,15,12
+PI,Hospital El Pino,5,7,3,0
+PI,Hospital El Pino,6,19,13,2
+PI,Hospital El Pino,7,23,12,8
+PI,Hospital El Pino,8,23,13,9
+PI,Hospital El Pino,9,17,12,10
+PI,Hospital El Pino,10,16,13,9
+PI,Hospital El Pino,11,16,12,9
+PI,Hospital El Pino,12,16,13,9
+PI,Hospital El Pino,13,16,12,10
+PI,Hospital El Pino,14,16,13,9
+PI,Hospital El Pino,15,16,12,9
+PI,Hospital El Pino,16,17,13,9
+PI,Hospital El Pino,17,20,12,10
+PI,Hospital El Pino,18,21,13,9
+PI,Hospital El Pino,19,21,12,9
+PI,Hospital El Pino,20,18,13,9
+PI,Hospital El Pino,21,13,12,9
+PI,Hospital El Pino,22,11,10,10
+PIN,Protectora de la Infancia,5,2,0,0
+PIN,Protectora de la Infancia,6,14,14,0
+PIN,Protectora de la Infancia,7,20,20,8
+PIN,Protectora de la Infancia,8,22,25,18
+PIN,Protectora de la Infancia,9,25,26,18
+PIN,Protectora de la Infancia,10,25,26,16
+PIN,Protectora de la Infancia,11,24,26,18
+PIN,Protectora de la Infancia,12,24,26,18
+PIN,Protectora de la Infancia,13,24,26,18
+PIN,Protectora de la Infancia,14,24,26,17
+PIN,Protectora de la Infancia,15,24,26,17
+PIN,Protectora de la Infancia,16,25,26,18
+PIN,Protectora de la Infancia,17,30,26,18
+PIN,Protectora de la Infancia,18,22,26,18
+PIN,Protectora de la Infancia,19,22,25,16
+PIN,Protectora de la Infancia,20,22,22,18
+PIN,Protectora de la Infancia,21,23,20,18
+PIN,Protectora de la Infancia,22,21,18,16
+PIN,Protectora de la Infancia,23,7,6,6
+PJ,Pajaritos,5,14,0,0
+PJ,Pajaritos,6,50,20,1
+PJ,Pajaritos,7,55,27,11
+PJ,Pajaritos,8,53,32,13
+PJ,Pajaritos,9,50,32,12
+PJ,Pajaritos,10,41,32,13
+PJ,Pajaritos,11,46,28,12
+PJ,Pajaritos,12,47,27,12
+PJ,Pajaritos,13,48,29,13
+PJ,Pajaritos,14,47,28,12
+PJ,Pajaritos,15,46,28,13
+PJ,Pajaritos,16,47,28,12
+PJ,Pajaritos,17,52,28,13
+PJ,Pajaritos,18,52,28,12
+PJ,Pajaritos,19,47,28,12
+PJ,Pajaritos,20,38,25,13
+PJ,Pajaritos,21,34,20,12
+PJ,Pajaritos,22,27,18,13
+PJ,Pajaritos,23,8,7,0
+PM,Plaza de Maipú,5,12,2,0
+PM,Plaza de Maipú,6,20,10,2
+PM,Plaza de Maipú,7,22,13,9
+PM,Plaza de Maipú,8,23,12,9
+PM,Plaza de Maipú,9,20,13,9
+PM,Plaza de Maipú,10,17,12,9
+PM,Plaza de Maipú,11,17,13,9
+PM,Plaza de Maipú,12,17,12,9
+PM,Plaza de Maipú,13,16,13,9
+PM,Plaza de Maipú,14,17,12,9
+PM,Plaza de Maipú,15,17,13,9
+PM,Plaza de Maipú,16,18,12,9
+PM,Plaza de Maipú,17,21,13,9
+PM,Plaza de Maipú,18,22,12,9
+PM,Plaza de Maipú,19,21,13,9
+PM,Plaza de Maipú,20,15,10,9
+PM,Plaza de Maipú,21,12,10,9
+PM,Plaza de Maipú,22,11,9,9
+PPA,Plaza de Puente Alto,5,6,0,0
+PPA,Plaza de Puente Alto,6,17,10,0
+PPA,Plaza de Puente Alto,7,21,11,7
+PPA,Plaza de Puente Alto,8,21,13,8
+PPA,Plaza de Puente Alto,9,13,13,9
+PPA,Plaza de Puente Alto,10,12,13,9
+PPA,Plaza de Puente Alto,11,12,13,9
+PPA,Plaza de Puente Alto,12,12,13,8
+PPA,Plaza de Puente Alto,13,12,13,9
+PPA,Plaza de Puente Alto,14,12,13,9
+PPA,Plaza de Puente Alto,15,12,13,9
+PPA,Plaza de Puente Alto,16,12,13,9
+PPA,Plaza de Puente Alto,17,20,13,8
+PPA,Plaza de Puente Alto,18,21,13,9
+PPA,Plaza de Puente Alto,19,22,12,9
+PPA,Plaza de Puente Alto,20,18,10,9
+PPA,Plaza de Puente Alto,21,12,10,8
+PPA,Plaza de Puente Alto,22,10,9,9
+PQ,Parque O'Higgins,5,7,0,0
+PQ,Parque O'Higgins,6,19,22,0
+PQ,Parque O'Higgins,7,24,24,15
+PQ,Parque O'Higgins,8,23,26,18
+PQ,Parque O'Higgins,9,31,24,18
+PQ,Parque O'Higgins,10,32,26,19
+PQ,Parque O'Higgins,11,32,24,19
+PQ,Parque O'Higgins,12,32,26,18
+PQ,Parque O'Higgins,13,32,24,18
+PQ,Parque O'Higgins,14,32,26,19
+PQ,Parque O'Higgins,15,32,24,19
+PQ,Parque O'Higgins,16,32,26,18
+PQ,Parque O'Higgins,17,38,24,18
+PQ,Parque O'Higgins,18,22,26,18
+PQ,Parque O'Higgins,19,21,24,19
+PQ,Parque O'Higgins,20,19,26,19
+PQ,Parque O'Higgins,21,29,24,18
+PQ,Parque O'Higgins,22,22,22,18
+PQ,Parque O'Higgins,23,8,7,6
+PQU,Plaza Quilicura,5,6,0,0
+PQU,Plaza Quilicura,6,15,6,0
+PQU,Plaza Quilicura,7,15,11,5
+PQU,Plaza Quilicura,8,15,11,9
+PQU,Plaza Quilicura,9,14,11,9
+PQU,Plaza Quilicura,10,12,11,9
+PQU,Plaza Quilicura,11,12,11,9
+PQU,Plaza Quilicura,12,12,11,9
+PQU,Plaza Quilicura,13,12,11,9
+PQU,Plaza Quilicura,14,12,11,9
+PQU,Plaza Quilicura,15,12,11,9
+PQU,Plaza Quilicura,16,14,11,9
+PQU,Plaza Quilicura,17,14,11,9
+PQU,Plaza Quilicura,18,14,11,9
+PQU,Plaza Quilicura,19,14,11,9
+PQU,Plaza Quilicura,20,11,11,9
+PQU,Plaza Quilicura,21,11,11,9
+PQU,Plaza Quilicura,22,11,11,9
+PQU,Plaza Quilicura,23,1,1,1
+PR,Lo Prado,5,13,0,0
+PR,Lo Prado,6,26,15,0
+PR,Lo Prado,7,22,23,16
+PR,Lo Prado,8,23,26,18
+PR,Lo Prado,9,32,24,18
+PR,Lo Prado,10,34,26,18
+PR,Lo Prado,11,34,24,18
+PR,Lo Prado,12,34,26,18
+PR,Lo Prado,13,34,24,18
+PR,Lo Prado,14,34,26,18
+PR,Lo Prado,15,34,24,18
+PR,Lo Prado,16,33,26,18
+PR,Lo Prado,17,37,24,18
+PR,Lo Prado,18,24,26,18
+PR,Lo Prado,19,22,24,18
+PR,Lo Prado,20,17,22,18
+PR,Lo Prado,21,24,19,18
+PR,Lo Prado,22,22,19,19
+PR,Lo Prado,23,8,8,8
+PT,Patronato,5,7,1,0
+PT,Patronato,6,20,21,1
+PT,Patronato,7,22,24,14
+PT,Patronato,8,24,26,18
+PT,Patronato,9,31,24,19
+PT,Patronato,10,32,26,18
+PT,Patronato,11,32,24,18
+PT,Patronato,12,32,26,18
+PT,Patronato,13,32,24,20
+PT,Patronato,14,32,26,18
+PT,Patronato,15,32,24,18
+PT,Patronato,16,32,26,18
+PT,Patronato,17,37,24,20
+PT,Patronato,18,23,26,18
+PT,Patronato,19,21,24,18
+PT,Patronato,20,20,26,18
+PT,Patronato,21,28,24,19
+PT,Patronato,22,22,21,18
+PT,Patronato,23,8,8,6
+PU,Pudahuel,5,13,0,0
+PU,Pudahuel,6,38,15,1
+PU,Pudahuel,7,45,24,15
+PU,Pudahuel,8,45,25,18
+PU,Pudahuel,9,41,25,18
+PU,Pudahuel,10,35,25,18
+PU,Pudahuel,11,33,25,18
+PU,Pudahuel,12,34,25,18
+PU,Pudahuel,13,34,25,18
+PU,Pudahuel,14,34,25,18
+PU,Pudahuel,15,34,25,18
+PU,Pudahuel,16,33,25,18
+PU,Pudahuel,17,40,25,18
+PU,Pudahuel,18,44,25,18
+PU,Pudahuel,19,44,24,18
+PU,Pudahuel,20,34,22,18
+PU,Pudahuel,21,26,19,19
+PU,Pudahuel,22,21,19,18
+PU,Pudahuel,23,8,8,8
+PV,Pedro de Valdivia,5,10,0,0
+PV,Pedro de Valdivia,6,52,19,0
+PV,Pedro de Valdivia,7,71,28,19
+PV,Pedro de Valdivia,8,72,31,24
+PV,Pedro de Valdivia,9,65,33,26
+PV,Pedro de Valdivia,10,52,32,24
+PV,Pedro de Valdivia,11,47,31,24
+PV,Pedro de Valdivia,12,47,28,26
+PV,Pedro de Valdivia,13,47,28,24
+PV,Pedro de Valdivia,14,48,28,26
+PV,Pedro de Valdivia,15,48,28,24
+PV,Pedro de Valdivia,16,52,28,25
+PV,Pedro de Valdivia,17,69,28,25
+PV,Pedro de Valdivia,18,70,28,24
+PV,Pedro de Valdivia,19,61,28,26
+PV,Pedro de Valdivia,20,46,27,24
+PV,Pedro de Valdivia,21,34,22,25
+PV,Pedro de Valdivia,22,26,19,25
+PV,Pedro de Valdivia,23,8,6,8
+PZ-PZA,Plaza de Armas,5,19,0,0
+PZ-PZA,Plaza de Armas,6,63,25,0
+PZ-PZA,Plaza de Armas,7,74,47,25
+PZ-PZA,Plaza de Armas,8,75,47,36
+PZ-PZA,Plaza de Armas,9,71,47,36
+PZ-PZA,Plaza de Armas,10,61,47,36
+PZ-PZA,Plaza de Armas,11,58,47,36
+PZ-PZA,Plaza de Armas,12,58,47,36
+PZ-PZA,Plaza de Armas,13,58,47,36
+PZ-PZA,Plaza de Armas,14,58,47,36
+PZ-PZA,Plaza de Armas,15,57,47,36
+PZ-PZA,Plaza de Armas,16,60,47,36
+PZ-PZA,Plaza de Armas,17,68,47,36
+PZ-PZA,Plaza de Armas,18,72,47,36
+PZ-PZA,Plaza de Armas,19,72,46,36
+PZ-PZA,Plaza de Armas,20,61,44,36
+PZ-PZA,Plaza de Armas,21,46,41,37
+PZ-PZA,Plaza de Armas,22,44,41,37
+PZ-PZA,Plaza de Armas,23,17,18,15
+PZC,Plaza Chacabuco,5,6,0,0
+PZC,Plaza Chacabuco,6,25,10,0
+PZC,Plaza Chacabuco,7,30,22,10
+PZC,Plaza Chacabuco,8,30,22,18
+PZC,Plaza Chacabuco,9,30,22,18
+PZC,Plaza Chacabuco,10,26,22,18
+PZC,Plaza Chacabuco,11,24,22,18
+PZC,Plaza Chacabuco,12,24,22,18
+PZC,Plaza Chacabuco,13,24,22,18
+PZC,Plaza Chacabuco,14,24,22,18
+PZC,Plaza Chacabuco,15,24,22,18
+PZC,Plaza Chacabuco,16,26,22,18
+PZC,Plaza Chacabuco,17,28,22,18
+PZC,Plaza Chacabuco,18,28,22,18
+PZC,Plaza Chacabuco,19,28,22,18
+PZC,Plaza Chacabuco,20,26,22,18
+PZC,Plaza Chacabuco,21,23,22,18
+PZC,Plaza Chacabuco,22,22,22,18
+PZC,Plaza Chacabuco,23,8,10,7
+QN,Quinta Normal,5,14,0,0
+QN,Quinta Normal,6,26,15,0
+QN,Quinta Normal,7,22,24,15
+QN,Quinta Normal,8,23,25,18
+QN,Quinta Normal,9,32,25,18
+QN,Quinta Normal,10,35,25,18
+QN,Quinta Normal,11,34,25,18
+QN,Quinta Normal,12,34,25,18
+QN,Quinta Normal,13,32,25,18
+QN,Quinta Normal,14,34,25,18
+QN,Quinta Normal,15,34,25,18
+QN,Quinta Normal,16,34,25,18
+QN,Quinta Normal,17,38,25,18
+QN,Quinta Normal,18,23,25,18
+QN,Quinta Normal,19,22,24,18
+QN,Quinta Normal,20,17,21,18
+QN,Quinta Normal,21,24,20,19
+QN,Quinta Normal,22,22,20,19
+QN,Quinta Normal,23,8,7,8
+RA,Rodrigo de Araya,5,14,0,0
+RA,Rodrigo de Araya,6,27,15,1
+RA,Rodrigo de Araya,7,21,24,15
+RA,Rodrigo de Araya,8,23,25,18
+RA,Rodrigo de Araya,9,32,25,18
+RA,Rodrigo de Araya,10,35,25,18
+RA,Rodrigo de Araya,11,33,25,18
+RA,Rodrigo de Araya,12,34,25,18
+RA,Rodrigo de Araya,13,34,25,18
+RA,Rodrigo de Araya,14,34,25,18
+RA,Rodrigo de Araya,15,33,25,18
+RA,Rodrigo de Araya,16,34,25,18
+RA,Rodrigo de Araya,17,38,25,18
+RA,Rodrigo de Araya,18,23,24,18
+RA,Rodrigo de Araya,19,21,25,18
+RA,Rodrigo de Araya,20,19,22,18
+RA,Rodrigo de Araya,21,23,19,19
+RA,Rodrigo de Araya,22,22,19,19
+RA,Rodrigo de Araya,23,8,8,7
+RC,Cumming,5,13,0,0
+RC,Cumming,6,26,15,0
+RC,Cumming,7,23,24,16
+RC,Cumming,8,22,24,18
+RC,Cumming,9,32,26,18
+RC,Cumming,10,34,24,18
+RC,Cumming,11,34,26,18
+RC,Cumming,12,34,24,18
+RC,Cumming,13,34,26,18
+RC,Cumming,14,34,24,18
+RC,Cumming,15,34,26,18
+RC,Cumming,16,33,24,18
+RC,Cumming,17,38,26,18
+RC,Cumming,18,23,24,18
+RC,Cumming,19,22,25,18
+RC,Cumming,20,17,22,18
+RC,Cumming,21,25,19,18
+RC,Cumming,22,21,19,19
+RC,Cumming,23,8,8,8
+RGR,Grecia,5,2,0,0
+RGR,Grecia,6,13,14,0
+RGR,Grecia,7,21,20,8
+RGR,Grecia,8,22,26,18
+RGR,Grecia,9,26,26,17
+RGR,Grecia,10,24,26,18
+RGR,Grecia,11,24,26,17
+RGR,Grecia,12,24,25,18
+RGR,Grecia,13,25,26,17
+RGR,Grecia,14,24,26,18
+RGR,Grecia,15,24,26,18
+RGR,Grecia,16,24,26,17
+RGR,Grecia,17,30,26,18
+RGR,Grecia,18,22,26,17
+RGR,Grecia,19,22,26,18
+RGR,Grecia,20,22,21,17
+RGR,Grecia,21,23,20,18
+RGR,Grecia,22,21,18,16
+RGR,Grecia,23,7,6,6
+RMA,Rojas Magallanes,5,3,0,0
+RMA,Rojas Magallanes,6,13,14,0
+RMA,Rojas Magallanes,7,20,20,8
+RMA,Rojas Magallanes,8,21,25,17
+RMA,Rojas Magallanes,9,27,26,18
+RMA,Rojas Magallanes,10,24,26,18
+RMA,Rojas Magallanes,11,24,26,18
+RMA,Rojas Magallanes,12,24,26,17
+RMA,Rojas Magallanes,13,24,26,17
+RMA,Rojas Magallanes,14,24,26,18
+RMA,Rojas Magallanes,15,24,26,18
+RMA,Rojas Magallanes,16,25,26,17
+RMA,Rojas Magallanes,17,31,26,17
+RMA,Rojas Magallanes,18,22,26,18
+RMA,Rojas Magallanes,19,21,25,18
+RMA,Rojas Magallanes,20,20,22,18
+RMA,Rojas Magallanes,21,25,20,17
+RMA,Rojas Magallanes,22,20,19,17
+RMA,Rojas Magallanes,23,8,5,5
+RO,Rondizzoni,5,7,0,0
+RO,Rondizzoni,6,18,21,0
+RO,Rondizzoni,7,24,26,15
+RO,Rondizzoni,8,23,24,18
+RO,Rondizzoni,9,31,26,18
+RO,Rondizzoni,10,32,24,19
+RO,Rondizzoni,11,32,26,19
+RO,Rondizzoni,12,32,24,18
+RO,Rondizzoni,13,32,26,18
+RO,Rondizzoni,14,32,24,19
+RO,Rondizzoni,15,32,26,18
+RO,Rondizzoni,16,32,24,19
+RO,Rondizzoni,17,38,26,18
+RO,Rondizzoni,18,21,24,18
+RO,Rondizzoni,19,21,26,19
+RO,Rondizzoni,20,19,24,19
+RO,Rondizzoni,21,28,26,18
+RO,Rondizzoni,22,24,20,17
+RO,Rondizzoni,23,7,8,7
+RP,República,5,13,0,0
+RP,República,6,52,20,0
+RP,República,7,66,27,18
+RP,República,8,66,31,26
+RP,República,9,63,33,24
+RP,República,10,52,33,25
+RP,República,11,47,30,25
+RP,República,12,48,28,24
+RP,República,13,46,28,26
+RP,República,14,48,28,24
+RP,República,15,48,28,26
+RP,República,16,52,28,24
+RP,República,17,68,28,25
+RP,República,18,70,28,25
+RP,República,19,60,28,24
+RP,República,20,47,26,26
+RP,República,21,35,23,24
+RP,República,22,26,19,25
+RP,República,23,8,6,8
+RQU,Quilín,5,2,0,0
+RQU,Quilín,6,13,14,0
+RQU,Quilín,7,21,20,8
+RQU,Quilín,8,21,25,18
+RQU,Quilín,9,27,26,17
+RQU,Quilín,10,24,26,18
+RQU,Quilín,11,24,26,17
+RQU,Quilín,12,24,26,18
+RQU,Quilín,13,24,26,18
+RQU,Quilín,14,24,26,17
+RQU,Quilín,15,24,26,17
+RQU,Quilín,16,24,26,18
+RQU,Quilín,17,32,26,18
+RQU,Quilín,18,22,26,17
+RQU,Quilín,19,21,26,18
+RQU,Quilín,20,21,22,17
+RQU,Quilín,21,24,20,18
+RQU,Quilín,22,21,17,17
+RQU,Quilín,23,7,6,5
+SA,Salvador,5,11,0,0
+SA,Salvador,6,52,20,0
+SA,Salvador,7,71,27,18
+SA,Salvador,8,72,31,26
+SA,Salvador,9,64,33,24
+SA,Salvador,10,52,32,25
+SA,Salvador,11,47,30,25
+SA,Salvador,12,47,28,24
+SA,Salvador,13,48,28,26
+SA,Salvador,14,47,28,24
+SA,Salvador,15,47,28,25
+SA,Salvador,16,52,28,25
+SA,Salvador,17,69,28,25
+SA,Salvador,18,70,28,25
+SA,Salvador,19,61,28,24
+SA,Salvador,20,47,27,26
+SA,Salvador,21,35,22,24
+SA,Salvador,22,25,20,25
+SA,Salvador,23,8,6,8
+SB,Santiago Bueras,5,13,2,0
+SB,Santiago Bueras,6,27,14,2
+SB,Santiago Bueras,7,22,23,14
+SB,Santiago Bueras,8,23,25,17
+SB,Santiago Bueras,9,32,25,18
+SB,Santiago Bueras,10,34,25,18
+SB,Santiago Bueras,11,34,25,18
+SB,Santiago Bueras,12,34,25,18
+SB,Santiago Bueras,13,34,25,18
+SB,Santiago Bueras,14,34,25,18
+SB,Santiago Bueras,15,32,25,18
+SB,Santiago Bueras,16,36,25,18
+SB,Santiago Bueras,17,33,25,18
+SB,Santiago Bueras,18,26,25,18
+SB,Santiago Bueras,19,22,24,18
+SB,Santiago Bueras,20,20,22,18
+SB,Santiago Bueras,21,23,19,19
+SB,Santiago Bueras,22,20,19,19
+SB,Santiago Bueras,23,9,8,8
+SBO,Simón Bolívar,5,2,0,0
+SBO,Simón Bolívar,6,13,14,0
+SBO,Simón Bolívar,7,21,20,8
+SBO,Simón Bolívar,8,21,25,18
+SBO,Simón Bolívar,9,27,26,18
+SBO,Simón Bolívar,10,24,26,16
+SBO,Simón Bolívar,11,24,26,18
+SBO,Simón Bolívar,12,24,26,18
+SBO,Simón Bolívar,13,25,26,18
+SBO,Simón Bolívar,14,24,26,17
+SBO,Simón Bolívar,15,24,26,17
+SBO,Simón Bolívar,16,24,26,18
+SBO,Simón Bolívar,17,29,26,18
+SBO,Simón Bolívar,18,24,26,18
+SBO,Simón Bolívar,19,21,26,16
+SBO,Simón Bolívar,20,22,21,18
+SBO,Simón Bolívar,21,23,20,18
+SBO,Simón Bolívar,22,20,18,17
+SBO,Simón Bolívar,23,8,6,5
+SI,Santa Isabel,5,14,0,0
+SI,Santa Isabel,6,25,14,1
+SI,Santa Isabel,7,22,25,15
+SI,Santa Isabel,8,23,24,18
+SI,Santa Isabel,9,32,26,18
+SI,Santa Isabel,10,35,24,18
+SI,Santa Isabel,11,34,26,18
+SI,Santa Isabel,12,34,24,18
+SI,Santa Isabel,13,32,26,18
+SI,Santa Isabel,14,34,24,18
+SI,Santa Isabel,15,34,26,18
+SI,Santa Isabel,16,34,24,18
+SI,Santa Isabel,17,38,26,18
+SI,Santa Isabel,18,23,24,18
+SI,Santa Isabel,19,21,25,18
+SI,Santa Isabel,20,19,22,18
+SI,Santa Isabel,21,23,19,19
+SI,Santa Isabel,22,22,19,19
+SI,Santa Isabel,23,8,8,7
+SJ,San Joaquín,5,14,1,0
+SJ,San Joaquín,6,38,14,2
+SJ,San Joaquín,7,44,24,14
+SJ,San Joaquín,8,44,24,18
+SJ,San Joaquín,9,41,26,18
+SJ,San Joaquín,10,36,24,18
+SJ,San Joaquín,11,34,26,18
+SJ,San Joaquín,12,33,24,18
+SJ,San Joaquín,13,34,26,18
+SJ,San Joaquín,14,33,24,18
+SJ,San Joaquín,15,34,26,18
+SJ,San Joaquín,16,34,24,18
+SJ,San Joaquín,17,40,26,18
+SJ,San Joaquín,18,44,24,18
+SJ,San Joaquín,19,43,25,18
+SJ,San Joaquín,20,35,22,18
+SJ,San Joaquín,21,25,19,19
+SJ,San Joaquín,22,22,19,19
+SJ,San Joaquín,23,8,8,7
+SJE,San José de la Estrella,5,2,0,0
+SJE,San José de la Estrella,6,13,13,0
+SJE,San José de la Estrella,7,21,21,8
+SJE,San José de la Estrella,8,22,26,18
+SJE,San José de la Estrella,9,26,26,18
+SJE,San José de la Estrella,10,24,26,16
+SJE,San José de la Estrella,11,24,26,18
+SJE,San José de la Estrella,12,25,26,18
+SJE,San José de la Estrella,13,24,26,18
+SJE,San José de la Estrella,14,24,26,17
+SJE,San José de la Estrella,15,24,26,17
+SJE,San José de la Estrella,16,24,26,18
+SJE,San José de la Estrella,17,30,26,18
+SJE,San José de la Estrella,18,22,26,18
+SJE,San José de la Estrella,19,22,25,16
+SJE,San José de la Estrella,20,21,21,18
+SJE,San José de la Estrella,21,24,20,18
+SJE,San José de la Estrella,22,21,18,16
+SJE,San José de la Estrella,23,7,6,6
+SJU,Santa Julia,5,3,0,0
+SJU,Santa Julia,6,22,13,0
+SJU,Santa Julia,7,22,22,12
+SJU,Santa Julia,8,22,22,22
+SJU,Santa Julia,9,22,22,22
+SJU,Santa Julia,10,22,22,22
+SJU,Santa Julia,11,22,22,22
+SJU,Santa Julia,12,22,22,22
+SJU,Santa Julia,13,22,22,22
+SJU,Santa Julia,14,22,22,22
+SJU,Santa Julia,15,22,22,22
+SJU,Santa Julia,16,22,22,22
+SJU,Santa Julia,17,22,22,22
+SJU,Santa Julia,18,22,22,22
+SJU,Santa Julia,19,22,22,22
+SJU,Santa Julia,20,22,22,22
+SJU,Santa Julia,21,22,22,23
+SJU,Santa Julia,22,20,22,20
+SJU,Santa Julia,23,3,3,3
+SL,Santa Lucía,5,11,0,0
+SL,Santa Lucía,6,52,19,0
+SL,Santa Lucía,7,71,28,18
+SL,Santa Lucía,8,72,32,26
+SL,Santa Lucía,9,64,32,24
+SL,Santa Lucía,10,52,32,26
+SL,Santa Lucía,11,47,30,24
+SL,Santa Lucía,12,48,28,24
+SL,Santa Lucía,13,46,28,26
+SL,Santa Lucía,14,48,28,24
+SL,Santa Lucía,15,48,28,26
+SL,Santa Lucía,16,52,28,24
+SL,Santa Lucía,17,68,28,24
+SL,Santa Lucía,18,70,28,26
+SL,Santa Lucía,19,61,28,24
+SL,Santa Lucía,20,46,27,26
+SL,Santa Lucía,21,36,23,24
+SL,Santa Lucía,22,26,19,25
+SL,Santa Lucía,23,7,6,8
+SM,San Miguel,5,7,0,0
+SM,San Miguel,6,18,21,0
+SM,San Miguel,7,24,25,15
+SM,San Miguel,8,23,25,18
+SM,San Miguel,9,30,25,18
+SM,San Miguel,10,32,25,19
+SM,San Miguel,11,32,25,19
+SM,San Miguel,12,32,25,18
+SM,San Miguel,13,32,25,18
+SM,San Miguel,14,32,25,19
+SM,San Miguel,15,32,25,18
+SM,San Miguel,16,32,25,19
+SM,San Miguel,17,38,25,18
+SM,San Miguel,18,22,25,18
+SM,San Miguel,19,21,25,19
+SM,San Miguel,20,19,25,19
+SM,San Miguel,21,28,25,18
+SM,San Miguel,22,24,22,18
+SM,San Miguel,23,7,7,6
+SP-SO,San Pablo,5,20,1,0
+SP-SO,San Pablo,6,54,26,0
+SP-SO,San Pablo,7,65,40,15
+SP-SO,San Pablo,8,65,41,18
+SP-SO,San Pablo,9,57,42,18
+SP-SO,San Pablo,10,47,40,18
+SP-SO,San Pablo,11,57,39,18
+SP-SO,San Pablo,12,57,39,18
+SP-SO,San Pablo,13,57,39,18
+SP-SO,San Pablo,14,57,39,18
+SP-SO,San Pablo,15,58,40,18
+SP-SO,San Pablo,16,49,39,18
+SP-SO,San Pablo,17,57,39,18
+SP-SO,San Pablo,18,61,39,18
+SP-SO,San Pablo,19,58,38,18
+SP-SO,San Pablo,20,45,34,18
+SP-SO,San Pablo,21,39,29,19
+SP-SO,San Pablo,22,33,29,19
+SP-SO,San Pablo,23,8,7,8
+SRA,San Ramón,5,3,0,0
+SRA,San Ramón,6,22,13,0
+SRA,San Ramón,7,22,22,12
+SRA,San Ramón,8,22,22,22
+SRA,San Ramón,9,22,22,22
+SRA,San Ramón,10,22,23,22
+SRA,San Ramón,11,22,22,22
+SRA,San Ramón,12,22,22,22
+SRA,San Ramón,13,22,22,22
+SRA,San Ramón,14,22,22,22
+SRA,San Ramón,15,22,22,22
+SRA,San Ramón,16,22,22,22
+SRA,San Ramón,17,22,22,22
+SRA,San Ramón,18,22,22,22
+SRA,San Ramón,19,22,22,22
+SRA,San Ramón,20,22,22,22
+SRA,San Ramón,21,22,22,22
+SRA,San Ramón,22,20,21,21
+SRA,San Ramón,23,3,3,3
+SRO,Santa Rosa,5,2,0,0
+SRO,Santa Rosa,6,22,13,0
+SRO,Santa Rosa,7,22,22,12
+SRO,Santa Rosa,8,22,22,22
+SRO,Santa Rosa,9,22,22,22
+SRO,Santa Rosa,10,22,22,22
+SRO,Santa Rosa,11,22,22,22
+SRO,Santa Rosa,12,22,22,22
+SRO,Santa Rosa,13,23,22,22
+SRO,Santa Rosa,14,22,22,22
+SRO,Santa Rosa,15,22,22,22
+SRO,Santa Rosa,16,22,22,22
+SRO,Santa Rosa,17,22,22,23
+SRO,Santa Rosa,18,22,22,22
+SRO,Santa Rosa,19,22,22,22
+SRO,Santa Rosa,20,22,22,22
+SRO,Santa Rosa,21,22,22,22
+SRO,Santa Rosa,22,21,22,21
+SRO,Santa Rosa,23,2,3,2
+TB-TOB,Tobalaba,5,16,1,0
+TB-TOB,Tobalaba,6,66,28,0
+TB-TOB,Tobalaba,7,93,39,25
+TB-TOB,Tobalaba,8,94,44,35
+TB-TOB,Tobalaba,9,79,46,33
+TB-TOB,Tobalaba,10,65,45,33
+TB-TOB,Tobalaba,11,59,43,34
+TB-TOB,Tobalaba,12,60,41,33
+TB-TOB,Tobalaba,13,58,41,35
+TB-TOB,Tobalaba,14,60,41,33
+TB-TOB,Tobalaba,15,61,41,34
+TB-TOB,Tobalaba,16,63,41,33
+TB-TOB,Tobalaba,17,87,41,33
+TB-TOB,Tobalaba,18,91,41,35
+TB-TOB,Tobalaba,19,83,41,32
+TB-TOB,Tobalaba,20,64,37,35
+TB-TOB,Tobalaba,21,47,33,33
+TB-TOB,Tobalaba,22,37,27,33
+TB-TOB,Tobalaba,23,7,6,8
+TO,Toesca,5,7,0,0
+TO,Toesca,6,18,21,0
+TO,Toesca,7,24,26,15
+TO,Toesca,8,23,24,18
+TO,Toesca,9,30,26,19
+TO,Toesca,10,32,24,18
+TO,Toesca,11,32,26,18
+TO,Toesca,12,32,24,19
+TO,Toesca,13,32,26,19
+TO,Toesca,14,32,24,18
+TO,Toesca,15,32,26,18
+TO,Toesca,16,32,24,18
+TO,Toesca,17,39,26,19
+TO,Toesca,18,21,24,19
+TO,Toesca,19,21,26,18
+TO,Toesca,20,20,24,18
+TO,Toesca,21,27,26,19
+TO,Toesca,22,23,20,18
+TO,Toesca,23,8,8,6
+TRI,Trinidad,5,3,0,0
+TRI,Trinidad,6,13,14,0
+TRI,Trinidad,7,21,21,8
+TRI,Trinidad,8,22,25,18
+TRI,Trinidad,9,24,26,17
+TRI,Trinidad,10,25,26,18
+TRI,Trinidad,11,24,26,17
+TRI,Trinidad,12,24,26,18
+TRI,Trinidad,13,24,26,18
+TRI,Trinidad,14,25,26,17
+TRI,Trinidad,15,24,26,17
+TRI,Trinidad,16,24,26,18
+TRI,Trinidad,17,31,26,18
+TRI,Trinidad,18,22,26,17
+TRI,Trinidad,19,22,25,18
+TRI,Trinidad,20,21,22,17
+TRI,Trinidad,21,24,20,18
+TRI,Trinidad,22,21,17,16
+TRI,Trinidad,23,7,6,6
+UC,Universidad Católica,5,11,0,0
+UC,Universidad Católica,6,53,19,0
+UC,Universidad Católica,7,69,28,19
+UC,Universidad Católica,8,72,31,24
+UC,Universidad Católica,9,64,33,25
+UC,Universidad Católica,10,54,33,25
+UC,Universidad Católica,11,45,29,25
+UC,Universidad Católica,12,48,28,25
+UC,Universidad Católica,13,48,28,25
+UC,Universidad Católica,14,47,28,24
+UC,Universidad Católica,15,47,28,25
+UC,Universidad Católica,16,52,28,25
+UC,Universidad Católica,17,69,28,25
+UC,Universidad Católica,18,70,28,25
+UC,Universidad Católica,19,62,28,24
+UC,Universidad Católica,20,46,27,25
+UC,Universidad Católica,21,35,23,25
+UC,Universidad Católica,22,25,19,25
+UC,Universidad Católica,23,8,6,8
+US,Universidad de Santiago,5,13,0,0
+US,Universidad de Santiago,6,53,20,0
+US,Universidad de Santiago,7,65,27,18
+US,Universidad de Santiago,8,66,31,26
+US,Universidad de Santiago,9,64,32,24
+US,Universidad de Santiago,10,51,33,25
+US,Universidad de Santiago,11,47,30,25
+US,Universidad de Santiago,12,47,28,24
+US,Universidad de Santiago,13,48,28,26
+US,Universidad de Santiago,14,47,28,24
+US,Universidad de Santiago,15,47,29,26
+US,Universidad de Santiago,16,53,28,24
+US,Universidad de Santiago,17,68,28,25
+US,Universidad de Santiago,18,69,28,25
+US,Universidad de Santiago,19,61,28,24
+US,Universidad de Santiago,20,47,26,26
+US,Universidad de Santiago,21,35,23,24
+US,Universidad de Santiago,22,26,19,25
+US,Universidad de Santiago,23,8,6,8
+VFR,Villa Frei,5,1,0,0
+VFR,Villa Frei,6,25,12,0
+VFR,Villa Frei,7,30,22,10
+VFR,Villa Frei,8,30,22,18
+VFR,Villa Frei,9,30,22,18
+VFR,Villa Frei,10,25,22,18
+VFR,Villa Frei,11,24,22,18
+VFR,Villa Frei,12,24,22,18
+VFR,Villa Frei,13,24,22,18
+VFR,Villa Frei,14,24,22,18
+VFR,Villa Frei,15,24,22,18
+VFR,Villa Frei,16,27,22,18
+VFR,Villa Frei,17,28,22,18
+VFR,Villa Frei,18,28,22,18
+VFR,Villa Frei,19,28,22,18
+VFR,Villa Frei,20,26,22,18
+VFR,Villa Frei,21,22,22,18
+VFR,Villa Frei,22,21,22,18
+VFR,Villa Frei,23,10,10,7
+VIV,Vivaceta,5,6,0,0
+VIV,Vivaceta,6,25,11,0
+VIV,Vivaceta,7,30,22,10
+VIV,Vivaceta,8,30,22,18
+VIV,Vivaceta,9,30,22,18
+VIV,Vivaceta,10,26,22,18
+VIV,Vivaceta,11,24,22,18
+VIV,Vivaceta,12,24,22,18
+VIV,Vivaceta,13,24,22,18
+VIV,Vivaceta,14,24,22,18
+VIV,Vivaceta,15,24,22,18
+VIV,Vivaceta,16,26,22,18
+VIV,Vivaceta,17,28,22,18
+VIV,Vivaceta,18,28,22,18
+VIV,Vivaceta,19,28,22,18
+VIV,Vivaceta,20,25,23,18
+VIV,Vivaceta,21,23,22,18
+VIV,Vivaceta,22,22,22,18
+VIV,Vivaceta,23,9,9,7
+VMA-VIM,Vicuña Mackenna,5,7,0,0
+VMA-VIM,Vicuña Mackenna,6,37,22,0
+VMA-VIM,Vicuña Mackenna,7,53,32,15
+VMA-VIM,Vicuña Mackenna,8,54,36,29
+VMA-VIM,Vicuña Mackenna,9,44,37,29
+VMA-VIM,Vicuña Mackenna,10,35,36,27
+VMA-VIM,Vicuña Mackenna,11,35,37,29
+VMA-VIM,Vicuña Mackenna,12,35,37,29
+VMA-VIM,Vicuña Mackenna,13,35,37,29
+VMA-VIM,Vicuña Mackenna,14,35,37,28
+VMA-VIM,Vicuña Mackenna,15,36,37,28
+VMA-VIM,Vicuña Mackenna,16,35,37,29
+VMA-VIM,Vicuña Mackenna,17,43,37,29
+VMA-VIM,Vicuña Mackenna,18,53,37,29
+VMA-VIM,Vicuña Mackenna,19,54,37,27
+VMA-VIM,Vicuña Mackenna,20,53,33,29
+VMA-VIM,Vicuña Mackenna,21,36,31,29
+VMA-VIM,Vicuña Mackenna,22,32,28,28
+VMA-VIM,Vicuña Mackenna,23,7,6,5
+VVA-VV,Vicente Valdés,5,21,2,0
+VVA-VV,Vicente Valdés,6,48,24,3
+VVA-VV,Vicente Valdés,7,64,32,16
+VVA-VV,Vicente Valdés,8,65,39,26
+VVA-VV,Vicente Valdés,9,50,38,27
+VVA-VV,Vicente Valdés,10,40,39,27
+VVA-VV,Vicente Valdés,11,43,38,26
+VVA-VV,Vicente Valdés,12,41,39,27
+VVA-VV,Vicente Valdés,13,41,38,26
+VVA-VV,Vicente Valdés,14,41,39,27
+VVA-VV,Vicente Valdés,15,41,38,27
+VVA-VV,Vicente Valdés,16,41,39,26
+VVA-VV,Vicente Valdés,17,52,38,27
+VVA-VV,Vicente Valdés,18,65,38,26
+VVA-VV,Vicente Valdés,19,63,37,27
+VVA-VV,Vicente Valdés,20,57,31,27
+VVA-VV,Vicente Valdés,21,37,29,28
+VVA-VV,Vicente Valdés,22,31,29,27
+VVA-VV,Vicente Valdés,23,7,5,5
+ZA,Zapadores,5,8,2,0
+ZA,Zapadores,6,30,19,2
+ZA,Zapadores,7,45,26,13
+ZA,Zapadores,8,47,24,18
+ZA,Zapadores,9,38,26,19
+ZA,Zapadores,10,32,24,18
+ZA,Zapadores,11,32,26,18
+ZA,Zapadores,12,32,24,19
+ZA,Zapadores,13,32,26,19
+ZA,Zapadores,14,32,24,18
+ZA,Zapadores,15,32,26,18
+ZA,Zapadores,16,33,24,19
+ZA,Zapadores,17,38,26,18
+ZA,Zapadores,18,42,24,19
+ZA,Zapadores,19,42,26,18
+ZA,Zapadores,20,37,24,18
+ZA,Zapadores,21,30,25,19
+ZA,Zapadores,22,23,21,18
+ZA,Zapadores,23,8,8,6

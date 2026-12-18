@@ -1,0 +1,1501 @@
+route,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min
+FR-01,0,towards Khanna Pul Terminal,6,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,7,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,8,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,9,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,10,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,11,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,12,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,13,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,14,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,15,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,16,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,17,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,18,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,19,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,20,weekday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,21,weekday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,22,weekday,1,55.3,55.3
+FR-01,1,towards Nust Metro,6,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,7,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,8,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,9,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,10,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,11,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,12,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,13,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,14,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,15,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,16,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,17,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,18,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,19,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,20,weekday,2,56.3,56.3
+FR-01,1,towards Nust Metro,21,weekday,1,56.3,56.3
+FR-01,1,towards Nust Metro,22,weekday,1,56.3,56.3
+FR-03A,0,towards PIMS Hospital,6,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,7,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,8,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,9,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,10,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,11,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,12,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,13,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,14,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,15,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,16,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,17,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,18,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,19,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,20,weekday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,21,weekday,1,47.0,47.0
+FR-03A,1,towards Said Pur Village,6,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,7,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,8,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,9,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,10,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,11,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,12,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,13,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,14,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,15,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,16,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,17,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,18,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,19,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,20,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,21,weekday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,22,weekday,1,43.0,43.0
+FR-04A,0,towards Bari Imam,6,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,7,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,8,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,9,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,10,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,11,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,12,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,13,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,14,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,15,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,16,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,17,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,18,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,19,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,20,weekday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,21,weekday,3,25.0,25.0
+FR-04A,1,towards Barakahu,6,weekday,2,19.0,19.0
+FR-04A,1,towards Barakahu,7,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,8,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,9,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,10,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,11,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,12,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,13,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,14,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,15,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,16,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,17,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,18,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,19,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,20,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,21,weekday,3,19.0,19.0
+FR-04A,1,towards Barakahu,22,weekday,1,19.0,19.0
+FR-06,0,towards PIMS Hospital,7,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,8,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,9,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,10,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,11,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,12,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,13,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,14,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,15,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,16,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,17,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,18,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,19,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,20,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,21,weekday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,22,weekday,1,54.7,54.7
+FR-06,1,towards E-11 Markaz,6,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,7,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,8,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,9,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,10,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,11,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,12,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,13,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,14,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,15,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,16,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,17,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,18,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,19,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,20,weekday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,21,weekday,1,53.3,53.3
+FR-07,0,towards PIMS Hospital,6,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,7,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,8,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,9,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,10,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,11,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,12,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,13,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,14,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,15,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,16,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,17,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,18,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,19,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,20,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,21,weekday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,22,weekday,1,50.0,50.0
+FR-07,1,towards G-10 Metro,6,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,7,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,8,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,9,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,10,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,11,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,12,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,13,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,14,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,15,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,16,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,17,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,18,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,19,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,20,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,21,weekday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,22,weekday,1,48.0,48.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,6,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,7,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,8,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,9,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,10,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,11,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,12,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,13,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,14,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,15,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,16,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,17,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,18,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,19,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,20,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,21,weekday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,22,weekday,1,45.0,45.0
+FR-08A,1,towards PIMS Hospital,7,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,8,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,9,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,10,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,11,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,12,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,13,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,14,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,15,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,16,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,17,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,18,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,19,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,20,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,21,weekday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,22,weekday,1,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,7,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,8,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,9,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,10,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,11,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,12,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,13,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,14,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,15,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,16,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,17,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,18,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,19,weekday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,20,weekday,1,45.0,45.0
+FR-08B,1,towards Nilore,6,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,7,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,8,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,9,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,10,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,11,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,12,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,13,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,14,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,15,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,16,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,17,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,18,weekday,5,45.0,45.0
+FR-08B,1,towards Nilore,19,weekday,1,45.0,45.0
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,6,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,7,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,8,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,9,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,10,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,11,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,12,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,13,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,14,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,15,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,16,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,17,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,18,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,19,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,20,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,21,weekday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,22,weekday,1,46.2,46.2
+FR-08C,1,towards PIMS Hospital,7,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,8,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,9,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,10,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,11,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,12,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,13,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,14,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,15,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,16,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,17,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,18,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,19,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,20,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,21,weekday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,22,weekday,1,46.2,46.2
+FR-11,0,towards I-16/4,6,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,7,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,8,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,9,weekday,1,35.0,35.0
+FR-11,0,towards I-16/4,10,weekday,1,35.0,35.0
+FR-11,0,towards I-16/4,11,weekday,1,35.0,35.0
+FR-11,0,towards I-16/4,12,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,13,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,14,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,15,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,16,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,17,weekday,2,35.0,35.0
+FR-11,0,towards I-16/4,18,weekday,1,35.0,35.0
+FR-11,0,towards I-16/4,19,weekday,1,35.0,35.0
+FR-11,0,towards I-16/4,20,weekday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,7,weekday,3,35.0,35.0
+FR-11,1,towards Golra Morh Metro,8,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,9,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,10,weekday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,11,weekday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,12,weekday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,13,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,14,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,15,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,16,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,17,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,18,weekday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,19,weekday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,20,weekday,1,35.0,35.0
+FR-14,0,towards Barahkahu,7,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,8,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,9,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,10,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,11,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,12,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,13,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,14,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,15,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,16,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,17,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,18,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,19,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,20,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,21,weekday,5,39.0,39.0
+FR-14,0,towards Barahkahu,22,weekday,1,39.0,39.0
+FR-14,1,towards Mandi Morh,6,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,7,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,8,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,9,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,10,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,11,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,12,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,13,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,14,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,15,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,16,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,17,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,18,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,19,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,20,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,21,weekday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,22,weekday,1,55.0,55.0
+FR-14A,0,towards Satra Meel,6,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,7,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,8,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,9,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,10,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,11,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,12,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,13,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,14,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,15,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,16,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,17,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,18,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,19,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,20,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,21,weekday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,22,weekday,1,22.3,22.3
+FR-14A,1,towards Barakahu Terminal,6,weekday,2,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,7,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,8,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,9,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,10,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,11,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,12,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,13,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,14,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,15,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,16,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,17,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,18,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,19,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,20,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,21,weekday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,22,weekday,1,24.2,24.2
+FR-15,0,towards Gulberg,6,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,7,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,8,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,9,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,10,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,11,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,12,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,13,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,14,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,15,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,16,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,17,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,18,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,19,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,20,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,21,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,22,weekday,3,28.0,28.0
+FR-15,0,towards Gulberg,23,weekday,1,28.0,28.0
+FR-15,1,towards Rawat,6,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,7,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,8,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,9,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,10,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,11,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,12,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,13,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,14,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,15,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,16,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,17,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,18,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,19,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,20,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,21,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,22,weekday,3,23.0,23.0
+FR-15,1,towards Rawat,23,weekday,1,23.0,23.0
+FR-17,0,towards Humak Road,7,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,8,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,9,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,10,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,11,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,12,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,13,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,14,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,15,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,16,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,17,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,18,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,19,weekday,1,44.0,44.0
+FR-17,0,towards Humak Road,20,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,6,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,7,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,8,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,9,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,10,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,11,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,12,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,13,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,14,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,15,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,16,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,17,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,18,weekday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,19,weekday,1,44.0,44.0
+FRB-1,0,towards Gulberg,6,weekday,5,38.0,38.0
+FRB-1,0,towards Gulberg,7,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,8,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,9,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,10,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,11,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,12,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,13,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,14,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,15,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,16,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,17,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,18,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,19,weekday,8,38.0,38.0
+FRB-1,0,towards Gulberg,20,weekday,7,38.0,38.0
+FRB-1,0,towards Gulberg,21,weekday,6,38.0,38.0
+FRB-1,0,towards Gulberg,22,weekday,1,38.0,38.0
+FRB-1,1,towards PIMS,6,weekday,5,42.0,42.0
+FRB-1,1,towards PIMS,7,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,8,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,9,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,10,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,11,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,12,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,13,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,14,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,15,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,16,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,17,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,18,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,19,weekday,8,42.0,42.0
+FRB-1,1,towards PIMS,20,weekday,7,42.0,42.0
+FRB-1,1,towards PIMS,21,weekday,6,42.0,42.0
+FRB-1,1,towards PIMS,22,weekday,1,42.0,42.0
+FRG-1,0,towards PIMS,6,weekday,4,35.0,35.0
+FRG-1,0,towards PIMS,7,weekday,8,35.0,35.0
+FRG-1,0,towards PIMS,8,weekday,12,35.0,35.0
+FRG-1,0,towards PIMS,9,weekday,11,35.0,35.0
+FRG-1,0,towards PIMS,10,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,11,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,12,weekday,8,35.0,35.0
+FRG-1,0,towards PIMS,13,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,14,weekday,8,35.0,35.0
+FRG-1,0,towards PIMS,15,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,16,weekday,8,35.0,35.0
+FRG-1,0,towards PIMS,17,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,18,weekday,9,35.0,35.0
+FRG-1,0,towards PIMS,19,weekday,8,35.0,35.0
+FRG-1,0,towards PIMS,20,weekday,7,35.0,35.0
+FRG-1,0,towards PIMS,21,weekday,4,35.0,35.0
+FRG-1,0,towards PIMS,22,weekday,1,35.0,35.0
+FRG-1,1,towards Barakahu,6,weekday,4,26.7,26.7
+FRG-1,1,towards Barakahu,7,weekday,8,26.7,26.7
+FRG-1,1,towards Barakahu,8,weekday,12,26.7,26.7
+FRG-1,1,towards Barakahu,9,weekday,11,26.7,26.7
+FRG-1,1,towards Barakahu,10,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,11,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,12,weekday,8,26.7,26.7
+FRG-1,1,towards Barakahu,13,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,14,weekday,8,26.7,26.7
+FRG-1,1,towards Barakahu,15,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,16,weekday,8,26.7,26.7
+FRG-1,1,towards Barakahu,17,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,18,weekday,9,26.7,26.7
+FRG-1,1,towards Barakahu,19,weekday,8,26.7,26.7
+FRG-1,1,towards Barakahu,20,weekday,7,26.7,26.7
+FRG-1,1,towards Barakahu,21,weekday,4,26.7,26.7
+FRG-1,1,towards Barakahu,22,weekday,1,26.7,26.7
+FR-01,0,towards Khanna Pul Terminal,6,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,7,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,8,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,9,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,10,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,11,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,12,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,13,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,14,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,15,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,16,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,17,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,18,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,19,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,20,saturday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,21,saturday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,22,saturday,1,55.3,55.3
+FR-01,1,towards Nust Metro,6,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,7,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,8,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,9,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,10,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,11,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,12,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,13,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,14,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,15,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,16,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,17,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,18,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,19,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,20,saturday,2,56.3,56.3
+FR-01,1,towards Nust Metro,21,saturday,1,56.3,56.3
+FR-01,1,towards Nust Metro,22,saturday,1,56.3,56.3
+FR-03A,0,towards PIMS Hospital,6,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,7,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,8,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,9,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,10,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,11,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,12,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,13,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,14,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,15,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,16,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,17,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,18,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,19,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,20,saturday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,21,saturday,1,47.0,47.0
+FR-03A,1,towards Said Pur Village,6,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,7,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,8,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,9,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,10,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,11,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,12,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,13,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,14,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,15,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,16,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,17,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,18,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,19,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,20,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,21,saturday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,22,saturday,1,43.0,43.0
+FR-04A,0,towards Bari Imam,6,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,7,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,8,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,9,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,10,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,11,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,12,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,13,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,14,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,15,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,16,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,17,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,18,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,19,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,20,saturday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,21,saturday,3,25.0,25.0
+FR-04A,1,towards Barakahu,6,saturday,2,19.0,19.0
+FR-04A,1,towards Barakahu,7,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,8,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,9,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,10,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,11,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,12,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,13,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,14,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,15,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,16,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,17,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,18,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,19,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,20,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,21,saturday,3,19.0,19.0
+FR-04A,1,towards Barakahu,22,saturday,1,19.0,19.0
+FR-06,0,towards PIMS Hospital,7,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,8,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,9,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,10,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,11,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,12,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,13,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,14,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,15,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,16,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,17,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,18,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,19,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,20,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,21,saturday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,22,saturday,1,54.7,54.7
+FR-06,1,towards E-11 Markaz,6,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,7,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,8,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,9,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,10,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,11,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,12,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,13,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,14,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,15,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,16,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,17,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,18,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,19,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,20,saturday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,21,saturday,1,53.3,53.3
+FR-07,0,towards PIMS Hospital,6,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,7,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,8,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,9,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,10,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,11,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,12,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,13,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,14,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,15,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,16,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,17,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,18,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,19,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,20,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,21,saturday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,22,saturday,1,50.0,50.0
+FR-07,1,towards G-10 Metro,6,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,7,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,8,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,9,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,10,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,11,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,12,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,13,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,14,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,15,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,16,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,17,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,18,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,19,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,20,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,21,saturday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,22,saturday,1,48.0,48.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,6,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,7,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,8,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,9,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,10,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,11,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,12,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,13,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,14,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,15,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,16,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,17,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,18,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,19,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,20,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,21,saturday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,22,saturday,1,45.0,45.0
+FR-08A,1,towards PIMS Hospital,7,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,8,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,9,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,10,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,11,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,12,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,13,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,14,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,15,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,16,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,17,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,18,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,19,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,20,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,21,saturday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,22,saturday,1,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,7,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,8,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,9,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,10,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,11,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,12,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,13,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,14,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,15,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,16,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,17,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,18,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,19,saturday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,20,saturday,1,45.0,45.0
+FR-08B,1,towards Nilore,6,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,7,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,8,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,9,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,10,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,11,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,12,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,13,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,14,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,15,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,16,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,17,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,18,saturday,5,45.0,45.0
+FR-08B,1,towards Nilore,19,saturday,1,45.0,45.0
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,6,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,7,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,8,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,9,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,10,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,11,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,12,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,13,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,14,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,15,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,16,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,17,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,18,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,19,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,20,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,21,saturday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,22,saturday,1,46.2,46.2
+FR-08C,1,towards PIMS Hospital,7,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,8,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,9,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,10,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,11,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,12,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,13,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,14,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,15,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,16,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,17,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,18,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,19,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,20,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,21,saturday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,22,saturday,1,46.2,46.2
+FR-11,0,towards I-16/4,6,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,7,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,8,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,9,saturday,1,35.0,35.0
+FR-11,0,towards I-16/4,10,saturday,1,35.0,35.0
+FR-11,0,towards I-16/4,11,saturday,1,35.0,35.0
+FR-11,0,towards I-16/4,12,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,13,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,14,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,15,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,16,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,17,saturday,2,35.0,35.0
+FR-11,0,towards I-16/4,18,saturday,1,35.0,35.0
+FR-11,0,towards I-16/4,19,saturday,1,35.0,35.0
+FR-11,0,towards I-16/4,20,saturday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,7,saturday,3,35.0,35.0
+FR-11,1,towards Golra Morh Metro,8,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,9,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,10,saturday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,11,saturday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,12,saturday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,13,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,14,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,15,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,16,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,17,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,18,saturday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,19,saturday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,20,saturday,1,35.0,35.0
+FR-14,0,towards Barahkahu,7,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,8,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,9,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,10,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,11,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,12,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,13,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,14,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,15,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,16,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,17,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,18,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,19,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,20,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,21,saturday,5,39.0,39.0
+FR-14,0,towards Barahkahu,22,saturday,1,39.0,39.0
+FR-14,1,towards Mandi Morh,6,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,7,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,8,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,9,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,10,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,11,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,12,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,13,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,14,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,15,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,16,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,17,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,18,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,19,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,20,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,21,saturday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,22,saturday,1,55.0,55.0
+FR-14A,0,towards Satra Meel,6,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,7,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,8,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,9,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,10,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,11,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,12,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,13,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,14,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,15,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,16,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,17,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,18,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,19,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,20,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,21,saturday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,22,saturday,1,22.3,22.3
+FR-14A,1,towards Barakahu Terminal,6,saturday,2,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,7,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,8,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,9,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,10,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,11,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,12,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,13,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,14,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,15,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,16,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,17,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,18,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,19,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,20,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,21,saturday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,22,saturday,1,24.2,24.2
+FR-15,0,towards Gulberg,6,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,7,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,8,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,9,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,10,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,11,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,12,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,13,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,14,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,15,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,16,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,17,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,18,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,19,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,20,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,21,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,22,saturday,3,28.0,28.0
+FR-15,0,towards Gulberg,23,saturday,1,28.0,28.0
+FR-15,1,towards Rawat,6,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,7,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,8,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,9,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,10,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,11,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,12,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,13,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,14,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,15,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,16,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,17,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,18,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,19,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,20,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,21,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,22,saturday,3,23.0,23.0
+FR-15,1,towards Rawat,23,saturday,1,23.0,23.0
+FR-17,0,towards Humak Road,7,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,8,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,9,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,10,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,11,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,12,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,13,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,14,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,15,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,16,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,17,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,18,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,19,saturday,1,44.0,44.0
+FR-17,0,towards Humak Road,20,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,6,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,7,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,8,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,9,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,10,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,11,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,12,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,13,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,14,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,15,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,16,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,17,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,18,saturday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,19,saturday,1,44.0,44.0
+FRB-1,0,towards Gulberg,6,saturday,5,38.0,38.0
+FRB-1,0,towards Gulberg,7,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,8,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,9,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,10,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,11,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,12,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,13,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,14,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,15,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,16,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,17,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,18,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,19,saturday,8,38.0,38.0
+FRB-1,0,towards Gulberg,20,saturday,7,38.0,38.0
+FRB-1,0,towards Gulberg,21,saturday,6,38.0,38.0
+FRB-1,0,towards Gulberg,22,saturday,1,38.0,38.0
+FRB-1,1,towards PIMS,6,saturday,5,42.0,42.0
+FRB-1,1,towards PIMS,7,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,8,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,9,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,10,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,11,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,12,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,13,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,14,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,15,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,16,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,17,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,18,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,19,saturday,8,42.0,42.0
+FRB-1,1,towards PIMS,20,saturday,7,42.0,42.0
+FRB-1,1,towards PIMS,21,saturday,6,42.0,42.0
+FRB-1,1,towards PIMS,22,saturday,1,42.0,42.0
+FRG-1,0,towards PIMS,6,saturday,4,35.0,35.0
+FRG-1,0,towards PIMS,7,saturday,8,35.0,35.0
+FRG-1,0,towards PIMS,8,saturday,12,35.0,35.0
+FRG-1,0,towards PIMS,9,saturday,11,35.0,35.0
+FRG-1,0,towards PIMS,10,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,11,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,12,saturday,8,35.0,35.0
+FRG-1,0,towards PIMS,13,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,14,saturday,8,35.0,35.0
+FRG-1,0,towards PIMS,15,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,16,saturday,8,35.0,35.0
+FRG-1,0,towards PIMS,17,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,18,saturday,9,35.0,35.0
+FRG-1,0,towards PIMS,19,saturday,8,35.0,35.0
+FRG-1,0,towards PIMS,20,saturday,7,35.0,35.0
+FRG-1,0,towards PIMS,21,saturday,4,35.0,35.0
+FRG-1,0,towards PIMS,22,saturday,1,35.0,35.0
+FRG-1,1,towards Barakahu,6,saturday,4,26.7,26.7
+FRG-1,1,towards Barakahu,7,saturday,8,26.7,26.7
+FRG-1,1,towards Barakahu,8,saturday,12,26.7,26.7
+FRG-1,1,towards Barakahu,9,saturday,11,26.7,26.7
+FRG-1,1,towards Barakahu,10,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,11,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,12,saturday,8,26.7,26.7
+FRG-1,1,towards Barakahu,13,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,14,saturday,8,26.7,26.7
+FRG-1,1,towards Barakahu,15,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,16,saturday,8,26.7,26.7
+FRG-1,1,towards Barakahu,17,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,18,saturday,9,26.7,26.7
+FRG-1,1,towards Barakahu,19,saturday,8,26.7,26.7
+FRG-1,1,towards Barakahu,20,saturday,7,26.7,26.7
+FRG-1,1,towards Barakahu,21,saturday,4,26.7,26.7
+FRG-1,1,towards Barakahu,22,saturday,1,26.7,26.7
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,9,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,10,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,11,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,12,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,13,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,14,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,15,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,16,saturday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,17,saturday,1,55.3,55.3
+ST-02,1,towards PIMS,10,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,11,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,12,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,13,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,14,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,15,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,16,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,17,saturday,1,56.3,56.3
+ST-02,1,towards PIMS,18,saturday,1,56.3,56.3
+FR-01,0,towards Khanna Pul Terminal,6,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,7,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,8,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,9,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,10,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,11,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,12,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,13,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,14,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,15,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,16,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,17,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,18,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,19,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,20,sunday,2,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,21,sunday,1,55.3,55.3
+FR-01,0,towards Khanna Pul Terminal,22,sunday,1,55.3,55.3
+FR-01,1,towards Nust Metro,6,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,7,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,8,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,9,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,10,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,11,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,12,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,13,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,14,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,15,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,16,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,17,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,18,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,19,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,20,sunday,2,56.3,56.3
+FR-01,1,towards Nust Metro,21,sunday,1,56.3,56.3
+FR-01,1,towards Nust Metro,22,sunday,1,56.3,56.3
+FR-03A,0,towards PIMS Hospital,6,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,7,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,8,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,9,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,10,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,11,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,12,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,13,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,14,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,15,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,16,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,17,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,18,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,19,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,20,sunday,1,47.0,47.0
+FR-03A,0,towards PIMS Hospital,21,sunday,1,47.0,47.0
+FR-03A,1,towards Said Pur Village,6,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,7,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,8,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,9,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,10,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,11,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,12,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,13,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,14,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,15,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,16,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,17,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,18,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,19,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,20,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,21,sunday,1,43.0,43.0
+FR-03A,1,towards Said Pur Village,22,sunday,1,43.0,43.0
+FR-04A,0,towards Bari Imam,6,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,7,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,8,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,9,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,10,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,11,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,12,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,13,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,14,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,15,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,16,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,17,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,18,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,19,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,20,sunday,3,25.0,25.0
+FR-04A,0,towards Bari Imam,21,sunday,3,25.0,25.0
+FR-04A,1,towards Barakahu,6,sunday,2,19.0,19.0
+FR-04A,1,towards Barakahu,7,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,8,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,9,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,10,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,11,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,12,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,13,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,14,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,15,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,16,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,17,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,18,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,19,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,20,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,21,sunday,3,19.0,19.0
+FR-04A,1,towards Barakahu,22,sunday,1,19.0,19.0
+FR-06,0,towards PIMS Hospital,7,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,8,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,9,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,10,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,11,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,12,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,13,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,14,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,15,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,16,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,17,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,18,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,19,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,20,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,21,sunday,2,54.7,54.7
+FR-06,0,towards PIMS Hospital,22,sunday,1,54.7,54.7
+FR-06,1,towards E-11 Markaz,6,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,7,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,8,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,9,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,10,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,11,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,12,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,13,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,14,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,15,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,16,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,17,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,18,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,19,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,20,sunday,2,53.3,53.3
+FR-06,1,towards E-11 Markaz,21,sunday,1,53.3,53.3
+FR-07,0,towards PIMS Hospital,6,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,7,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,8,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,9,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,10,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,11,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,12,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,13,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,14,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,15,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,16,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,17,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,18,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,19,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,20,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,21,sunday,6,50.0,50.0
+FR-07,0,towards PIMS Hospital,22,sunday,1,50.0,50.0
+FR-07,1,towards G-10 Metro,6,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,7,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,8,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,9,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,10,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,11,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,12,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,13,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,14,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,15,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,16,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,17,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,18,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,19,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,20,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,21,sunday,6,48.0,48.0
+FR-07,1,towards G-10 Metro,22,sunday,1,48.0,48.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,6,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,7,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,8,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,9,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,10,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,11,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,12,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,13,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,14,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,15,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,16,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,17,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,18,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,19,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,20,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,21,sunday,3,45.0,45.0
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,22,sunday,1,45.0,45.0
+FR-08A,1,towards PIMS Hospital,7,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,8,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,9,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,10,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,11,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,12,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,13,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,14,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,15,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,16,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,17,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,18,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,19,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,20,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,21,sunday,3,45.0,45.0
+FR-08A,1,towards PIMS Hospital,22,sunday,1,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,7,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,8,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,9,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,10,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,11,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,12,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,13,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,14,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,15,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,16,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,17,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,18,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,19,sunday,5,45.0,45.0
+FR-08B,0,towards Khanna Pul Terminal,20,sunday,1,45.0,45.0
+FR-08B,1,towards Nilore,6,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,7,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,8,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,9,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,10,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,11,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,12,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,13,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,14,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,15,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,16,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,17,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,18,sunday,5,45.0,45.0
+FR-08B,1,towards Nilore,19,sunday,1,45.0,45.0
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,6,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,7,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,8,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,9,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,10,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,11,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,12,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,13,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,14,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,15,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,16,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,17,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,18,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,19,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,20,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,21,sunday,6,46.2,46.2
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,22,sunday,1,46.2,46.2
+FR-08C,1,towards PIMS Hospital,7,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,8,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,9,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,10,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,11,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,12,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,13,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,14,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,15,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,16,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,17,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,18,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,19,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,20,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,21,sunday,6,46.2,46.2
+FR-08C,1,towards PIMS Hospital,22,sunday,1,46.2,46.2
+FR-11,0,towards I-16/4,6,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,7,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,8,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,9,sunday,1,35.0,35.0
+FR-11,0,towards I-16/4,10,sunday,1,35.0,35.0
+FR-11,0,towards I-16/4,11,sunday,1,35.0,35.0
+FR-11,0,towards I-16/4,12,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,13,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,14,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,15,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,16,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,17,sunday,2,35.0,35.0
+FR-11,0,towards I-16/4,18,sunday,1,35.0,35.0
+FR-11,0,towards I-16/4,19,sunday,1,35.0,35.0
+FR-11,0,towards I-16/4,20,sunday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,7,sunday,3,35.0,35.0
+FR-11,1,towards Golra Morh Metro,8,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,9,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,10,sunday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,11,sunday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,12,sunday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,13,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,14,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,15,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,16,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,17,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,18,sunday,2,35.0,35.0
+FR-11,1,towards Golra Morh Metro,19,sunday,1,35.0,35.0
+FR-11,1,towards Golra Morh Metro,20,sunday,1,35.0,35.0
+FR-14,0,towards Barahkahu,7,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,8,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,9,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,10,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,11,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,12,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,13,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,14,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,15,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,16,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,17,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,18,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,19,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,20,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,21,sunday,5,39.0,39.0
+FR-14,0,towards Barahkahu,22,sunday,1,39.0,39.0
+FR-14,1,towards Mandi Morh,6,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,7,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,8,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,9,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,10,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,11,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,12,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,13,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,14,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,15,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,16,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,17,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,18,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,19,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,20,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,21,sunday,5,55.0,55.0
+FR-14,1,towards Mandi Morh,22,sunday,1,55.0,55.0
+FR-14A,0,towards Satra Meel,6,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,7,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,8,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,9,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,10,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,11,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,12,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,13,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,14,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,15,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,16,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,17,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,18,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,19,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,20,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,21,sunday,3,22.3,22.3
+FR-14A,0,towards Satra Meel,22,sunday,1,22.3,22.3
+FR-14A,1,towards Barakahu Terminal,6,sunday,2,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,7,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,8,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,9,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,10,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,11,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,12,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,13,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,14,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,15,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,16,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,17,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,18,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,19,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,20,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,21,sunday,3,24.2,24.2
+FR-14A,1,towards Barakahu Terminal,22,sunday,1,24.2,24.2
+FR-15,0,towards Gulberg,6,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,7,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,8,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,9,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,10,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,11,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,12,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,13,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,14,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,15,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,16,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,17,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,18,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,19,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,20,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,21,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,22,sunday,3,28.0,28.0
+FR-15,0,towards Gulberg,23,sunday,1,28.0,28.0
+FR-15,1,towards Rawat,6,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,7,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,8,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,9,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,10,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,11,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,12,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,13,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,14,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,15,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,16,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,17,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,18,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,19,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,20,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,21,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,22,sunday,3,23.0,23.0
+FR-15,1,towards Rawat,23,sunday,1,23.0,23.0
+FR-17,0,towards Humak Road,7,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,8,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,9,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,10,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,11,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,12,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,13,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,14,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,15,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,16,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,17,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,18,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,19,sunday,1,44.0,44.0
+FR-17,0,towards Humak Road,20,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,6,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,7,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,8,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,9,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,10,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,11,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,12,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,13,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,14,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,15,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,16,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,17,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,18,sunday,1,44.0,44.0
+FR-17,1,towards Aari Syedan Terminal,19,sunday,1,44.0,44.0
+FRB-1,0,towards Gulberg,6,sunday,5,38.0,38.0
+FRB-1,0,towards Gulberg,7,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,8,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,9,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,10,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,11,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,12,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,13,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,14,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,15,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,16,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,17,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,18,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,19,sunday,8,38.0,38.0
+FRB-1,0,towards Gulberg,20,sunday,7,38.0,38.0
+FRB-1,0,towards Gulberg,21,sunday,6,38.0,38.0
+FRB-1,0,towards Gulberg,22,sunday,1,38.0,38.0
+FRB-1,1,towards PIMS,6,sunday,5,42.0,42.0
+FRB-1,1,towards PIMS,7,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,8,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,9,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,10,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,11,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,12,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,13,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,14,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,15,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,16,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,17,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,18,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,19,sunday,8,42.0,42.0
+FRB-1,1,towards PIMS,20,sunday,7,42.0,42.0
+FRB-1,1,towards PIMS,21,sunday,6,42.0,42.0
+FRB-1,1,towards PIMS,22,sunday,1,42.0,42.0
+FRG-1,0,towards PIMS,6,sunday,4,35.0,35.0
+FRG-1,0,towards PIMS,7,sunday,8,35.0,35.0
+FRG-1,0,towards PIMS,8,sunday,12,35.0,35.0
+FRG-1,0,towards PIMS,9,sunday,11,35.0,35.0
+FRG-1,0,towards PIMS,10,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,11,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,12,sunday,8,35.0,35.0
+FRG-1,0,towards PIMS,13,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,14,sunday,8,35.0,35.0
+FRG-1,0,towards PIMS,15,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,16,sunday,8,35.0,35.0
+FRG-1,0,towards PIMS,17,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,18,sunday,9,35.0,35.0
+FRG-1,0,towards PIMS,19,sunday,8,35.0,35.0
+FRG-1,0,towards PIMS,20,sunday,7,35.0,35.0
+FRG-1,0,towards PIMS,21,sunday,4,35.0,35.0
+FRG-1,0,towards PIMS,22,sunday,1,35.0,35.0
+FRG-1,1,towards Barakahu,6,sunday,4,26.7,26.7
+FRG-1,1,towards Barakahu,7,sunday,8,26.7,26.7
+FRG-1,1,towards Barakahu,8,sunday,12,26.7,26.7
+FRG-1,1,towards Barakahu,9,sunday,11,26.7,26.7
+FRG-1,1,towards Barakahu,10,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,11,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,12,sunday,8,26.7,26.7
+FRG-1,1,towards Barakahu,13,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,14,sunday,8,26.7,26.7
+FRG-1,1,towards Barakahu,15,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,16,sunday,8,26.7,26.7
+FRG-1,1,towards Barakahu,17,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,18,sunday,9,26.7,26.7
+FRG-1,1,towards Barakahu,19,sunday,8,26.7,26.7
+FRG-1,1,towards Barakahu,20,sunday,7,26.7,26.7
+FRG-1,1,towards Barakahu,21,sunday,4,26.7,26.7
+FRG-1,1,towards Barakahu,22,sunday,1,26.7,26.7
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,9,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,10,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,11,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,12,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,13,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,14,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,15,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,16,sunday,1,55.3,55.3
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,17,sunday,1,55.3,55.3
+ST-02,1,towards PIMS,10,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,11,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,12,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,13,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,14,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,15,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,16,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,17,sunday,1,56.3,56.3
+ST-02,1,towards PIMS,18,sunday,1,56.3,56.3

@@ -1,0 +1,1201 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+U1,0,towards U Uhlandstr. (Berlin),4,weekday,5,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),5,weekday,7,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),6,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),7,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),8,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),9,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),10,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),11,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),12,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),13,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),14,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),15,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),16,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),17,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),18,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),19,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),20,weekday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),21,weekday,5,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),22,weekday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),23,weekday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),24,weekday,5,4.5,4.5,2.0,4,27.1
+U1,1,towards S+U Warschauer Str. (Berlin),4,weekday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),5,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),6,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),7,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),8,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),9,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),10,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),11,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),12,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),13,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),14,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),15,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),16,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),17,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),18,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),19,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),20,weekday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),21,weekday,6,12.5,20.5,5.4,8,26.0
+U1,1,towards S+U Warschauer Str. (Berlin),22,weekday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),23,weekday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),24,weekday,4,4.5,4.5,2.0,4,26.9
+U2,0,towards U Ruhleben (Berlin),4,weekday,9,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),5,weekday,10,47.5,48.0,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),6,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),7,weekday,16,42.0,47.5,17.7,26,25.2
+U2,0,towards U Ruhleben (Berlin),8,weekday,15,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),9,weekday,14,46.5,47.5,20.0,28,25.9
+U2,0,towards U Ruhleben (Berlin),10,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),11,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),12,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),13,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),14,weekday,15,42.0,47.5,17.7,26,25.2
+U2,0,towards U Ruhleben (Berlin),15,weekday,15,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),16,weekday,15,42.0,47.5,17.7,26,25.2
+U2,0,towards U Ruhleben (Berlin),17,weekday,15,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),18,weekday,15,45.5,47.5,19.4,28,25.6
+U2,0,towards U Ruhleben (Berlin),19,weekday,13,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),20,weekday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),21,weekday,11,47.5,48.0,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),22,weekday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),23,weekday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),24,weekday,4,40.8,48.0,17.0,24,25.0
+U2,1,towards S+U Pankow (Berlin),4,weekday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),5,weekday,13,42.0,48.3,17.7,26,25.3
+U2,1,towards S+U Pankow (Berlin),6,weekday,14,46.5,47.5,20.1,28,25.9
+U2,1,towards S+U Pankow (Berlin),7,weekday,15,47.5,47.5,20.7,29,26.1
+U2,1,towards S+U Pankow (Berlin),8,weekday,15,42.0,47.5,17.7,26,25.3
+U2,1,towards S+U Pankow (Berlin),9,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),10,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),11,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),12,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),13,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),14,weekday,16,46.5,47.5,20.1,28,25.9
+U2,1,towards S+U Pankow (Berlin),15,weekday,14,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),16,weekday,15,47.5,47.5,20.7,29,26.1
+U2,1,towards S+U Pankow (Berlin),17,weekday,15,42.0,47.5,17.7,26,25.3
+U2,1,towards S+U Pankow (Berlin),18,weekday,14,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),19,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),20,weekday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),21,weekday,11,47.5,48.5,20.7,29,26.1
+U2,1,towards S+U Pankow (Berlin),22,weekday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),23,weekday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),24,weekday,5,48.5,48.5,20.7,29,25.6
+U3,0,towards U Krumme Lanke (Berlin),3,weekday,3,19.0,36.2,10.0,12,31.6
+U3,0,towards U Krumme Lanke (Berlin),4,weekday,7,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),5,weekday,12,40.0,40.5,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),6,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),7,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),8,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),9,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),10,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),11,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),12,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),13,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),14,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),15,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),16,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),17,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),18,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),19,weekday,12,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),20,weekday,7,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),21,weekday,6,40.2,40.5,18.7,24,27.9
+U3,0,towards U Krumme Lanke (Berlin),22,weekday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),23,weekday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),24,weekday,4,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),3,weekday,3,30.0,38.4,12.9,18,25.7
+U3,1,towards S+U Warschauer Str. (Berlin),4,weekday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),5,weekday,7,40.0,40.2,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),6,weekday,13,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),7,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),8,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),9,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),10,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),11,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),12,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),13,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),14,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),15,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),16,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),17,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),18,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),19,weekday,12,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),20,weekday,9,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),21,weekday,7,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),22,weekday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),23,weekday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),24,weekday,4,40.5,40.5,18.7,24,27.7
+U4,0,towards S+U Innsbrucker Platz (Berlin),4,weekday,3,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),5,weekday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),6,weekday,7,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),7,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),8,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),9,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),10,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),11,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),12,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),13,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),14,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),15,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),16,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),17,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),18,weekday,9,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),19,weekday,8,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),20,weekday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),21,weekday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),22,weekday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),23,weekday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),24,weekday,3,6.0,6.0,2.9,5,28.6
+U4,1,towards U Nollendorfplatz (Berlin),4,weekday,2,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),5,weekday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),6,weekday,7,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),7,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),8,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),9,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),10,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),11,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),12,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),13,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),14,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),15,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),16,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),17,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),18,weekday,9,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),19,weekday,8,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),20,weekday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),21,weekday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),22,weekday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),23,weekday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),24,weekday,4,6.0,6.0,2.9,5,28.5
+U5,0,towards S+U Berlin Hauptbahnhof,3,weekday,1,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,4,weekday,8,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,5,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,6,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,7,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,8,weekday,12,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,9,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,10,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,11,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,12,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,13,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,14,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,15,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,16,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,17,weekday,13,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,18,weekday,12,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,19,weekday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,20,weekday,10,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,21,weekday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,22,weekday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,23,weekday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,24,weekday,4,41.0,41.0,22.0,26,32.2
+U5,1,towards U Hönow (Berlin),4,weekday,8,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),5,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),6,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),7,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),8,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),9,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),10,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),11,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),12,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),13,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),14,weekday,12,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),15,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),16,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),17,weekday,13,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),18,weekday,12,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),19,weekday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),20,weekday,12,33.8,41.0,17.8,22,31.7
+U5,1,towards U Hönow (Berlin),21,weekday,8,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),22,weekday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),23,weekday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),24,weekday,5,41.0,41.0,21.9,26,32.1
+U6,0,towards U Alt-Mariendorf (Berlin),4,weekday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),5,weekday,12,31.0,31.5,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),6,weekday,13,31.0,31.8,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),7,weekday,14,32.0,32.0,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),8,weekday,14,32.0,32.0,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),9,weekday,13,31.0,32.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),10,weekday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),11,weekday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),12,weekday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),13,weekday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),14,weekday,12,31.0,32.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),15,weekday,14,32.0,32.0,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),16,weekday,14,32.0,32.0,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),17,weekday,13,32.0,32.0,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),18,weekday,14,31.5,32.0,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),19,weekday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),20,weekday,11,31.0,31.5,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),21,weekday,7,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),22,weekday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),23,weekday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),24,weekday,5,31.5,31.5,15.6,24,29.7
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),4,weekday,8,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),5,weekday,11,31.0,31.5,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),6,weekday,13,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),7,weekday,14,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),8,weekday,14,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),9,weekday,12,31.0,32.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),10,weekday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),11,weekday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),12,weekday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),13,weekday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),14,weekday,13,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),15,weekday,14,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),16,weekday,14,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),17,weekday,14,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),18,weekday,12,32.0,32.0,15.6,24,29.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),19,weekday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),20,weekday,10,31.0,33.5,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),21,weekday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),22,weekday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),23,weekday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),24,weekday,4,29.2,33.5,13.9,22,28.5
+U7,0,towards U Rudow (Berlin),3,weekday,1,34.0,34.0,19.2,24,34.0
+U7,0,towards U Rudow (Berlin),4,weekday,9,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),5,weekday,12,52.8,56.5,29.3,38,33.4
+U7,0,towards U Rudow (Berlin),6,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),7,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),8,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),9,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),10,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),11,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),12,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),13,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),14,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),15,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),16,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),17,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),18,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),19,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),20,weekday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),21,weekday,8,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),22,weekday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),23,weekday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),24,weekday,5,51.0,58.0,27.3,35,32.1
+U7,1,towards S+U Rathaus Spandau (Berlin),3,weekday,3,51.0,57.0,27.3,35,32.1
+U7,1,towards S+U Rathaus Spandau (Berlin),4,weekday,7,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),5,weekday,12,52.8,56.5,29.5,38,33.6
+U7,1,towards S+U Rathaus Spandau (Berlin),6,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),7,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),8,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),9,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),10,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),11,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),12,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),13,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),14,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),15,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),16,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),17,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),18,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),19,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),20,weekday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),21,weekday,8,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),22,weekday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),23,weekday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),24,weekday,4,50.5,58.5,27.0,34,32.1
+U8,0,towards S+U Hermannstr. (Berlin),3,weekday,1,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),4,weekday,8,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),5,weekday,10,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),6,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),7,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),8,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),9,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),10,weekday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),11,weekday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),12,weekday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),13,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),14,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),15,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),16,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),17,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),18,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),19,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),20,weekday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),21,weekday,8,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),22,weekday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),23,weekday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),24,weekday,3,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),4,weekday,7,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),5,weekday,7,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),6,weekday,14,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),7,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),8,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),9,weekday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),10,weekday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),11,weekday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),12,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),13,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),14,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),15,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),16,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),17,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),18,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),19,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),20,weekday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),21,weekday,10,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),22,weekday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),23,weekday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),24,weekday,5,36.0,36.0,18.0,24,30.0
+U9,0,towards S+U Rathaus Steglitz (Berlin),4,weekday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),5,weekday,8,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),6,weekday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),7,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),8,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),9,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),10,weekday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),11,weekday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),12,weekday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),13,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),14,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),15,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),16,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),17,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),18,weekday,15,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),19,weekday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),20,weekday,9,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),21,weekday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),22,weekday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),23,weekday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),24,weekday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),4,weekday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),5,weekday,8,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),6,weekday,13,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),7,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),8,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),9,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),10,weekday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),11,weekday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),12,weekday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),13,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),14,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),15,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),16,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),17,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),18,weekday,15,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),19,weekday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),20,weekday,11,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),21,weekday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),22,weekday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),23,weekday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),24,weekday,5,23.0,23.0,12.5,18,32.6
+U1,0,towards U Uhlandstr. (Berlin),3,saturday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),4,saturday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),5,saturday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),6,saturday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),7,saturday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),8,saturday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),9,saturday,7,4.5,20.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),10,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),11,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),12,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),13,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),14,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),15,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),16,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),17,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),18,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),19,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),20,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),21,saturday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),22,saturday,5,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),23,saturday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),24,saturday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),25,saturday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),26,saturday,4,4.5,4.5,2.0,4,27.1
+U1,1,towards S+U Warschauer Str. (Berlin),3,saturday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),4,saturday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),5,saturday,5,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),6,saturday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),7,saturday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),8,saturday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),9,saturday,6,4.5,20.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),10,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),11,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),12,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),13,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),14,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),15,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),16,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),17,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),18,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),19,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),20,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),21,saturday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),22,saturday,6,20.5,20.5,8.8,13,25.8
+U1,1,towards S+U Warschauer Str. (Berlin),23,saturday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),24,saturday,5,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),25,saturday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),26,saturday,4,4.5,4.5,2.0,4,26.9
+U2,0,towards U Ruhleben (Berlin),3,saturday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),4,saturday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),5,saturday,7,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),6,saturday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),7,saturday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),8,saturday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),9,saturday,7,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),10,saturday,11,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),11,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),12,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),13,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),14,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),15,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),16,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),17,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),18,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),19,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),20,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),21,saturday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),22,saturday,12,46.5,47.5,20.0,28,25.9
+U2,0,towards U Ruhleben (Berlin),23,saturday,8,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),24,saturday,6,48.0,50.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),25,saturday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),26,saturday,4,50.0,50.0,20.6,29,24.8
+U2,1,towards S+U Pankow (Berlin),3,saturday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),4,saturday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),5,saturday,7,48.5,48.9,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),6,saturday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),7,saturday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),8,saturday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),9,saturday,10,46.5,48.5,19.5,28,25.1
+U2,1,towards S+U Pankow (Berlin),10,saturday,14,46.5,47.5,20.1,28,25.9
+U2,1,towards S+U Pankow (Berlin),11,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),12,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),13,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),14,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),15,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),16,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),17,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),18,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),19,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),20,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),21,saturday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),22,saturday,12,44.8,48.4,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),23,saturday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),24,saturday,6,48.5,49.0,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),25,saturday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),26,saturday,6,47.5,49.5,19.5,28,24.6
+U3,0,towards U Krumme Lanke (Berlin),3,saturday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),4,saturday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),5,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),6,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),7,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),8,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),9,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),10,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),11,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),12,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),13,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),14,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),15,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),16,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),17,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),18,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),19,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),20,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),21,saturday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),22,saturday,6,40.0,40.5,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),23,saturday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),24,saturday,5,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),25,saturday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),26,saturday,4,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),3,saturday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),4,saturday,4,42.2,44.5,18.7,24,26.5
+U3,1,towards S+U Warschauer Str. (Berlin),5,saturday,7,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),6,saturday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),7,saturday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),8,saturday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),9,saturday,5,40.0,40.5,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),10,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),11,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),12,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),13,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),14,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),15,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),16,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),17,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),18,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),19,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),20,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),21,saturday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),22,saturday,7,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),23,saturday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),24,saturday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),25,saturday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),26,saturday,4,44.5,44.5,18.7,24,25.2
+U4,0,towards S+U Innsbrucker Platz (Berlin),5,saturday,4,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),6,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),7,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),8,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),9,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),10,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),11,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),12,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),13,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),14,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),15,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),16,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),17,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),18,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),19,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),20,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),21,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),22,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),23,saturday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),24,saturday,3,6.0,6.0,2.9,5,28.6
+U4,1,towards U Nollendorfplatz (Berlin),5,saturday,3,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),6,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),7,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),8,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),9,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),10,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),11,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),12,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),13,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),14,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),15,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),16,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),17,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),18,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),19,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),20,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),21,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),22,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),23,saturday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),24,saturday,4,6.0,6.0,2.9,5,28.5
+U5,0,towards S+U Berlin Hauptbahnhof,3,saturday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,4,saturday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,5,saturday,6,41.0,41.2,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,6,saturday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,7,saturday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,8,saturday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,9,saturday,13,24.0,41.0,12.0,17,29.9
+U5,0,towards S+U Berlin Hauptbahnhof,10,saturday,13,33.0,41.0,17.8,21,32.3
+U5,0,towards S+U Berlin Hauptbahnhof,11,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,12,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,13,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,14,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,15,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,16,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,17,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,18,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,19,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,20,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,21,saturday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,22,saturday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,23,saturday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,24,saturday,5,41.0,41.5,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,25,saturday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,26,saturday,4,41.5,41.5,22.0,26,31.8
+U5,1,towards U Hönow (Berlin),3,saturday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),4,saturday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),5,saturday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),6,saturday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),7,saturday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),8,saturday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),9,saturday,10,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),10,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),11,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),12,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),13,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),14,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),15,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),16,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),17,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),18,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),19,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),20,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),21,saturday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),22,saturday,10,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),23,saturday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),24,saturday,5,41.0,43.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),25,saturday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),26,saturday,4,41.5,41.5,21.9,26,31.7
+U6,0,towards U Alt-Mariendorf (Berlin),3,saturday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),4,saturday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),5,saturday,4,32.0,32.5,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),6,saturday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),7,saturday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),8,saturday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),9,saturday,12,31.0,31.5,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),10,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),11,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),12,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),13,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),14,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),15,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),16,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),17,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),18,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),19,saturday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),20,saturday,11,31.0,31.5,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),21,saturday,7,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),22,saturday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),23,saturday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),24,saturday,7,31.5,32.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),25,saturday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),26,saturday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),3,saturday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),4,saturday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),5,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),6,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),7,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),8,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),9,saturday,10,31.0,31.3,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),10,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),11,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),12,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),13,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),14,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),15,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),16,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),17,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),18,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),19,saturday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),20,saturday,10,31.0,33.5,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),21,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),22,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),23,saturday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),24,saturday,5,32.5,33.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),25,saturday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),26,saturday,4,32.5,32.5,15.6,24,28.8
+U7,0,towards U Rudow (Berlin),3,saturday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),4,saturday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),5,saturday,6,58.0,59.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),6,saturday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),7,saturday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),8,saturday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),9,saturday,14,49.0,56.5,27.0,35,33.1
+U7,0,towards U Rudow (Berlin),10,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),11,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),12,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),13,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),14,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),15,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),16,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),17,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),18,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),19,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),20,saturday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),21,saturday,9,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),22,saturday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),23,saturday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),24,saturday,6,58.0,59.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),25,saturday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),26,saturday,4,60.0,60.0,31.7,40,31.7
+U7,1,towards S+U Rathaus Spandau (Berlin),3,saturday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),4,saturday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),5,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),6,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),7,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),8,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),9,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),10,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),11,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),12,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),13,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),14,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),15,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),16,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),17,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),18,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),19,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),20,saturday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),21,saturday,8,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),22,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),23,saturday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),24,saturday,5,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),25,saturday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),26,saturday,4,57.0,57.0,31.7,40,33.4
+U8,0,towards S+U Hermannstr. (Berlin),3,saturday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),4,saturday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),5,saturday,6,36.0,38.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),6,saturday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),7,saturday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),8,saturday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),9,saturday,11,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),10,saturday,12,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),11,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),12,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),13,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),14,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),15,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),16,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),17,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),18,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),19,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),20,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),21,saturday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),22,saturday,11,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),23,saturday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),24,saturday,5,36.0,38.4,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),25,saturday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),26,saturday,4,40.0,40.0,18.0,24,27.0
+U8,1,towards S+U Wittenau (Berlin),3,saturday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),4,saturday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),5,saturday,5,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),6,saturday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),7,saturday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),8,saturday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),9,saturday,9,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),10,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),11,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),12,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),13,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),14,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),15,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),16,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),17,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),18,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),19,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),20,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),21,saturday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),22,saturday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),23,saturday,7,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),24,saturday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),25,saturday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),26,saturday,4,36.0,36.0,18.0,24,30.0
+U9,0,towards S+U Rathaus Steglitz (Berlin),3,saturday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),4,saturday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),5,saturday,5,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),6,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),7,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),8,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),9,saturday,9,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),10,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),11,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),12,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),13,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),14,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),15,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),16,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),17,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),18,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),19,saturday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),20,saturday,9,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),21,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),22,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),23,saturday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),24,saturday,5,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),25,saturday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),26,saturday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),3,saturday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),4,saturday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),5,saturday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),6,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),7,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),8,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),9,saturday,9,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),10,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),11,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),12,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),13,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),14,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),15,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),16,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),17,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),18,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),19,saturday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),20,saturday,11,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),21,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),22,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),23,saturday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),24,saturday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),25,saturday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),26,saturday,4,23.0,23.0,12.5,18,32.6
+U1,0,towards U Uhlandstr. (Berlin),3,sunday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),4,sunday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),5,sunday,4,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),6,sunday,5,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),7,sunday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),8,sunday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),9,sunday,7,4.5,20.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),10,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),11,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),12,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),13,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),14,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),15,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),16,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),17,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),18,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),19,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),20,sunday,6,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),21,sunday,5,20.5,20.5,8.8,13,25.7
+U1,0,towards U Uhlandstr. (Berlin),22,sunday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),23,sunday,6,4.5,4.5,2.0,4,27.1
+U1,0,towards U Uhlandstr. (Berlin),24,sunday,5,4.5,4.5,2.0,4,27.1
+U1,1,towards S+U Warschauer Str. (Berlin),3,sunday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),4,sunday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),5,sunday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),6,sunday,4,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),7,sunday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),8,sunday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),9,sunday,6,4.5,20.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),10,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),11,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),12,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),13,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),14,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),15,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),16,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),17,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),18,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),19,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),20,sunday,6,20.5,20.5,8.8,13,25.7
+U1,1,towards S+U Warschauer Str. (Berlin),21,sunday,6,12.5,20.5,5.4,8,26.0
+U1,1,towards S+U Warschauer Str. (Berlin),22,sunday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),23,sunday,6,4.5,4.5,2.0,4,26.9
+U1,1,towards S+U Warschauer Str. (Berlin),24,sunday,4,4.5,4.5,2.0,4,26.9
+U2,0,towards U Ruhleben (Berlin),3,sunday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),4,sunday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),5,sunday,4,50.0,50.0,20.6,29,24.8
+U2,0,towards U Ruhleben (Berlin),6,sunday,6,48.0,50.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),7,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),8,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),9,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),10,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),11,sunday,7,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),12,sunday,11,47.5,47.5,20.6,29,26.1
+U2,0,towards U Ruhleben (Berlin),13,sunday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),14,sunday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),15,sunday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),16,sunday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),17,sunday,12,44.8,47.5,19.2,28,25.7
+U2,0,towards U Ruhleben (Berlin),18,sunday,12,46.5,47.5,20.0,28,25.9
+U2,0,towards U Ruhleben (Berlin),19,sunday,8,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),20,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),21,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),22,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),23,sunday,6,48.0,48.0,20.6,29,25.8
+U2,0,towards U Ruhleben (Berlin),24,sunday,4,40.8,48.0,17.0,24,25.0
+U2,1,towards S+U Pankow (Berlin),3,sunday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),4,sunday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),5,sunday,4,49.5,49.5,20.7,29,25.1
+U2,1,towards S+U Pankow (Berlin),6,sunday,4,49.0,49.5,20.7,29,25.3
+U2,1,towards S+U Pankow (Berlin),7,sunday,8,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),8,sunday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),9,sunday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),10,sunday,9,46.5,48.5,19.5,28,25.1
+U2,1,towards S+U Pankow (Berlin),11,sunday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),12,sunday,14,46.5,47.5,20.1,28,25.9
+U2,1,towards S+U Pankow (Berlin),13,sunday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),14,sunday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),15,sunday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),16,sunday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),17,sunday,12,44.8,47.5,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),18,sunday,12,44.8,48.4,19.2,28,25.7
+U2,1,towards S+U Pankow (Berlin),19,sunday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),20,sunday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),21,sunday,6,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),22,sunday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),23,sunday,7,48.5,48.5,20.7,29,25.6
+U2,1,towards S+U Pankow (Berlin),24,sunday,5,48.5,48.5,20.7,29,25.6
+U3,0,towards U Krumme Lanke (Berlin),3,sunday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),4,sunday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),5,sunday,4,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),6,sunday,5,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),7,sunday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),8,sunday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),9,sunday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),10,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),11,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),12,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),13,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),14,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),15,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),16,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),17,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),18,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),19,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),20,sunday,6,40.0,40.0,18.7,24,28.0
+U3,0,towards U Krumme Lanke (Berlin),21,sunday,6,40.2,40.5,18.7,24,27.9
+U3,0,towards U Krumme Lanke (Berlin),22,sunday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),23,sunday,6,40.5,40.5,18.7,24,27.7
+U3,0,towards U Krumme Lanke (Berlin),24,sunday,4,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),3,sunday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),4,sunday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),5,sunday,4,44.5,44.5,18.7,24,25.2
+U3,1,towards S+U Warschauer Str. (Berlin),6,sunday,6,40.0,40.5,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),7,sunday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),8,sunday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),9,sunday,5,40.0,40.5,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),10,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),11,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),12,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),13,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),14,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),15,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),16,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),17,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),18,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),19,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),20,sunday,6,40.0,40.0,18.7,24,28.0
+U3,1,towards S+U Warschauer Str. (Berlin),21,sunday,7,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),22,sunday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),23,sunday,6,40.5,40.5,18.7,24,27.7
+U3,1,towards S+U Warschauer Str. (Berlin),24,sunday,4,40.5,40.5,18.7,24,27.7
+U4,0,towards S+U Innsbrucker Platz (Berlin),5,sunday,3,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),6,sunday,4,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),7,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),8,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),9,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),10,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),11,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),12,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),13,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),14,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),15,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),16,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),17,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),18,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),19,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),20,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),21,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),22,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),23,sunday,6,6.0,6.0,2.9,5,28.6
+U4,0,towards S+U Innsbrucker Platz (Berlin),24,sunday,3,6.0,6.0,2.9,5,28.6
+U4,1,towards U Nollendorfplatz (Berlin),5,sunday,2,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),6,sunday,4,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),7,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),8,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),9,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),10,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),11,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),12,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),13,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),14,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),15,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),16,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),17,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),18,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),19,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),20,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),21,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),22,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),23,sunday,6,6.0,6.0,2.9,5,28.5
+U4,1,towards U Nollendorfplatz (Berlin),24,sunday,4,6.0,6.0,2.9,5,28.5
+U5,0,towards S+U Berlin Hauptbahnhof,3,sunday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,4,sunday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,5,sunday,4,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,6,sunday,5,41.5,41.5,22.0,26,31.8
+U5,0,towards S+U Berlin Hauptbahnhof,7,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,8,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,9,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,10,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,11,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,12,sunday,14,33.0,41.0,17.8,21,32.3
+U5,0,towards S+U Berlin Hauptbahnhof,13,sunday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,14,sunday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,15,sunday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,16,sunday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,17,sunday,12,37.0,41.0,19.9,24,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,18,sunday,10,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,19,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,20,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,21,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,22,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,23,sunday,6,41.0,41.0,22.0,26,32.2
+U5,0,towards S+U Berlin Hauptbahnhof,24,sunday,4,41.0,41.0,22.0,26,32.2
+U5,1,towards U Hönow (Berlin),3,sunday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),4,sunday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),5,sunday,4,41.5,41.5,21.9,26,31.7
+U5,1,towards U Hönow (Berlin),6,sunday,5,41.0,41.5,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),7,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),8,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),9,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),10,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),11,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),12,sunday,13,33.0,41.0,17.7,21,32.2
+U5,1,towards U Hönow (Berlin),13,sunday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),14,sunday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),15,sunday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),16,sunday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),17,sunday,12,37.0,41.0,19.8,24,32.1
+U5,1,towards U Hönow (Berlin),18,sunday,12,33.8,41.0,17.8,22,31.7
+U5,1,towards U Hönow (Berlin),19,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),20,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),21,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),22,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),23,sunday,6,41.0,41.0,21.9,26,32.1
+U5,1,towards U Hönow (Berlin),24,sunday,5,41.0,41.0,21.9,26,32.1
+U6,0,towards U Alt-Mariendorf (Berlin),3,sunday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),4,sunday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),5,sunday,4,32.5,32.5,15.6,24,28.8
+U6,0,towards U Alt-Mariendorf (Berlin),6,sunday,4,32.0,32.5,15.6,24,29.2
+U6,0,towards U Alt-Mariendorf (Berlin),7,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),8,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),9,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),10,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),11,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),12,sunday,15,31.0,31.3,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),13,sunday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),14,sunday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),15,sunday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),16,sunday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),17,sunday,12,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),18,sunday,11,31.0,31.0,15.6,24,30.2
+U6,0,towards U Alt-Mariendorf (Berlin),19,sunday,7,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),20,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),21,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),22,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),23,sunday,6,31.5,31.5,15.6,24,29.7
+U6,0,towards U Alt-Mariendorf (Berlin),24,sunday,5,31.5,31.5,15.6,24,29.7
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),3,sunday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),4,sunday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),5,sunday,4,32.5,32.5,15.6,24,28.8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),6,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),7,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),8,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),9,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),10,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),11,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),12,sunday,13,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),13,sunday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),14,sunday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),15,sunday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),16,sunday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),17,sunday,12,31.0,31.0,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),18,sunday,12,31.0,33.5,15.6,24,30.2
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),19,sunday,8,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),20,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),21,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),22,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),23,sunday,6,33.5,33.5,15.6,24,27.9
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),24,sunday,4,29.2,33.5,13.9,22,28.5
+U7,0,towards U Rudow (Berlin),3,sunday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),4,sunday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),5,sunday,4,60.0,60.0,31.7,40,31.7
+U7,0,towards U Rudow (Berlin),6,sunday,6,58.0,59.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),7,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),8,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),9,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),10,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),11,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),12,sunday,13,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),13,sunday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),14,sunday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),15,sunday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),16,sunday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),17,sunday,12,56.5,56.5,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),18,sunday,12,56.5,58.0,31.7,40,33.6
+U7,0,towards U Rudow (Berlin),19,sunday,7,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),20,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),21,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),22,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),23,sunday,6,58.0,58.0,31.7,40,32.8
+U7,0,towards U Rudow (Berlin),24,sunday,5,51.0,58.0,27.3,35,32.1
+U7,1,towards S+U Rathaus Spandau (Berlin),3,sunday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),4,sunday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),5,sunday,4,57.0,57.0,31.7,40,33.4
+U7,1,towards S+U Rathaus Spandau (Berlin),6,sunday,8,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),7,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),8,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),9,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),10,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),11,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),12,sunday,13,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),13,sunday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),14,sunday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),15,sunday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),16,sunday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),17,sunday,12,56.5,56.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),18,sunday,12,56.5,58.5,31.7,40,33.7
+U7,1,towards S+U Rathaus Spandau (Berlin),19,sunday,7,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),20,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),21,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),22,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),23,sunday,6,58.5,58.5,31.7,40,32.5
+U7,1,towards S+U Rathaus Spandau (Berlin),24,sunday,4,50.5,58.5,27.0,34,32.1
+U8,0,towards S+U Hermannstr. (Berlin),3,sunday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),4,sunday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),5,sunday,4,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),6,sunday,5,40.0,40.0,18.0,24,27.0
+U8,0,towards S+U Hermannstr. (Berlin),7,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),8,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),9,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),10,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),11,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),12,sunday,14,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),13,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),14,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),15,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),16,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),17,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),18,sunday,12,33.0,36.0,16.2,22,29.5
+U8,0,towards S+U Hermannstr. (Berlin),19,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),20,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),21,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),22,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),23,sunday,6,36.0,36.0,18.0,24,30.0
+U8,0,towards S+U Hermannstr. (Berlin),24,sunday,3,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),3,sunday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),4,sunday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),5,sunday,4,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),6,sunday,5,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),7,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),8,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),9,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),10,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),11,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),12,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),13,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),14,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),15,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),16,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),17,sunday,12,33.0,36.0,16.2,22,29.5
+U8,1,towards S+U Wittenau (Berlin),18,sunday,12,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),19,sunday,8,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),20,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),21,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),22,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),23,sunday,6,36.0,36.0,18.0,24,30.0
+U8,1,towards S+U Wittenau (Berlin),24,sunday,5,36.0,36.0,18.0,24,30.0
+U9,0,towards S+U Rathaus Steglitz (Berlin),3,sunday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),4,sunday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),5,sunday,4,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),6,sunday,5,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),7,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),8,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),9,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),10,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),11,sunday,11,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),12,sunday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),13,sunday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),14,sunday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),15,sunday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),16,sunday,12,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),17,sunday,11,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),18,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),19,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),20,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),21,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),22,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),23,sunday,6,23.0,23.0,12.5,18,32.6
+U9,0,towards S+U Rathaus Steglitz (Berlin),24,sunday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),3,sunday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),4,sunday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),5,sunday,4,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),6,sunday,5,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),7,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),8,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),9,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),10,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),11,sunday,11,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),12,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),13,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),14,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),15,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),16,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),17,sunday,12,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),18,sunday,7,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),19,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),20,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),21,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),22,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),23,sunday,6,23.0,23.0,12.5,18,32.6
+U9,1,towards U Osloer Str. (Berlin),24,sunday,5,23.0,23.0,12.5,18,32.6

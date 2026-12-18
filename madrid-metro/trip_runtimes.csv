@@ -1,0 +1,1441 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+1,0,towards VALDECARROS,6,weekday,7,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,7,weekday,17,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,8,weekday,17,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,9,weekday,15,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,10,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,11,weekday,11,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,12,weekday,11,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,13,weekday,11,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,14,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,15,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,16,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,17,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,18,weekday,14,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,19,weekday,13,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,20,weekday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,21,weekday,11,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,22,weekday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,23,weekday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,24,weekday,4,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,25,weekday,4,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,6,weekday,7,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,7,weekday,17,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,8,weekday,17,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,9,weekday,15,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,10,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,11,weekday,11,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,12,weekday,11,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,13,weekday,11,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,14,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,15,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,16,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,17,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,18,weekday,14,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,19,weekday,13,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,20,weekday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,21,weekday,11,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,22,weekday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,23,weekday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,24,weekday,4,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,25,weekday,4,57.0,57.0,21.7,33,22.8
+10,0,towards PUERTA DEL SUR,6,weekday,14,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,7,weekday,31,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,8,weekday,32,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,9,weekday,27,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,10,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,11,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,12,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,13,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,14,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,15,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,16,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,17,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,18,weekday,27,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,19,weekday,27,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,20,weekday,22,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,21,weekday,21,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,22,weekday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,23,weekday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,24,weekday,8,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,25,weekday,8,35.0,45.3,19.2,16,32.9
+10,1,towards TRES OLIVOS,6,weekday,14,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,7,weekday,31,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,8,weekday,32,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,9,weekday,27,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,10,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,11,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,12,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,13,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,14,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,15,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,16,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,17,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,18,weekday,27,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,19,weekday,27,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,20,weekday,22,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,21,weekday,21,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,22,weekday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,23,weekday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,24,weekday,8,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,25,weekday,8,34.8,44.9,19.1,16,32.9
+11,0,towards LA FORTUNA,6,weekday,6,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,7,weekday,10,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,8,weekday,10,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,9,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,10,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,11,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,12,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,13,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,14,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,15,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,16,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,17,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,18,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,19,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,20,weekday,9,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,21,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,22,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,23,weekday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,24,weekday,4,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,25,weekday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,6,weekday,6,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,7,weekday,10,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,8,weekday,10,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,9,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,10,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,11,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,12,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,13,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,14,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,15,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,16,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,17,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,18,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,19,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,20,weekday,9,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,21,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,22,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,23,weekday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,24,weekday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,25,weekday,4,15.5,15.5,6.8,7,26.1
+12,0,towards PUERTA DEL SUR,6,weekday,7,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,7,weekday,10,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,8,weekday,9,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,9,weekday,9,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,10,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,11,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,12,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,13,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,14,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,15,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,16,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,17,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,18,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,19,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,20,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,21,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,22,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,23,weekday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,24,weekday,4,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,25,weekday,4,60.1,60.1,40.5,29,40.5
+12,1,towards PUERTA DEL SUR,6,weekday,7,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,7,weekday,10,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,8,weekday,9,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,9,weekday,9,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,10,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,11,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,12,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,13,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,14,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,15,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,16,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,17,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,18,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,19,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,20,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,21,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,22,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,23,weekday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,24,weekday,4,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,25,weekday,4,60.0,60.0,40.6,29,40.6
+2,0,towards CUATRO CAMINOS,6,weekday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,7,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,8,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,9,weekday,14,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,10,weekday,13,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,11,weekday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,12,weekday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,13,weekday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,14,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,15,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,16,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,17,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,18,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,19,weekday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,20,weekday,14,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,21,weekday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,22,weekday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,23,weekday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,24,weekday,4,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,25,weekday,4,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,6,weekday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,7,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,8,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,9,weekday,14,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,10,weekday,13,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,11,weekday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,12,weekday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,13,weekday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,14,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,15,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,16,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,17,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,18,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,19,weekday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,20,weekday,14,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,21,weekday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,22,weekday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,23,weekday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,24,weekday,4,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,25,weekday,4,33.1,33.1,13.3,20,24.0
+4,0,towards PINAR DE CHAMARTIN,6,weekday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,7,weekday,17,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,8,weekday,17,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,9,weekday,17,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,10,weekday,15,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,11,weekday,14,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,12,weekday,13,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,13,weekday,13,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,14,weekday,14,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,15,weekday,13,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,16,weekday,13,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,17,weekday,14,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,18,weekday,18,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,19,weekday,17,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,20,weekday,12,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,21,weekday,12,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,22,weekday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,23,weekday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,24,weekday,4,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,25,weekday,4,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,6,weekday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,7,weekday,17,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,8,weekday,17,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,9,weekday,17,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,10,weekday,15,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,11,weekday,14,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,12,weekday,13,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,13,weekday,13,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,14,weekday,14,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,15,weekday,13,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,16,weekday,13,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,17,weekday,14,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,18,weekday,18,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,19,weekday,17,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,20,weekday,12,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,21,weekday,12,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,22,weekday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,23,weekday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,24,weekday,4,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,25,weekday,4,38.3,38.3,14.2,23,22.2
+5,0,towards CASA DE CAMPO,6,weekday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,7,weekday,13,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,8,weekday,13,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,9,weekday,13,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,10,weekday,12,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,11,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,12,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,13,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,14,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,15,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,16,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,17,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,18,weekday,12,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,19,weekday,12,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,20,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,21,weekday,11,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,22,weekday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,23,weekday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,24,weekday,4,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,25,weekday,4,57.6,57.6,22.5,32,23.4
+5,1,towards ALAMEDA DE OSUNA,6,weekday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,7,weekday,13,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,8,weekday,13,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,9,weekday,13,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,10,weekday,12,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,11,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,12,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,13,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,14,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,15,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,16,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,17,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,18,weekday,12,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,19,weekday,12,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,20,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,21,weekday,11,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,22,weekday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,23,weekday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,24,weekday,4,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,25,weekday,4,57.6,57.6,22.4,32,23.4
+6,0,towards LAGUNA,6,weekday,7,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,7,weekday,17,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,8,weekday,17,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,9,weekday,15,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,10,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,11,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,12,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,13,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,14,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,15,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,16,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,17,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,18,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,19,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,20,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,21,weekday,12,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,22,weekday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,23,weekday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,24,weekday,4,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,25,weekday,4,54.9,54.9,23.4,29,25.6
+6,1,towards LAGUNA,6,weekday,7,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,7,weekday,17,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,8,weekday,17,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,9,weekday,15,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,10,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,11,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,12,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,13,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,14,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,15,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,16,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,17,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,18,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,19,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,20,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,21,weekday,12,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,22,weekday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,23,weekday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,24,weekday,4,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,25,weekday,4,55.1,55.1,23.5,29,25.6
+7,0,towards PITIS,6,weekday,14,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,7,weekday,22,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,8,weekday,22,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,9,weekday,20,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,10,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,11,weekday,20,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,12,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,13,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,14,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,15,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,16,weekday,20,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,17,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,18,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,19,weekday,18,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,20,weekday,20,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,21,weekday,19,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,22,weekday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,23,weekday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,24,weekday,8,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,25,weekday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,6,weekday,14,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,7,weekday,22,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,8,weekday,22,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,9,weekday,20,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,10,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,11,weekday,20,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,12,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,13,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,14,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,15,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,16,weekday,20,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,17,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,18,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,19,weekday,18,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,20,weekday,20,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,21,weekday,19,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,22,weekday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,23,weekday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,24,weekday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,25,weekday,8,28.5,41.3,14.0,16,29.4
+8,0,towards AEROPUERTO T-4,6,weekday,7,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,7,weekday,14,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,8,weekday,15,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,9,weekday,14,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,10,weekday,13,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,11,weekday,10,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,12,weekday,10,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,13,weekday,10,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,14,weekday,14,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,15,weekday,13,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,16,weekday,13,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,17,weekday,14,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,18,weekday,15,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,19,weekday,15,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,20,weekday,10,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,21,weekday,10,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,22,weekday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,23,weekday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,24,weekday,4,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,25,weekday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,6,weekday,7,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,7,weekday,14,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,8,weekday,15,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,9,weekday,14,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,10,weekday,13,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,11,weekday,10,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,12,weekday,10,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,13,weekday,10,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,14,weekday,14,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,15,weekday,13,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,16,weekday,13,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,17,weekday,14,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,18,weekday,15,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,19,weekday,15,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,20,weekday,10,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,21,weekday,10,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,22,weekday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,23,weekday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,24,weekday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,25,weekday,4,21.5,21.5,15.8,8,44.1
+9,0,towards PUERTA DE ARGANDA,6,weekday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,7,weekday,23,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,8,weekday,22,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,9,weekday,21,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,10,weekday,17,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,11,weekday,17,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,12,weekday,17,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,13,weekday,16,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,14,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,15,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,16,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,17,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,18,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,19,weekday,18,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,20,weekday,16,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,21,weekday,16,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,22,weekday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,23,weekday,11,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,24,weekday,7,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,25,weekday,6,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,6,weekday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,7,weekday,23,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,8,weekday,22,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,9,weekday,21,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,10,weekday,17,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,11,weekday,17,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,12,weekday,17,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,13,weekday,16,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,14,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,15,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,16,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,17,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,18,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,19,weekday,18,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,20,weekday,16,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,21,weekday,16,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,22,weekday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,23,weekday,11,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,24,weekday,7,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,25,weekday,6,45.9,45.9,20.5,24,26.8
+R,0,towards PRINCIPE PIO,6,weekday,10,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,7,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,8,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,9,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,10,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,11,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,12,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,13,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,14,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,15,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,16,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,17,weekday,10,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,18,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,19,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,20,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,21,weekday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,22,weekday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,23,weekday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,24,weekday,4,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,25,weekday,4,3.1,3.1,1.0,2,19.3
+R,1,towards OPERA,6,weekday,10,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,7,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,8,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,9,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,10,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,11,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,12,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,13,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,14,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,15,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,16,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,17,weekday,10,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,18,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,19,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,20,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,21,weekday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,22,weekday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,23,weekday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,24,weekday,4,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,25,weekday,4,3.1,3.1,1.0,2,19.1
+1,0,towards VALDECARROS,6,saturday,7,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,7,saturday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,8,saturday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,9,saturday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,10,saturday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,11,saturday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,12,saturday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,13,saturday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,14,saturday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,15,saturday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,16,saturday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,17,saturday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,18,saturday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,19,saturday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,20,saturday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,21,saturday,12,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,22,saturday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,23,saturday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,24,saturday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,25,saturday,6,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,6,saturday,7,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,7,saturday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,8,saturday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,9,saturday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,10,saturday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,11,saturday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,12,saturday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,13,saturday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,14,saturday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,15,saturday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,16,saturday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,17,saturday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,18,saturday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,19,saturday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,20,saturday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,21,saturday,12,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,22,saturday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,23,saturday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,24,saturday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,25,saturday,6,57.0,57.0,21.7,33,22.8
+10,0,towards PUERTA DEL SUR,6,saturday,14,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,7,saturday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,8,saturday,15,24.6,45.3,14.8,11,36.0
+10,0,towards PUERTA DEL SUR,9,saturday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,10,saturday,15,24.6,45.3,14.8,11,36.0
+10,0,towards PUERTA DEL SUR,11,saturday,18,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,12,saturday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,13,saturday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,14,saturday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,15,saturday,18,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,16,saturday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,17,saturday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,18,saturday,19,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,19,saturday,19,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,20,saturday,19,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,21,saturday,19,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,22,saturday,19,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,23,saturday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,24,saturday,10,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,25,saturday,8,35.0,45.3,19.2,16,32.9
+10,1,towards TRES OLIVOS,6,saturday,14,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,7,saturday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,8,saturday,15,24.6,44.9,14.8,11,36.0
+10,1,towards TRES OLIVOS,9,saturday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,10,saturday,15,24.6,44.9,14.8,11,36.0
+10,1,towards TRES OLIVOS,11,saturday,18,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,12,saturday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,13,saturday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,14,saturday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,15,saturday,18,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,16,saturday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,17,saturday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,18,saturday,19,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,19,saturday,19,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,20,saturday,19,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,21,saturday,19,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,22,saturday,19,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,23,saturday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,24,saturday,10,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,25,saturday,8,34.8,44.9,19.1,16,32.9
+11,0,towards LA FORTUNA,6,saturday,7,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,7,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,8,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,9,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,10,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,11,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,12,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,13,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,14,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,15,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,16,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,17,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,18,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,19,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,20,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,21,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,22,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,23,saturday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,24,saturday,4,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,25,saturday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,6,saturday,7,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,7,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,8,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,9,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,10,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,11,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,12,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,13,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,14,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,15,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,16,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,17,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,18,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,19,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,20,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,21,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,22,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,23,saturday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,24,saturday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,25,saturday,4,15.5,15.5,6.8,7,26.1
+12,0,towards PUERTA DEL SUR,6,saturday,7,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,7,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,8,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,9,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,10,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,11,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,12,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,13,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,14,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,15,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,16,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,17,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,18,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,19,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,20,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,21,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,22,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,23,saturday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,24,saturday,4,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,25,saturday,4,60.1,60.1,40.5,29,40.5
+12,1,towards PUERTA DEL SUR,6,saturday,7,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,7,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,8,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,9,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,10,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,11,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,12,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,13,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,14,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,15,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,16,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,17,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,18,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,19,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,20,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,21,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,22,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,23,saturday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,24,saturday,4,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,25,saturday,4,60.0,60.0,40.6,29,40.6
+2,0,towards CUATRO CAMINOS,6,saturday,7,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,7,saturday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,8,saturday,7,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,9,saturday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,10,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,11,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,12,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,13,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,14,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,15,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,16,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,17,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,18,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,19,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,20,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,21,saturday,15,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,22,saturday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,23,saturday,9,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,24,saturday,9,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,25,saturday,6,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,6,saturday,7,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,7,saturday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,8,saturday,7,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,9,saturday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,10,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,11,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,12,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,13,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,14,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,15,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,16,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,17,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,18,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,19,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,20,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,21,saturday,15,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,22,saturday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,23,saturday,9,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,24,saturday,9,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,25,saturday,6,33.1,33.1,13.3,20,24.0
+4,0,towards PINAR DE CHAMARTIN,6,saturday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,7,saturday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,8,saturday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,9,saturday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,10,saturday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,11,saturday,10,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,12,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,13,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,14,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,15,saturday,10,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,16,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,17,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,18,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,19,saturday,10,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,20,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,21,saturday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,22,saturday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,23,saturday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,24,saturday,5,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,25,saturday,5,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,6,saturday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,7,saturday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,8,saturday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,9,saturday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,10,saturday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,11,saturday,10,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,12,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,13,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,14,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,15,saturday,10,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,16,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,17,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,18,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,19,saturday,10,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,20,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,21,saturday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,22,saturday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,23,saturday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,24,saturday,5,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,25,saturday,5,38.3,38.3,14.2,23,22.2
+5,0,towards CASA DE CAMPO,6,saturday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,7,saturday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,8,saturday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,9,saturday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,10,saturday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,11,saturday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,12,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,13,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,14,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,15,saturday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,16,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,17,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,18,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,19,saturday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,20,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,21,saturday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,22,saturday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,23,saturday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,24,saturday,6,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,25,saturday,6,57.6,57.6,22.5,32,23.4
+5,1,towards ALAMEDA DE OSUNA,6,saturday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,7,saturday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,8,saturday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,9,saturday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,10,saturday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,11,saturday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,12,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,13,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,14,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,15,saturday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,16,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,17,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,18,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,19,saturday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,20,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,21,saturday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,22,saturday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,23,saturday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,24,saturday,6,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,25,saturday,6,57.6,57.6,22.4,32,23.4
+6,0,towards LAGUNA,6,saturday,7,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,7,saturday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,8,saturday,7,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,9,saturday,9,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,10,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,11,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,12,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,13,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,14,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,15,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,16,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,17,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,18,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,19,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,20,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,21,saturday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,22,saturday,9,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,23,saturday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,24,saturday,4,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,25,saturday,4,54.9,54.9,23.4,29,25.6
+6,1,towards LAGUNA,6,saturday,7,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,7,saturday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,8,saturday,7,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,9,saturday,9,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,10,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,11,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,12,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,13,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,14,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,15,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,16,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,17,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,18,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,19,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,20,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,21,saturday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,22,saturday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,23,saturday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,24,saturday,5,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,25,saturday,4,55.1,55.1,23.5,29,25.6
+7,0,towards PITIS,6,saturday,14,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,7,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,8,saturday,15,15.8,41.3,8.8,8,33.4
+7,0,towards PITIS,9,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,10,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,11,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,12,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,13,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,14,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,15,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,16,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,17,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,18,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,19,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,20,saturday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,21,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,22,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,23,saturday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,24,saturday,8,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,25,saturday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,6,saturday,14,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,7,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,8,saturday,15,15.8,41.3,8.8,8,33.4
+7,1,towards ESTADIO METROPOLITANO,9,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,10,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,11,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,12,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,13,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,14,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,15,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,16,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,17,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,18,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,19,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,20,saturday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,21,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,22,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,23,saturday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,24,saturday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,25,saturday,8,28.5,41.3,14.0,16,29.4
+8,0,towards AEROPUERTO T-4,6,saturday,7,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,7,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,8,saturday,7,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,9,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,10,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,11,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,12,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,13,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,14,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,15,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,16,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,17,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,18,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,19,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,20,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,21,saturday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,22,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,23,saturday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,24,saturday,4,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,25,saturday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,6,saturday,7,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,7,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,8,saturday,7,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,9,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,10,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,11,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,12,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,13,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,14,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,15,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,16,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,17,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,18,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,19,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,20,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,21,saturday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,22,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,23,saturday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,24,saturday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,25,saturday,4,21.5,21.5,15.8,8,44.1
+9,0,towards PUERTA DE ARGANDA,6,saturday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,7,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,8,saturday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,9,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,10,saturday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,11,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,12,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,13,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,14,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,15,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,16,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,17,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,18,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,19,saturday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,20,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,21,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,22,saturday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,23,saturday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,24,saturday,7,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,25,saturday,7,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,6,saturday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,7,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,8,saturday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,9,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,10,saturday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,11,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,12,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,13,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,14,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,15,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,16,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,17,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,18,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,19,saturday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,20,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,21,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,22,saturday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,23,saturday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,24,saturday,7,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,25,saturday,7,45.9,45.9,20.5,24,26.8
+R,0,towards PRINCIPE PIO,6,saturday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,7,saturday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,8,saturday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,9,saturday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,10,saturday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,11,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,12,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,13,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,14,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,15,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,16,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,17,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,18,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,19,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,20,saturday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,21,saturday,10,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,22,saturday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,23,saturday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,24,saturday,4,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,25,saturday,4,3.1,3.1,1.0,2,19.3
+R,1,towards OPERA,6,saturday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,7,saturday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,8,saturday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,9,saturday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,10,saturday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,11,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,12,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,13,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,14,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,15,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,16,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,17,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,18,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,19,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,20,saturday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,21,saturday,10,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,22,saturday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,23,saturday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,24,saturday,4,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,25,saturday,4,3.1,3.1,1.0,2,19.1
+1,0,towards VALDECARROS,6,sunday,7,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,7,sunday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,8,sunday,7,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,9,sunday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,10,sunday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,11,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,12,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,13,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,14,sunday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,15,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,16,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,17,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,18,sunday,10,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,19,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,20,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,21,sunday,9,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,22,sunday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,23,sunday,8,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,24,sunday,4,57.0,57.0,21.7,33,22.8
+1,0,towards VALDECARROS,25,sunday,4,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,6,sunday,7,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,7,sunday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,8,sunday,7,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,9,sunday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,10,sunday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,11,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,12,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,13,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,14,sunday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,15,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,16,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,17,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,18,sunday,10,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,19,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,20,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,21,sunday,9,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,22,sunday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,23,sunday,8,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,24,sunday,4,57.0,57.0,21.7,33,22.8
+1,1,towards PINAR DE CHAMARTIN,25,sunday,4,57.0,57.0,21.7,33,22.8
+10,0,towards PUERTA DEL SUR,6,sunday,14,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,7,sunday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,8,sunday,15,24.6,45.3,14.8,11,36.0
+10,0,towards PUERTA DEL SUR,9,sunday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,10,sunday,15,24.6,45.3,14.8,11,36.0
+10,0,towards PUERTA DEL SUR,11,sunday,18,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,12,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,13,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,14,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,15,sunday,18,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,16,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,17,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,18,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,19,sunday,18,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,20,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,21,sunday,17,45.3,45.3,23.6,21,31.2
+10,0,towards PUERTA DEL SUR,22,sunday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,23,sunday,16,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,24,sunday,8,35.0,45.3,19.2,16,32.9
+10,0,towards PUERTA DEL SUR,25,sunday,8,35.0,45.3,19.2,16,32.9
+10,1,towards TRES OLIVOS,6,sunday,14,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,7,sunday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,8,sunday,15,24.6,44.9,14.8,11,36.0
+10,1,towards TRES OLIVOS,9,sunday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,10,sunday,15,24.6,44.9,14.8,11,36.0
+10,1,towards TRES OLIVOS,11,sunday,18,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,12,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,13,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,14,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,15,sunday,18,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,16,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,17,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,18,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,19,sunday,18,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,20,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,21,sunday,17,44.9,44.9,23.4,21,31.2
+10,1,towards TRES OLIVOS,22,sunday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,23,sunday,16,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,24,sunday,8,34.8,44.9,19.1,16,32.9
+10,1,towards TRES OLIVOS,25,sunday,8,34.8,44.9,19.1,16,32.9
+11,0,towards LA FORTUNA,6,sunday,7,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,7,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,8,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,9,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,10,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,11,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,12,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,13,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,14,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,15,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,16,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,17,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,18,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,19,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,20,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,21,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,22,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,23,sunday,8,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,24,sunday,4,15.5,15.5,6.8,7,26.1
+11,0,towards LA FORTUNA,25,sunday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,6,sunday,7,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,7,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,8,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,9,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,10,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,11,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,12,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,13,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,14,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,15,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,16,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,17,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,18,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,19,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,20,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,21,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,22,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,23,sunday,8,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,24,sunday,4,15.5,15.5,6.8,7,26.1
+11,1,towards PLAZA ELIPTICA,25,sunday,4,15.5,15.5,6.8,7,26.1
+12,0,towards PUERTA DEL SUR,6,sunday,7,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,7,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,8,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,9,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,10,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,11,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,12,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,13,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,14,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,15,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,16,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,17,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,18,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,19,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,20,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,21,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,22,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,23,sunday,8,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,24,sunday,4,60.1,60.1,40.5,29,40.5
+12,0,towards PUERTA DEL SUR,25,sunday,4,60.1,60.1,40.5,29,40.5
+12,1,towards PUERTA DEL SUR,6,sunday,7,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,7,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,8,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,9,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,10,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,11,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,12,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,13,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,14,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,15,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,16,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,17,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,18,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,19,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,20,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,21,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,22,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,23,sunday,8,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,24,sunday,4,60.0,60.0,40.6,29,40.6
+12,1,towards PUERTA DEL SUR,25,sunday,4,60.0,60.0,40.6,29,40.6
+2,0,towards CUATRO CAMINOS,6,sunday,7,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,7,sunday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,8,sunday,7,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,9,sunday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,10,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,11,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,12,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,13,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,14,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,15,sunday,11,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,16,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,17,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,18,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,19,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,20,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,21,sunday,12,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,22,sunday,9,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,23,sunday,8,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,24,sunday,4,33.1,33.1,13.3,20,24.0
+2,0,towards CUATRO CAMINOS,25,sunday,4,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,6,sunday,7,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,7,sunday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,8,sunday,7,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,9,sunday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,10,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,11,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,12,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,13,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,14,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,15,sunday,11,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,16,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,17,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,18,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,19,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,20,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,21,sunday,12,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,22,sunday,9,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,23,sunday,8,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,24,sunday,4,33.1,33.1,13.3,20,24.0
+2,1,towards LAS ROSAS,25,sunday,4,33.1,33.1,13.3,20,24.0
+4,0,towards PINAR DE CHAMARTIN,6,sunday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,7,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,8,sunday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,9,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,10,sunday,7,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,11,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,12,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,13,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,14,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,15,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,16,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,17,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,18,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,19,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,20,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,21,sunday,9,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,22,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,23,sunday,8,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,24,sunday,4,38.3,38.3,14.2,23,22.2
+4,0,towards PINAR DE CHAMARTIN,25,sunday,4,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,6,sunday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,7,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,8,sunday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,9,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,10,sunday,7,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,11,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,12,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,13,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,14,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,15,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,16,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,17,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,18,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,19,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,20,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,21,sunday,9,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,22,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,23,sunday,8,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,24,sunday,4,38.3,38.3,14.2,23,22.2
+4,1,towards ARGÜELLES,25,sunday,4,38.3,38.3,14.2,23,22.2
+5,0,towards CASA DE CAMPO,6,sunday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,7,sunday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,8,sunday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,9,sunday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,10,sunday,7,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,11,sunday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,12,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,13,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,14,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,15,sunday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,16,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,17,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,18,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,19,sunday,10,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,20,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,21,sunday,9,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,22,sunday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,23,sunday,8,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,24,sunday,4,57.6,57.6,22.5,32,23.4
+5,0,towards CASA DE CAMPO,25,sunday,4,57.6,57.6,22.5,32,23.4
+5,1,towards ALAMEDA DE OSUNA,6,sunday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,7,sunday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,8,sunday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,9,sunday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,10,sunday,7,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,11,sunday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,12,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,13,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,14,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,15,sunday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,16,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,17,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,18,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,19,sunday,10,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,20,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,21,sunday,9,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,22,sunday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,23,sunday,8,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,24,sunday,4,57.6,57.6,22.4,32,23.4
+5,1,towards ALAMEDA DE OSUNA,25,sunday,4,57.6,57.6,22.4,32,23.4
+6,0,towards LAGUNA,6,sunday,7,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,7,sunday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,8,sunday,7,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,9,sunday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,10,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,11,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,12,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,13,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,14,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,15,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,16,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,17,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,18,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,19,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,20,sunday,10,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,21,sunday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,22,sunday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,23,sunday,8,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,24,sunday,4,54.9,54.9,23.4,29,25.6
+6,0,towards LAGUNA,25,sunday,4,54.9,54.9,23.4,29,25.6
+6,1,towards LAGUNA,6,sunday,7,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,7,sunday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,8,sunday,7,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,9,sunday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,10,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,11,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,12,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,13,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,14,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,15,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,16,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,17,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,18,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,19,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,20,sunday,10,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,21,sunday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,22,sunday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,23,sunday,8,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,24,sunday,4,55.1,55.1,23.5,29,25.6
+6,1,towards LAGUNA,25,sunday,4,55.1,55.1,23.5,29,25.6
+7,0,towards PITIS,6,sunday,14,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,7,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,8,sunday,15,15.8,41.3,8.8,8,33.4
+7,0,towards PITIS,9,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,10,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,11,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,12,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,13,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,14,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,15,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,16,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,17,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,18,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,19,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,20,sunday,17,41.3,41.3,19.2,24,27.9
+7,0,towards PITIS,21,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,22,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,23,sunday,16,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,24,sunday,8,28.5,41.3,14.0,16,29.4
+7,0,towards PITIS,25,sunday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,6,sunday,14,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,7,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,8,sunday,15,15.8,41.3,8.8,8,33.4
+7,1,towards ESTADIO METROPOLITANO,9,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,10,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,11,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,12,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,13,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,14,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,15,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,16,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,17,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,18,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,19,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,20,sunday,17,41.3,41.3,19.2,24,27.9
+7,1,towards ESTADIO METROPOLITANO,21,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,22,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,23,sunday,16,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,24,sunday,8,28.5,41.3,14.0,16,29.4
+7,1,towards ESTADIO METROPOLITANO,25,sunday,8,28.5,41.3,14.0,16,29.4
+8,0,towards AEROPUERTO T-4,6,sunday,7,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,7,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,8,sunday,7,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,9,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,10,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,11,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,12,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,13,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,14,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,15,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,16,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,17,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,18,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,19,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,20,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,21,sunday,11,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,22,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,23,sunday,8,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,24,sunday,4,21.5,21.5,15.8,8,44.1
+8,0,towards AEROPUERTO T-4,25,sunday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,6,sunday,7,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,7,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,8,sunday,7,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,9,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,10,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,11,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,12,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,13,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,14,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,15,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,16,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,17,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,18,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,19,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,20,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,21,sunday,11,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,22,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,23,sunday,8,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,24,sunday,4,21.5,21.5,15.8,8,44.1
+8,1,towards NUEVOS MINISTERIOS,25,sunday,4,21.5,21.5,15.8,8,44.1
+9,0,towards PUERTA DE ARGANDA,6,sunday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,7,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,8,sunday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,9,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,10,sunday,12,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,11,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,12,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,13,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,14,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,15,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,16,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,17,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,18,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,19,sunday,14,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,20,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,21,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,22,sunday,13,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,23,sunday,11,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,24,sunday,7,45.9,45.9,20.5,24,26.8
+9,0,towards PUERTA DE ARGANDA,25,sunday,6,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,6,sunday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,7,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,8,sunday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,9,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,10,sunday,12,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,11,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,12,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,13,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,14,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,15,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,16,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,17,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,18,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,19,sunday,14,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,20,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,21,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,22,sunday,13,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,23,sunday,11,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,24,sunday,7,45.9,45.9,20.5,24,26.8
+9,1,towards PACO DE LUCIA,25,sunday,6,45.9,45.9,20.5,24,26.8
+R,0,towards PRINCIPE PIO,6,sunday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,7,sunday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,8,sunday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,9,sunday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,10,sunday,7,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,11,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,12,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,13,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,14,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,15,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,16,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,17,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,18,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,19,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,20,sunday,11,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,21,sunday,10,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,22,sunday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,23,sunday,8,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,24,sunday,4,3.1,3.1,1.0,2,19.3
+R,0,towards PRINCIPE PIO,25,sunday,4,3.1,3.1,1.0,2,19.3
+R,1,towards OPERA,6,sunday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,7,sunday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,8,sunday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,9,sunday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,10,sunday,7,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,11,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,12,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,13,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,14,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,15,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,16,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,17,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,18,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,19,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,20,sunday,11,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,21,sunday,10,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,22,sunday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,23,sunday,8,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,24,sunday,4,3.1,3.1,1.0,2,19.1
+R,1,towards OPERA,25,sunday,4,3.1,3.1,1.0,2,19.1

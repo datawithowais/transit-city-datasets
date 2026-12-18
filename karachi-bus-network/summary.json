@@ -1,0 +1,61 @@
+{
+  "pack": "karachi-bus-network",
+  "network_name": "Karachi bus network",
+  "source": {
+    "publisher": "PakBus (https://pakbus.app/data)",
+    "feed_id": "mdb-3638",
+    "download_url": "https://pakbus.app/gtfs/pakbus.zip",
+    "downloaded_on": "2026-12-18",
+    "sha256": "10677193a36cc65d80f45a0da3ee99d5e515f5babd3fd3a184041f8458803143",
+    "feed_calendar_from": "20261216",
+    "feed_calendar_to": "20270115",
+    "licence": "No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.",
+    "population": "Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0",
+    "boundaries": "Kontur Boundaries / OpenStreetMap, ODbL 1.0"
+  },
+  "web_page": "https://datawithowais.github.io/pakistan-transit-open-data/karachi.html",
+  "code": "https://github.com/datawithowais/transit-city-datasets",
+  "study_numbers": {
+    "city": "Karachi",
+    "study_area": "Karachi Division",
+    "area_population_kontur": 16682000,
+    "routes": 20,
+    "distinct_alignments": 14,
+    "networks": 2,
+    "stop_records": 849,
+    "stop_locations": 391,
+    "stop_records_outside_area": 0,
+    "total_route_km": 517.0,
+    "route_km_distinct_alignments": 339.9,
+    "routes_with_straight_line_length": 1,
+    "median_stop_spacing_m": 673.0,
+    "stop_locations_2plus_routes_pct": 63.4,
+    "max_routes_at_one_location": 8,
+    "population_within_500m": 4417400,
+    "share_within_500m_pct": 26.5,
+    "routes_with_timetable": 2,
+    "routes_with_stated_headway": 0,
+    "women_only_routes": 6,
+    "excluded_routes": 0
+  },
+  "added_in_this_pack": {
+    "weekday_trips_both_directions": 503,
+    "saturday_trips_both_directions": 503,
+    "sunday_trips_both_directions": 338,
+    "weekday_first_departure": "06:30",
+    "weekday_last_departure": "23:00",
+    "peak_buses_in_service_weekday": 35,
+    "peak_in_service_time": "08:50",
+    "share_of_stop_times_marked_timepoint": 0.05
+  },
+  "files": [
+    "lines.csv",
+    "departures_by_hour.csv",
+    "buses_in_service_5min.csv",
+    "trip_runtimes.csv",
+    "networks.csv",
+    "catchment.csv",
+    "stop_sharing.csv",
+    "fares_in_feed.csv"
+  ]
+}

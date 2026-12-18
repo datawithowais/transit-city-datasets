@@ -1,0 +1,169 @@
+line,count_point,count_direction,clock_hour,weekday_departures,saturday_departures,sunday_departures
+L1,Alcántara,towards El Golf,0,0,0,0
+L1,Alcántara,towards El Golf,1,0,0,0
+L1,Alcántara,towards El Golf,2,0,0,0
+L1,Alcántara,towards El Golf,3,0,0,0
+L1,Alcántara,towards El Golf,4,0,0,0
+L1,Alcántara,towards El Golf,5,7,0,0
+L1,Alcántara,towards El Golf,6,25,13,0
+L1,Alcántara,towards El Golf,7,35,14,12
+L1,Alcántara,towards El Golf,8,36,15,12
+L1,Alcántara,towards El Golf,9,33,16,13
+L1,Alcántara,towards El Golf,10,26,17,12
+L1,Alcántara,towards El Golf,11,24,15,13
+L1,Alcántara,towards El Golf,12,24,14,12
+L1,Alcántara,towards El Golf,13,23,14,12
+L1,Alcántara,towards El Golf,14,24,14,13
+L1,Alcántara,towards El Golf,15,24,14,12
+L1,Alcántara,towards El Golf,16,26,14,13
+L1,Alcántara,towards El Golf,17,34,14,12
+L1,Alcántara,towards El Golf,18,35,14,12
+L1,Alcántara,towards El Golf,19,31,14,13
+L1,Alcántara,towards El Golf,20,24,14,12
+L1,Alcántara,towards El Golf,21,18,11,13
+L1,Alcántara,towards El Golf,22,12,10,12
+L1,Alcántara,towards El Golf,23,2,1,2
+L2,Santa Ana,towards Los Héroes,0,0,0,0
+L2,Santa Ana,towards Los Héroes,1,0,0,0
+L2,Santa Ana,towards Los Héroes,2,0,0,0
+L2,Santa Ana,towards Los Héroes,3,0,0,0
+L2,Santa Ana,towards Los Héroes,4,0,0,0
+L2,Santa Ana,towards Los Héroes,5,5,0,0
+L2,Santa Ana,towards Los Héroes,6,16,12,0
+L2,Santa Ana,towards Los Héroes,7,24,12,9
+L2,Santa Ana,towards Los Héroes,8,23,13,9
+L2,Santa Ana,towards Los Héroes,9,19,12,9
+L2,Santa Ana,towards Los Héroes,10,16,13,9
+L2,Santa Ana,towards Los Héroes,11,16,12,10
+L2,Santa Ana,towards Los Héroes,12,16,13,9
+L2,Santa Ana,towards Los Héroes,13,16,12,9
+L2,Santa Ana,towards Los Héroes,14,16,13,9
+L2,Santa Ana,towards Los Héroes,15,16,12,10
+L2,Santa Ana,towards Los Héroes,16,16,13,9
+L2,Santa Ana,towards Los Héroes,17,20,12,9
+L2,Santa Ana,towards Los Héroes,18,21,13,9
+L2,Santa Ana,towards Los Héroes,19,21,12,9
+L2,Santa Ana,towards Los Héroes,20,18,13,10
+L2,Santa Ana,towards Los Héroes,21,14,12,9
+L2,Santa Ana,towards Los Héroes,22,12,10,8
+L2,Santa Ana,towards Los Héroes,23,2,3,2
+L3,Villa Frei,towards Plaza Egaña,0,0,0,0
+L3,Villa Frei,towards Plaza Egaña,1,0,0,0
+L3,Villa Frei,towards Plaza Egaña,2,0,0,0
+L3,Villa Frei,towards Plaza Egaña,3,0,0,0
+L3,Villa Frei,towards Plaza Egaña,4,0,0,0
+L3,Villa Frei,towards Plaza Egaña,5,1,0,0
+L3,Villa Frei,towards Plaza Egaña,6,13,6,0
+L3,Villa Frei,towards Plaza Egaña,7,15,11,5
+L3,Villa Frei,towards Plaza Egaña,8,15,11,9
+L3,Villa Frei,towards Plaza Egaña,9,15,11,9
+L3,Villa Frei,towards Plaza Egaña,10,12,11,9
+L3,Villa Frei,towards Plaza Egaña,11,12,11,9
+L3,Villa Frei,towards Plaza Egaña,12,12,11,9
+L3,Villa Frei,towards Plaza Egaña,13,12,11,9
+L3,Villa Frei,towards Plaza Egaña,14,12,11,9
+L3,Villa Frei,towards Plaza Egaña,15,12,11,9
+L3,Villa Frei,towards Plaza Egaña,16,14,11,9
+L3,Villa Frei,towards Plaza Egaña,17,14,11,9
+L3,Villa Frei,towards Plaza Egaña,18,14,11,9
+L3,Villa Frei,towards Plaza Egaña,19,14,11,9
+L3,Villa Frei,towards Plaza Egaña,20,12,11,9
+L3,Villa Frei,towards Plaza Egaña,21,11,11,9
+L3,Villa Frei,towards Plaza Egaña,22,11,11,9
+L3,Villa Frei,towards Plaza Egaña,23,8,8,6
+L4,Elisa Correa,towards Hospital Sótero del Río,0,0,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,1,0,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,2,0,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,3,0,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,4,0,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,5,1,0,0
+L4,Elisa Correa,towards Hospital Sótero del Río,6,12,5,0
+L4,Elisa Correa,towards Hospital Sótero del Río,7,19,10,3
+L4,Elisa Correa,towards Hospital Sótero del Río,8,21,12,8
+L4,Elisa Correa,towards Hospital Sótero del Río,9,19,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,10,13,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,11,12,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,12,12,13,8
+L4,Elisa Correa,towards Hospital Sótero del Río,13,12,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,14,12,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,15,12,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,16,12,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,17,14,13,8
+L4,Elisa Correa,towards Hospital Sótero del Río,18,20,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,19,22,13,9
+L4,Elisa Correa,towards Hospital Sótero del Río,20,21,12,9
+L4,Elisa Correa,towards Hospital Sótero del Río,21,14,10,8
+L4,Elisa Correa,towards Hospital Sótero del Río,22,11,9,9
+L4,Elisa Correa,towards Hospital Sótero del Río,23,6,4,4
+L4A,La Cisterna,towards San Ramón,0,0,0,0
+L4A,La Cisterna,towards San Ramón,1,0,0,0
+L4A,La Cisterna,towards San Ramón,2,0,0,0
+L4A,La Cisterna,towards San Ramón,3,0,0,0
+L4A,La Cisterna,towards San Ramón,4,0,0,0
+L4A,La Cisterna,towards San Ramón,5,2,0,0
+L4A,La Cisterna,towards San Ramón,6,11,8,0
+L4A,La Cisterna,towards San Ramón,7,11,11,7
+L4A,La Cisterna,towards San Ramón,8,11,11,11
+L4A,La Cisterna,towards San Ramón,9,11,11,11
+L4A,La Cisterna,towards San Ramón,10,11,11,11
+L4A,La Cisterna,towards San Ramón,11,11,11,11
+L4A,La Cisterna,towards San Ramón,12,11,11,11
+L4A,La Cisterna,towards San Ramón,13,11,11,11
+L4A,La Cisterna,towards San Ramón,14,11,11,11
+L4A,La Cisterna,towards San Ramón,15,11,11,11
+L4A,La Cisterna,towards San Ramón,16,11,11,11
+L4A,La Cisterna,towards San Ramón,17,11,11,11
+L4A,La Cisterna,towards San Ramón,18,11,11,11
+L4A,La Cisterna,towards San Ramón,19,11,11,11
+L4A,La Cisterna,towards San Ramón,20,11,11,11
+L4A,La Cisterna,towards San Ramón,21,11,11,11
+L4A,La Cisterna,towards San Ramón,22,11,11,11
+L4A,La Cisterna,towards San Ramón,23,0,0,0
+L5,Santa Ana,towards Plaza de Armas,0,0,0,0
+L5,Santa Ana,towards Plaza de Armas,1,0,0,0
+L5,Santa Ana,towards Plaza de Armas,2,0,0,0
+L5,Santa Ana,towards Plaza de Armas,3,0,0,0
+L5,Santa Ana,towards Plaza de Armas,4,0,0,0
+L5,Santa Ana,towards Plaza de Armas,5,6,0,0
+L5,Santa Ana,towards Plaza de Armas,6,17,7,0
+L5,Santa Ana,towards Plaza de Armas,7,22,13,8
+L5,Santa Ana,towards Plaza de Armas,8,23,12,9
+L5,Santa Ana,towards Plaza de Armas,9,21,13,9
+L5,Santa Ana,towards Plaza de Armas,10,18,12,9
+L5,Santa Ana,towards Plaza de Armas,11,17,13,9
+L5,Santa Ana,towards Plaza de Armas,12,17,12,9
+L5,Santa Ana,towards Plaza de Armas,13,16,13,9
+L5,Santa Ana,towards Plaza de Armas,14,17,12,9
+L5,Santa Ana,towards Plaza de Armas,15,17,13,9
+L5,Santa Ana,towards Plaza de Armas,16,17,12,9
+L5,Santa Ana,towards Plaza de Armas,17,20,13,9
+L5,Santa Ana,towards Plaza de Armas,18,23,12,9
+L5,Santa Ana,towards Plaza de Armas,19,22,13,9
+L5,Santa Ana,towards Plaza de Armas,20,18,11,9
+L5,Santa Ana,towards Plaza de Armas,21,12,9,9
+L5,Santa Ana,towards Plaza de Armas,22,11,10,9
+L5,Santa Ana,towards Plaza de Armas,23,4,4,3
+L6,Inés de Suárez,towards Los Leones,0,0,0,0
+L6,Inés de Suárez,towards Los Leones,1,0,0,0
+L6,Inés de Suárez,towards Los Leones,2,0,0,0
+L6,Inés de Suárez,towards Los Leones,3,0,0,0
+L6,Inés de Suárez,towards Los Leones,4,0,0,0
+L6,Inés de Suárez,towards Los Leones,5,0,0,0
+L6,Inés de Suárez,towards Los Leones,6,11,5,0
+L6,Inés de Suárez,towards Los Leones,7,14,9,5
+L6,Inés de Suárez,towards Los Leones,8,14,9,9
+L6,Inés de Suárez,towards Los Leones,9,14,9,9
+L6,Inés de Suárez,towards Los Leones,10,10,9,9
+L6,Inés de Suárez,towards Los Leones,11,9,9,8
+L6,Inés de Suárez,towards Los Leones,12,9,9,9
+L6,Inés de Suárez,towards Los Leones,13,9,9,9
+L6,Inés de Suárez,towards Los Leones,14,9,9,9
+L6,Inés de Suárez,towards Los Leones,15,9,9,9
+L6,Inés de Suárez,towards Los Leones,16,11,9,8
+L6,Inés de Suárez,towards Los Leones,17,14,9,9
+L6,Inés de Suárez,towards Los Leones,18,14,9,9
+L6,Inés de Suárez,towards Los Leones,19,14,9,9
+L6,Inés de Suárez,towards Los Leones,20,14,9,9
+L6,Inés de Suárez,towards Los Leones,21,10,9,8
+L6,Inés de Suárez,towards Los Leones,22,9,9,9
+L6,Inés de Suárez,towards Los Leones,23,4,4,4

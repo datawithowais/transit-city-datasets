@@ -1,0 +1,3714 @@
+station_id,station_name,hour,weekday_departures,saturday_departures,sunday_departures
+name:arl ban thap chang,ARL Ban Thap Chang,5,3,3,3
+name:arl ban thap chang,ARL Ban Thap Chang,6,9,8,8
+name:arl ban thap chang,ARL Ban Thap Chang,7,12,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,8,12,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,9,11,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,10,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,11,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,12,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,13,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,14,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,15,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,16,11,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,17,12,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,18,12,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,19,12,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,20,11,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,21,10,10,10
+name:arl ban thap chang,ARL Ban Thap Chang,22,8,8,8
+name:arl ban thap chang,ARL Ban Thap Chang,23,8,8,8
+name:arl ban thap chang,ARL Ban Thap Chang,24,1,1,1
+name:arl hua mak,ARL Hua Mak,5,3,3,3
+name:arl hua mak,ARL Hua Mak,6,9,8,8
+name:arl hua mak,ARL Hua Mak,7,12,10,10
+name:arl hua mak,ARL Hua Mak,8,12,10,10
+name:arl hua mak,ARL Hua Mak,9,11,10,10
+name:arl hua mak,ARL Hua Mak,10,10,10,10
+name:arl hua mak,ARL Hua Mak,11,10,10,10
+name:arl hua mak,ARL Hua Mak,12,10,10,10
+name:arl hua mak,ARL Hua Mak,13,10,10,10
+name:arl hua mak,ARL Hua Mak,14,10,10,10
+name:arl hua mak,ARL Hua Mak,15,10,10,10
+name:arl hua mak,ARL Hua Mak,16,11,10,10
+name:arl hua mak,ARL Hua Mak,17,12,10,10
+name:arl hua mak,ARL Hua Mak,18,12,10,10
+name:arl hua mak,ARL Hua Mak,19,12,10,10
+name:arl hua mak,ARL Hua Mak,20,11,10,10
+name:arl hua mak,ARL Hua Mak,21,10,10,10
+name:arl hua mak,ARL Hua Mak,22,8,8,8
+name:arl hua mak,ARL Hua Mak,23,8,8,8
+name:arl hua mak,ARL Hua Mak,24,1,1,1
+name:arl lat krabang,ARL Lat Krabang,5,2,2,2
+name:arl lat krabang,ARL Lat Krabang,6,9,9,9
+name:arl lat krabang,ARL Lat Krabang,7,12,10,10
+name:arl lat krabang,ARL Lat Krabang,8,12,10,10
+name:arl lat krabang,ARL Lat Krabang,9,12,10,10
+name:arl lat krabang,ARL Lat Krabang,10,10,10,10
+name:arl lat krabang,ARL Lat Krabang,11,10,10,10
+name:arl lat krabang,ARL Lat Krabang,12,10,10,10
+name:arl lat krabang,ARL Lat Krabang,13,10,10,10
+name:arl lat krabang,ARL Lat Krabang,14,10,10,10
+name:arl lat krabang,ARL Lat Krabang,15,10,10,10
+name:arl lat krabang,ARL Lat Krabang,16,10,10,10
+name:arl lat krabang,ARL Lat Krabang,17,12,10,10
+name:arl lat krabang,ARL Lat Krabang,18,12,10,10
+name:arl lat krabang,ARL Lat Krabang,19,12,10,10
+name:arl lat krabang,ARL Lat Krabang,20,12,10,10
+name:arl lat krabang,ARL Lat Krabang,21,9,9,9
+name:arl lat krabang,ARL Lat Krabang,22,8,8,8
+name:arl lat krabang,ARL Lat Krabang,23,8,8,8
+name:arl lat krabang,ARL Lat Krabang,24,2,2,2
+name:arl makkasan,ARL Makkasan,5,3,3,3
+name:arl makkasan,ARL Makkasan,6,9,8,8
+name:arl makkasan,ARL Makkasan,7,12,10,10
+name:arl makkasan,ARL Makkasan,8,12,10,10
+name:arl makkasan,ARL Makkasan,9,11,10,10
+name:arl makkasan,ARL Makkasan,10,10,10,10
+name:arl makkasan,ARL Makkasan,11,10,10,10
+name:arl makkasan,ARL Makkasan,12,10,10,10
+name:arl makkasan,ARL Makkasan,13,10,10,10
+name:arl makkasan,ARL Makkasan,14,10,10,10
+name:arl makkasan,ARL Makkasan,15,10,10,10
+name:arl makkasan,ARL Makkasan,16,11,10,10
+name:arl makkasan,ARL Makkasan,17,12,10,10
+name:arl makkasan,ARL Makkasan,18,12,10,10
+name:arl makkasan,ARL Makkasan,19,12,10,10
+name:arl makkasan,ARL Makkasan,20,11,10,10
+name:arl makkasan,ARL Makkasan,21,10,10,10
+name:arl makkasan,ARL Makkasan,22,8,8,8
+name:arl makkasan,ARL Makkasan,23,8,8,8
+name:arl makkasan,ARL Makkasan,24,1,1,1
+name:arl phaya thai,ARL Phaya Thai,5,2,2,2
+name:arl phaya thai,ARL Phaya Thai,6,5,5,5
+name:arl phaya thai,ARL Phaya Thai,7,6,5,5
+name:arl phaya thai,ARL Phaya Thai,8,6,5,5
+name:arl phaya thai,ARL Phaya Thai,9,6,5,5
+name:arl phaya thai,ARL Phaya Thai,10,5,5,5
+name:arl phaya thai,ARL Phaya Thai,11,5,5,5
+name:arl phaya thai,ARL Phaya Thai,12,5,5,5
+name:arl phaya thai,ARL Phaya Thai,13,5,5,5
+name:arl phaya thai,ARL Phaya Thai,14,5,5,5
+name:arl phaya thai,ARL Phaya Thai,15,5,5,5
+name:arl phaya thai,ARL Phaya Thai,16,5,5,5
+name:arl phaya thai,ARL Phaya Thai,17,6,5,5
+name:arl phaya thai,ARL Phaya Thai,18,6,5,5
+name:arl phaya thai,ARL Phaya Thai,19,6,5,5
+name:arl phaya thai,ARL Phaya Thai,20,6,5,5
+name:arl phaya thai,ARL Phaya Thai,21,4,4,4
+name:arl phaya thai,ARL Phaya Thai,22,4,4,4
+name:arl phaya thai,ARL Phaya Thai,23,4,4,4
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,5,3,3,3
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,6,9,8,8
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,7,12,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,8,12,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,9,11,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,10,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,11,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,12,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,13,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,14,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,15,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,16,11,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,17,12,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,18,12,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,19,12,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,20,11,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,21,10,10,10
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,22,8,8,8
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,23,8,8,8
+name:arl ramkhamhaeng,ARL Ramkhamhaeng,24,1,1,1
+name:arl ratchaprarop,ARL Ratchaprarop,5,2,2,2
+name:arl ratchaprarop,ARL Ratchaprarop,6,9,9,9
+name:arl ratchaprarop,ARL Ratchaprarop,7,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,8,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,9,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,10,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,11,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,12,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,13,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,14,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,15,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,16,10,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,17,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,18,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,19,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,20,12,10,10
+name:arl ratchaprarop,ARL Ratchaprarop,21,9,9,9
+name:arl ratchaprarop,ARL Ratchaprarop,22,8,8,8
+name:arl ratchaprarop,ARL Ratchaprarop,23,8,8,8
+name:arl ratchaprarop,ARL Ratchaprarop,24,2,2,2
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,5,2,2,2
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,6,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,7,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,8,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,9,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,10,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,11,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,12,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,13,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,14,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,15,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,16,5,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,17,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,18,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,19,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,20,6,5,5
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,21,4,4,4
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,22,4,4,4
+name:arl suvarnabhumi airport,ARL Suvarnabhumi Airport,23,4,4,4
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,6,28,7,7
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,7,34,13,13
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,8,33,20,20
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,9,32,20,20
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,10,35,20,20
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,11,36,21,21
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,12,36,23,23
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,13,35,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,14,35,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,15,36,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,16,38,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,17,37,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,18,25,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,19,25,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,20,33,24,24
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,21,38,22,22
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,22,38,18,18
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,23,36,16,16
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,24,11,9,9
+name:bts 11th infantry regiment,BTS 11th Infantry Regiment,25,3,3,3
+name:bts ari,BTS Ari,6,4,4,4
+name:bts ari,BTS Ari,7,42,16,16
+name:bts ari,BTS Ari,8,43,19,19
+name:bts ari,BTS Ari,9,24,20,20
+name:bts ari,BTS Ari,10,21,20,20
+name:bts ari,BTS Ari,11,18,21,21
+name:bts ari,BTS Ari,12,17,24,24
+name:bts ari,BTS Ari,13,17,24,24
+name:bts ari,BTS Ari,14,18,24,24
+name:bts ari,BTS Ari,15,16,24,24
+name:bts ari,BTS Ari,16,29,24,24
+name:bts ari,BTS Ari,17,46,24,24
+name:bts ari,BTS Ari,18,40,24,24
+name:bts ari,BTS Ari,19,40,24,24
+name:bts ari,BTS Ari,20,22,24,24
+name:bts ari,BTS Ari,21,27,23,23
+name:bts ari,BTS Ari,22,20,17,17
+name:bts ari,BTS Ari,23,15,16,16
+name:bts ari,BTS Ari,24,12,12,12
+name:bts ari,BTS Ari,25,1,0,0
+name:bts asok,BTS Asok,6,3,4,4
+name:bts asok,BTS Asok,7,46,16,16
+name:bts asok,BTS Asok,8,41,20,20
+name:bts asok,BTS Asok,9,22,20,20
+name:bts asok,BTS Asok,10,23,20,20
+name:bts asok,BTS Asok,11,17,20,20
+name:bts asok,BTS Asok,12,17,24,24
+name:bts asok,BTS Asok,13,17,24,24
+name:bts asok,BTS Asok,14,18,24,24
+name:bts asok,BTS Asok,15,17,24,24
+name:bts asok,BTS Asok,16,23,24,24
+name:bts asok,BTS Asok,17,52,24,24
+name:bts asok,BTS Asok,18,40,24,24
+name:bts asok,BTS Asok,19,40,24,24
+name:bts asok,BTS Asok,20,20,24,24
+name:bts asok,BTS Asok,21,29,24,24
+name:bts asok,BTS Asok,22,19,17,17
+name:bts asok,BTS Asok,23,16,15,15
+name:bts asok,BTS Asok,24,12,12,12
+name:bts bang bau,BTS Bang Bau,6,28,7,7
+name:bts bang bau,BTS Bang Bau,7,36,13,13
+name:bts bang bau,BTS Bang Bau,8,31,20,20
+name:bts bang bau,BTS Bang Bau,9,31,20,20
+name:bts bang bau,BTS Bang Bau,10,37,20,20
+name:bts bang bau,BTS Bang Bau,11,34,21,21
+name:bts bang bau,BTS Bang Bau,12,37,23,23
+name:bts bang bau,BTS Bang Bau,13,35,24,24
+name:bts bang bau,BTS Bang Bau,14,35,24,24
+name:bts bang bau,BTS Bang Bau,15,37,24,24
+name:bts bang bau,BTS Bang Bau,16,37,24,24
+name:bts bang bau,BTS Bang Bau,17,37,24,24
+name:bts bang bau,BTS Bang Bau,18,25,24,24
+name:bts bang bau,BTS Bang Bau,19,25,24,24
+name:bts bang bau,BTS Bang Bau,20,32,24,24
+name:bts bang bau,BTS Bang Bau,21,39,22,22
+name:bts bang bau,BTS Bang Bau,22,39,18,18
+name:bts bang bau,BTS Bang Bau,23,34,16,16
+name:bts bang bau,BTS Bang Bau,24,12,9,9
+name:bts bang bau,BTS Bang Bau,25,3,3,3
+name:bts bang chak,BTS Bang Chak,6,6,5,5
+name:bts bang chak,BTS Bang Chak,7,40,15,15
+name:bts bang chak,BTS Bang Chak,8,44,19,19
+name:bts bang chak,BTS Bang Chak,9,25,20,20
+name:bts bang chak,BTS Bang Chak,10,20,20,20
+name:bts bang chak,BTS Bang Chak,11,17,21,21
+name:bts bang chak,BTS Bang Chak,12,17,24,24
+name:bts bang chak,BTS Bang Chak,13,17,24,24
+name:bts bang chak,BTS Bang Chak,14,18,24,24
+name:bts bang chak,BTS Bang Chak,15,17,24,24
+name:bts bang chak,BTS Bang Chak,16,27,24,24
+name:bts bang chak,BTS Bang Chak,17,48,24,24
+name:bts bang chak,BTS Bang Chak,18,40,24,24
+name:bts bang chak,BTS Bang Chak,19,40,24,24
+name:bts bang chak,BTS Bang Chak,20,23,24,24
+name:bts bang chak,BTS Bang Chak,21,24,23,23
+name:bts bang chak,BTS Bang Chak,22,21,17,17
+name:bts bang chak,BTS Bang Chak,23,15,16,16
+name:bts bang chak,BTS Bang Chak,24,11,11,11
+name:bts bang chak,BTS Bang Chak,25,2,1,1
+name:bts bang na,BTS Bang Na,6,7,6,6
+name:bts bang na,BTS Bang Na,7,36,14,14
+name:bts bang na,BTS Bang Na,8,46,20,20
+name:bts bang na,BTS Bang Na,9,28,20,20
+name:bts bang na,BTS Bang Na,10,18,20,20
+name:bts bang na,BTS Bang Na,11,17,21,21
+name:bts bang na,BTS Bang Na,12,17,23,23
+name:bts bang na,BTS Bang Na,13,17,24,24
+name:bts bang na,BTS Bang Na,14,17,24,24
+name:bts bang na,BTS Bang Na,15,17,24,24
+name:bts bang na,BTS Bang Na,16,30,24,24
+name:bts bang na,BTS Bang Na,17,45,24,24
+name:bts bang na,BTS Bang Na,18,40,24,24
+name:bts bang na,BTS Bang Na,19,40,24,24
+name:bts bang na,BTS Bang Na,20,26,24,24
+name:bts bang na,BTS Bang Na,21,21,22,22
+name:bts bang na,BTS Bang Na,22,21,18,18
+name:bts bang na,BTS Bang Na,23,16,16,16
+name:bts bang na,BTS Bang Na,24,10,10,10
+name:bts bang na,BTS Bang Na,25,3,2,2
+name:bts bang wa,BTS Bang Wa,6,10,9,9
+name:bts bang wa,BTS Bang Wa,7,18,9,9
+name:bts bang wa,BTS Bang Wa,8,17,9,9
+name:bts bang wa,BTS Bang Wa,9,10,12,12
+name:bts bang wa,BTS Bang Wa,10,10,11,11
+name:bts bang wa,BTS Bang Wa,11,10,12,12
+name:bts bang wa,BTS Bang Wa,12,10,11,11
+name:bts bang wa,BTS Bang Wa,13,10,11,11
+name:bts bang wa,BTS Bang Wa,14,10,11,11
+name:bts bang wa,BTS Bang Wa,15,10,11,11
+name:bts bang wa,BTS Bang Wa,16,10,11,11
+name:bts bang wa,BTS Bang Wa,17,18,11,11
+name:bts bang wa,BTS Bang Wa,18,17,11,11
+name:bts bang wa,BTS Bang Wa,19,18,11,11
+name:bts bang wa,BTS Bang Wa,20,10,12,12
+name:bts bang wa,BTS Bang Wa,21,10,9,9
+name:bts bang wa,BTS Bang Wa,22,8,8,8
+name:bts bang wa,BTS Bang Wa,23,7,7,7
+name:bts bearing,BTS Bearing,6,8,6,6
+name:bts bearing,BTS Bearing,7,36,15,15
+name:bts bearing,BTS Bearing,8,46,18,18
+name:bts bearing,BTS Bearing,9,28,21,21
+name:bts bearing,BTS Bearing,10,17,20,20
+name:bts bearing,BTS Bearing,11,17,21,21
+name:bts bearing,BTS Bearing,12,17,23,23
+name:bts bearing,BTS Bearing,13,18,24,24
+name:bts bearing,BTS Bearing,14,16,24,24
+name:bts bearing,BTS Bearing,15,18,24,24
+name:bts bearing,BTS Bearing,16,29,24,24
+name:bts bearing,BTS Bearing,17,46,24,24
+name:bts bearing,BTS Bearing,18,40,24,24
+name:bts bearing,BTS Bearing,19,40,24,24
+name:bts bearing,BTS Bearing,20,26,24,24
+name:bts bearing,BTS Bearing,21,21,22,22
+name:bts bearing,BTS Bearing,22,20,18,18
+name:bts bearing,BTS Bearing,23,17,16,16
+name:bts bearing,BTS Bearing,24,9,10,10
+name:bts bearing,BTS Bearing,25,3,2,2
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,6,30,8,8
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,7,31,13,13
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,8,33,18,18
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,9,34,20,20
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,10,32,20,20
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,11,38,22,22
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,12,35,23,23
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,13,36,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,14,36,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,15,35,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,16,36,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,17,36,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,18,28,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,19,25,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,20,35,24,24
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,21,34,21,21
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,22,40,19,19
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,23,35,16,16
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,24,10,8,8
+name:bts bhumibol adulyadej hospital,BTS Bhumibol Adulyadej Hospital,25,5,4,4
+name:bts chang erawan,BTS Chang Erawan,6,9,7,7
+name:bts chang erawan,BTS Chang Erawan,7,30,14,14
+name:bts chang erawan,BTS Chang Erawan,8,32,18,18
+name:bts chang erawan,BTS Chang Erawan,9,16,21,21
+name:bts chang erawan,BTS Chang Erawan,10,14,20,20
+name:bts chang erawan,BTS Chang Erawan,11,19,22,22
+name:bts chang erawan,BTS Chang Erawan,12,17,23,23
+name:bts chang erawan,BTS Chang Erawan,13,17,24,24
+name:bts chang erawan,BTS Chang Erawan,14,17,24,24
+name:bts chang erawan,BTS Chang Erawan,15,17,24,24
+name:bts chang erawan,BTS Chang Erawan,16,28,24,24
+name:bts chang erawan,BTS Chang Erawan,17,35,24,24
+name:bts chang erawan,BTS Chang Erawan,18,26,24,24
+name:bts chang erawan,BTS Chang Erawan,19,24,24,24
+name:bts chang erawan,BTS Chang Erawan,20,15,24,24
+name:bts chang erawan,BTS Chang Erawan,21,17,21,21
+name:bts chang erawan,BTS Chang Erawan,22,21,18,18
+name:bts chang erawan,BTS Chang Erawan,23,17,16,16
+name:bts chang erawan,BTS Chang Erawan,24,9,9,9
+name:bts chang erawan,BTS Chang Erawan,25,4,3,3
+name:bts charoen nakhon,BTS Charoen Nakhon,6,16,16,16
+name:bts charoen nakhon,BTS Charoen Nakhon,7,20,14,14
+name:bts charoen nakhon,BTS Charoen Nakhon,8,20,16,16
+name:bts charoen nakhon,BTS Charoen Nakhon,9,16,14,14
+name:bts charoen nakhon,BTS Charoen Nakhon,10,14,16,16
+name:bts charoen nakhon,BTS Charoen Nakhon,11,16,14,14
+name:bts charoen nakhon,BTS Charoen Nakhon,12,14,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,13,16,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,14,14,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,15,16,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,16,14,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,17,20,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,18,20,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,19,20,20,20
+name:bts charoen nakhon,BTS Charoen Nakhon,20,16,16,16
+name:bts charoen nakhon,BTS Charoen Nakhon,21,14,14,14
+name:bts charoen nakhon,BTS Charoen Nakhon,22,10,10,10
+name:bts charoen nakhon,BTS Charoen Nakhon,23,10,10,10
+name:bts chit lom,BTS Chit Lom,6,3,4,4
+name:bts chit lom,BTS Chit Lom,7,47,16,16
+name:bts chit lom,BTS Chit Lom,8,40,20,20
+name:bts chit lom,BTS Chit Lom,9,21,20,20
+name:bts chit lom,BTS Chit Lom,10,24,20,20
+name:bts chit lom,BTS Chit Lom,11,17,20,20
+name:bts chit lom,BTS Chit Lom,12,17,24,24
+name:bts chit lom,BTS Chit Lom,13,17,24,24
+name:bts chit lom,BTS Chit Lom,14,18,24,24
+name:bts chit lom,BTS Chit Lom,15,16,24,24
+name:bts chit lom,BTS Chit Lom,16,23,24,24
+name:bts chit lom,BTS Chit Lom,17,53,24,24
+name:bts chit lom,BTS Chit Lom,18,40,24,24
+name:bts chit lom,BTS Chit Lom,19,40,24,24
+name:bts chit lom,BTS Chit Lom,20,19,24,24
+name:bts chit lom,BTS Chit Lom,21,29,24,24
+name:bts chit lom,BTS Chit Lom,22,20,17,17
+name:bts chit lom,BTS Chit Lom,23,15,15,15
+name:bts chit lom,BTS Chit Lom,24,13,12,12
+name:bts chong nonsi,BTS Chong Nonsi,6,16,14,14
+name:bts chong nonsi,BTS Chong Nonsi,7,31,17,17
+name:bts chong nonsi,BTS Chong Nonsi,8,34,19,19
+name:bts chong nonsi,BTS Chong Nonsi,9,25,22,22
+name:bts chong nonsi,BTS Chong Nonsi,10,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,11,20,24,24
+name:bts chong nonsi,BTS Chong Nonsi,12,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,13,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,14,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,15,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,16,20,22,22
+name:bts chong nonsi,BTS Chong Nonsi,17,31,22,22
+name:bts chong nonsi,BTS Chong Nonsi,18,34,24,24
+name:bts chong nonsi,BTS Chong Nonsi,19,36,22,22
+name:bts chong nonsi,BTS Chong Nonsi,20,25,22,22
+name:bts chong nonsi,BTS Chong Nonsi,21,20,20,20
+name:bts chong nonsi,BTS Chong Nonsi,22,16,16,16
+name:bts chong nonsi,BTS Chong Nonsi,23,15,15,15
+name:bts chong nonsi,BTS Chong Nonsi,24,3,3,3
+name:bts ekkamai,BTS Ekkamai,6,5,4,4
+name:bts ekkamai,BTS Ekkamai,7,41,16,16
+name:bts ekkamai,BTS Ekkamai,8,43,19,19
+name:bts ekkamai,BTS Ekkamai,9,25,21,21
+name:bts ekkamai,BTS Ekkamai,10,21,20,20
+name:bts ekkamai,BTS Ekkamai,11,17,21,21
+name:bts ekkamai,BTS Ekkamai,12,17,23,23
+name:bts ekkamai,BTS Ekkamai,13,17,24,24
+name:bts ekkamai,BTS Ekkamai,14,18,24,24
+name:bts ekkamai,BTS Ekkamai,15,17,24,24
+name:bts ekkamai,BTS Ekkamai,16,24,24,24
+name:bts ekkamai,BTS Ekkamai,17,50,24,24
+name:bts ekkamai,BTS Ekkamai,18,40,24,24
+name:bts ekkamai,BTS Ekkamai,19,40,24,24
+name:bts ekkamai,BTS Ekkamai,20,23,24,24
+name:bts ekkamai,BTS Ekkamai,21,26,23,23
+name:bts ekkamai,BTS Ekkamai,22,20,17,17
+name:bts ekkamai,BTS Ekkamai,23,16,16,16
+name:bts ekkamai,BTS Ekkamai,24,11,12,12
+name:bts ekkamai,BTS Ekkamai,25,1,0,0
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,6,25,5,5
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,7,41,15,15
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,8,29,20,20
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,9,29,20,20
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,10,37,20,20
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,11,37,21,21
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,12,36,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,13,35,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,14,35,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,15,37,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,16,40,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,17,34,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,18,25,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,19,25,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,20,29,24,24
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,21,41,22,22
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,22,41,17,17
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,23,33,16,16
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,24,13,11,11
+name:bts ha yeak lat phrao,BTS Ha Yeak Lat Phrao,25,2,1,1
+name:bts kasetsart university,BTS Kasetsart University,6,27,6,6
+name:bts kasetsart university,BTS Kasetsart University,7,38,15,15
+name:bts kasetsart university,BTS Kasetsart University,8,29,18,18
+name:bts kasetsart university,BTS Kasetsart University,9,32,21,21
+name:bts kasetsart university,BTS Kasetsart University,10,36,20,20
+name:bts kasetsart university,BTS Kasetsart University,11,36,21,21
+name:bts kasetsart university,BTS Kasetsart University,12,35,23,23
+name:bts kasetsart university,BTS Kasetsart University,13,36,24,24
+name:bts kasetsart university,BTS Kasetsart University,14,37,24,24
+name:bts kasetsart university,BTS Kasetsart University,15,34,24,24
+name:bts kasetsart university,BTS Kasetsart University,16,39,24,24
+name:bts kasetsart university,BTS Kasetsart University,17,37,24,24
+name:bts kasetsart university,BTS Kasetsart University,18,24,24,24
+name:bts kasetsart university,BTS Kasetsart University,19,25,24,24
+name:bts kasetsart university,BTS Kasetsart University,20,31,24,24
+name:bts kasetsart university,BTS Kasetsart University,21,40,22,22
+name:bts kasetsart university,BTS Kasetsart University,22,38,18,18
+name:bts kasetsart university,BTS Kasetsart University,23,36,16,16
+name:bts kasetsart university,BTS Kasetsart University,24,11,10,10
+name:bts kasetsart university,BTS Kasetsart University,25,3,2,2
+name:bts kheha,BTS Kheha,6,12,9,9
+name:bts kheha,BTS Kheha,7,13,9,9
+name:bts kheha,BTS Kheha,8,12,10,10
+name:bts kheha,BTS Kheha,9,14,10,10
+name:bts kheha,BTS Kheha,10,8,10,10
+name:bts kheha,BTS Kheha,11,9,12,12
+name:bts kheha,BTS Kheha,12,8,12,12
+name:bts kheha,BTS Kheha,13,9,12,12
+name:bts kheha,BTS Kheha,14,9,12,12
+name:bts kheha,BTS Kheha,15,8,12,12
+name:bts kheha,BTS Kheha,16,14,12,12
+name:bts kheha,BTS Kheha,17,12,12,12
+name:bts kheha,BTS Kheha,18,12,12,12
+name:bts kheha,BTS Kheha,19,12,12,12
+name:bts kheha,BTS Kheha,20,15,12,12
+name:bts kheha,BTS Kheha,21,10,9,9
+name:bts kheha,BTS Kheha,22,8,8,8
+name:bts kheha,BTS Kheha,23,7,7,7
+name:bts khlong san,BTS Khlong San,6,8,8,8
+name:bts khlong san,BTS Khlong San,7,10,7,7
+name:bts khlong san,BTS Khlong San,8,10,8,8
+name:bts khlong san,BTS Khlong San,9,8,7,7
+name:bts khlong san,BTS Khlong San,10,7,8,8
+name:bts khlong san,BTS Khlong San,11,8,7,7
+name:bts khlong san,BTS Khlong San,12,7,10,10
+name:bts khlong san,BTS Khlong San,13,8,10,10
+name:bts khlong san,BTS Khlong San,14,7,10,10
+name:bts khlong san,BTS Khlong San,15,8,10,10
+name:bts khlong san,BTS Khlong San,16,7,10,10
+name:bts khlong san,BTS Khlong San,17,10,10,10
+name:bts khlong san,BTS Khlong San,18,10,10,10
+name:bts khlong san,BTS Khlong San,19,10,10,10
+name:bts khlong san,BTS Khlong San,20,8,8,8
+name:bts khlong san,BTS Khlong San,21,7,7,7
+name:bts khlong san,BTS Khlong San,22,5,5,5
+name:bts khlong san,BTS Khlong San,23,5,5,5
+name:bts khrung thon buri,BTS Khrung Thon Buri,6,8,8,8
+name:bts khrung thon buri,BTS Khrung Thon Buri,7,10,7,7
+name:bts khrung thon buri,BTS Khrung Thon Buri,8,10,8,8
+name:bts khrung thon buri,BTS Khrung Thon Buri,9,8,7,7
+name:bts khrung thon buri,BTS Khrung Thon Buri,10,7,8,8
+name:bts khrung thon buri,BTS Khrung Thon Buri,11,8,7,7
+name:bts khrung thon buri,BTS Khrung Thon Buri,12,7,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,13,8,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,14,7,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,15,8,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,16,7,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,17,10,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,18,10,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,19,10,10,10
+name:bts khrung thon buri,BTS Khrung Thon Buri,20,8,8,8
+name:bts khrung thon buri,BTS Khrung Thon Buri,21,7,7,7
+name:bts khrung thon buri,BTS Khrung Thon Buri,22,5,5,5
+name:bts khrung thon buri,BTS Khrung Thon Buri,23,5,5,5
+name:bts khu khot,BTS Khu Khot,6,25,9,9
+name:bts khu khot,BTS Khu Khot,7,13,9,9
+name:bts khu khot,BTS Khu Khot,8,13,10,10
+name:bts khu khot,BTS Khu Khot,9,23,10,10
+name:bts khu khot,BTS Khu Khot,10,17,10,10
+name:bts khu khot,BTS Khu Khot,11,18,12,12
+name:bts khu khot,BTS Khu Khot,12,17,12,12
+name:bts khu khot,BTS Khu Khot,13,19,12,12
+name:bts khu khot,BTS Khu Khot,14,18,12,12
+name:bts khu khot,BTS Khu Khot,15,17,12,12
+name:bts khu khot,BTS Khu Khot,16,19,12,12
+name:bts khu khot,BTS Khu Khot,17,12,12,12
+name:bts khu khot,BTS Khu Khot,18,12,12,12
+name:bts khu khot,BTS Khu Khot,19,13,12,12
+name:bts khu khot,BTS Khu Khot,20,25,12,12
+name:bts khu khot,BTS Khu Khot,21,19,9,9
+name:bts khu khot,BTS Khu Khot,22,17,8,8
+name:bts khu khot,BTS Khu Khot,23,15,7,7
+name:bts krung thon buri,BTS Krung Thon Buri,6,16,13,13
+name:bts krung thon buri,BTS Krung Thon Buri,7,31,18,18
+name:bts krung thon buri,BTS Krung Thon Buri,8,35,18,18
+name:bts krung thon buri,BTS Krung Thon Buri,9,24,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,10,20,23,23
+name:bts krung thon buri,BTS Krung Thon Buri,11,20,23,23
+name:bts krung thon buri,BTS Krung Thon Buri,12,20,23,23
+name:bts krung thon buri,BTS Krung Thon Buri,13,20,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,14,20,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,15,20,23,23
+name:bts krung thon buri,BTS Krung Thon Buri,16,20,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,17,31,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,18,35,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,19,34,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,20,26,22,22
+name:bts krung thon buri,BTS Krung Thon Buri,21,20,20,20
+name:bts krung thon buri,BTS Krung Thon Buri,22,17,18,18
+name:bts krung thon buri,BTS Krung Thon Buri,23,14,14,14
+name:bts krung thon buri,BTS Krung Thon Buri,24,3,3,3
+name:bts mo chit,BTS Mo Chit,6,18,4,4
+name:bts mo chit,BTS Mo Chit,7,50,16,16
+name:bts mo chit,BTS Mo Chit,8,36,19,19
+name:bts mo chit,BTS Mo Chit,9,17,21,21
+name:bts mo chit,BTS Mo Chit,10,30,20,20
+name:bts mo chit,BTS Mo Chit,11,26,21,21
+name:bts mo chit,BTS Mo Chit,12,26,23,23
+name:bts mo chit,BTS Mo Chit,13,28,24,24
+name:bts mo chit,BTS Mo Chit,14,25,24,24
+name:bts mo chit,BTS Mo Chit,15,27,24,24
+name:bts mo chit,BTS Mo Chit,16,40,24,24
+name:bts mo chit,BTS Mo Chit,17,44,24,24
+name:bts mo chit,BTS Mo Chit,18,32,24,24
+name:bts mo chit,BTS Mo Chit,19,33,24,24
+name:bts mo chit,BTS Mo Chit,20,16,24,24
+name:bts mo chit,BTS Mo Chit,21,34,22,22
+name:bts mo chit,BTS Mo Chit,22,29,18,18
+name:bts mo chit,BTS Mo Chit,23,24,16,16
+name:bts mo chit,BTS Mo Chit,24,12,11,11
+name:bts mo chit,BTS Mo Chit,25,1,1,1
+name:bts nana,BTS Nana,6,2,3,3
+name:bts nana,BTS Nana,7,46,18,18
+name:bts nana,BTS Nana,8,41,19,19
+name:bts nana,BTS Nana,9,22,20,20
+name:bts nana,BTS Nana,10,24,20,20
+name:bts nana,BTS Nana,11,17,20,20
+name:bts nana,BTS Nana,12,17,24,24
+name:bts nana,BTS Nana,13,17,24,24
+name:bts nana,BTS Nana,14,17,24,24
+name:bts nana,BTS Nana,15,17,24,24
+name:bts nana,BTS Nana,16,22,24,24
+name:bts nana,BTS Nana,17,53,24,24
+name:bts nana,BTS Nana,18,40,24,24
+name:bts nana,BTS Nana,19,40,24,24
+name:bts nana,BTS Nana,20,20,24,24
+name:bts nana,BTS Nana,21,29,23,23
+name:bts nana,BTS Nana,22,20,18,18
+name:bts nana,BTS Nana,23,15,15,15
+name:bts nana,BTS Nana,24,13,12,12
+name:bts national stadium,BTS National Stadium,6,10,9,9
+name:bts national stadium,BTS National Stadium,7,18,9,9
+name:bts national stadium,BTS National Stadium,8,17,9,9
+name:bts national stadium,BTS National Stadium,9,10,12,12
+name:bts national stadium,BTS National Stadium,10,10,11,11
+name:bts national stadium,BTS National Stadium,11,10,12,12
+name:bts national stadium,BTS National Stadium,12,10,11,11
+name:bts national stadium,BTS National Stadium,13,10,11,11
+name:bts national stadium,BTS National Stadium,14,10,11,11
+name:bts national stadium,BTS National Stadium,15,10,11,11
+name:bts national stadium,BTS National Stadium,16,10,11,11
+name:bts national stadium,BTS National Stadium,17,18,11,11
+name:bts national stadium,BTS National Stadium,18,17,11,11
+name:bts national stadium,BTS National Stadium,19,18,11,11
+name:bts national stadium,BTS National Stadium,20,10,12,12
+name:bts national stadium,BTS National Stadium,21,10,9,9
+name:bts national stadium,BTS National Stadium,22,8,8,8
+name:bts national stadium,BTS National Stadium,23,7,7,7
+name:bts on nut,BTS On Nut,6,5,4,4
+name:bts on nut,BTS On Nut,7,41,17,17
+name:bts on nut,BTS On Nut,8,44,18,18
+name:bts on nut,BTS On Nut,9,25,21,21
+name:bts on nut,BTS On Nut,10,20,20,20
+name:bts on nut,BTS On Nut,11,17,21,21
+name:bts on nut,BTS On Nut,12,17,23,23
+name:bts on nut,BTS On Nut,13,17,24,24
+name:bts on nut,BTS On Nut,14,18,24,24
+name:bts on nut,BTS On Nut,15,16,24,24
+name:bts on nut,BTS On Nut,16,27,24,24
+name:bts on nut,BTS On Nut,17,49,24,24
+name:bts on nut,BTS On Nut,18,40,24,24
+name:bts on nut,BTS On Nut,19,40,24,24
+name:bts on nut,BTS On Nut,20,23,24,24
+name:bts on nut,BTS On Nut,21,25,22,22
+name:bts on nut,BTS On Nut,22,20,19,19
+name:bts on nut,BTS On Nut,23,15,15,15
+name:bts on nut,BTS On Nut,24,12,11,11
+name:bts on nut,BTS On Nut,25,1,1,1
+name:bts pak nam,BTS Pak Nam,6,11,8,8
+name:bts pak nam,BTS Pak Nam,7,27,12,12
+name:bts pak nam,BTS Pak Nam,8,33,20,20
+name:bts pak nam,BTS Pak Nam,9,16,20,20
+name:bts pak nam,BTS Pak Nam,10,14,20,20
+name:bts pak nam,BTS Pak Nam,11,19,22,22
+name:bts pak nam,BTS Pak Nam,12,17,23,23
+name:bts pak nam,BTS Pak Nam,13,18,24,24
+name:bts pak nam,BTS Pak Nam,14,16,24,24
+name:bts pak nam,BTS Pak Nam,15,18,24,24
+name:bts pak nam,BTS Pak Nam,16,26,24,24
+name:bts pak nam,BTS Pak Nam,17,35,24,24
+name:bts pak nam,BTS Pak Nam,18,27,24,24
+name:bts pak nam,BTS Pak Nam,19,24,24,24
+name:bts pak nam,BTS Pak Nam,20,16,24,24
+name:bts pak nam,BTS Pak Nam,21,16,21,21
+name:bts pak nam,BTS Pak Nam,22,22,18,18
+name:bts pak nam,BTS Pak Nam,23,16,16,16
+name:bts pak nam,BTS Pak Nam,24,8,8,8
+name:bts pak nam,BTS Pak Nam,25,5,4,4
+name:bts phahon yothin,BTS Phahon Yothin,6,26,5,5
+name:bts phahon yothin,BTS Phahon Yothin,7,40,16,16
+name:bts phahon yothin,BTS Phahon Yothin,8,28,18,18
+name:bts phahon yothin,BTS Phahon Yothin,9,32,21,21
+name:bts phahon yothin,BTS Phahon Yothin,10,36,20,20
+name:bts phahon yothin,BTS Phahon Yothin,11,36,21,21
+name:bts phahon yothin,BTS Phahon Yothin,12,34,23,23
+name:bts phahon yothin,BTS Phahon Yothin,13,38,24,24
+name:bts phahon yothin,BTS Phahon Yothin,14,35,24,24
+name:bts phahon yothin,BTS Phahon Yothin,15,35,24,24
+name:bts phahon yothin,BTS Phahon Yothin,16,39,24,24
+name:bts phahon yothin,BTS Phahon Yothin,17,37,24,24
+name:bts phahon yothin,BTS Phahon Yothin,18,24,24,24
+name:bts phahon yothin,BTS Phahon Yothin,19,25,24,24
+name:bts phahon yothin,BTS Phahon Yothin,20,30,24,24
+name:bts phahon yothin,BTS Phahon Yothin,21,42,22,22
+name:bts phahon yothin,BTS Phahon Yothin,22,37,19,19
+name:bts phahon yothin,BTS Phahon Yothin,23,35,15,15
+name:bts phahon yothin,BTS Phahon Yothin,24,13,10,10
+name:bts phahon yothin,BTS Phahon Yothin,25,2,2,2
+name:bts phahonyothin,BTS Phahonyothin,6,28,7,7
+name:bts phahonyothin,BTS Phahonyothin,7,35,13,13
+name:bts phahonyothin,BTS Phahonyothin,8,31,19,19
+name:bts phahonyothin,BTS Phahonyothin,9,33,20,20
+name:bts phahonyothin,BTS Phahonyothin,10,34,20,20
+name:bts phahonyothin,BTS Phahonyothin,11,36,22,22
+name:bts phahonyothin,BTS Phahonyothin,12,36,23,23
+name:bts phahonyothin,BTS Phahonyothin,13,36,24,24
+name:bts phahonyothin,BTS Phahonyothin,14,35,24,24
+name:bts phahonyothin,BTS Phahonyothin,15,36,24,24
+name:bts phahonyothin,BTS Phahonyothin,16,37,24,24
+name:bts phahonyothin,BTS Phahonyothin,17,37,24,24
+name:bts phahonyothin,BTS Phahonyothin,18,26,24,24
+name:bts phahonyothin,BTS Phahonyothin,19,24,24,24
+name:bts phahonyothin,BTS Phahonyothin,20,34,24,24
+name:bts phahonyothin,BTS Phahonyothin,21,36,21,21
+name:bts phahonyothin,BTS Phahonyothin,22,40,18,18
+name:bts phahonyothin,BTS Phahonyothin,23,35,17,17
+name:bts phahonyothin,BTS Phahonyothin,24,11,8,8
+name:bts phahonyothin,BTS Phahonyothin,25,4,4,4
+name:bts phaya thai,BTS Phaya Thai,6,3,4,4
+name:bts phaya thai,BTS Phaya Thai,7,46,16,16
+name:bts phaya thai,BTS Phaya Thai,8,41,20,20
+name:bts phaya thai,BTS Phaya Thai,9,21,20,20
+name:bts phaya thai,BTS Phaya Thai,10,24,20,20
+name:bts phaya thai,BTS Phaya Thai,11,17,21,21
+name:bts phaya thai,BTS Phaya Thai,12,18,24,24
+name:bts phaya thai,BTS Phaya Thai,13,16,24,24
+name:bts phaya thai,BTS Phaya Thai,14,18,24,24
+name:bts phaya thai,BTS Phaya Thai,15,16,24,24
+name:bts phaya thai,BTS Phaya Thai,16,26,24,24
+name:bts phaya thai,BTS Phaya Thai,17,50,24,24
+name:bts phaya thai,BTS Phaya Thai,18,40,24,24
+name:bts phaya thai,BTS Phaya Thai,19,40,24,24
+name:bts phaya thai,BTS Phaya Thai,20,19,24,24
+name:bts phaya thai,BTS Phaya Thai,21,29,23,23
+name:bts phaya thai,BTS Phaya Thai,22,20,17,17
+name:bts phaya thai,BTS Phaya Thai,23,15,15,15
+name:bts phaya thai,BTS Phaya Thai,24,13,12,12
+name:bts phloen chit,BTS Phloen Chit,6,3,3,3
+name:bts phloen chit,BTS Phloen Chit,7,46,18,18
+name:bts phloen chit,BTS Phloen Chit,8,40,18,18
+name:bts phloen chit,BTS Phloen Chit,9,23,20,20
+name:bts phloen chit,BTS Phloen Chit,10,23,20,20
+name:bts phloen chit,BTS Phloen Chit,11,18,22,22
+name:bts phloen chit,BTS Phloen Chit,12,16,24,24
+name:bts phloen chit,BTS Phloen Chit,13,18,24,24
+name:bts phloen chit,BTS Phloen Chit,14,16,24,24
+name:bts phloen chit,BTS Phloen Chit,15,18,24,24
+name:bts phloen chit,BTS Phloen Chit,16,22,24,24
+name:bts phloen chit,BTS Phloen Chit,17,52,24,24
+name:bts phloen chit,BTS Phloen Chit,18,40,24,24
+name:bts phloen chit,BTS Phloen Chit,19,40,24,24
+name:bts phloen chit,BTS Phloen Chit,20,21,24,24
+name:bts phloen chit,BTS Phloen Chit,21,29,22,22
+name:bts phloen chit,BTS Phloen Chit,22,20,18,18
+name:bts phloen chit,BTS Phloen Chit,23,14,15,15
+name:bts phloen chit,BTS Phloen Chit,24,13,12,12
+name:bts pho nimit,BTS Pho Nimit,6,16,14,14
+name:bts pho nimit,BTS Pho Nimit,7,31,17,17
+name:bts pho nimit,BTS Pho Nimit,8,35,19,19
+name:bts pho nimit,BTS Pho Nimit,9,24,21,21
+name:bts pho nimit,BTS Pho Nimit,10,20,23,23
+name:bts pho nimit,BTS Pho Nimit,11,20,23,23
+name:bts pho nimit,BTS Pho Nimit,12,20,23,23
+name:bts pho nimit,BTS Pho Nimit,13,20,23,23
+name:bts pho nimit,BTS Pho Nimit,14,20,22,22
+name:bts pho nimit,BTS Pho Nimit,15,20,22,22
+name:bts pho nimit,BTS Pho Nimit,16,20,22,22
+name:bts pho nimit,BTS Pho Nimit,17,31,22,22
+name:bts pho nimit,BTS Pho Nimit,18,35,22,22
+name:bts pho nimit,BTS Pho Nimit,19,35,22,22
+name:bts pho nimit,BTS Pho Nimit,20,25,22,22
+name:bts pho nimit,BTS Pho Nimit,21,20,21,21
+name:bts pho nimit,BTS Pho Nimit,22,16,16,16
+name:bts pho nimit,BTS Pho Nimit,23,16,16,16
+name:bts pho nimit,BTS Pho Nimit,24,2,2,2
+name:bts phra khanong,BTS Phra Khanong,6,5,4,4
+name:bts phra khanong,BTS Phra Khanong,7,42,17,17
+name:bts phra khanong,BTS Phra Khanong,8,43,18,18
+name:bts phra khanong,BTS Phra Khanong,9,24,21,21
+name:bts phra khanong,BTS Phra Khanong,10,21,20,20
+name:bts phra khanong,BTS Phra Khanong,11,18,20,20
+name:bts phra khanong,BTS Phra Khanong,12,16,24,24
+name:bts phra khanong,BTS Phra Khanong,13,18,24,24
+name:bts phra khanong,BTS Phra Khanong,14,16,24,24
+name:bts phra khanong,BTS Phra Khanong,15,18,24,24
+name:bts phra khanong,BTS Phra Khanong,16,24,24,24
+name:bts phra khanong,BTS Phra Khanong,17,51,24,24
+name:bts phra khanong,BTS Phra Khanong,18,40,24,24
+name:bts phra khanong,BTS Phra Khanong,19,40,24,24
+name:bts phra khanong,BTS Phra Khanong,20,22,24,24
+name:bts phra khanong,BTS Phra Khanong,21,25,23,23
+name:bts phra khanong,BTS Phra Khanong,22,20,18,18
+name:bts phra khanong,BTS Phra Khanong,23,16,15,15
+name:bts phra khanong,BTS Phra Khanong,24,12,11,11
+name:bts phra khanong,BTS Phra Khanong,25,1,1,1
+name:bts phraek sa,BTS Phraek Sa,6,12,8,8
+name:bts phraek sa,BTS Phraek Sa,7,25,12,12
+name:bts phraek sa,BTS Phraek Sa,8,34,20,20
+name:bts phraek sa,BTS Phraek Sa,9,17,20,20
+name:bts phraek sa,BTS Phraek Sa,10,13,20,20
+name:bts phraek sa,BTS Phraek Sa,11,19,22,22
+name:bts phraek sa,BTS Phraek Sa,12,17,23,23
+name:bts phraek sa,BTS Phraek Sa,13,17,24,24
+name:bts phraek sa,BTS Phraek Sa,14,17,24,24
+name:bts phraek sa,BTS Phraek Sa,15,18,24,24
+name:bts phraek sa,BTS Phraek Sa,16,25,24,24
+name:bts phraek sa,BTS Phraek Sa,17,35,24,24
+name:bts phraek sa,BTS Phraek Sa,18,28,24,24
+name:bts phraek sa,BTS Phraek Sa,19,24,24,24
+name:bts phraek sa,BTS Phraek Sa,20,17,24,24
+name:bts phraek sa,BTS Phraek Sa,21,15,20,20
+name:bts phraek sa,BTS Phraek Sa,22,21,18,18
+name:bts phraek sa,BTS Phraek Sa,23,17,17,17
+name:bts phraek sa,BTS Phraek Sa,24,8,8,8
+name:bts phraek sa,BTS Phraek Sa,25,5,4,4
+name:bts phrom phong,BTS Phrom Phong,6,4,3,3
+name:bts phrom phong,BTS Phrom Phong,7,43,17,17
+name:bts phrom phong,BTS Phrom Phong,8,42,19,19
+name:bts phrom phong,BTS Phrom Phong,9,23,20,20
+name:bts phrom phong,BTS Phrom Phong,10,23,20,20
+name:bts phrom phong,BTS Phrom Phong,11,17,21,21
+name:bts phrom phong,BTS Phrom Phong,12,17,24,24
+name:bts phrom phong,BTS Phrom Phong,13,18,24,24
+name:bts phrom phong,BTS Phrom Phong,14,16,24,24
+name:bts phrom phong,BTS Phrom Phong,15,18,24,24
+name:bts phrom phong,BTS Phrom Phong,16,21,24,24
+name:bts phrom phong,BTS Phrom Phong,17,53,24,24
+name:bts phrom phong,BTS Phrom Phong,18,40,24,24
+name:bts phrom phong,BTS Phrom Phong,19,40,24,24
+name:bts phrom phong,BTS Phrom Phong,20,21,24,24
+name:bts phrom phong,BTS Phrom Phong,21,28,23,23
+name:bts phrom phong,BTS Phrom Phong,22,19,18,18
+name:bts phrom phong,BTS Phrom Phong,23,16,15,15
+name:bts phrom phong,BTS Phrom Phong,24,13,12,12
+name:bts pu chao,BTS Pu Chao,6,9,7,7
+name:bts pu chao,BTS Pu Chao,7,31,13,13
+name:bts pu chao,BTS Pu Chao,8,31,20,20
+name:bts pu chao,BTS Pu Chao,9,15,20,20
+name:bts pu chao,BTS Pu Chao,10,16,20,20
+name:bts pu chao,BTS Pu Chao,11,18,21,21
+name:bts pu chao,BTS Pu Chao,12,17,23,23
+name:bts pu chao,BTS Pu Chao,13,18,24,24
+name:bts pu chao,BTS Pu Chao,14,16,24,24
+name:bts pu chao,BTS Pu Chao,15,18,24,24
+name:bts pu chao,BTS Pu Chao,16,28,24,24
+name:bts pu chao,BTS Pu Chao,17,35,24,24
+name:bts pu chao,BTS Pu Chao,18,25,24,24
+name:bts pu chao,BTS Pu Chao,19,24,24,24
+name:bts pu chao,BTS Pu Chao,20,14,24,24
+name:bts pu chao,BTS Pu Chao,21,19,22,22
+name:bts pu chao,BTS Pu Chao,22,21,18,18
+name:bts pu chao,BTS Pu Chao,23,16,16,16
+name:bts pu chao,BTS Pu Chao,24,9,9,9
+name:bts pu chao,BTS Pu Chao,25,4,3,3
+name:bts punnawithi,BTS Punnawithi,6,6,5,5
+name:bts punnawithi,BTS Punnawithi,7,38,15,15
+name:bts punnawithi,BTS Punnawithi,8,45,20,20
+name:bts punnawithi,BTS Punnawithi,9,27,20,20
+name:bts punnawithi,BTS Punnawithi,10,19,20,20
+name:bts punnawithi,BTS Punnawithi,11,17,21,21
+name:bts punnawithi,BTS Punnawithi,12,17,24,24
+name:bts punnawithi,BTS Punnawithi,13,18,24,24
+name:bts punnawithi,BTS Punnawithi,14,16,24,24
+name:bts punnawithi,BTS Punnawithi,15,18,24,24
+name:bts punnawithi,BTS Punnawithi,16,27,24,24
+name:bts punnawithi,BTS Punnawithi,17,47,24,24
+name:bts punnawithi,BTS Punnawithi,18,40,24,24
+name:bts punnawithi,BTS Punnawithi,19,40,24,24
+name:bts punnawithi,BTS Punnawithi,20,25,24,24
+name:bts punnawithi,BTS Punnawithi,21,22,22,22
+name:bts punnawithi,BTS Punnawithi,22,21,17,17
+name:bts punnawithi,BTS Punnawithi,23,16,16,16
+name:bts punnawithi,BTS Punnawithi,24,11,11,11
+name:bts punnawithi,BTS Punnawithi,25,2,1,1
+name:bts ratchadamri,BTS Ratchadamri,6,16,13,13
+name:bts ratchadamri,BTS Ratchadamri,7,30,18,18
+name:bts ratchadamri,BTS Ratchadamri,8,36,18,18
+name:bts ratchadamri,BTS Ratchadamri,9,24,23,23
+name:bts ratchadamri,BTS Ratchadamri,10,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,11,20,24,24
+name:bts ratchadamri,BTS Ratchadamri,12,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,13,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,14,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,15,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,16,20,22,22
+name:bts ratchadamri,BTS Ratchadamri,17,30,22,22
+name:bts ratchadamri,BTS Ratchadamri,18,36,22,22
+name:bts ratchadamri,BTS Ratchadamri,19,34,24,24
+name:bts ratchadamri,BTS Ratchadamri,20,26,22,22
+name:bts ratchadamri,BTS Ratchadamri,21,20,19,19
+name:bts ratchadamri,BTS Ratchadamri,22,16,17,17
+name:bts ratchadamri,BTS Ratchadamri,23,15,15,15
+name:bts ratchadamri,BTS Ratchadamri,24,3,3,3
+name:bts ratchathewi,BTS Ratchathewi,6,3,3,3
+name:bts ratchathewi,BTS Ratchathewi,7,47,17,17
+name:bts ratchathewi,BTS Ratchathewi,8,40,20,20
+name:bts ratchathewi,BTS Ratchathewi,9,22,20,20
+name:bts ratchathewi,BTS Ratchathewi,10,23,20,20
+name:bts ratchathewi,BTS Ratchathewi,11,17,20,20
+name:bts ratchathewi,BTS Ratchathewi,12,17,24,24
+name:bts ratchathewi,BTS Ratchathewi,13,18,24,24
+name:bts ratchathewi,BTS Ratchathewi,14,16,24,24
+name:bts ratchathewi,BTS Ratchathewi,15,18,24,24
+name:bts ratchathewi,BTS Ratchathewi,16,25,24,24
+name:bts ratchathewi,BTS Ratchathewi,17,50,24,24
+name:bts ratchathewi,BTS Ratchathewi,18,40,24,24
+name:bts ratchathewi,BTS Ratchathewi,19,40,24,24
+name:bts ratchathewi,BTS Ratchathewi,20,20,24,24
+name:bts ratchathewi,BTS Ratchathewi,21,29,23,23
+name:bts ratchathewi,BTS Ratchathewi,22,20,18,18
+name:bts ratchathewi,BTS Ratchathewi,23,14,15,15
+name:bts ratchathewi,BTS Ratchathewi,24,13,12,12
+name:bts ratchayothin,BTS Ratchayothin,6,26,5,5
+name:bts ratchayothin,BTS Ratchayothin,7,39,15,15
+name:bts ratchayothin,BTS Ratchayothin,8,29,19,19
+name:bts ratchayothin,BTS Ratchayothin,9,31,20,20
+name:bts ratchayothin,BTS Ratchayothin,10,38,20,20
+name:bts ratchayothin,BTS Ratchayothin,11,34,21,21
+name:bts ratchayothin,BTS Ratchayothin,12,36,24,24
+name:bts ratchayothin,BTS Ratchayothin,13,36,24,24
+name:bts ratchayothin,BTS Ratchayothin,14,36,24,24
+name:bts ratchayothin,BTS Ratchayothin,15,35,24,24
+name:bts ratchayothin,BTS Ratchayothin,16,39,24,24
+name:bts ratchayothin,BTS Ratchayothin,17,36,24,24
+name:bts ratchayothin,BTS Ratchayothin,18,25,24,24
+name:bts ratchayothin,BTS Ratchayothin,19,25,24,24
+name:bts ratchayothin,BTS Ratchayothin,20,30,24,24
+name:bts ratchayothin,BTS Ratchayothin,21,41,22,22
+name:bts ratchayothin,BTS Ratchayothin,22,39,18,18
+name:bts ratchayothin,BTS Ratchayothin,23,33,16,16
+name:bts ratchayothin,BTS Ratchayothin,24,14,10,10
+name:bts ratchayothin,BTS Ratchayothin,25,2,2,2
+name:bts royal forest department,BTS Royal Forest Department,6,28,6,6
+name:bts royal forest department,BTS Royal Forest Department,7,35,15,15
+name:bts royal forest department,BTS Royal Forest Department,8,32,18,18
+name:bts royal forest department,BTS Royal Forest Department,9,31,20,20
+name:bts royal forest department,BTS Royal Forest Department,10,37,20,20
+name:bts royal forest department,BTS Royal Forest Department,11,35,22,22
+name:bts royal forest department,BTS Royal Forest Department,12,35,24,24
+name:bts royal forest department,BTS Royal Forest Department,13,36,24,24
+name:bts royal forest department,BTS Royal Forest Department,14,36,24,24
+name:bts royal forest department,BTS Royal Forest Department,15,35,24,24
+name:bts royal forest department,BTS Royal Forest Department,16,39,24,24
+name:bts royal forest department,BTS Royal Forest Department,17,36,24,24
+name:bts royal forest department,BTS Royal Forest Department,18,25,24,24
+name:bts royal forest department,BTS Royal Forest Department,19,25,24,24
+name:bts royal forest department,BTS Royal Forest Department,20,32,24,24
+name:bts royal forest department,BTS Royal Forest Department,21,39,21,21
+name:bts royal forest department,BTS Royal Forest Department,22,39,19,19
+name:bts royal forest department,BTS Royal Forest Department,23,34,15,15
+name:bts royal forest department,BTS Royal Forest Department,24,12,9,9
+name:bts royal forest department,BTS Royal Forest Department,25,3,3,3
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,6,30,8,8
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,7,30,12,12
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,8,35,20,20
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,9,33,20,20
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,10,32,20,20
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,11,37,21,21
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,12,37,23,23
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,13,35,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,14,35,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,15,36,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,16,37,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,17,35,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,18,27,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,19,26,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,20,35,24,24
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,21,34,21,21
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,22,40,18,18
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,23,35,17,17
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,24,10,8,8
+name:bts royal thai air force museum,BTS Royal Thai Air Force Museum,25,5,4,4
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,6,10,7,7
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,7,29,13,13
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,8,32,20,20
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,9,16,20,20
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,10,15,20,20
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,11,18,21,21
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,12,17,23,23
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,13,17,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,14,17,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,15,18,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,16,27,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,17,35,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,18,26,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,19,24,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,20,16,24,24
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,21,17,21,21
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,22,21,19,19
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,23,16,16,16
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,24,9,8,8
+name:bts royal thai naval academy,BTS Royal Thai Naval Academy,25,4,4,4
+name:bts sai luat,BTS Sai Luat,6,12,9,9
+name:bts sai luat,BTS Sai Luat,7,25,11,11
+name:bts sai luat,BTS Sai Luat,8,34,20,20
+name:bts sai luat,BTS Sai Luat,9,18,19,19
+name:bts sai luat,BTS Sai Luat,10,11,20,20
+name:bts sai luat,BTS Sai Luat,11,20,22,22
+name:bts sai luat,BTS Sai Luat,12,17,23,23
+name:bts sai luat,BTS Sai Luat,13,18,24,24
+name:bts sai luat,BTS Sai Luat,14,16,24,24
+name:bts sai luat,BTS Sai Luat,15,18,24,24
+name:bts sai luat,BTS Sai Luat,16,25,24,24
+name:bts sai luat,BTS Sai Luat,17,34,24,24
+name:bts sai luat,BTS Sai Luat,18,29,24,24
+name:bts sai luat,BTS Sai Luat,19,24,24,24
+name:bts sai luat,BTS Sai Luat,20,18,24,24
+name:bts sai luat,BTS Sai Luat,21,13,21,21
+name:bts sai luat,BTS Sai Luat,22,22,19,19
+name:bts sai luat,BTS Sai Luat,23,17,16,16
+name:bts sai luat,BTS Sai Luat,24,7,7,7
+name:bts sai luat,BTS Sai Luat,25,6,5,5
+name:bts sai yud,BTS Sai Yud,6,29,8,8
+name:bts sai yud,BTS Sai Yud,7,32,12,12
+name:bts sai yud,BTS Sai Yud,8,34,20,20
+name:bts sai yud,BTS Sai Yud,9,32,20,20
+name:bts sai yud,BTS Sai Yud,10,33,20,20
+name:bts sai yud,BTS Sai Yud,11,38,21,21
+name:bts sai yud,BTS Sai Yud,12,36,23,23
+name:bts sai yud,BTS Sai Yud,13,35,24,24
+name:bts sai yud,BTS Sai Yud,14,35,24,24
+name:bts sai yud,BTS Sai Yud,15,35,24,24
+name:bts sai yud,BTS Sai Yud,16,39,24,24
+name:bts sai yud,BTS Sai Yud,17,35,24,24
+name:bts sai yud,BTS Sai Yud,18,27,24,24
+name:bts sai yud,BTS Sai Yud,19,25,24,24
+name:bts sai yud,BTS Sai Yud,20,34,24,24
+name:bts sai yud,BTS Sai Yud,21,35,22,22
+name:bts sai yud,BTS Sai Yud,22,41,18,18
+name:bts sai yud,BTS Sai Yud,23,34,16,16
+name:bts sai yud,BTS Sai Yud,24,11,8,8
+name:bts sai yud,BTS Sai Yud,25,4,4,4
+name:bts saint louis,BTS Saint Louis,6,15,13,13
+name:bts saint louis,BTS Saint Louis,7,32,18,18
+name:bts saint louis,BTS Saint Louis,8,35,18,18
+name:bts saint louis,BTS Saint Louis,9,23,22,22
+name:bts saint louis,BTS Saint Louis,10,20,22,22
+name:bts saint louis,BTS Saint Louis,11,20,24,24
+name:bts saint louis,BTS Saint Louis,12,20,22,22
+name:bts saint louis,BTS Saint Louis,13,20,23,23
+name:bts saint louis,BTS Saint Louis,14,20,23,23
+name:bts saint louis,BTS Saint Louis,15,20,22,22
+name:bts saint louis,BTS Saint Louis,16,20,22,22
+name:bts saint louis,BTS Saint Louis,17,32,22,22
+name:bts saint louis,BTS Saint Louis,18,35,22,22
+name:bts saint louis,BTS Saint Louis,19,34,22,22
+name:bts saint louis,BTS Saint Louis,20,25,22,22
+name:bts saint louis,BTS Saint Louis,21,20,20,20
+name:bts saint louis,BTS Saint Louis,22,17,17,17
+name:bts saint louis,BTS Saint Louis,23,15,15,15
+name:bts saint louis,BTS Saint Louis,24,3,3,3
+name:bts sala daeng,BTS Sala Daeng,6,16,14,14
+name:bts sala daeng,BTS Sala Daeng,7,31,17,17
+name:bts sala daeng,BTS Sala Daeng,8,35,19,19
+name:bts sala daeng,BTS Sala Daeng,9,24,21,21
+name:bts sala daeng,BTS Sala Daeng,10,20,22,22
+name:bts sala daeng,BTS Sala Daeng,11,20,24,24
+name:bts sala daeng,BTS Sala Daeng,12,20,22,22
+name:bts sala daeng,BTS Sala Daeng,13,20,23,23
+name:bts sala daeng,BTS Sala Daeng,14,20,23,23
+name:bts sala daeng,BTS Sala Daeng,15,20,22,22
+name:bts sala daeng,BTS Sala Daeng,16,20,22,22
+name:bts sala daeng,BTS Sala Daeng,17,31,22,22
+name:bts sala daeng,BTS Sala Daeng,18,35,22,22
+name:bts sala daeng,BTS Sala Daeng,19,34,22,22
+name:bts sala daeng,BTS Sala Daeng,20,26,22,22
+name:bts sala daeng,BTS Sala Daeng,21,20,21,21
+name:bts sala daeng,BTS Sala Daeng,22,16,16,16
+name:bts sala daeng,BTS Sala Daeng,23,16,16,16
+name:bts sala daeng,BTS Sala Daeng,24,2,2,2
+name:bts samrong,BTS Samrong,6,8,6,6
+name:bts samrong,BTS Samrong,7,43,15,15
+name:bts samrong,BTS Samrong,8,39,18,18
+name:bts samrong,BTS Samrong,9,12,20,20
+name:bts samrong,BTS Samrong,10,16,20,20
+name:bts samrong,BTS Samrong,11,18,22,22
+name:bts samrong,BTS Samrong,12,18,24,24
+name:bts samrong,BTS Samrong,13,16,24,24
+name:bts samrong,BTS Samrong,14,18,24,24
+name:bts samrong,BTS Samrong,15,16,24,24
+name:bts samrong,BTS Samrong,16,36,24,24
+name:bts samrong,BTS Samrong,17,44,24,24
+name:bts samrong,BTS Samrong,18,32,24,24
+name:bts samrong,BTS Samrong,19,32,24,24
+name:bts samrong,BTS Samrong,20,10,24,24
+name:bts samrong,BTS Samrong,21,20,21,21
+name:bts samrong,BTS Samrong,22,20,19,19
+name:bts samrong,BTS Samrong,23,17,15,15
+name:bts samrong,BTS Samrong,24,10,9,9
+name:bts samrong,BTS Samrong,25,3,3,3
+name:bts sanam pao,BTS Sanam Pao,6,4,3,3
+name:bts sanam pao,BTS Sanam Pao,7,43,17,17
+name:bts sanam pao,BTS Sanam Pao,8,42,19,19
+name:bts sanam pao,BTS Sanam Pao,9,24,21,21
+name:bts sanam pao,BTS Sanam Pao,10,22,20,20
+name:bts sanam pao,BTS Sanam Pao,11,17,21,21
+name:bts sanam pao,BTS Sanam Pao,12,17,24,24
+name:bts sanam pao,BTS Sanam Pao,13,18,24,24
+name:bts sanam pao,BTS Sanam Pao,14,17,24,24
+name:bts sanam pao,BTS Sanam Pao,15,17,24,24
+name:bts sanam pao,BTS Sanam Pao,16,27,24,24
+name:bts sanam pao,BTS Sanam Pao,17,47,24,24
+name:bts sanam pao,BTS Sanam Pao,18,40,24,24
+name:bts sanam pao,BTS Sanam Pao,19,40,24,24
+name:bts sanam pao,BTS Sanam Pao,20,22,24,24
+name:bts sanam pao,BTS Sanam Pao,21,27,22,22
+name:bts sanam pao,BTS Sanam Pao,22,20,17,17
+name:bts sanam pao,BTS Sanam Pao,23,15,16,16
+name:bts sanam pao,BTS Sanam Pao,24,13,12,12
+name:bts saphan khwai,BTS Saphan Khwai,6,5,4,4
+name:bts saphan khwai,BTS Saphan Khwai,7,42,17,17
+name:bts saphan khwai,BTS Saphan Khwai,8,43,18,18
+name:bts saphan khwai,BTS Saphan Khwai,9,24,21,21
+name:bts saphan khwai,BTS Saphan Khwai,10,21,20,20
+name:bts saphan khwai,BTS Saphan Khwai,11,18,21,21
+name:bts saphan khwai,BTS Saphan Khwai,12,16,24,24
+name:bts saphan khwai,BTS Saphan Khwai,13,18,24,24
+name:bts saphan khwai,BTS Saphan Khwai,14,16,24,24
+name:bts saphan khwai,BTS Saphan Khwai,15,18,24,24
+name:bts saphan khwai,BTS Saphan Khwai,16,30,24,24
+name:bts saphan khwai,BTS Saphan Khwai,17,45,24,24
+name:bts saphan khwai,BTS Saphan Khwai,18,40,24,24
+name:bts saphan khwai,BTS Saphan Khwai,19,40,24,24
+name:bts saphan khwai,BTS Saphan Khwai,20,22,24,24
+name:bts saphan khwai,BTS Saphan Khwai,21,26,22,22
+name:bts saphan khwai,BTS Saphan Khwai,22,20,18,18
+name:bts saphan khwai,BTS Saphan Khwai,23,16,15,15
+name:bts saphan khwai,BTS Saphan Khwai,24,11,11,11
+name:bts saphan khwai,BTS Saphan Khwai,25,1,1,1
+name:bts saphan mai,BTS Saphan Mai,6,30,8,8
+name:bts saphan mai,BTS Saphan Mai,7,31,12,12
+name:bts saphan mai,BTS Saphan Mai,8,33,20,20
+name:bts saphan mai,BTS Saphan Mai,9,33,20,20
+name:bts saphan mai,BTS Saphan Mai,10,33,20,20
+name:bts saphan mai,BTS Saphan Mai,11,38,22,22
+name:bts saphan mai,BTS Saphan Mai,12,35,22,22
+name:bts saphan mai,BTS Saphan Mai,13,36,24,24
+name:bts saphan mai,BTS Saphan Mai,14,35,24,24
+name:bts saphan mai,BTS Saphan Mai,15,36,24,24
+name:bts saphan mai,BTS Saphan Mai,16,37,24,24
+name:bts saphan mai,BTS Saphan Mai,17,36,24,24
+name:bts saphan mai,BTS Saphan Mai,18,27,24,24
+name:bts saphan mai,BTS Saphan Mai,19,25,24,24
+name:bts saphan mai,BTS Saphan Mai,20,34,24,24
+name:bts saphan mai,BTS Saphan Mai,21,35,21,21
+name:bts saphan mai,BTS Saphan Mai,22,40,19,19
+name:bts saphan mai,BTS Saphan Mai,23,34,16,16
+name:bts saphan mai,BTS Saphan Mai,24,12,8,8
+name:bts saphan mai,BTS Saphan Mai,25,4,4,4
+name:bts saphan taksin,BTS Saphan Taksin,6,16,14,14
+name:bts saphan taksin,BTS Saphan Taksin,7,31,17,17
+name:bts saphan taksin,BTS Saphan Taksin,8,34,19,19
+name:bts saphan taksin,BTS Saphan Taksin,9,25,22,22
+name:bts saphan taksin,BTS Saphan Taksin,10,20,22,22
+name:bts saphan taksin,BTS Saphan Taksin,11,20,24,24
+name:bts saphan taksin,BTS Saphan Taksin,12,20,22,22
+name:bts saphan taksin,BTS Saphan Taksin,13,20,22,22
+name:bts saphan taksin,BTS Saphan Taksin,14,20,22,22
+name:bts saphan taksin,BTS Saphan Taksin,15,20,22,22
+name:bts saphan taksin,BTS Saphan Taksin,16,20,23,23
+name:bts saphan taksin,BTS Saphan Taksin,17,31,22,22
+name:bts saphan taksin,BTS Saphan Taksin,18,34,22,22
+name:bts saphan taksin,BTS Saphan Taksin,19,36,22,22
+name:bts saphan taksin,BTS Saphan Taksin,20,25,23,23
+name:bts saphan taksin,BTS Saphan Taksin,21,20,20,20
+name:bts saphan taksin,BTS Saphan Taksin,22,16,16,16
+name:bts saphan taksin,BTS Saphan Taksin,23,15,15,15
+name:bts saphan taksin,BTS Saphan Taksin,24,3,3,3
+name:bts sena nikhom,BTS Sena Nikhom,6,27,6,6
+name:bts sena nikhom,BTS Sena Nikhom,7,37,14,14
+name:bts sena nikhom,BTS Sena Nikhom,8,31,20,20
+name:bts sena nikhom,BTS Sena Nikhom,9,30,20,20
+name:bts sena nikhom,BTS Sena Nikhom,10,37,20,20
+name:bts sena nikhom,BTS Sena Nikhom,11,37,21,21
+name:bts sena nikhom,BTS Sena Nikhom,12,35,23,23
+name:bts sena nikhom,BTS Sena Nikhom,13,35,24,24
+name:bts sena nikhom,BTS Sena Nikhom,14,35,24,24
+name:bts sena nikhom,BTS Sena Nikhom,15,36,24,24
+name:bts sena nikhom,BTS Sena Nikhom,16,40,24,24
+name:bts sena nikhom,BTS Sena Nikhom,17,35,24,24
+name:bts sena nikhom,BTS Sena Nikhom,18,26,24,24
+name:bts sena nikhom,BTS Sena Nikhom,19,24,24,24
+name:bts sena nikhom,BTS Sena Nikhom,20,31,24,24
+name:bts sena nikhom,BTS Sena Nikhom,21,40,22,22
+name:bts sena nikhom,BTS Sena Nikhom,22,40,18,18
+name:bts sena nikhom,BTS Sena Nikhom,23,34,16,16
+name:bts sena nikhom,BTS Sena Nikhom,24,12,10,10
+name:bts sena nikhom,BTS Sena Nikhom,25,2,2,2
+name:bts siam,BTS Siam,6,18,17,17
+name:bts siam,BTS Siam,7,78,34,34
+name:bts siam,BTS Siam,8,76,38,38
+name:bts siam,BTS Siam,9,44,41,41
+name:bts siam,BTS Siam,10,44,42,42
+name:bts siam,BTS Siam,11,37,46,46
+name:bts siam,BTS Siam,12,37,46,46
+name:bts siam,BTS Siam,13,37,47,47
+name:bts siam,BTS Siam,14,37,46,46
+name:bts siam,BTS Siam,15,38,46,46
+name:bts siam,BTS Siam,16,43,47,47
+name:bts siam,BTS Siam,17,83,46,46
+name:bts siam,BTS Siam,18,76,46,46
+name:bts siam,BTS Siam,19,74,46,46
+name:bts siam,BTS Siam,20,44,46,46
+name:bts siam,BTS Siam,21,50,43,43
+name:bts siam,BTS Siam,22,36,34,34
+name:bts siam,BTS Siam,23,30,30,30
+name:bts siam,BTS Siam,24,16,15,15
+name:bts srinagarindra,BTS Srinagarindra,6,11,8,8
+name:bts srinagarindra,BTS Srinagarindra,7,27,13,13
+name:bts srinagarindra,BTS Srinagarindra,8,33,18,18
+name:bts srinagarindra,BTS Srinagarindra,9,17,20,20
+name:bts srinagarindra,BTS Srinagarindra,10,12,20,20
+name:bts srinagarindra,BTS Srinagarindra,11,20,22,22
+name:bts srinagarindra,BTS Srinagarindra,12,17,23,23
+name:bts srinagarindra,BTS Srinagarindra,13,17,24,24
+name:bts srinagarindra,BTS Srinagarindra,14,18,24,24
+name:bts srinagarindra,BTS Srinagarindra,15,16,24,24
+name:bts srinagarindra,BTS Srinagarindra,16,27,24,24
+name:bts srinagarindra,BTS Srinagarindra,17,34,24,24
+name:bts srinagarindra,BTS Srinagarindra,18,28,24,24
+name:bts srinagarindra,BTS Srinagarindra,19,24,24,24
+name:bts srinagarindra,BTS Srinagarindra,20,17,24,24
+name:bts srinagarindra,BTS Srinagarindra,21,14,21,21
+name:bts srinagarindra,BTS Srinagarindra,22,22,19,19
+name:bts srinagarindra,BTS Srinagarindra,23,17,16,16
+name:bts srinagarindra,BTS Srinagarindra,24,8,8,8
+name:bts srinagarindra,BTS Srinagarindra,25,5,4,4
+name:bts surasak,BTS Surasak,6,16,14,14
+name:bts surasak,BTS Surasak,7,31,17,17
+name:bts surasak,BTS Surasak,8,34,19,19
+name:bts surasak,BTS Surasak,9,25,22,22
+name:bts surasak,BTS Surasak,10,20,22,22
+name:bts surasak,BTS Surasak,11,20,24,24
+name:bts surasak,BTS Surasak,12,20,22,22
+name:bts surasak,BTS Surasak,13,20,22,22
+name:bts surasak,BTS Surasak,14,20,22,22
+name:bts surasak,BTS Surasak,15,20,22,22
+name:bts surasak,BTS Surasak,16,20,23,23
+name:bts surasak,BTS Surasak,17,31,22,22
+name:bts surasak,BTS Surasak,18,34,22,22
+name:bts surasak,BTS Surasak,19,36,22,22
+name:bts surasak,BTS Surasak,20,25,23,23
+name:bts surasak,BTS Surasak,21,20,20,20
+name:bts surasak,BTS Surasak,22,16,16,16
+name:bts surasak,BTS Surasak,23,15,15,15
+name:bts surasak,BTS Surasak,24,3,3,3
+name:bts talat phlu,BTS Talat Phlu,6,16,13,13
+name:bts talat phlu,BTS Talat Phlu,7,30,18,18
+name:bts talat phlu,BTS Talat Phlu,8,36,18,18
+name:bts talat phlu,BTS Talat Phlu,9,24,23,23
+name:bts talat phlu,BTS Talat Phlu,10,20,22,22
+name:bts talat phlu,BTS Talat Phlu,11,20,24,24
+name:bts talat phlu,BTS Talat Phlu,12,20,22,22
+name:bts talat phlu,BTS Talat Phlu,13,20,22,22
+name:bts talat phlu,BTS Talat Phlu,14,20,22,22
+name:bts talat phlu,BTS Talat Phlu,15,20,22,22
+name:bts talat phlu,BTS Talat Phlu,16,20,22,22
+name:bts talat phlu,BTS Talat Phlu,17,30,23,23
+name:bts talat phlu,BTS Talat Phlu,18,36,22,22
+name:bts talat phlu,BTS Talat Phlu,19,34,23,23
+name:bts talat phlu,BTS Talat Phlu,20,26,22,22
+name:bts talat phlu,BTS Talat Phlu,21,20,19,19
+name:bts talat phlu,BTS Talat Phlu,22,16,17,17
+name:bts talat phlu,BTS Talat Phlu,23,15,15,15
+name:bts talat phlu,BTS Talat Phlu,24,3,3,3
+name:bts thong lo,BTS Thong Lo,6,4,3,3
+name:bts thong lo,BTS Thong Lo,7,43,18,18
+name:bts thong lo,BTS Thong Lo,8,42,18,18
+name:bts thong lo,BTS Thong Lo,9,24,21,21
+name:bts thong lo,BTS Thong Lo,10,22,20,20
+name:bts thong lo,BTS Thong Lo,11,17,20,20
+name:bts thong lo,BTS Thong Lo,12,18,24,24
+name:bts thong lo,BTS Thong Lo,13,16,24,24
+name:bts thong lo,BTS Thong Lo,14,18,24,24
+name:bts thong lo,BTS Thong Lo,15,16,24,24
+name:bts thong lo,BTS Thong Lo,16,23,24,24
+name:bts thong lo,BTS Thong Lo,17,52,24,24
+name:bts thong lo,BTS Thong Lo,18,40,24,24
+name:bts thong lo,BTS Thong Lo,19,40,24,24
+name:bts thong lo,BTS Thong Lo,20,22,24,24
+name:bts thong lo,BTS Thong Lo,21,27,23,23
+name:bts thong lo,BTS Thong Lo,22,20,18,18
+name:bts thong lo,BTS Thong Lo,23,15,15,15
+name:bts thong lo,BTS Thong Lo,24,12,12,12
+name:bts thong lo,BTS Thong Lo,25,1,0,0
+name:bts udom suk,BTS Udom Suk,6,7,5,5
+name:bts udom suk,BTS Udom Suk,7,38,16,16
+name:bts udom suk,BTS Udom Suk,8,45,18,18
+name:bts udom suk,BTS Udom Suk,9,27,21,21
+name:bts udom suk,BTS Udom Suk,10,18,20,20
+name:bts udom suk,BTS Udom Suk,11,17,21,21
+name:bts udom suk,BTS Udom Suk,12,18,23,23
+name:bts udom suk,BTS Udom Suk,13,16,24,24
+name:bts udom suk,BTS Udom Suk,14,18,24,24
+name:bts udom suk,BTS Udom Suk,15,17,24,24
+name:bts udom suk,BTS Udom Suk,16,28,24,24
+name:bts udom suk,BTS Udom Suk,17,47,24,24
+name:bts udom suk,BTS Udom Suk,18,40,24,24
+name:bts udom suk,BTS Udom Suk,19,40,24,24
+name:bts udom suk,BTS Udom Suk,20,25,24,24
+name:bts udom suk,BTS Udom Suk,21,22,22,22
+name:bts udom suk,BTS Udom Suk,22,21,19,19
+name:bts udom suk,BTS Udom Suk,23,15,15,15
+name:bts udom suk,BTS Udom Suk,24,11,10,10
+name:bts udom suk,BTS Udom Suk,25,2,2,2
+name:bts victory monument,BTS Victory Monument,6,3,3,3
+name:bts victory monument,BTS Victory Monument,7,44,18,18
+name:bts victory monument,BTS Victory Monument,8,42,17,17
+name:bts victory monument,BTS Victory Monument,9,23,21,21
+name:bts victory monument,BTS Victory Monument,10,23,20,20
+name:bts victory monument,BTS Victory Monument,11,17,21,21
+name:bts victory monument,BTS Victory Monument,12,17,24,24
+name:bts victory monument,BTS Victory Monument,13,17,24,24
+name:bts victory monument,BTS Victory Monument,14,17,24,24
+name:bts victory monument,BTS Victory Monument,15,18,24,24
+name:bts victory monument,BTS Victory Monument,16,25,24,24
+name:bts victory monument,BTS Victory Monument,17,49,24,24
+name:bts victory monument,BTS Victory Monument,18,40,24,24
+name:bts victory monument,BTS Victory Monument,19,40,24,24
+name:bts victory monument,BTS Victory Monument,20,21,24,24
+name:bts victory monument,BTS Victory Monument,21,28,23,23
+name:bts victory monument,BTS Victory Monument,22,20,18,18
+name:bts victory monument,BTS Victory Monument,23,15,15,15
+name:bts victory monument,BTS Victory Monument,24,13,12,12
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,6,29,7,7
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,7,34,14,14
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,8,31,18,18
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,9,34,20,20
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,10,33,20,20
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,11,37,22,22
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,12,35,23,23
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,13,36,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,14,36,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,15,35,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,16,37,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,17,37,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,18,26,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,19,25,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,20,34,24,24
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,21,36,21,21
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,22,39,19,19
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,23,35,16,16
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,24,11,9,9
+name:bts wat phrasri mahathat,BTS Wat Phrasri Mahathat,25,4,3,3
+name:bts wongwian yai,BTS Wongwian Yai,6,16,14,14
+name:bts wongwian yai,BTS Wongwian Yai,7,31,17,17
+name:bts wongwian yai,BTS Wongwian Yai,8,35,19,19
+name:bts wongwian yai,BTS Wongwian Yai,9,24,22,22
+name:bts wongwian yai,BTS Wongwian Yai,10,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,11,20,24,24
+name:bts wongwian yai,BTS Wongwian Yai,12,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,13,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,14,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,15,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,16,20,22,22
+name:bts wongwian yai,BTS Wongwian Yai,17,31,23,23
+name:bts wongwian yai,BTS Wongwian Yai,18,35,22,22
+name:bts wongwian yai,BTS Wongwian Yai,19,34,23,23
+name:bts wongwian yai,BTS Wongwian Yai,20,26,22,22
+name:bts wongwian yai,BTS Wongwian Yai,21,20,20,20
+name:bts wongwian yai,BTS Wongwian Yai,22,16,16,16
+name:bts wongwian yai,BTS Wongwian Yai,23,15,15,15
+name:bts wongwian yai,BTS Wongwian Yai,24,3,3,3
+name:bts wutthakat,BTS Wutthakat,6,16,14,14
+name:bts wutthakat,BTS Wutthakat,7,31,17,17
+name:bts wutthakat,BTS Wutthakat,8,35,19,19
+name:bts wutthakat,BTS Wutthakat,9,24,21,21
+name:bts wutthakat,BTS Wutthakat,10,20,23,23
+name:bts wutthakat,BTS Wutthakat,11,20,23,23
+name:bts wutthakat,BTS Wutthakat,12,20,23,23
+name:bts wutthakat,BTS Wutthakat,13,20,22,22
+name:bts wutthakat,BTS Wutthakat,14,20,22,22
+name:bts wutthakat,BTS Wutthakat,15,20,23,23
+name:bts wutthakat,BTS Wutthakat,16,20,22,22
+name:bts wutthakat,BTS Wutthakat,17,31,22,22
+name:bts wutthakat,BTS Wutthakat,18,35,22,22
+name:bts wutthakat,BTS Wutthakat,19,35,22,22
+name:bts wutthakat,BTS Wutthakat,20,25,22,22
+name:bts wutthakat,BTS Wutthakat,21,20,21,21
+name:bts wutthakat,BTS Wutthakat,22,16,16,16
+name:bts wutthakat,BTS Wutthakat,23,15,15,15
+name:bts wutthakat,BTS Wutthakat,24,3,3,3
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,6,31,9,9
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,7,30,11,11
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,8,33,20,20
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,9,34,20,20
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,10,32,20,20
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,11,37,22,22
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,12,37,22,22
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,13,35,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,14,35,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,15,36,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,16,36,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,17,36,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,18,28,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,19,25,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,20,36,24,24
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,21,33,21,21
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,22,40,19,19
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,23,35,16,16
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,24,10,7,7
+name:bts yaek kor por aor,BTS Yaek Kor Por Aor,25,5,5,5
+name:mrt bang chan,MRT Bang Chan,6,9,9,9
+name:mrt bang chan,MRT Bang Chan,7,21,21,21
+name:mrt bang chan,MRT Bang Chan,8,22,22,22
+name:mrt bang chan,MRT Bang Chan,9,15,15,15
+name:mrt bang chan,MRT Bang Chan,10,12,12,12
+name:mrt bang chan,MRT Bang Chan,11,12,12,12
+name:mrt bang chan,MRT Bang Chan,12,12,12,12
+name:mrt bang chan,MRT Bang Chan,13,12,12,12
+name:mrt bang chan,MRT Bang Chan,14,12,12,12
+name:mrt bang chan,MRT Bang Chan,15,12,12,12
+name:mrt bang chan,MRT Bang Chan,16,14,14,14
+name:mrt bang chan,MRT Bang Chan,17,21,21,21
+name:mrt bang chan,MRT Bang Chan,18,24,24,24
+name:mrt bang chan,MRT Bang Chan,19,22,22,22
+name:mrt bang chan,MRT Bang Chan,20,15,15,15
+name:mrt bang chan,MRT Bang Chan,21,12,12,12
+name:mrt bang chan,MRT Bang Chan,22,12,12,12
+name:mrt bang chan,MRT Bang Chan,23,12,12,12
+name:mrt bang chan,MRT Bang Chan,24,5,5,5
+name:mrt bang kapi,MRT Bang Kapi,6,6,6,6
+name:mrt bang kapi,MRT Bang Kapi,7,17,17,17
+name:mrt bang kapi,MRT Bang Kapi,8,24,24,24
+name:mrt bang kapi,MRT Bang Kapi,9,19,19,19
+name:mrt bang kapi,MRT Bang Kapi,10,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,11,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,12,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,13,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,14,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,15,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,16,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,17,17,17,17
+name:mrt bang kapi,MRT Bang Kapi,18,24,24,24
+name:mrt bang kapi,MRT Bang Kapi,19,24,24,24
+name:mrt bang kapi,MRT Bang Kapi,20,19,19,19
+name:mrt bang kapi,MRT Bang Kapi,21,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,22,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,23,12,12,12
+name:mrt bang kapi,MRT Bang Kapi,24,6,6,6
+name:mrt bang khae,MRT Bang Khae,5,17,17,17
+name:mrt bang khae,MRT Bang Khae,6,40,40,40
+name:mrt bang khae,MRT Bang Khae,7,39,39,39
+name:mrt bang khae,MRT Bang Khae,8,35,35,35
+name:mrt bang khae,MRT Bang Khae,9,37,37,37
+name:mrt bang khae,MRT Bang Khae,10,37,37,37
+name:mrt bang khae,MRT Bang Khae,11,36,36,36
+name:mrt bang khae,MRT Bang Khae,12,36,36,36
+name:mrt bang khae,MRT Bang Khae,13,36,36,36
+name:mrt bang khae,MRT Bang Khae,14,36,36,36
+name:mrt bang khae,MRT Bang Khae,15,36,36,36
+name:mrt bang khae,MRT Bang Khae,16,42,42,42
+name:mrt bang khae,MRT Bang Khae,17,50,50,50
+name:mrt bang khae,MRT Bang Khae,18,61,61,61
+name:mrt bang khae,MRT Bang Khae,19,59,59,59
+name:mrt bang khae,MRT Bang Khae,20,49,49,49
+name:mrt bang khae,MRT Bang Khae,21,36,36,36
+name:mrt bang khae,MRT Bang Khae,22,35,35,35
+name:mrt bang khae,MRT Bang Khae,23,31,31,31
+name:mrt bang khae,MRT Bang Khae,24,8,8,8
+name:mrt bang khun non,MRT Bang Khun Non,5,8,8,8
+name:mrt bang khun non,MRT Bang Khun Non,6,24,24,24
+name:mrt bang khun non,MRT Bang Khun Non,7,19,19,19
+name:mrt bang khun non,MRT Bang Khun Non,8,17,17,17
+name:mrt bang khun non,MRT Bang Khun Non,9,19,19,19
+name:mrt bang khun non,MRT Bang Khun Non,10,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,11,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,12,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,13,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,14,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,15,18,18,18
+name:mrt bang khun non,MRT Bang Khun Non,16,21,21,21
+name:mrt bang khun non,MRT Bang Khun Non,17,26,26,26
+name:mrt bang khun non,MRT Bang Khun Non,18,32,32,32
+name:mrt bang khun non,MRT Bang Khun Non,19,30,30,30
+name:mrt bang khun non,MRT Bang Khun Non,20,22,22,22
+name:mrt bang khun non,MRT Bang Khun Non,21,19,19,19
+name:mrt bang khun non,MRT Bang Khun Non,22,16,16,16
+name:mrt bang khun non,MRT Bang Khun Non,23,16,16,16
+name:mrt bang khun non,MRT Bang Khun Non,24,1,1,1
+name:mrt bang krasor,MRT Bang Krasor,5,5,0,0
+name:mrt bang krasor,MRT Bang Krasor,6,18,9,9
+name:mrt bang krasor,MRT Bang Krasor,7,25,13,13
+name:mrt bang krasor,MRT Bang Krasor,8,25,13,13
+name:mrt bang krasor,MRT Bang Krasor,9,18,12,12
+name:mrt bang krasor,MRT Bang Krasor,10,14,13,13
+name:mrt bang krasor,MRT Bang Krasor,11,14,13,13
+name:mrt bang krasor,MRT Bang Krasor,12,15,12,12
+name:mrt bang krasor,MRT Bang Krasor,13,14,13,13
+name:mrt bang krasor,MRT Bang Krasor,14,14,13,13
+name:mrt bang krasor,MRT Bang Krasor,15,15,12,12
+name:mrt bang krasor,MRT Bang Krasor,16,14,13,13
+name:mrt bang krasor,MRT Bang Krasor,17,21,13,13
+name:mrt bang krasor,MRT Bang Krasor,18,25,12,12
+name:mrt bang krasor,MRT Bang Krasor,19,25,13,13
+name:mrt bang krasor,MRT Bang Krasor,20,21,13,13
+name:mrt bang krasor,MRT Bang Krasor,21,16,12,12
+name:mrt bang krasor,MRT Bang Krasor,22,13,12,12
+name:mrt bang krasor,MRT Bang Krasor,23,13,14,14
+name:mrt bang krasor,MRT Bang Krasor,24,1,1,1
+name:mrt bang o,MRT Bang O,5,8,8,8
+name:mrt bang o,MRT Bang O,6,24,24,24
+name:mrt bang o,MRT Bang O,7,19,19,19
+name:mrt bang o,MRT Bang O,8,17,17,17
+name:mrt bang o,MRT Bang O,9,20,20,20
+name:mrt bang o,MRT Bang O,10,18,18,18
+name:mrt bang o,MRT Bang O,11,18,18,18
+name:mrt bang o,MRT Bang O,12,18,18,18
+name:mrt bang o,MRT Bang O,13,18,18,18
+name:mrt bang o,MRT Bang O,14,18,18,18
+name:mrt bang o,MRT Bang O,15,18,18,18
+name:mrt bang o,MRT Bang O,16,20,20,20
+name:mrt bang o,MRT Bang O,17,27,27,27
+name:mrt bang o,MRT Bang O,18,31,31,31
+name:mrt bang o,MRT Bang O,19,30,30,30
+name:mrt bang o,MRT Bang O,20,22,22,22
+name:mrt bang o,MRT Bang O,21,18,18,18
+name:mrt bang o,MRT Bang O,22,17,17,17
+name:mrt bang o,MRT Bang O,23,16,16,16
+name:mrt bang o,MRT Bang O,24,1,1,1
+name:mrt bang phlat,MRT Bang Phlat,5,8,8,8
+name:mrt bang phlat,MRT Bang Phlat,6,24,24,24
+name:mrt bang phlat,MRT Bang Phlat,7,19,19,19
+name:mrt bang phlat,MRT Bang Phlat,8,17,17,17
+name:mrt bang phlat,MRT Bang Phlat,9,19,19,19
+name:mrt bang phlat,MRT Bang Phlat,10,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,11,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,12,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,13,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,14,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,15,18,18,18
+name:mrt bang phlat,MRT Bang Phlat,16,21,21,21
+name:mrt bang phlat,MRT Bang Phlat,17,26,26,26
+name:mrt bang phlat,MRT Bang Phlat,18,32,32,32
+name:mrt bang phlat,MRT Bang Phlat,19,30,30,30
+name:mrt bang phlat,MRT Bang Phlat,20,22,22,22
+name:mrt bang phlat,MRT Bang Phlat,21,19,19,19
+name:mrt bang phlat,MRT Bang Phlat,22,16,16,16
+name:mrt bang phlat,MRT Bang Phlat,23,16,16,16
+name:mrt bang phlat,MRT Bang Phlat,24,1,1,1
+name:mrt bang phlu,MRT Bang Phlu,5,4,0,0
+name:mrt bang phlu,MRT Bang Phlu,6,19,10,10
+name:mrt bang phlu,MRT Bang Phlu,7,26,12,12
+name:mrt bang phlu,MRT Bang Phlu,8,23,13,13
+name:mrt bang phlu,MRT Bang Phlu,9,19,13,13
+name:mrt bang phlu,MRT Bang Phlu,10,14,12,12
+name:mrt bang phlu,MRT Bang Phlu,11,15,13,13
+name:mrt bang phlu,MRT Bang Phlu,12,14,12,12
+name:mrt bang phlu,MRT Bang Phlu,13,14,13,13
+name:mrt bang phlu,MRT Bang Phlu,14,14,13,13
+name:mrt bang phlu,MRT Bang Phlu,15,14,12,12
+name:mrt bang phlu,MRT Bang Phlu,16,15,13,13
+name:mrt bang phlu,MRT Bang Phlu,17,21,12,12
+name:mrt bang phlu,MRT Bang Phlu,18,25,13,13
+name:mrt bang phlu,MRT Bang Phlu,19,24,13,13
+name:mrt bang phlu,MRT Bang Phlu,20,23,12,12
+name:mrt bang phlu,MRT Bang Phlu,21,16,13,13
+name:mrt bang phlu,MRT Bang Phlu,22,12,13,13
+name:mrt bang phlu,MRT Bang Phlu,23,12,12,12
+name:mrt bang phlu,MRT Bang Phlu,24,2,2,2
+name:mrt bang pho,MRT Bang Pho,5,8,8,8
+name:mrt bang pho,MRT Bang Pho,6,24,24,24
+name:mrt bang pho,MRT Bang Pho,7,19,19,19
+name:mrt bang pho,MRT Bang Pho,8,17,17,17
+name:mrt bang pho,MRT Bang Pho,9,19,19,19
+name:mrt bang pho,MRT Bang Pho,10,18,18,18
+name:mrt bang pho,MRT Bang Pho,11,18,18,18
+name:mrt bang pho,MRT Bang Pho,12,18,18,18
+name:mrt bang pho,MRT Bang Pho,13,18,18,18
+name:mrt bang pho,MRT Bang Pho,14,18,18,18
+name:mrt bang pho,MRT Bang Pho,15,18,18,18
+name:mrt bang pho,MRT Bang Pho,16,21,21,21
+name:mrt bang pho,MRT Bang Pho,17,27,27,27
+name:mrt bang pho,MRT Bang Pho,18,31,31,31
+name:mrt bang pho,MRT Bang Pho,19,30,30,30
+name:mrt bang pho,MRT Bang Pho,20,23,23,23
+name:mrt bang pho,MRT Bang Pho,21,17,17,17
+name:mrt bang pho,MRT Bang Pho,22,17,17,17
+name:mrt bang pho,MRT Bang Pho,23,15,15,15
+name:mrt bang pho,MRT Bang Pho,24,2,2,2
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,5,4,0,0
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,6,19,9,9
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,7,26,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,8,23,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,9,20,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,10,14,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,11,14,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,12,14,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,13,14,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,14,14,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,15,14,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,16,14,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,17,22,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,18,25,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,19,24,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,20,23,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,21,15,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,22,13,13,13
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,23,13,12,12
+name:mrt bang rak noi tha it,MRT Bang Rak Noi Tha It,24,1,2,2
+name:mrt bang rak yai,MRT Bang Rak Yai,5,4,0,0
+name:mrt bang rak yai,MRT Bang Rak Yai,6,20,10,10
+name:mrt bang rak yai,MRT Bang Rak Yai,7,24,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,8,25,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,9,19,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,10,14,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,11,14,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,12,14,14,14
+name:mrt bang rak yai,MRT Bang Rak Yai,13,14,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,14,14,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,15,14,14,14
+name:mrt bang rak yai,MRT Bang Rak Yai,16,14,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,17,22,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,18,25,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,19,25,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,20,22,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,21,16,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,22,12,13,13
+name:mrt bang rak yai,MRT Bang Rak Yai,23,13,12,12
+name:mrt bang rak yai,MRT Bang Rak Yai,24,1,2,2
+name:mrt bang son,MRT Bang Son,5,4,0,0
+name:mrt bang son,MRT Bang Son,6,19,10,10
+name:mrt bang son,MRT Bang Son,7,26,12,12
+name:mrt bang son,MRT Bang Son,8,23,13,13
+name:mrt bang son,MRT Bang Son,9,19,12,12
+name:mrt bang son,MRT Bang Son,10,15,13,13
+name:mrt bang son,MRT Bang Son,11,14,13,13
+name:mrt bang son,MRT Bang Son,12,14,12,12
+name:mrt bang son,MRT Bang Son,13,14,13,13
+name:mrt bang son,MRT Bang Son,14,14,13,13
+name:mrt bang son,MRT Bang Son,15,14,12,12
+name:mrt bang son,MRT Bang Son,16,14,13,13
+name:mrt bang son,MRT Bang Son,17,22,13,13
+name:mrt bang son,MRT Bang Son,18,25,12,12
+name:mrt bang son,MRT Bang Son,19,24,13,13
+name:mrt bang son,MRT Bang Son,20,22,12,12
+name:mrt bang son,MRT Bang Son,21,17,13,13
+name:mrt bang son,MRT Bang Son,22,12,13,13
+name:mrt bang son,MRT Bang Son,23,12,11,11
+name:mrt bang son,MRT Bang Son,24,2,3,3
+name:mrt bang sue,MRT BANG SUE,5,12,12,12
+name:mrt bang sue,MRT BANG SUE,6,35,35,35
+name:mrt bang sue,MRT BANG SUE,7,42,42,42
+name:mrt bang sue,MRT BANG SUE,8,35,35,35
+name:mrt bang sue,MRT BANG SUE,9,37,37,37
+name:mrt bang sue,MRT BANG SUE,10,37,37,37
+name:mrt bang sue,MRT BANG SUE,11,36,36,36
+name:mrt bang sue,MRT BANG SUE,12,36,36,36
+name:mrt bang sue,MRT BANG SUE,13,36,36,36
+name:mrt bang sue,MRT BANG SUE,14,36,36,36
+name:mrt bang sue,MRT BANG SUE,15,36,36,36
+name:mrt bang sue,MRT BANG SUE,16,40,40,40
+name:mrt bang sue,MRT BANG SUE,17,49,49,49
+name:mrt bang sue,MRT BANG SUE,18,58,58,58
+name:mrt bang sue,MRT BANG SUE,19,61,61,61
+name:mrt bang sue,MRT BANG SUE,20,51,51,51
+name:mrt bang sue,MRT BANG SUE,21,38,38,38
+name:mrt bang sue,MRT BANG SUE,22,35,35,35
+name:mrt bang sue,MRT BANG SUE,23,32,32,32
+name:mrt bang sue,MRT BANG SUE,24,14,14,14
+name:mrt bang yi khan,MRT Bang Yi Khan,5,8,8,8
+name:mrt bang yi khan,MRT Bang Yi Khan,6,24,24,24
+name:mrt bang yi khan,MRT Bang Yi Khan,7,19,19,19
+name:mrt bang yi khan,MRT Bang Yi Khan,8,17,17,17
+name:mrt bang yi khan,MRT Bang Yi Khan,9,20,20,20
+name:mrt bang yi khan,MRT Bang Yi Khan,10,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,11,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,12,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,13,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,14,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,15,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,16,20,20,20
+name:mrt bang yi khan,MRT Bang Yi Khan,17,27,27,27
+name:mrt bang yi khan,MRT Bang Yi Khan,18,31,31,31
+name:mrt bang yi khan,MRT Bang Yi Khan,19,30,30,30
+name:mrt bang yi khan,MRT Bang Yi Khan,20,22,22,22
+name:mrt bang yi khan,MRT Bang Yi Khan,21,18,18,18
+name:mrt bang yi khan,MRT Bang Yi Khan,22,17,17,17
+name:mrt bang yi khan,MRT Bang Yi Khan,23,17,17,17
+name:mrt bangphai,MRT Bangphai,5,10,10,10
+name:mrt bangphai,MRT Bangphai,6,36,36,36
+name:mrt bangphai,MRT Bangphai,7,42,42,42
+name:mrt bangphai,MRT Bangphai,8,35,35,35
+name:mrt bangphai,MRT Bangphai,9,38,38,38
+name:mrt bangphai,MRT Bangphai,10,36,36,36
+name:mrt bangphai,MRT Bangphai,11,36,36,36
+name:mrt bangphai,MRT Bangphai,12,36,36,36
+name:mrt bangphai,MRT Bangphai,13,36,36,36
+name:mrt bangphai,MRT Bangphai,14,36,36,36
+name:mrt bangphai,MRT Bangphai,15,36,36,36
+name:mrt bangphai,MRT Bangphai,16,39,39,39
+name:mrt bangphai,MRT Bangphai,17,49,49,49
+name:mrt bangphai,MRT Bangphai,18,59,59,59
+name:mrt bangphai,MRT Bangphai,19,62,62,62
+name:mrt bangphai,MRT Bangphai,20,50,50,50
+name:mrt bangphai,MRT Bangphai,21,39,39,39
+name:mrt bangphai,MRT Bangphai,22,35,35,35
+name:mrt bangphai,MRT Bangphai,23,32,32,32
+name:mrt bangphai,MRT Bangphai,24,14,14,14
+name:mrt bangwa,MRT Bangwa,5,16,16,16
+name:mrt bangwa,MRT Bangwa,6,42,42,42
+name:mrt bangwa,MRT Bangwa,7,40,40,40
+name:mrt bangwa,MRT Bangwa,8,35,35,35
+name:mrt bangwa,MRT Bangwa,9,36,36,36
+name:mrt bangwa,MRT Bangwa,10,37,37,37
+name:mrt bangwa,MRT Bangwa,11,36,36,36
+name:mrt bangwa,MRT Bangwa,12,36,36,36
+name:mrt bangwa,MRT Bangwa,13,36,36,36
+name:mrt bangwa,MRT Bangwa,14,36,36,36
+name:mrt bangwa,MRT Bangwa,15,36,36,36
+name:mrt bangwa,MRT Bangwa,16,41,41,41
+name:mrt bangwa,MRT Bangwa,17,53,53,53
+name:mrt bangwa,MRT Bangwa,18,61,61,61
+name:mrt bangwa,MRT Bangwa,19,58,58,58
+name:mrt bangwa,MRT Bangwa,20,48,48,48
+name:mrt bangwa,MRT Bangwa,21,38,38,38
+name:mrt bangwa,MRT Bangwa,22,33,33,33
+name:mrt bangwa,MRT Bangwa,23,31,31,31
+name:mrt bangwa,MRT Bangwa,24,7,7,7
+name:mrt chaeng watthana,MRT Chaeng Watthana,6,7,7,7
+name:mrt chaeng watthana,MRT Chaeng Watthana,7,23,23,23
+name:mrt chaeng watthana,MRT Chaeng Watthana,8,23,23,23
+name:mrt chaeng watthana,MRT Chaeng Watthana,9,13,13,13
+name:mrt chaeng watthana,MRT Chaeng Watthana,10,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,11,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,12,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,13,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,14,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,15,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,16,13,13,13
+name:mrt chaeng watthana,MRT Chaeng Watthana,17,23,23,23
+name:mrt chaeng watthana,MRT Chaeng Watthana,18,24,24,24
+name:mrt chaeng watthana,MRT Chaeng Watthana,19,23,23,23
+name:mrt chaeng watthana,MRT Chaeng Watthana,20,13,13,13
+name:mrt chaeng watthana,MRT Chaeng Watthana,21,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,22,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,23,12,12,12
+name:mrt chaeng watthana,MRT Chaeng Watthana,24,6,6,6
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,6,7,7,7
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,7,22,22,22
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,8,23,23,23
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,9,14,14,14
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,10,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,11,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,12,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,13,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,14,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,15,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,16,13,13,13
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,17,22,22,22
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,18,24,24,24
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,19,23,23,23
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,20,14,14,14
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,21,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,22,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,23,12,12,12
+name:mrt chaeng watthana-pak kret,MRT Chaeng Watthana-Pak Kret,24,6,6,6
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,6,6,6,6
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,7,23,23,23
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,8,24,24,24
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,9,13,13,13
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,10,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,11,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,12,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,13,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,14,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,15,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,16,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,17,23,23,23
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,18,24,24,24
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,19,24,24,24
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,20,13,13,13
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,21,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,22,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,23,12,12,12
+name:mrt chaloem phrakiat government center,MRT Chaloem Phrakiat Government Center,24,6,6,6
+name:mrt charan,MRT Charan,5,8,8,8
+name:mrt charan,MRT Charan,6,24,24,24
+name:mrt charan,MRT Charan,7,19,19,19
+name:mrt charan,MRT Charan,8,17,17,17
+name:mrt charan,MRT Charan,9,19,19,19
+name:mrt charan,MRT Charan,10,18,18,18
+name:mrt charan,MRT Charan,11,18,18,18
+name:mrt charan,MRT Charan,12,18,18,18
+name:mrt charan,MRT Charan,13,18,18,18
+name:mrt charan,MRT Charan,14,18,18,18
+name:mrt charan,MRT Charan,15,18,18,18
+name:mrt charan,MRT Charan,16,21,21,21
+name:mrt charan,MRT Charan,17,27,27,27
+name:mrt charan,MRT Charan,18,31,31,31
+name:mrt charan,MRT Charan,19,30,30,30
+name:mrt charan,MRT Charan,20,23,23,23
+name:mrt charan,MRT Charan,21,17,17,17
+name:mrt charan,MRT Charan,22,17,17,17
+name:mrt charan,MRT Charan,23,15,15,15
+name:mrt charan,MRT Charan,24,2,2,2
+name:mrt chatuchak park,MRT Chatuchak Park,5,10,10,10
+name:mrt chatuchak park,MRT Chatuchak Park,6,37,37,37
+name:mrt chatuchak park,MRT Chatuchak Park,7,42,42,42
+name:mrt chatuchak park,MRT Chatuchak Park,8,35,35,35
+name:mrt chatuchak park,MRT Chatuchak Park,9,37,37,37
+name:mrt chatuchak park,MRT Chatuchak Park,10,37,37,37
+name:mrt chatuchak park,MRT Chatuchak Park,11,36,36,36
+name:mrt chatuchak park,MRT Chatuchak Park,12,36,36,36
+name:mrt chatuchak park,MRT Chatuchak Park,13,36,36,36
+name:mrt chatuchak park,MRT Chatuchak Park,14,36,36,36
+name:mrt chatuchak park,MRT Chatuchak Park,15,36,36,36
+name:mrt chatuchak park,MRT Chatuchak Park,16,40,40,40
+name:mrt chatuchak park,MRT Chatuchak Park,17,47,47,47
+name:mrt chatuchak park,MRT Chatuchak Park,18,61,61,61
+name:mrt chatuchak park,MRT Chatuchak Park,19,61,61,61
+name:mrt chatuchak park,MRT Chatuchak Park,20,50,50,50
+name:mrt chatuchak park,MRT Chatuchak Park,21,40,40,40
+name:mrt chatuchak park,MRT Chatuchak Park,22,33,33,33
+name:mrt chatuchak park,MRT Chatuchak Park,23,32,32,32
+name:mrt chatuchak park,MRT Chatuchak Park,24,14,14,14
+name:mrt chok chai,MRT Chok Chai,6,6,6,6
+name:mrt chok chai,MRT Chok Chai,7,17,17,17
+name:mrt chok chai,MRT Chok Chai,8,23,23,23
+name:mrt chok chai,MRT Chok Chai,9,19,19,19
+name:mrt chok chai,MRT Chok Chai,10,13,13,13
+name:mrt chok chai,MRT Chok Chai,11,12,12,12
+name:mrt chok chai,MRT Chok Chai,12,12,12,12
+name:mrt chok chai,MRT Chok Chai,13,12,12,12
+name:mrt chok chai,MRT Chok Chai,14,12,12,12
+name:mrt chok chai,MRT Chok Chai,15,12,12,12
+name:mrt chok chai,MRT Chok Chai,16,12,12,12
+name:mrt chok chai,MRT Chok Chai,17,17,17,17
+name:mrt chok chai,MRT Chok Chai,18,23,23,23
+name:mrt chok chai,MRT Chok Chai,19,24,24,24
+name:mrt chok chai,MRT Chok Chai,20,19,19,19
+name:mrt chok chai,MRT Chok Chai,21,13,13,13
+name:mrt chok chai,MRT Chok Chai,22,12,12,12
+name:mrt chok chai,MRT Chok Chai,23,12,12,12
+name:mrt chok chai,MRT Chok Chai,24,6,6,6
+name:mrt fai chai,MRT Fai Chai,5,8,8,8
+name:mrt fai chai,MRT Fai Chai,6,24,24,24
+name:mrt fai chai,MRT Fai Chai,7,19,19,19
+name:mrt fai chai,MRT Fai Chai,8,17,17,17
+name:mrt fai chai,MRT Fai Chai,9,20,20,20
+name:mrt fai chai,MRT Fai Chai,10,18,18,18
+name:mrt fai chai,MRT Fai Chai,11,18,18,18
+name:mrt fai chai,MRT Fai Chai,12,18,18,18
+name:mrt fai chai,MRT Fai Chai,13,18,18,18
+name:mrt fai chai,MRT Fai Chai,14,18,18,18
+name:mrt fai chai,MRT Fai Chai,15,18,18,18
+name:mrt fai chai,MRT Fai Chai,16,20,20,20
+name:mrt fai chai,MRT Fai Chai,17,27,27,27
+name:mrt fai chai,MRT Fai Chai,18,31,31,31
+name:mrt fai chai,MRT Fai Chai,19,30,30,30
+name:mrt fai chai,MRT Fai Chai,20,22,22,22
+name:mrt fai chai,MRT Fai Chai,21,18,18,18
+name:mrt fai chai,MRT Fai Chai,22,17,17,17
+name:mrt fai chai,MRT Fai Chai,23,16,16,16
+name:mrt fai chai,MRT Fai Chai,24,1,1,1
+name:mrt hua lamphong,MRT Hua Lamphong,5,4,4,4
+name:mrt hua lamphong,MRT Hua Lamphong,6,42,42,42
+name:mrt hua lamphong,MRT Hua Lamphong,7,44,44,44
+name:mrt hua lamphong,MRT Hua Lamphong,8,33,33,33
+name:mrt hua lamphong,MRT Hua Lamphong,9,39,39,39
+name:mrt hua lamphong,MRT Hua Lamphong,10,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,11,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,12,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,13,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,14,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,15,36,36,36
+name:mrt hua lamphong,MRT Hua Lamphong,16,38,38,38
+name:mrt hua lamphong,MRT Hua Lamphong,17,47,47,47
+name:mrt hua lamphong,MRT Hua Lamphong,18,62,62,62
+name:mrt hua lamphong,MRT Hua Lamphong,19,63,63,63
+name:mrt hua lamphong,MRT Hua Lamphong,20,48,48,48
+name:mrt hua lamphong,MRT Hua Lamphong,21,39,39,39
+name:mrt hua lamphong,MRT Hua Lamphong,22,35,35,35
+name:mrt hua lamphong,MRT Hua Lamphong,23,33,33,33
+name:mrt hua lamphong,MRT Hua Lamphong,24,13,13,13
+name:mrt hua mak,MRT Hua Mak,6,6,6,6
+name:mrt hua mak,MRT Hua Mak,7,17,17,17
+name:mrt hua mak,MRT Hua Mak,8,24,24,24
+name:mrt hua mak,MRT Hua Mak,9,19,19,19
+name:mrt hua mak,MRT Hua Mak,10,12,12,12
+name:mrt hua mak,MRT Hua Mak,11,12,12,12
+name:mrt hua mak,MRT Hua Mak,12,12,12,12
+name:mrt hua mak,MRT Hua Mak,13,12,12,12
+name:mrt hua mak,MRT Hua Mak,14,12,12,12
+name:mrt hua mak,MRT Hua Mak,15,12,12,12
+name:mrt hua mak,MRT Hua Mak,16,12,12,12
+name:mrt hua mak,MRT Hua Mak,17,17,17,17
+name:mrt hua mak,MRT Hua Mak,18,24,24,24
+name:mrt hua mak,MRT Hua Mak,19,24,24,24
+name:mrt hua mak,MRT Hua Mak,20,19,19,19
+name:mrt hua mak,MRT Hua Mak,21,12,12,12
+name:mrt hua mak,MRT Hua Mak,22,12,12,12
+name:mrt hua mak,MRT Hua Mak,23,12,12,12
+name:mrt hua mak,MRT Hua Mak,24,6,6,6
+name:mrt huai khwang,MRT Huai Khwang,5,4,4,4
+name:mrt huai khwang,MRT Huai Khwang,6,43,43,43
+name:mrt huai khwang,MRT Huai Khwang,7,42,42,42
+name:mrt huai khwang,MRT Huai Khwang,8,35,35,35
+name:mrt huai khwang,MRT Huai Khwang,9,38,38,38
+name:mrt huai khwang,MRT Huai Khwang,10,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,11,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,12,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,13,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,14,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,15,36,36,36
+name:mrt huai khwang,MRT Huai Khwang,16,38,38,38
+name:mrt huai khwang,MRT Huai Khwang,17,49,49,49
+name:mrt huai khwang,MRT Huai Khwang,18,61,61,61
+name:mrt huai khwang,MRT Huai Khwang,19,61,61,61
+name:mrt huai khwang,MRT Huai Khwang,20,51,51,51
+name:mrt huai khwang,MRT Huai Khwang,21,39,39,39
+name:mrt huai khwang,MRT Huai Khwang,22,33,33,33
+name:mrt huai khwang,MRT Huai Khwang,23,32,32,32
+name:mrt huai khwang,MRT Huai Khwang,24,14,14,14
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,6,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,7,24,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,8,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,9,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,10,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,11,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,12,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,13,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,14,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,15,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,16,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,17,24,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,18,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,19,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,20,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,21,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,22,12,12,12
+name:mrt impact muang thong thani,MRT Impact Muang Thong Thani,23,12,12,12
+name:mrt itsaraphap,MRT Itsaraphap,5,8,8,8
+name:mrt itsaraphap,MRT Itsaraphap,6,38,38,38
+name:mrt itsaraphap,MRT Itsaraphap,7,43,43,43
+name:mrt itsaraphap,MRT Itsaraphap,8,35,35,35
+name:mrt itsaraphap,MRT Itsaraphap,9,38,38,38
+name:mrt itsaraphap,MRT Itsaraphap,10,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,11,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,12,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,13,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,14,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,15,36,36,36
+name:mrt itsaraphap,MRT Itsaraphap,16,38,38,38
+name:mrt itsaraphap,MRT Itsaraphap,17,49,49,49
+name:mrt itsaraphap,MRT Itsaraphap,18,58,58,58
+name:mrt itsaraphap,MRT Itsaraphap,19,63,63,63
+name:mrt itsaraphap,MRT Itsaraphap,20,50,50,50
+name:mrt itsaraphap,MRT Itsaraphap,21,40,40,40
+name:mrt itsaraphap,MRT Itsaraphap,22,33,33,33
+name:mrt itsaraphap,MRT Itsaraphap,23,34,34,34
+name:mrt itsaraphap,MRT Itsaraphap,24,13,13,13
+name:mrt kak si,MRT Kak Si,6,7,7,7
+name:mrt kak si,MRT Kak Si,7,23,23,23
+name:mrt kak si,MRT Kak Si,8,24,24,24
+name:mrt kak si,MRT Kak Si,9,13,13,13
+name:mrt kak si,MRT Kak Si,10,12,12,12
+name:mrt kak si,MRT Kak Si,11,12,12,12
+name:mrt kak si,MRT Kak Si,12,12,12,12
+name:mrt kak si,MRT Kak Si,13,12,12,12
+name:mrt kak si,MRT Kak Si,14,12,12,12
+name:mrt kak si,MRT Kak Si,15,12,12,12
+name:mrt kak si,MRT Kak Si,16,12,12,12
+name:mrt kak si,MRT Kak Si,17,23,23,23
+name:mrt kak si,MRT Kak Si,18,24,24,24
+name:mrt kak si,MRT Kak Si,19,24,24,24
+name:mrt kak si,MRT Kak Si,20,13,13,13
+name:mrt kak si,MRT Kak Si,21,12,12,12
+name:mrt kak si,MRT Kak Si,22,12,12,12
+name:mrt kak si,MRT Kak Si,23,12,12,12
+name:mrt kak si,MRT Kak Si,24,5,5,5
+name:mrt kalantan,MRT Kalantan,6,6,6,6
+name:mrt kalantan,MRT Kalantan,7,16,16,16
+name:mrt kalantan,MRT Kalantan,8,24,24,24
+name:mrt kalantan,MRT Kalantan,9,20,20,20
+name:mrt kalantan,MRT Kalantan,10,12,12,12
+name:mrt kalantan,MRT Kalantan,11,12,12,12
+name:mrt kalantan,MRT Kalantan,12,12,12,12
+name:mrt kalantan,MRT Kalantan,13,12,12,12
+name:mrt kalantan,MRT Kalantan,14,12,12,12
+name:mrt kalantan,MRT Kalantan,15,12,12,12
+name:mrt kalantan,MRT Kalantan,16,12,12,12
+name:mrt kalantan,MRT Kalantan,17,16,16,16
+name:mrt kalantan,MRT Kalantan,18,24,24,24
+name:mrt kalantan,MRT Kalantan,19,24,24,24
+name:mrt kalantan,MRT Kalantan,20,20,20,20
+name:mrt kalantan,MRT Kalantan,21,12,12,12
+name:mrt kalantan,MRT Kalantan,22,12,12,12
+name:mrt kalantan,MRT Kalantan,23,12,12,12
+name:mrt kalantan,MRT Kalantan,24,6,6,6
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,5,10,10,10
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,6,37,37,37
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,7,42,42,42
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,8,35,35,35
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,9,39,39,39
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,10,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,11,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,12,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,13,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,14,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,15,36,36,36
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,16,38,38,38
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,17,50,50,50
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,18,59,59,59
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,19,60,60,60
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,20,51,51,51
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,21,40,40,40
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,22,33,33,33
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,23,32,32,32
+name:mrt kamphaeng phet,MRT Kamphaeng Phet,24,14,14,14
+name:mrt khaerai,MRT Khaerai,6,9,9,9
+name:mrt khaerai,MRT Khaerai,7,21,21,21
+name:mrt khaerai,MRT Khaerai,8,21,21,21
+name:mrt khaerai,MRT Khaerai,9,15,15,15
+name:mrt khaerai,MRT Khaerai,10,12,12,12
+name:mrt khaerai,MRT Khaerai,11,12,12,12
+name:mrt khaerai,MRT Khaerai,12,12,12,12
+name:mrt khaerai,MRT Khaerai,13,12,12,12
+name:mrt khaerai,MRT Khaerai,14,12,12,12
+name:mrt khaerai,MRT Khaerai,15,12,12,12
+name:mrt khaerai,MRT Khaerai,16,15,15,15
+name:mrt khaerai,MRT Khaerai,17,21,21,21
+name:mrt khaerai,MRT Khaerai,18,24,24,24
+name:mrt khaerai,MRT Khaerai,19,21,21,21
+name:mrt khaerai,MRT Khaerai,20,15,15,15
+name:mrt khaerai,MRT Khaerai,21,12,12,12
+name:mrt khaerai,MRT Khaerai,22,12,12,12
+name:mrt khaerai,MRT Khaerai,23,12,12,12
+name:mrt khaerai,MRT Khaerai,24,6,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,5,5,0,0
+name:mrt khlong bang phai,MRT Khlong Bang Phai,6,11,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,7,12,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,8,11,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,9,9,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,10,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,11,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,12,7,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,13,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,14,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,15,7,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,16,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,17,13,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,18,12,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,19,13,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,20,10,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,21,7,6,6
+name:mrt khlong bang phai,MRT Khlong Bang Phai,22,6,7,7
+name:mrt khlong bang phai,MRT Khlong Bang Phai,23,5,5,5
+name:mrt khlong toei,MRT Khlong Toei,5,1,1,1
+name:mrt khlong toei,MRT Khlong Toei,6,45,45,45
+name:mrt khlong toei,MRT Khlong Toei,7,43,43,43
+name:mrt khlong toei,MRT Khlong Toei,8,35,35,35
+name:mrt khlong toei,MRT Khlong Toei,9,38,38,38
+name:mrt khlong toei,MRT Khlong Toei,10,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,11,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,12,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,13,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,14,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,15,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,16,36,36,36
+name:mrt khlong toei,MRT Khlong Toei,17,49,49,49
+name:mrt khlong toei,MRT Khlong Toei,18,62,62,62
+name:mrt khlong toei,MRT Khlong Toei,19,62,62,62
+name:mrt khlong toei,MRT Khlong Toei,20,50,50,50
+name:mrt khlong toei,MRT Khlong Toei,21,40,40,40
+name:mrt khlong toei,MRT Khlong Toei,22,33,33,33
+name:mrt khlong toei,MRT Khlong Toei,23,32,32,32
+name:mrt khlong toei,MRT Khlong Toei,24,14,14,14
+name:mrt khu bon,MRT Khu Bon,6,7,7,7
+name:mrt khu bon,MRT Khu Bon,7,22,22,22
+name:mrt khu bon,MRT Khu Bon,8,23,23,23
+name:mrt khu bon,MRT Khu Bon,9,14,14,14
+name:mrt khu bon,MRT Khu Bon,10,12,12,12
+name:mrt khu bon,MRT Khu Bon,11,12,12,12
+name:mrt khu bon,MRT Khu Bon,12,12,12,12
+name:mrt khu bon,MRT Khu Bon,13,12,12,12
+name:mrt khu bon,MRT Khu Bon,14,12,12,12
+name:mrt khu bon,MRT Khu Bon,15,12,12,12
+name:mrt khu bon,MRT Khu Bon,16,13,13,13
+name:mrt khu bon,MRT Khu Bon,17,22,22,22
+name:mrt khu bon,MRT Khu Bon,18,24,24,24
+name:mrt khu bon,MRT Khu Bon,19,23,23,23
+name:mrt khu bon,MRT Khu Bon,20,14,14,14
+name:mrt khu bon,MRT Khu Bon,21,12,12,12
+name:mrt khu bon,MRT Khu Bon,22,12,12,12
+name:mrt khu bon,MRT Khu Bon,23,12,12,12
+name:mrt khu bon,MRT Khu Bon,24,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,6,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,7,12,12,12
+name:mrt lad phrao,MRT Lad Phrao,8,12,12,12
+name:mrt lad phrao,MRT Lad Phrao,9,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,10,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,11,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,12,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,13,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,14,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,15,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,16,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,17,12,12,12
+name:mrt lad phrao,MRT Lad Phrao,18,12,12,12
+name:mrt lad phrao,MRT Lad Phrao,19,12,12,12
+name:mrt lad phrao,MRT Lad Phrao,20,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,21,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,22,6,6,6
+name:mrt lad phrao,MRT Lad Phrao,23,6,6,6
+name:mrt lad phrao 101,MRT Lad Phrao 101,6,6,6,6
+name:mrt lad phrao 101,MRT Lad Phrao 101,7,17,17,17
+name:mrt lad phrao 101,MRT Lad Phrao 101,8,24,24,24
+name:mrt lad phrao 101,MRT Lad Phrao 101,9,19,19,19
+name:mrt lad phrao 101,MRT Lad Phrao 101,10,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,11,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,12,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,13,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,14,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,15,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,16,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,17,17,17,17
+name:mrt lad phrao 101,MRT Lad Phrao 101,18,24,24,24
+name:mrt lad phrao 101,MRT Lad Phrao 101,19,24,24,24
+name:mrt lad phrao 101,MRT Lad Phrao 101,20,19,19,19
+name:mrt lad phrao 101,MRT Lad Phrao 101,21,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,22,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,23,12,12,12
+name:mrt lad phrao 101,MRT Lad Phrao 101,24,6,6,6
+name:mrt lad phrao 71,MRT Lad Phrao 71,6,6,6,6
+name:mrt lad phrao 71,MRT Lad Phrao 71,7,17,17,17
+name:mrt lad phrao 71,MRT Lad Phrao 71,8,24,24,24
+name:mrt lad phrao 71,MRT Lad Phrao 71,9,19,19,19
+name:mrt lad phrao 71,MRT Lad Phrao 71,10,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,11,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,12,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,13,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,14,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,15,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,16,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,17,17,17,17
+name:mrt lad phrao 71,MRT Lad Phrao 71,18,24,24,24
+name:mrt lad phrao 71,MRT Lad Phrao 71,19,24,24,24
+name:mrt lad phrao 71,MRT Lad Phrao 71,20,19,19,19
+name:mrt lad phrao 71,MRT Lad Phrao 71,21,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,22,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,23,12,12,12
+name:mrt lad phrao 71,MRT Lad Phrao 71,24,6,6,6
+name:mrt lad phrao 83,MRT Lad Phrao 83,6,6,6,6
+name:mrt lad phrao 83,MRT Lad Phrao 83,7,17,17,17
+name:mrt lad phrao 83,MRT Lad Phrao 83,8,24,24,24
+name:mrt lad phrao 83,MRT Lad Phrao 83,9,19,19,19
+name:mrt lad phrao 83,MRT Lad Phrao 83,10,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,11,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,12,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,13,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,14,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,15,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,16,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,17,17,17,17
+name:mrt lad phrao 83,MRT Lad Phrao 83,18,24,24,24
+name:mrt lad phrao 83,MRT Lad Phrao 83,19,24,24,24
+name:mrt lad phrao 83,MRT Lad Phrao 83,20,19,19,19
+name:mrt lad phrao 83,MRT Lad Phrao 83,21,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,22,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,23,12,12,12
+name:mrt lad phrao 83,MRT Lad Phrao 83,24,6,6,6
+name:mrt lak song,MRT lak Song,5,12,12,12
+name:mrt lak song,MRT lak Song,6,24,24,24
+name:mrt lak song,MRT lak Song,7,18,18,18
+name:mrt lak song,MRT lak Song,8,18,18,18
+name:mrt lak song,MRT lak Song,9,18,18,18
+name:mrt lak song,MRT lak Song,10,18,18,18
+name:mrt lak song,MRT lak Song,11,18,18,18
+name:mrt lak song,MRT lak Song,12,18,18,18
+name:mrt lak song,MRT lak Song,13,18,18,18
+name:mrt lak song,MRT lak Song,14,18,18,18
+name:mrt lak song,MRT lak Song,15,18,18,18
+name:mrt lak song,MRT lak Song,16,22,22,22
+name:mrt lak song,MRT lak Song,17,28,28,28
+name:mrt lak song,MRT lak Song,18,32,32,32
+name:mrt lak song,MRT lak Song,19,28,28,28
+name:mrt lak song,MRT lak Song,20,22,22,22
+name:mrt lak song,MRT lak Song,21,18,18,18
+name:mrt lak song,MRT lak Song,22,16,16,16
+name:mrt lak song,MRT lak Song,23,14,14,14
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,6,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,7,12,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,8,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,9,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,10,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,11,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,12,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,13,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,14,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,15,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,16,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,17,12,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,18,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,19,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,20,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,21,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,22,6,6,6
+name:mrt lake muang thong thani,MRT Lake Muang Thong Thani,23,6,6,6
+name:mrt lat phrao,MRT Lat Phrao,5,8,8,8
+name:mrt lat phrao,MRT Lat Phrao,6,39,39,39
+name:mrt lat phrao,MRT Lat Phrao,7,41,41,41
+name:mrt lat phrao,MRT Lat Phrao,8,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,9,39,39,39
+name:mrt lat phrao,MRT Lat Phrao,10,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,11,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,12,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,13,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,14,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,15,36,36,36
+name:mrt lat phrao,MRT Lat Phrao,16,38,38,38
+name:mrt lat phrao,MRT Lat Phrao,17,48,48,48
+name:mrt lat phrao,MRT Lat Phrao,18,61,61,61
+name:mrt lat phrao,MRT Lat Phrao,19,61,61,61
+name:mrt lat phrao,MRT Lat Phrao,20,50,50,50
+name:mrt lat phrao,MRT Lat Phrao,21,39,39,39
+name:mrt lat phrao,MRT Lat Phrao,22,34,34,34
+name:mrt lat phrao,MRT Lat Phrao,23,34,34,34
+name:mrt lat phrao,MRT Lat Phrao,24,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,6,7,7,7
+name:mrt lat pla khao,MRT Lat Pla Khao,7,23,23,23
+name:mrt lat pla khao,MRT Lat Pla Khao,8,24,24,24
+name:mrt lat pla khao,MRT Lat Pla Khao,9,13,13,13
+name:mrt lat pla khao,MRT Lat Pla Khao,10,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,11,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,12,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,13,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,14,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,15,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,16,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,17,23,23,23
+name:mrt lat pla khao,MRT Lat Pla Khao,18,24,24,24
+name:mrt lat pla khao,MRT Lat Pla Khao,19,24,24,24
+name:mrt lat pla khao,MRT Lat Pla Khao,20,13,13,13
+name:mrt lat pla khao,MRT Lat Pla Khao,21,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,22,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,23,12,12,12
+name:mrt lat pla khao,MRT Lat Pla Khao,24,5,5,5
+name:mrt lumphini,MRT Lumphini,5,2,2,2
+name:mrt lumphini,MRT Lumphini,6,45,45,45
+name:mrt lumphini,MRT Lumphini,7,43,43,43
+name:mrt lumphini,MRT Lumphini,8,33,33,33
+name:mrt lumphini,MRT Lumphini,9,39,39,39
+name:mrt lumphini,MRT Lumphini,10,36,36,36
+name:mrt lumphini,MRT Lumphini,11,36,36,36
+name:mrt lumphini,MRT Lumphini,12,36,36,36
+name:mrt lumphini,MRT Lumphini,13,36,36,36
+name:mrt lumphini,MRT Lumphini,14,36,36,36
+name:mrt lumphini,MRT Lumphini,15,36,36,36
+name:mrt lumphini,MRT Lumphini,16,37,37,37
+name:mrt lumphini,MRT Lumphini,17,48,48,48
+name:mrt lumphini,MRT Lumphini,18,62,62,62
+name:mrt lumphini,MRT Lumphini,19,63,63,63
+name:mrt lumphini,MRT Lumphini,20,48,48,48
+name:mrt lumphini,MRT Lumphini,21,42,42,42
+name:mrt lumphini,MRT Lumphini,22,32,32,32
+name:mrt lumphini,MRT Lumphini,23,32,32,32
+name:mrt lumphini,MRT Lumphini,24,14,14,14
+name:mrt mahat thai,MRT Mahat Thai,6,6,6,6
+name:mrt mahat thai,MRT Mahat Thai,7,16,16,16
+name:mrt mahat thai,MRT Mahat Thai,8,24,24,24
+name:mrt mahat thai,MRT Mahat Thai,9,20,20,20
+name:mrt mahat thai,MRT Mahat Thai,10,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,11,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,12,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,13,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,14,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,15,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,16,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,17,16,16,16
+name:mrt mahat thai,MRT Mahat Thai,18,24,24,24
+name:mrt mahat thai,MRT Mahat Thai,19,24,24,24
+name:mrt mahat thai,MRT Mahat Thai,20,20,20,20
+name:mrt mahat thai,MRT Mahat Thai,21,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,22,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,23,12,12,12
+name:mrt mahat thai,MRT Mahat Thai,24,6,6,6
+name:mrt maiyalap,MRT Maiyalap,6,7,7,7
+name:mrt maiyalap,MRT Maiyalap,7,23,23,23
+name:mrt maiyalap,MRT Maiyalap,8,23,23,23
+name:mrt maiyalap,MRT Maiyalap,9,13,13,13
+name:mrt maiyalap,MRT Maiyalap,10,12,12,12
+name:mrt maiyalap,MRT Maiyalap,11,12,12,12
+name:mrt maiyalap,MRT Maiyalap,12,12,12,12
+name:mrt maiyalap,MRT Maiyalap,13,12,12,12
+name:mrt maiyalap,MRT Maiyalap,14,12,12,12
+name:mrt maiyalap,MRT Maiyalap,15,12,12,12
+name:mrt maiyalap,MRT Maiyalap,16,13,13,13
+name:mrt maiyalap,MRT Maiyalap,17,23,23,23
+name:mrt maiyalap,MRT Maiyalap,18,24,24,24
+name:mrt maiyalap,MRT Maiyalap,19,23,23,23
+name:mrt maiyalap,MRT Maiyalap,20,13,13,13
+name:mrt maiyalap,MRT Maiyalap,21,12,12,12
+name:mrt maiyalap,MRT Maiyalap,22,12,12,12
+name:mrt maiyalap,MRT Maiyalap,23,12,12,12
+name:mrt maiyalap,MRT Maiyalap,24,6,6,6
+name:mrt min buri,MRT Min Buri,6,9,9,9
+name:mrt min buri,MRT Min Buri,7,12,12,12
+name:mrt min buri,MRT Min Buri,8,9,9,9
+name:mrt min buri,MRT Min Buri,9,6,6,6
+name:mrt min buri,MRT Min Buri,10,6,6,6
+name:mrt min buri,MRT Min Buri,11,6,6,6
+name:mrt min buri,MRT Min Buri,12,6,6,6
+name:mrt min buri,MRT Min Buri,13,6,6,6
+name:mrt min buri,MRT Min Buri,14,6,6,6
+name:mrt min buri,MRT Min Buri,15,6,6,6
+name:mrt min buri,MRT Min Buri,16,9,9,9
+name:mrt min buri,MRT Min Buri,17,12,12,12
+name:mrt min buri,MRT Min Buri,18,12,12,12
+name:mrt min buri,MRT Min Buri,19,9,9,9
+name:mrt min buri,MRT Min Buri,20,6,6,6
+name:mrt min buri,MRT Min Buri,21,6,6,6
+name:mrt min buri,MRT Min Buri,22,6,6,6
+name:mrt min buri,MRT Min Buri,23,6,6,6
+name:mrt min buri market,MRT Min Buri Market,6,9,9,9
+name:mrt min buri market,MRT Min Buri Market,7,21,21,21
+name:mrt min buri market,MRT Min Buri Market,8,21,21,21
+name:mrt min buri market,MRT Min Buri Market,9,15,15,15
+name:mrt min buri market,MRT Min Buri Market,10,12,12,12
+name:mrt min buri market,MRT Min Buri Market,11,12,12,12
+name:mrt min buri market,MRT Min Buri Market,12,12,12,12
+name:mrt min buri market,MRT Min Buri Market,13,12,12,12
+name:mrt min buri market,MRT Min Buri Market,14,12,12,12
+name:mrt min buri market,MRT Min Buri Market,15,12,12,12
+name:mrt min buri market,MRT Min Buri Market,16,15,15,15
+name:mrt min buri market,MRT Min Buri Market,17,21,21,21
+name:mrt min buri market,MRT Min Buri Market,18,24,24,24
+name:mrt min buri market,MRT Min Buri Market,19,21,21,21
+name:mrt min buri market,MRT Min Buri Market,20,15,15,15
+name:mrt min buri market,MRT Min Buri Market,21,12,12,12
+name:mrt min buri market,MRT Min Buri Market,22,12,12,12
+name:mrt min buri market,MRT Min Buri Market,23,12,12,12
+name:mrt min buri market,MRT Min Buri Market,24,6,6,6
+name:mrt ministry of public health,MRT Ministry of Public Health,5,4,0,0
+name:mrt ministry of public health,MRT Ministry of Public Health,6,20,10,10
+name:mrt ministry of public health,MRT Ministry of Public Health,7,24,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,8,25,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,9,19,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,10,14,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,11,14,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,12,14,14,14
+name:mrt ministry of public health,MRT Ministry of Public Health,13,14,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,14,14,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,15,14,14,14
+name:mrt ministry of public health,MRT Ministry of Public Health,16,14,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,17,22,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,18,25,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,19,25,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,20,22,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,21,16,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,22,12,13,13
+name:mrt ministry of public health,MRT Ministry of Public Health,23,13,12,12
+name:mrt ministry of public health,MRT Ministry of Public Health,24,1,2,2
+name:mrt muang thong thani,MRT Muang Thong Thani,6,13,13,13
+name:mrt muang thong thani,MRT Muang Thong Thani,7,34,28,28
+name:mrt muang thong thani,MRT Muang Thong Thani,8,29,29,29
+name:mrt muang thong thani,MRT Muang Thong Thani,9,20,20,20
+name:mrt muang thong thani,MRT Muang Thong Thani,10,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,11,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,12,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,13,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,14,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,15,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,16,19,19,19
+name:mrt muang thong thani,MRT Muang Thong Thani,17,34,28,28
+name:mrt muang thong thani,MRT Muang Thong Thani,18,30,30,30
+name:mrt muang thong thani,MRT Muang Thong Thani,19,29,29,29
+name:mrt muang thong thani,MRT Muang Thong Thani,20,20,20,20
+name:mrt muang thong thani,MRT Muang Thong Thani,21,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,22,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,23,18,18,18
+name:mrt muang thong thani,MRT Muang Thong Thani,24,6,6,6
+name:mrt national telecom,MRT National Telecom,6,7,7,7
+name:mrt national telecom,MRT National Telecom,7,23,23,23
+name:mrt national telecom,MRT National Telecom,8,24,24,24
+name:mrt national telecom,MRT National Telecom,9,13,13,13
+name:mrt national telecom,MRT National Telecom,10,12,12,12
+name:mrt national telecom,MRT National Telecom,11,12,12,12
+name:mrt national telecom,MRT National Telecom,12,12,12,12
+name:mrt national telecom,MRT National Telecom,13,12,12,12
+name:mrt national telecom,MRT National Telecom,14,12,12,12
+name:mrt national telecom,MRT National Telecom,15,12,12,12
+name:mrt national telecom,MRT National Telecom,16,12,12,12
+name:mrt national telecom,MRT National Telecom,17,23,23,23
+name:mrt national telecom,MRT National Telecom,18,24,24,24
+name:mrt national telecom,MRT National Telecom,19,24,24,24
+name:mrt national telecom,MRT National Telecom,20,13,13,13
+name:mrt national telecom,MRT National Telecom,21,12,12,12
+name:mrt national telecom,MRT National Telecom,22,12,12,12
+name:mrt national telecom,MRT National Telecom,23,12,12,12
+name:mrt national telecom,MRT National Telecom,24,5,5,5
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,5,4,0,0
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,6,28,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,7,38,25,25
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,8,32,22,22
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,9,26,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,10,20,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,11,20,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,12,20,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,13,20,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,14,20,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,15,20,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,16,23,22,22
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,17,34,25,25
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,18,37,24,24
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,19,33,22,22
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,20,29,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,21,21,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,22,19,19,19
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,23,19,18,18
+name:mrt nonthaburi civic center,MRT Nonthaburi Civic Center,24,1,2,2
+name:mrt nopparat,MRT Nopparat,6,9,9,9
+name:mrt nopparat,MRT Nopparat,7,21,21,21
+name:mrt nopparat,MRT Nopparat,8,22,22,22
+name:mrt nopparat,MRT Nopparat,9,15,15,15
+name:mrt nopparat,MRT Nopparat,10,12,12,12
+name:mrt nopparat,MRT Nopparat,11,12,12,12
+name:mrt nopparat,MRT Nopparat,12,12,12,12
+name:mrt nopparat,MRT Nopparat,13,12,12,12
+name:mrt nopparat,MRT Nopparat,14,12,12,12
+name:mrt nopparat,MRT Nopparat,15,12,12,12
+name:mrt nopparat,MRT Nopparat,16,14,14,14
+name:mrt nopparat,MRT Nopparat,17,21,21,21
+name:mrt nopparat,MRT Nopparat,18,24,24,24
+name:mrt nopparat,MRT Nopparat,19,22,22,22
+name:mrt nopparat,MRT Nopparat,20,15,15,15
+name:mrt nopparat,MRT Nopparat,21,12,12,12
+name:mrt nopparat,MRT Nopparat,22,12,12,12
+name:mrt nopparat,MRT Nopparat,23,12,12,12
+name:mrt nopparat,MRT Nopparat,24,5,5,5
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,6,8,8,8
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,7,21,21,21
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,8,22,22,22
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,9,15,15,15
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,10,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,11,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,12,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,13,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,14,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,15,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,16,14,14,14
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,17,21,21,21
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,18,24,24,24
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,19,22,22,22
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,20,15,15,15
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,21,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,22,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,23,12,12,12
+name:mrt outer ring road-ram inthra,MRT Outer Ring Road-Ram Inthra,24,6,6,6
+name:mrt pakkret,MRT Pakkret,6,8,8,8
+name:mrt pakkret,MRT Pakkret,7,21,21,21
+name:mrt pakkret,MRT Pakkret,8,22,22,22
+name:mrt pakkret,MRT Pakkret,9,15,15,15
+name:mrt pakkret,MRT Pakkret,10,12,12,12
+name:mrt pakkret,MRT Pakkret,11,12,12,12
+name:mrt pakkret,MRT Pakkret,12,12,12,12
+name:mrt pakkret,MRT Pakkret,13,12,12,12
+name:mrt pakkret,MRT Pakkret,14,12,12,12
+name:mrt pakkret,MRT Pakkret,15,12,12,12
+name:mrt pakkret,MRT Pakkret,16,14,14,14
+name:mrt pakkret,MRT Pakkret,17,21,21,21
+name:mrt pakkret,MRT Pakkret,18,24,24,24
+name:mrt pakkret,MRT Pakkret,19,22,22,22
+name:mrt pakkret,MRT Pakkret,20,15,15,15
+name:mrt pakkret,MRT Pakkret,21,12,12,12
+name:mrt pakkret,MRT Pakkret,22,12,12,12
+name:mrt pakkret,MRT Pakkret,23,12,12,12
+name:mrt pakkret,MRT Pakkret,24,6,6,6
+name:mrt pakkret bypass,MRT Pakkret Bypass,6,8,8,8
+name:mrt pakkret bypass,MRT Pakkret Bypass,7,22,22,22
+name:mrt pakkret bypass,MRT Pakkret Bypass,8,22,22,22
+name:mrt pakkret bypass,MRT Pakkret Bypass,9,14,14,14
+name:mrt pakkret bypass,MRT Pakkret Bypass,10,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,11,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,12,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,13,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,14,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,15,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,16,14,14,14
+name:mrt pakkret bypass,MRT Pakkret Bypass,17,22,22,22
+name:mrt pakkret bypass,MRT Pakkret Bypass,18,24,24,24
+name:mrt pakkret bypass,MRT Pakkret Bypass,19,22,22,22
+name:mrt pakkret bypass,MRT Pakkret Bypass,20,14,14,14
+name:mrt pakkret bypass,MRT Pakkret Bypass,21,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,22,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,23,12,12,12
+name:mrt pakkret bypass,MRT Pakkret Bypass,24,6,6,6
+name:mrt phahon yothin,MRT Phahon Yothin,5,8,8,8
+name:mrt phahon yothin,MRT Phahon Yothin,6,39,39,39
+name:mrt phahon yothin,MRT Phahon Yothin,7,43,43,43
+name:mrt phahon yothin,MRT Phahon Yothin,8,34,34,34
+name:mrt phahon yothin,MRT Phahon Yothin,9,37,37,37
+name:mrt phahon yothin,MRT Phahon Yothin,10,37,37,37
+name:mrt phahon yothin,MRT Phahon Yothin,11,36,36,36
+name:mrt phahon yothin,MRT Phahon Yothin,12,36,36,36
+name:mrt phahon yothin,MRT Phahon Yothin,13,36,36,36
+name:mrt phahon yothin,MRT Phahon Yothin,14,36,36,36
+name:mrt phahon yothin,MRT Phahon Yothin,15,36,36,36
+name:mrt phahon yothin,MRT Phahon Yothin,16,38,38,38
+name:mrt phahon yothin,MRT Phahon Yothin,17,51,51,51
+name:mrt phahon yothin,MRT Phahon Yothin,18,58,58,58
+name:mrt phahon yothin,MRT Phahon Yothin,19,61,61,61
+name:mrt phahon yothin,MRT Phahon Yothin,20,50,50,50
+name:mrt phahon yothin,MRT Phahon Yothin,21,40,40,40
+name:mrt phahon yothin,MRT Phahon Yothin,22,34,34,34
+name:mrt phahon yothin,MRT Phahon Yothin,23,34,34,34
+name:mrt phahon yothin,MRT Phahon Yothin,24,12,12,12
+name:mrt phasi charoen,MRT Phasi Charoen,5,15,15,15
+name:mrt phasi charoen,MRT Phasi Charoen,6,41,41,41
+name:mrt phasi charoen,MRT Phasi Charoen,7,39,39,39
+name:mrt phasi charoen,MRT Phasi Charoen,8,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,9,39,39,39
+name:mrt phasi charoen,MRT Phasi Charoen,10,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,11,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,12,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,13,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,14,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,15,36,36,36
+name:mrt phasi charoen,MRT Phasi Charoen,16,39,39,39
+name:mrt phasi charoen,MRT Phasi Charoen,17,53,53,53
+name:mrt phasi charoen,MRT Phasi Charoen,18,60,60,60
+name:mrt phasi charoen,MRT Phasi Charoen,19,59,59,59
+name:mrt phasi charoen,MRT Phasi Charoen,20,48,48,48
+name:mrt phasi charoen,MRT Phasi Charoen,21,38,38,38
+name:mrt phasi charoen,MRT Phasi Charoen,22,33,33,33
+name:mrt phasi charoen,MRT Phasi Charoen,23,32,32,32
+name:mrt phasi charoen,MRT Phasi Charoen,24,8,8,8
+name:mrt phawana,MRT Phawana,6,6,6,6
+name:mrt phawana,MRT Phawana,7,18,18,18
+name:mrt phawana,MRT Phawana,8,23,23,23
+name:mrt phawana,MRT Phawana,9,18,18,18
+name:mrt phawana,MRT Phawana,10,13,13,13
+name:mrt phawana,MRT Phawana,11,12,12,12
+name:mrt phawana,MRT Phawana,12,12,12,12
+name:mrt phawana,MRT Phawana,13,12,12,12
+name:mrt phawana,MRT Phawana,14,12,12,12
+name:mrt phawana,MRT Phawana,15,12,12,12
+name:mrt phawana,MRT Phawana,16,12,12,12
+name:mrt phawana,MRT Phawana,17,18,18,18
+name:mrt phawana,MRT Phawana,18,23,23,23
+name:mrt phawana,MRT Phawana,19,24,24,24
+name:mrt phawana,MRT Phawana,20,18,18,18
+name:mrt phawana,MRT Phawana,21,13,13,13
+name:mrt phawana,MRT Phawana,22,12,12,12
+name:mrt phawana,MRT Phawana,23,12,12,12
+name:mrt phawana,MRT Phawana,24,6,6,6
+name:mrt phetchaburi,MRT Phetchaburi,5,2,2,2
+name:mrt phetchaburi,MRT Phetchaburi,6,45,45,45
+name:mrt phetchaburi,MRT Phetchaburi,7,42,42,42
+name:mrt phetchaburi,MRT Phetchaburi,8,35,35,35
+name:mrt phetchaburi,MRT Phetchaburi,9,38,38,38
+name:mrt phetchaburi,MRT Phetchaburi,10,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,11,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,12,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,13,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,14,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,15,36,36,36
+name:mrt phetchaburi,MRT Phetchaburi,16,38,38,38
+name:mrt phetchaburi,MRT Phetchaburi,17,47,47,47
+name:mrt phetchaburi,MRT Phetchaburi,18,62,62,62
+name:mrt phetchaburi,MRT Phetchaburi,19,64,64,64
+name:mrt phetchaburi,MRT Phetchaburi,20,47,47,47
+name:mrt phetchaburi,MRT Phetchaburi,21,40,40,40
+name:mrt phetchaburi,MRT Phetchaburi,22,34,34,34
+name:mrt phetchaburi,MRT Phetchaburi,23,34,34,34
+name:mrt phetchaburi,MRT Phetchaburi,24,12,12,12
+name:mrt phetkasem,MRT phetkasem,5,16,16,16
+name:mrt phetkasem,MRT phetkasem,6,41,41,41
+name:mrt phetkasem,MRT phetkasem,7,39,39,39
+name:mrt phetkasem,MRT phetkasem,8,35,35,35
+name:mrt phetkasem,MRT phetkasem,9,37,37,37
+name:mrt phetkasem,MRT phetkasem,10,37,37,37
+name:mrt phetkasem,MRT phetkasem,11,36,36,36
+name:mrt phetkasem,MRT phetkasem,12,36,36,36
+name:mrt phetkasem,MRT phetkasem,13,36,36,36
+name:mrt phetkasem,MRT phetkasem,14,36,36,36
+name:mrt phetkasem,MRT phetkasem,15,36,36,36
+name:mrt phetkasem,MRT phetkasem,16,42,42,42
+name:mrt phetkasem,MRT phetkasem,17,50,50,50
+name:mrt phetkasem,MRT phetkasem,18,61,61,61
+name:mrt phetkasem,MRT phetkasem,19,61,61,61
+name:mrt phetkasem,MRT phetkasem,20,47,47,47
+name:mrt phetkasem,MRT phetkasem,21,37,37,37
+name:mrt phetkasem,MRT phetkasem,22,34,34,34
+name:mrt phetkasem,MRT phetkasem,23,31,31,31
+name:mrt phetkasem,MRT phetkasem,24,8,8,8
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,5,4,0,0
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,6,19,10,10
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,7,25,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,8,24,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,9,20,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,10,14,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,11,14,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,12,14,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,13,14,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,14,14,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,15,14,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,16,14,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,17,22,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,18,25,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,19,24,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,20,23,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,21,16,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,22,12,13,13
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,23,13,12,12
+name:mrt phra nang klao bridge,MRT Phra Nang Klao Bridge,24,1,2,2
+name:mrt phra ram,MRT Phra Ram,5,2,2,2
+name:mrt phra ram,MRT Phra Ram,6,45,45,45
+name:mrt phra ram,MRT Phra Ram,7,41,41,41
+name:mrt phra ram,MRT Phra Ram,8,36,36,36
+name:mrt phra ram,MRT Phra Ram,9,38,38,38
+name:mrt phra ram,MRT Phra Ram,10,36,36,36
+name:mrt phra ram,MRT Phra Ram,11,36,36,36
+name:mrt phra ram,MRT Phra Ram,12,36,36,36
+name:mrt phra ram,MRT Phra Ram,13,36,36,36
+name:mrt phra ram,MRT Phra Ram,14,36,36,36
+name:mrt phra ram,MRT Phra Ram,15,36,36,36
+name:mrt phra ram,MRT Phra Ram,16,36,36,36
+name:mrt phra ram,MRT Phra Ram,17,51,51,51
+name:mrt phra ram,MRT Phra Ram,18,60,60,60
+name:mrt phra ram,MRT Phra Ram,19,63,63,63
+name:mrt phra ram,MRT Phra Ram,20,49,49,49
+name:mrt phra ram,MRT Phra Ram,21,39,39,39
+name:mrt phra ram,MRT Phra Ram,22,34,34,34
+name:mrt phra ram,MRT Phra Ram,23,34,34,34
+name:mrt phra ram,MRT Phra Ram,24,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,6,6,6,6
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,7,24,24,24
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,8,24,24,24
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,9,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,10,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,11,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,12,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,13,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,14,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,15,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,16,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,17,24,24,24
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,18,24,24,24
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,19,24,24,24
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,20,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,21,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,22,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,23,12,12,12
+name:mrt phranakhon rajabhat,MRT Phranakhon Rajabhat,24,6,6,6
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,5,1,1,1
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,6,46,46,46
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,7,41,41,41
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,8,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,9,38,38,38
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,10,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,11,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,12,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,13,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,14,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,15,36,36,36
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,16,37,37,37
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,17,48,48,48
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,18,61,61,61
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,19,64,64,64
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,20,48,48,48
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,21,40,40,40
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,22,34,34,34
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,23,34,34,34
+name:mrt queen sirikit national convention centre,MRT Queen Sirikit National Convention Centre,24,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,6,7,7,7
+name:mrt ram inthra,MRT Ram Inthra,7,23,23,23
+name:mrt ram inthra,MRT Ram Inthra,8,24,24,24
+name:mrt ram inthra,MRT Ram Inthra,9,13,13,13
+name:mrt ram inthra,MRT Ram Inthra,10,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,11,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,12,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,13,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,14,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,15,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,16,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,17,23,23,23
+name:mrt ram inthra,MRT Ram Inthra,18,24,24,24
+name:mrt ram inthra,MRT Ram Inthra,19,24,24,24
+name:mrt ram inthra,MRT Ram Inthra,20,13,13,13
+name:mrt ram inthra,MRT Ram Inthra,21,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,22,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,23,12,12,12
+name:mrt ram inthra,MRT Ram Inthra,24,5,5,5
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,6,6,6,6
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,7,23,23,23
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,8,24,24,24
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,9,13,13,13
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,10,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,11,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,12,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,13,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,14,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,15,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,16,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,17,23,23,23
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,18,24,24,24
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,19,24,24,24
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,20,13,13,13
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,21,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,22,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,23,12,12,12
+name:mrt ram inthra kor mor 4,MRT Ram Inthra Kor Mor 4,24,6,6,6
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,6,8,8,8
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,7,22,22,22
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,8,23,23,23
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,9,14,14,14
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,10,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,11,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,12,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,13,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,14,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,15,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,16,13,13,13
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,17,22,22,22
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,18,24,24,24
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,19,23,23,23
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,20,14,14,14
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,21,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,22,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,23,12,12,12
+name:mrt ram inthra kor mor 6,MRT Ram Inthra Kor Mor 6,24,5,5,5
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,6,8,8,8
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,7,22,22,22
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,8,22,22,22
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,9,14,14,14
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,10,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,11,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,12,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,13,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,14,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,15,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,16,14,14,14
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,17,22,22,22
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,18,24,24,24
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,19,22,22,22
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,20,14,14,14
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,21,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,22,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,23,12,12,12
+name:mrt ram inthra kor mor 9,MRT Ram Inthra Kor Mor 9,24,6,6,6
+name:mrt ratchadaphisek,MRT Ratchadaphisek,5,6,6,6
+name:mrt ratchadaphisek,MRT Ratchadaphisek,6,41,41,41
+name:mrt ratchadaphisek,MRT Ratchadaphisek,7,43,43,43
+name:mrt ratchadaphisek,MRT Ratchadaphisek,8,32,32,32
+name:mrt ratchadaphisek,MRT Ratchadaphisek,9,40,40,40
+name:mrt ratchadaphisek,MRT Ratchadaphisek,10,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,11,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,12,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,13,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,14,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,15,36,36,36
+name:mrt ratchadaphisek,MRT Ratchadaphisek,16,38,38,38
+name:mrt ratchadaphisek,MRT Ratchadaphisek,17,49,49,49
+name:mrt ratchadaphisek,MRT Ratchadaphisek,18,61,61,61
+name:mrt ratchadaphisek,MRT Ratchadaphisek,19,61,61,61
+name:mrt ratchadaphisek,MRT Ratchadaphisek,20,49,49,49
+name:mrt ratchadaphisek,MRT Ratchadaphisek,21,42,42,42
+name:mrt ratchadaphisek,MRT Ratchadaphisek,22,32,32,32
+name:mrt ratchadaphisek,MRT Ratchadaphisek,23,32,32,32
+name:mrt ratchadaphisek,MRT Ratchadaphisek,24,14,14,14
+name:mrt royal irrigation department,MRT Royal Irrigation Department,6,9,9,9
+name:mrt royal irrigation department,MRT Royal Irrigation Department,7,21,21,21
+name:mrt royal irrigation department,MRT Royal Irrigation Department,8,22,22,22
+name:mrt royal irrigation department,MRT Royal Irrigation Department,9,15,15,15
+name:mrt royal irrigation department,MRT Royal Irrigation Department,10,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,11,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,12,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,13,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,14,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,15,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,16,14,14,14
+name:mrt royal irrigation department,MRT Royal Irrigation Department,17,21,21,21
+name:mrt royal irrigation department,MRT Royal Irrigation Department,18,24,24,24
+name:mrt royal irrigation department,MRT Royal Irrigation Department,19,22,22,22
+name:mrt royal irrigation department,MRT Royal Irrigation Department,20,15,15,15
+name:mrt royal irrigation department,MRT Royal Irrigation Department,21,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,22,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,23,12,12,12
+name:mrt royal irrigation department,MRT Royal Irrigation Department,24,5,5,5
+name:mrt sai ma,MRT Sai Ma,5,5,0,0
+name:mrt sai ma,MRT Sai Ma,6,18,9,9
+name:mrt sai ma,MRT Sai Ma,7,25,13,13
+name:mrt sai ma,MRT Sai Ma,8,25,13,13
+name:mrt sai ma,MRT Sai Ma,9,18,12,12
+name:mrt sai ma,MRT Sai Ma,10,14,13,13
+name:mrt sai ma,MRT Sai Ma,11,14,13,13
+name:mrt sai ma,MRT Sai Ma,12,15,12,12
+name:mrt sai ma,MRT Sai Ma,13,14,13,13
+name:mrt sai ma,MRT Sai Ma,14,14,13,13
+name:mrt sai ma,MRT Sai Ma,15,15,12,12
+name:mrt sai ma,MRT Sai Ma,16,14,13,13
+name:mrt sai ma,MRT Sai Ma,17,21,13,13
+name:mrt sai ma,MRT Sai Ma,18,25,12,12
+name:mrt sai ma,MRT Sai Ma,19,25,13,13
+name:mrt sai ma,MRT Sai Ma,20,21,13,13
+name:mrt sai ma,MRT Sai Ma,21,16,12,12
+name:mrt sai ma,MRT Sai Ma,22,13,12,12
+name:mrt sai ma,MRT Sai Ma,23,13,14,14
+name:mrt sai ma,MRT Sai Ma,24,1,1,1
+name:mrt sam yan,MRT Sam Yan,5,3,3,3
+name:mrt sam yan,MRT Sam Yan,6,44,44,44
+name:mrt sam yan,MRT Sam Yan,7,42,42,42
+name:mrt sam yan,MRT Sam Yan,8,35,35,35
+name:mrt sam yan,MRT Sam Yan,9,38,38,38
+name:mrt sam yan,MRT Sam Yan,10,36,36,36
+name:mrt sam yan,MRT Sam Yan,11,36,36,36
+name:mrt sam yan,MRT Sam Yan,12,36,36,36
+name:mrt sam yan,MRT Sam Yan,13,36,36,36
+name:mrt sam yan,MRT Sam Yan,14,36,36,36
+name:mrt sam yan,MRT Sam Yan,15,36,36,36
+name:mrt sam yan,MRT Sam Yan,16,37,37,37
+name:mrt sam yan,MRT Sam Yan,17,48,48,48
+name:mrt sam yan,MRT Sam Yan,18,62,62,62
+name:mrt sam yan,MRT Sam Yan,19,64,64,64
+name:mrt sam yan,MRT Sam Yan,20,47,47,47
+name:mrt sam yan,MRT Sam Yan,21,41,41,41
+name:mrt sam yan,MRT Sam Yan,22,32,32,32
+name:mrt sam yan,MRT Sam Yan,23,33,33,33
+name:mrt sam yan,MRT Sam Yan,24,14,14,14
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,5,4,0,0
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,6,19,9,9
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,7,25,14,14
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,8,24,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,9,18,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,10,15,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,11,14,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,12,15,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,13,14,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,14,14,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,15,15,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,16,14,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,17,21,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,18,25,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,19,25,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,20,22,14,14
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,21,15,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,22,14,12,12
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,23,11,13,13
+name:mrt sam yeak bang yai,MRT Sam Yeak Bang Yai,24,2,2,2
+name:mrt sam yot,MRT Sam Yot,5,6,6,6
+name:mrt sam yot,MRT Sam Yot,6,40,40,40
+name:mrt sam yot,MRT Sam Yot,7,43,43,43
+name:mrt sam yot,MRT Sam Yot,8,33,33,33
+name:mrt sam yot,MRT Sam Yot,9,40,40,40
+name:mrt sam yot,MRT Sam Yot,10,36,36,36
+name:mrt sam yot,MRT Sam Yot,11,36,36,36
+name:mrt sam yot,MRT Sam Yot,12,36,36,36
+name:mrt sam yot,MRT Sam Yot,13,36,36,36
+name:mrt sam yot,MRT Sam Yot,14,36,36,36
+name:mrt sam yot,MRT Sam Yot,15,36,36,36
+name:mrt sam yot,MRT Sam Yot,16,38,38,38
+name:mrt sam yot,MRT Sam Yot,17,47,47,47
+name:mrt sam yot,MRT Sam Yot,18,62,62,62
+name:mrt sam yot,MRT Sam Yot,19,61,61,61
+name:mrt sam yot,MRT Sam Yot,20,50,50,50
+name:mrt sam yot,MRT Sam Yot,21,41,41,41
+name:mrt sam yot,MRT Sam Yot,22,32,32,32
+name:mrt sam yot,MRT Sam Yot,23,33,33,33
+name:mrt sam yot,MRT Sam Yot,24,14,14,14
+name:mrt samakkhi,MRT Samakkhi,6,9,9,9
+name:mrt samakkhi,MRT Samakkhi,7,21,21,21
+name:mrt samakkhi,MRT Samakkhi,8,22,22,22
+name:mrt samakkhi,MRT Samakkhi,9,15,15,15
+name:mrt samakkhi,MRT Samakkhi,10,12,12,12
+name:mrt samakkhi,MRT Samakkhi,11,12,12,12
+name:mrt samakkhi,MRT Samakkhi,12,12,12,12
+name:mrt samakkhi,MRT Samakkhi,13,12,12,12
+name:mrt samakkhi,MRT Samakkhi,14,12,12,12
+name:mrt samakkhi,MRT Samakkhi,15,12,12,12
+name:mrt samakkhi,MRT Samakkhi,16,14,14,14
+name:mrt samakkhi,MRT Samakkhi,17,21,21,21
+name:mrt samakkhi,MRT Samakkhi,18,24,24,24
+name:mrt samakkhi,MRT Samakkhi,19,22,22,22
+name:mrt samakkhi,MRT Samakkhi,20,15,15,15
+name:mrt samakkhi,MRT Samakkhi,21,12,12,12
+name:mrt samakkhi,MRT Samakkhi,22,12,12,12
+name:mrt samakkhi,MRT Samakkhi,23,12,12,12
+name:mrt samakkhi,MRT Samakkhi,24,5,5,5
+name:mrt samrong,MRT Samrong,6,6,6,6
+name:mrt samrong,MRT Samrong,7,12,12,12
+name:mrt samrong,MRT Samrong,8,12,12,12
+name:mrt samrong,MRT Samrong,9,6,6,6
+name:mrt samrong,MRT Samrong,10,6,6,6
+name:mrt samrong,MRT Samrong,11,6,6,6
+name:mrt samrong,MRT Samrong,12,6,6,6
+name:mrt samrong,MRT Samrong,13,6,6,6
+name:mrt samrong,MRT Samrong,14,6,6,6
+name:mrt samrong,MRT Samrong,15,6,6,6
+name:mrt samrong,MRT Samrong,16,6,6,6
+name:mrt samrong,MRT Samrong,17,12,12,12
+name:mrt samrong,MRT Samrong,18,12,12,12
+name:mrt samrong,MRT Samrong,19,12,12,12
+name:mrt samrong,MRT Samrong,20,6,6,6
+name:mrt samrong,MRT Samrong,21,6,6,6
+name:mrt samrong,MRT Samrong,22,6,6,6
+name:mrt samrong,MRT Samrong,23,6,6,6
+name:mrt sanam chai,MRT Sanam Chai,5,7,7,7
+name:mrt sanam chai,MRT Sanam Chai,6,40,40,40
+name:mrt sanam chai,MRT Sanam Chai,7,43,43,43
+name:mrt sanam chai,MRT Sanam Chai,8,33,33,33
+name:mrt sanam chai,MRT Sanam Chai,9,39,39,39
+name:mrt sanam chai,MRT Sanam Chai,10,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,11,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,12,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,13,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,14,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,15,36,36,36
+name:mrt sanam chai,MRT Sanam Chai,16,39,39,39
+name:mrt sanam chai,MRT Sanam Chai,17,48,48,48
+name:mrt sanam chai,MRT Sanam Chai,18,59,59,59
+name:mrt sanam chai,MRT Sanam Chai,19,62,62,62
+name:mrt sanam chai,MRT Sanam Chai,20,52,52,52
+name:mrt sanam chai,MRT Sanam Chai,21,39,39,39
+name:mrt sanam chai,MRT Sanam Chai,22,33,33,33
+name:mrt sanam chai,MRT Sanam Chai,23,32,32,32
+name:mrt sanam chai,MRT Sanam Chai,24,14,14,14
+name:mrt sanambin nam,MRT Sanambin Nam,6,9,9,9
+name:mrt sanambin nam,MRT Sanambin Nam,7,21,21,21
+name:mrt sanambin nam,MRT Sanambin Nam,8,21,21,21
+name:mrt sanambin nam,MRT Sanambin Nam,9,15,15,15
+name:mrt sanambin nam,MRT Sanambin Nam,10,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,11,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,12,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,13,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,14,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,15,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,16,15,15,15
+name:mrt sanambin nam,MRT Sanambin Nam,17,21,21,21
+name:mrt sanambin nam,MRT Sanambin Nam,18,24,24,24
+name:mrt sanambin nam,MRT Sanambin Nam,19,21,21,21
+name:mrt sanambin nam,MRT Sanambin Nam,20,15,15,15
+name:mrt sanambin nam,MRT Sanambin Nam,21,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,22,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,23,12,12,12
+name:mrt sanambin nam,MRT Sanambin Nam,24,6,6,6
+name:mrt setthabutbamphen,MRT Setthabutbamphen,6,9,9,9
+name:mrt setthabutbamphen,MRT Setthabutbamphen,7,21,21,21
+name:mrt setthabutbamphen,MRT Setthabutbamphen,8,21,21,21
+name:mrt setthabutbamphen,MRT Setthabutbamphen,9,15,15,15
+name:mrt setthabutbamphen,MRT Setthabutbamphen,10,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,11,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,12,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,13,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,14,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,15,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,16,15,15,15
+name:mrt setthabutbamphen,MRT Setthabutbamphen,17,21,21,21
+name:mrt setthabutbamphen,MRT Setthabutbamphen,18,24,24,24
+name:mrt setthabutbamphen,MRT Setthabutbamphen,19,21,21,21
+name:mrt setthabutbamphen,MRT Setthabutbamphen,20,15,15,15
+name:mrt setthabutbamphen,MRT Setthabutbamphen,21,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,22,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,23,12,12,12
+name:mrt setthabutbamphen,MRT Setthabutbamphen,24,6,6,6
+name:mrt si bearing,MRT Si Bearing,6,6,6,6
+name:mrt si bearing,MRT Si Bearing,7,17,17,17
+name:mrt si bearing,MRT Si Bearing,8,24,24,24
+name:mrt si bearing,MRT Si Bearing,9,19,19,19
+name:mrt si bearing,MRT Si Bearing,10,12,12,12
+name:mrt si bearing,MRT Si Bearing,11,12,12,12
+name:mrt si bearing,MRT Si Bearing,12,12,12,12
+name:mrt si bearing,MRT Si Bearing,13,12,12,12
+name:mrt si bearing,MRT Si Bearing,14,12,12,12
+name:mrt si bearing,MRT Si Bearing,15,12,12,12
+name:mrt si bearing,MRT Si Bearing,16,12,12,12
+name:mrt si bearing,MRT Si Bearing,17,17,17,17
+name:mrt si bearing,MRT Si Bearing,18,24,24,24
+name:mrt si bearing,MRT Si Bearing,19,24,24,24
+name:mrt si bearing,MRT Si Bearing,20,19,19,19
+name:mrt si bearing,MRT Si Bearing,21,12,12,12
+name:mrt si bearing,MRT Si Bearing,22,12,12,12
+name:mrt si bearing,MRT Si Bearing,23,12,12,12
+name:mrt si bearing,MRT Si Bearing,24,6,6,6
+name:mrt si dan,MRT Si Dan,6,6,6,6
+name:mrt si dan,MRT Si Dan,7,17,17,17
+name:mrt si dan,MRT Si Dan,8,24,24,24
+name:mrt si dan,MRT Si Dan,9,19,19,19
+name:mrt si dan,MRT Si Dan,10,12,12,12
+name:mrt si dan,MRT Si Dan,11,12,12,12
+name:mrt si dan,MRT Si Dan,12,12,12,12
+name:mrt si dan,MRT Si Dan,13,12,12,12
+name:mrt si dan,MRT Si Dan,14,12,12,12
+name:mrt si dan,MRT Si Dan,15,12,12,12
+name:mrt si dan,MRT Si Dan,16,12,12,12
+name:mrt si dan,MRT Si Dan,17,17,17,17
+name:mrt si dan,MRT Si Dan,18,24,24,24
+name:mrt si dan,MRT Si Dan,19,24,24,24
+name:mrt si dan,MRT Si Dan,20,19,19,19
+name:mrt si dan,MRT Si Dan,21,12,12,12
+name:mrt si dan,MRT Si Dan,22,12,12,12
+name:mrt si dan,MRT Si Dan,23,12,12,12
+name:mrt si dan,MRT Si Dan,24,6,6,6
+name:mrt si iam,MRT Si Iam,6,6,6,6
+name:mrt si iam,MRT Si Iam,7,17,17,17
+name:mrt si iam,MRT Si Iam,8,24,24,24
+name:mrt si iam,MRT Si Iam,9,19,19,19
+name:mrt si iam,MRT Si Iam,10,12,12,12
+name:mrt si iam,MRT Si Iam,11,12,12,12
+name:mrt si iam,MRT Si Iam,12,12,12,12
+name:mrt si iam,MRT Si Iam,13,12,12,12
+name:mrt si iam,MRT Si Iam,14,12,12,12
+name:mrt si iam,MRT Si Iam,15,12,12,12
+name:mrt si iam,MRT Si Iam,16,12,12,12
+name:mrt si iam,MRT Si Iam,17,17,17,17
+name:mrt si iam,MRT Si Iam,18,24,24,24
+name:mrt si iam,MRT Si Iam,19,24,24,24
+name:mrt si iam,MRT Si Iam,20,19,19,19
+name:mrt si iam,MRT Si Iam,21,12,12,12
+name:mrt si iam,MRT Si Iam,22,12,12,12
+name:mrt si iam,MRT Si Iam,23,12,12,12
+name:mrt si iam,MRT Si Iam,24,6,6,6
+name:mrt si kritha,MRT Si Kritha,6,6,6,6
+name:mrt si kritha,MRT Si Kritha,7,17,17,17
+name:mrt si kritha,MRT Si Kritha,8,24,24,24
+name:mrt si kritha,MRT Si Kritha,9,19,19,19
+name:mrt si kritha,MRT Si Kritha,10,12,12,12
+name:mrt si kritha,MRT Si Kritha,11,12,12,12
+name:mrt si kritha,MRT Si Kritha,12,12,12,12
+name:mrt si kritha,MRT Si Kritha,13,12,12,12
+name:mrt si kritha,MRT Si Kritha,14,12,12,12
+name:mrt si kritha,MRT Si Kritha,15,12,12,12
+name:mrt si kritha,MRT Si Kritha,16,12,12,12
+name:mrt si kritha,MRT Si Kritha,17,17,17,17
+name:mrt si kritha,MRT Si Kritha,18,24,24,24
+name:mrt si kritha,MRT Si Kritha,19,24,24,24
+name:mrt si kritha,MRT Si Kritha,20,19,19,19
+name:mrt si kritha,MRT Si Kritha,21,12,12,12
+name:mrt si kritha,MRT Si Kritha,22,12,12,12
+name:mrt si kritha,MRT Si Kritha,23,12,12,12
+name:mrt si kritha,MRT Si Kritha,24,6,6,6
+name:mrt si la salle,MRT Si La Salle,6,6,6,6
+name:mrt si la salle,MRT Si La Salle,7,16,16,16
+name:mrt si la salle,MRT Si La Salle,8,24,24,24
+name:mrt si la salle,MRT Si La Salle,9,20,20,20
+name:mrt si la salle,MRT Si La Salle,10,12,12,12
+name:mrt si la salle,MRT Si La Salle,11,12,12,12
+name:mrt si la salle,MRT Si La Salle,12,12,12,12
+name:mrt si la salle,MRT Si La Salle,13,12,12,12
+name:mrt si la salle,MRT Si La Salle,14,12,12,12
+name:mrt si la salle,MRT Si La Salle,15,12,12,12
+name:mrt si la salle,MRT Si La Salle,16,12,12,12
+name:mrt si la salle,MRT Si La Salle,17,16,16,16
+name:mrt si la salle,MRT Si La Salle,18,24,24,24
+name:mrt si la salle,MRT Si La Salle,19,24,24,24
+name:mrt si la salle,MRT Si La Salle,20,20,20,20
+name:mrt si la salle,MRT Si La Salle,21,12,12,12
+name:mrt si la salle,MRT Si La Salle,22,12,12,12
+name:mrt si la salle,MRT Si La Salle,23,12,12,12
+name:mrt si la salle,MRT Si La Salle,24,6,6,6
+name:mrt si lom,MRT Si Lom,5,2,2,2
+name:mrt si lom,MRT Si Lom,6,44,44,44
+name:mrt si lom,MRT Si Lom,7,42,42,42
+name:mrt si lom,MRT Si Lom,8,36,36,36
+name:mrt si lom,MRT Si Lom,9,37,37,37
+name:mrt si lom,MRT Si Lom,10,36,36,36
+name:mrt si lom,MRT Si Lom,11,36,36,36
+name:mrt si lom,MRT Si Lom,12,36,36,36
+name:mrt si lom,MRT Si Lom,13,36,36,36
+name:mrt si lom,MRT Si Lom,14,36,36,36
+name:mrt si lom,MRT Si Lom,15,36,36,36
+name:mrt si lom,MRT Si Lom,16,37,37,37
+name:mrt si lom,MRT Si Lom,17,49,49,49
+name:mrt si lom,MRT Si Lom,18,61,61,61
+name:mrt si lom,MRT Si Lom,19,63,63,63
+name:mrt si lom,MRT Si Lom,20,50,50,50
+name:mrt si lom,MRT Si Lom,21,39,39,39
+name:mrt si lom,MRT Si Lom,22,33,33,33
+name:mrt si lom,MRT Si Lom,23,34,34,34
+name:mrt si lom,MRT Si Lom,24,13,13,13
+name:mrt si nut,MRT Si Nut,6,6,6,6
+name:mrt si nut,MRT Si Nut,7,17,17,17
+name:mrt si nut,MRT Si Nut,8,24,24,24
+name:mrt si nut,MRT Si Nut,9,19,19,19
+name:mrt si nut,MRT Si Nut,10,12,12,12
+name:mrt si nut,MRT Si Nut,11,12,12,12
+name:mrt si nut,MRT Si Nut,12,12,12,12
+name:mrt si nut,MRT Si Nut,13,12,12,12
+name:mrt si nut,MRT Si Nut,14,12,12,12
+name:mrt si nut,MRT Si Nut,15,12,12,12
+name:mrt si nut,MRT Si Nut,16,12,12,12
+name:mrt si nut,MRT Si Nut,17,17,17,17
+name:mrt si nut,MRT Si Nut,18,24,24,24
+name:mrt si nut,MRT Si Nut,19,24,24,24
+name:mrt si nut,MRT Si Nut,20,19,19,19
+name:mrt si nut,MRT Si Nut,21,12,12,12
+name:mrt si nut,MRT Si Nut,22,12,12,12
+name:mrt si nut,MRT Si Nut,23,12,12,12
+name:mrt si nut,MRT Si Nut,24,6,6,6
+name:mrt si rat,MRT Si Rat,6,8,8,8
+name:mrt si rat,MRT Si Rat,7,22,22,22
+name:mrt si rat,MRT Si Rat,8,23,23,23
+name:mrt si rat,MRT Si Rat,9,14,14,14
+name:mrt si rat,MRT Si Rat,10,12,12,12
+name:mrt si rat,MRT Si Rat,11,12,12,12
+name:mrt si rat,MRT Si Rat,12,12,12,12
+name:mrt si rat,MRT Si Rat,13,12,12,12
+name:mrt si rat,MRT Si Rat,14,12,12,12
+name:mrt si rat,MRT Si Rat,15,12,12,12
+name:mrt si rat,MRT Si Rat,16,13,13,13
+name:mrt si rat,MRT Si Rat,17,22,22,22
+name:mrt si rat,MRT Si Rat,18,24,24,24
+name:mrt si rat,MRT Si Rat,19,23,23,23
+name:mrt si rat,MRT Si Rat,20,14,14,14
+name:mrt si rat,MRT Si Rat,21,12,12,12
+name:mrt si rat,MRT Si Rat,22,12,12,12
+name:mrt si rat,MRT Si Rat,23,12,12,12
+name:mrt si rat,MRT Si Rat,24,5,5,5
+name:mrt si thepha,MRT Si Thepha,6,6,6,6
+name:mrt si thepha,MRT Si Thepha,7,17,17,17
+name:mrt si thepha,MRT Si Thepha,8,23,23,23
+name:mrt si thepha,MRT Si Thepha,9,19,19,19
+name:mrt si thepha,MRT Si Thepha,10,13,13,13
+name:mrt si thepha,MRT Si Thepha,11,12,12,12
+name:mrt si thepha,MRT Si Thepha,12,12,12,12
+name:mrt si thepha,MRT Si Thepha,13,12,12,12
+name:mrt si thepha,MRT Si Thepha,14,12,12,12
+name:mrt si thepha,MRT Si Thepha,15,12,12,12
+name:mrt si thepha,MRT Si Thepha,16,12,12,12
+name:mrt si thepha,MRT Si Thepha,17,17,17,17
+name:mrt si thepha,MRT Si Thepha,18,23,23,23
+name:mrt si thepha,MRT Si Thepha,19,24,24,24
+name:mrt si thepha,MRT Si Thepha,20,19,19,19
+name:mrt si thepha,MRT Si Thepha,21,13,13,13
+name:mrt si thepha,MRT Si Thepha,22,12,12,12
+name:mrt si thepha,MRT Si Thepha,23,12,12,12
+name:mrt si thepha,MRT Si Thepha,24,6,6,6
+name:mrt si udom,MRT Si Udom,6,6,6,6
+name:mrt si udom,MRT Si Udom,7,17,17,17
+name:mrt si udom,MRT Si Udom,8,24,24,24
+name:mrt si udom,MRT Si Udom,9,19,19,19
+name:mrt si udom,MRT Si Udom,10,12,12,12
+name:mrt si udom,MRT Si Udom,11,12,12,12
+name:mrt si udom,MRT Si Udom,12,12,12,12
+name:mrt si udom,MRT Si Udom,13,12,12,12
+name:mrt si udom,MRT Si Udom,14,12,12,12
+name:mrt si udom,MRT Si Udom,15,12,12,12
+name:mrt si udom,MRT Si Udom,16,12,12,12
+name:mrt si udom,MRT Si Udom,17,17,17,17
+name:mrt si udom,MRT Si Udom,18,24,24,24
+name:mrt si udom,MRT Si Udom,19,24,24,24
+name:mrt si udom,MRT Si Udom,20,19,19,19
+name:mrt si udom,MRT Si Udom,21,12,12,12
+name:mrt si udom,MRT Si Udom,22,12,12,12
+name:mrt si udom,MRT Si Udom,23,12,12,12
+name:mrt si udom,MRT Si Udom,24,6,6,6
+name:mrt sirindhorn,MRT Sirindhorn,5,8,8,8
+name:mrt sirindhorn,MRT Sirindhorn,6,24,24,24
+name:mrt sirindhorn,MRT Sirindhorn,7,19,19,19
+name:mrt sirindhorn,MRT Sirindhorn,8,17,17,17
+name:mrt sirindhorn,MRT Sirindhorn,9,20,20,20
+name:mrt sirindhorn,MRT Sirindhorn,10,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,11,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,12,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,13,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,14,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,15,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,16,20,20,20
+name:mrt sirindhorn,MRT Sirindhorn,17,27,27,27
+name:mrt sirindhorn,MRT Sirindhorn,18,31,31,31
+name:mrt sirindhorn,MRT Sirindhorn,19,30,30,30
+name:mrt sirindhorn,MRT Sirindhorn,20,22,22,22
+name:mrt sirindhorn,MRT Sirindhorn,21,18,18,18
+name:mrt sirindhorn,MRT Sirindhorn,22,17,17,17
+name:mrt sirindhorn,MRT Sirindhorn,23,17,17,17
+name:mrt srinagarindra,MRT Srinagarindra,6,6,6,6
+name:mrt srinagarindra,MRT Srinagarindra,7,17,17,17
+name:mrt srinagarindra,MRT Srinagarindra,8,24,24,24
+name:mrt srinagarindra,MRT Srinagarindra,9,19,19,19
+name:mrt srinagarindra,MRT Srinagarindra,10,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,11,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,12,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,13,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,14,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,15,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,16,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,17,17,17,17
+name:mrt srinagarindra,MRT Srinagarindra,18,24,24,24
+name:mrt srinagarindra,MRT Srinagarindra,19,24,24,24
+name:mrt srinagarindra,MRT Srinagarindra,20,19,19,19
+name:mrt srinagarindra,MRT Srinagarindra,21,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,22,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,23,12,12,12
+name:mrt srinagarindra,MRT Srinagarindra,24,6,6,6
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,6,6,6,6
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,7,16,16,16
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,8,24,24,24
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,9,20,20,20
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,10,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,11,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,12,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,13,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,14,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,15,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,16,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,17,16,16,16
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,18,24,24,24
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,19,24,24,24
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,20,20,20,20
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,21,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,22,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,23,12,12,12
+name:mrt suan luang rama ix,MRT Suan Luang Rama IX,24,6,6,6
+name:mrt sukhumvit,MRT Sukhumvit,5,1,1,1
+name:mrt sukhumvit,MRT Sukhumvit,6,46,46,46
+name:mrt sukhumvit,MRT Sukhumvit,7,43,43,43
+name:mrt sukhumvit,MRT Sukhumvit,8,33,33,33
+name:mrt sukhumvit,MRT Sukhumvit,9,39,39,39
+name:mrt sukhumvit,MRT Sukhumvit,10,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,11,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,12,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,13,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,14,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,15,36,36,36
+name:mrt sukhumvit,MRT Sukhumvit,16,37,37,37
+name:mrt sukhumvit,MRT Sukhumvit,17,48,48,48
+name:mrt sukhumvit,MRT Sukhumvit,18,62,62,62
+name:mrt sukhumvit,MRT Sukhumvit,19,65,65,65
+name:mrt sukhumvit,MRT Sukhumvit,20,47,47,47
+name:mrt sukhumvit,MRT Sukhumvit,21,41,41,41
+name:mrt sukhumvit,MRT Sukhumvit,22,32,32,32
+name:mrt sukhumvit,MRT Sukhumvit,23,32,32,32
+name:mrt sukhumvit,MRT Sukhumvit,24,14,14,14
+name:mrt sutthisan,MRT Sutthisan,5,6,6,6
+name:mrt sutthisan,MRT Sutthisan,6,41,41,41
+name:mrt sutthisan,MRT Sutthisan,7,43,43,43
+name:mrt sutthisan,MRT Sutthisan,8,34,34,34
+name:mrt sutthisan,MRT Sutthisan,9,38,38,38
+name:mrt sutthisan,MRT Sutthisan,10,36,36,36
+name:mrt sutthisan,MRT Sutthisan,11,36,36,36
+name:mrt sutthisan,MRT Sutthisan,12,36,36,36
+name:mrt sutthisan,MRT Sutthisan,13,36,36,36
+name:mrt sutthisan,MRT Sutthisan,14,36,36,36
+name:mrt sutthisan,MRT Sutthisan,15,36,36,36
+name:mrt sutthisan,MRT Sutthisan,16,38,38,38
+name:mrt sutthisan,MRT Sutthisan,17,49,49,49
+name:mrt sutthisan,MRT Sutthisan,18,59,59,59
+name:mrt sutthisan,MRT Sutthisan,19,64,64,64
+name:mrt sutthisan,MRT Sutthisan,20,49,49,49
+name:mrt sutthisan,MRT Sutthisan,21,39,39,39
+name:mrt sutthisan,MRT Sutthisan,22,34,34,34
+name:mrt sutthisan,MRT Sutthisan,23,34,34,34
+name:mrt sutthisan,MRT Sutthisan,24,12,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,5,4,0,0
+name:mrt talad bang yai,MRT Talad Bang Yai,6,19,10,10
+name:mrt talad bang yai,MRT Talad Bang Yai,7,26,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,8,23,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,9,19,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,10,15,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,11,14,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,12,14,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,13,14,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,14,14,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,15,14,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,16,14,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,17,22,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,18,25,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,19,24,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,20,22,12,12
+name:mrt talad bang yai,MRT Talad Bang Yai,21,17,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,22,12,13,13
+name:mrt talad bang yai,MRT Talad Bang Yai,23,12,11,11
+name:mrt talad bang yai,MRT Talad Bang Yai,24,2,3,3
+name:mrt tao poon,MRT Tao Poon,5,23,18,18
+name:mrt tao poon,MRT Tao Poon,6,47,43,43
+name:mrt tao poon,MRT Tao Poon,7,39,33,33
+name:mrt tao poon,MRT Tao Poon,8,38,33,33
+name:mrt tao poon,MRT Tao Poon,9,36,34,34
+name:mrt tao poon,MRT Tao Poon,10,34,33,33
+name:mrt tao poon,MRT Tao Poon,11,34,33,33
+name:mrt tao poon,MRT Tao Poon,12,34,34,34
+name:mrt tao poon,MRT Tao Poon,13,34,33,33
+name:mrt tao poon,MRT Tao Poon,14,34,33,33
+name:mrt tao poon,MRT Tao Poon,15,34,34,34
+name:mrt tao poon,MRT Tao Poon,16,40,39,39
+name:mrt tao poon,MRT Tao Poon,17,55,48,48
+name:mrt tao poon,MRT Tao Poon,18,60,55,55
+name:mrt tao poon,MRT Tao Poon,19,55,48,48
+name:mrt tao poon,MRT Tao Poon,20,43,39,39
+name:mrt tao poon,MRT Tao Poon,21,34,33,33
+name:mrt tao poon,MRT Tao Poon,22,30,31,31
+name:mrt tao poon,MRT Tao Poon,23,26,26,26
+name:mrt tha phra,MRT Tha Phra,5,15,15,15
+name:mrt tha phra,MRT Tha Phra,6,50,50,50
+name:mrt tha phra,MRT Tha Phra,7,51,51,51
+name:mrt tha phra,MRT Tha Phra,8,42,42,42
+name:mrt tha phra,MRT Tha Phra,9,49,49,49
+name:mrt tha phra,MRT Tha Phra,10,45,45,45
+name:mrt tha phra,MRT Tha Phra,11,45,45,45
+name:mrt tha phra,MRT Tha Phra,12,45,45,45
+name:mrt tha phra,MRT Tha Phra,13,45,45,45
+name:mrt tha phra,MRT Tha Phra,14,45,45,45
+name:mrt tha phra,MRT Tha Phra,15,45,45,45
+name:mrt tha phra,MRT Tha Phra,16,50,50,50
+name:mrt tha phra,MRT Tha Phra,17,62,62,62
+name:mrt tha phra,MRT Tha Phra,18,76,76,76
+name:mrt tha phra,MRT Tha Phra,19,75,75,75
+name:mrt tha phra,MRT Tha Phra,20,62,62,62
+name:mrt tha phra,MRT Tha Phra,21,49,49,49
+name:mrt tha phra,MRT Tha Phra,22,40,40,40
+name:mrt tha phra,MRT Tha Phra,23,39,39,39
+name:mrt tha phra,MRT Tha Phra,24,15,15,15
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,5,4,4,4
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,6,43,43,43
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,7,43,43,43
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,8,32,32,32
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,9,40,40,40
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,10,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,11,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,12,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,13,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,14,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,15,36,36,36
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,16,38,38,38
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,17,47,47,47
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,18,62,62,62
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,19,63,63,63
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,20,49,49,49
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,21,41,41,41
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,22,32,32,32
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,23,32,32,32
+name:mrt thailand cultural centre,MRT Thailand Cultural Centre,24,14,14,14
+name:mrt thipphawan,MRT Thipphawan,6,6,6,6
+name:mrt thipphawan,MRT Thipphawan,7,18,18,18
+name:mrt thipphawan,MRT Thipphawan,8,23,23,23
+name:mrt thipphawan,MRT Thipphawan,9,18,18,18
+name:mrt thipphawan,MRT Thipphawan,10,13,13,13
+name:mrt thipphawan,MRT Thipphawan,11,12,12,12
+name:mrt thipphawan,MRT Thipphawan,12,12,12,12
+name:mrt thipphawan,MRT Thipphawan,13,12,12,12
+name:mrt thipphawan,MRT Thipphawan,14,12,12,12
+name:mrt thipphawan,MRT Thipphawan,15,12,12,12
+name:mrt thipphawan,MRT Thipphawan,16,12,12,12
+name:mrt thipphawan,MRT Thipphawan,17,18,18,18
+name:mrt thipphawan,MRT Thipphawan,18,23,23,23
+name:mrt thipphawan,MRT Thipphawan,19,24,24,24
+name:mrt thipphawan,MRT Thipphawan,20,18,18,18
+name:mrt thipphawan,MRT Thipphawan,21,13,13,13
+name:mrt thipphawan,MRT Thipphawan,22,12,12,12
+name:mrt thipphawan,MRT Thipphawan,23,12,12,12
+name:mrt thipphawan,MRT Thipphawan,24,6,6,6
+name:mrt vacharaphol,MRT Vacharaphol,6,7,7,7
+name:mrt vacharaphol,MRT Vacharaphol,7,22,22,22
+name:mrt vacharaphol,MRT Vacharaphol,8,23,23,23
+name:mrt vacharaphol,MRT Vacharaphol,9,14,14,14
+name:mrt vacharaphol,MRT Vacharaphol,10,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,11,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,12,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,13,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,14,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,15,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,16,13,13,13
+name:mrt vacharaphol,MRT Vacharaphol,17,22,22,22
+name:mrt vacharaphol,MRT Vacharaphol,18,24,24,24
+name:mrt vacharaphol,MRT Vacharaphol,19,23,23,23
+name:mrt vacharaphol,MRT Vacharaphol,20,14,14,14
+name:mrt vacharaphol,MRT Vacharaphol,21,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,22,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,23,12,12,12
+name:mrt vacharaphol,MRT Vacharaphol,24,6,6,6
+name:mrt wat mangkon,MRT wat Mangkon,5,5,5,5
+name:mrt wat mangkon,MRT wat Mangkon,6,42,42,42
+name:mrt wat mangkon,MRT wat Mangkon,7,41,41,41
+name:mrt wat mangkon,MRT wat Mangkon,8,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,9,37,37,37
+name:mrt wat mangkon,MRT wat Mangkon,10,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,11,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,12,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,13,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,14,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,15,36,36,36
+name:mrt wat mangkon,MRT wat Mangkon,16,38,38,38
+name:mrt wat mangkon,MRT wat Mangkon,17,50,50,50
+name:mrt wat mangkon,MRT wat Mangkon,18,60,60,60
+name:mrt wat mangkon,MRT wat Mangkon,19,62,62,62
+name:mrt wat mangkon,MRT wat Mangkon,20,49,49,49
+name:mrt wat mangkon,MRT wat Mangkon,21,40,40,40
+name:mrt wat mangkon,MRT wat Mangkon,22,33,33,33
+name:mrt wat mangkon,MRT wat Mangkon,23,34,34,34
+name:mrt wat mangkon,MRT wat Mangkon,24,13,13,13
+name:mrt wong sawang,MRT Wong Sawang,5,4,0,0
+name:mrt wong sawang,MRT Wong Sawang,6,19,9,9
+name:mrt wong sawang,MRT Wong Sawang,7,25,14,14
+name:mrt wong sawang,MRT Wong Sawang,8,24,12,12
+name:mrt wong sawang,MRT Wong Sawang,9,18,12,12
+name:mrt wong sawang,MRT Wong Sawang,10,15,13,13
+name:mrt wong sawang,MRT Wong Sawang,11,14,13,13
+name:mrt wong sawang,MRT Wong Sawang,12,15,12,12
+name:mrt wong sawang,MRT Wong Sawang,13,14,13,13
+name:mrt wong sawang,MRT Wong Sawang,14,14,13,13
+name:mrt wong sawang,MRT Wong Sawang,15,15,12,12
+name:mrt wong sawang,MRT Wong Sawang,16,14,13,13
+name:mrt wong sawang,MRT Wong Sawang,17,21,13,13
+name:mrt wong sawang,MRT Wong Sawang,18,25,12,12
+name:mrt wong sawang,MRT Wong Sawang,19,25,12,12
+name:mrt wong sawang,MRT Wong Sawang,20,22,14,14
+name:mrt wong sawang,MRT Wong Sawang,21,15,12,12
+name:mrt wong sawang,MRT Wong Sawang,22,14,12,12
+name:mrt wong sawang,MRT Wong Sawang,23,11,13,13
+name:mrt wong sawang,MRT Wong Sawang,24,2,2,2
+name:mrt yaek lam sali,MRT Yaek Lam Sali,6,6,6,6
+name:mrt yaek lam sali,MRT Yaek Lam Sali,7,16,16,16
+name:mrt yaek lam sali,MRT Yaek Lam Sali,8,24,24,24
+name:mrt yaek lam sali,MRT Yaek Lam Sali,9,20,20,20
+name:mrt yaek lam sali,MRT Yaek Lam Sali,10,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,11,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,12,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,13,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,14,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,15,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,16,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,17,16,16,16
+name:mrt yaek lam sali,MRT Yaek Lam Sali,18,24,24,24
+name:mrt yaek lam sali,MRT Yaek Lam Sali,19,24,24,24
+name:mrt yaek lam sali,MRT Yaek Lam Sali,20,20,20,20
+name:mrt yaek lam sali,MRT Yaek Lam Sali,21,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,22,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,23,12,12,12
+name:mrt yaek lam sali,MRT Yaek Lam Sali,24,6,6,6
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,5,4,0,0
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,6,19,10,10
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,7,25,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,8,24,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,9,20,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,10,14,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,11,14,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,12,14,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,13,14,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,14,14,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,15,14,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,16,14,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,17,22,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,18,25,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,19,24,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,20,23,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,21,16,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,22,12,13,13
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,23,13,12,12
+name:mrt yeak nonthaburi,MRT Yeak Nonthaburi,24,1,2,2
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,5,4,0,0
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,6,19,10,10
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,7,26,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,8,23,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,9,19,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,10,14,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,11,15,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,12,14,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,13,14,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,14,14,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,15,14,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,16,15,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,17,21,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,18,25,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,19,24,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,20,23,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,21,16,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,22,12,13,13
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,23,12,12,12
+name:mrt yeak tiwanon,MRT Yeak Tiwanon,24,2,2,2
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,6,6,6,6
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,7,24,24,24
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,8,24,24,24
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,9,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,10,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,11,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,12,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,13,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,14,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,15,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,16,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,17,24,24,24
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,18,24,24,24
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,19,24,24,24
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,20,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,21,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,22,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,23,12,12,12
+name:mrt วัดพระศรีมหาธาตุ;mrt,MRT วัดพระศรีมหาธาตุ;MRT,24,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],5,2,2,2
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],6,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],7,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],8,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],9,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],10,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],11,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],12,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],13,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],14,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],15,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],16,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],17,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],18,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],19,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],20,6,6,6
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],21,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],22,4,4,4
+name:srt bang bamru [light red line],SRT Bang Bamru [Light Red Line],23,4,4,4
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),5,7,7,7
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),6,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),7,12,12,12
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),8,12,12,12
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),9,10,10,10
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),10,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),11,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),12,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),13,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),14,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),15,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),16,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),17,9,9,9
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),18,12,12,12
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),19,10,10,10
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),20,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),21,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),22,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),23,8,8,8
+name:srt bang khen (dark red line),SRT Bang Khen (Dark Red Line),24,1,1,1
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],5,2,2,2
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],6,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],7,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],8,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],9,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],10,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],11,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],12,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],13,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],14,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],15,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],16,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],17,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],18,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],19,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],20,6,6,6
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],21,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],22,4,4,4
+name:srt bang son [light red line],SRT Bang Son [Light Red Line],23,4,4,4
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),5,7,7,7
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),6,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),7,11,11,11
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),8,12,12,12
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),9,11,11,11
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),10,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),11,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),12,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),13,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),14,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),15,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),16,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),17,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),18,12,12,12
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),19,11,11,11
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),20,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),21,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),22,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),23,8,8,8
+name:srt chatuchak (dark red line),SRT Chatuchak (Dark Red Line),24,1,1,1
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),5,7,7,7
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),6,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),7,12,12,12
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),8,12,12,12
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),9,10,10,10
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),10,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),11,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),12,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),13,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),14,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),15,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),16,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),17,9,9,9
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),18,12,12,12
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),19,10,10,10
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),20,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),21,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),22,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),23,8,8,8
+name:srt don mueang (dark red line),SRT Don Mueang (Dark Red Line),24,1,1,1
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],5,7,7,7
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],6,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],7,11,11,11
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],8,12,12,12
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],9,11,11,11
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],10,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],11,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],12,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],13,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],14,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],15,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],16,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],17,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],18,12,12,12
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],19,11,11,11
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],20,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],21,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],22,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],23,8,8,8
+name:srt kan kheha [dark red line],SRT Kan Kheha [Dark Red Line],24,1,1,1
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],5,5,5,5
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],6,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],7,9,9,9
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],8,9,9,9
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],9,8,8,8
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],10,7,7,7
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],11,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],12,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],14,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],15,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],16,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],17,9,9,9
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],18,9,9,9
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],19,8,8,8
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],20,7,7,7
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],21,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],22,6,6,6
+name:srt krung thep aphiwat central terminal station [red line],SRT Krung Thep Aphiwat Central Terminal Station [Red Line],23,6,6,6
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),5,7,7,7
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),6,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),7,11,11,11
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),8,12,12,12
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),9,11,11,11
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),10,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),11,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),12,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),13,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),14,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),15,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),16,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),17,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),18,12,12,12
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),19,11,11,11
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),20,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),21,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),22,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),23,8,8,8
+name:srt lak hok (dark red line),SRT Lak Hok (Dark Red Line),24,1,1,1
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),5,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),6,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),7,10,10,10
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),8,12,12,12
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),9,12,12,12
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),10,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),11,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),12,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),13,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),14,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),15,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),16,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),17,7,7,7
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),18,12,12,12
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),19,12,12,12
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),20,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),21,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),22,8,8,8
+name:srt lak si (dark red line),SRT Lak Si (Dark Red Line),23,8,8,8
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),5,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),6,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),7,6,6,6
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),8,6,6,6
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),9,5,5,5
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),10,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),11,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),12,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),13,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),14,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),15,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),16,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),17,3,3,3
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),18,6,6,6
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),19,5,5,5
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),20,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),21,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),22,4,4,4
+name:srt rangsit (dark red line),SRT Rangsit (Dark Red Line),23,4,4,4
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],5,1,1,1
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],6,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],7,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],8,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],9,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],10,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],11,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],12,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],13,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],14,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],15,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],16,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],17,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],18,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],19,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],20,3,3,3
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],21,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],22,2,2,2
+name:srt taling chan [light red line],SRT Taling Chan [Light Red Line],23,2,2,2
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),5,7,7,7
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),6,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),7,11,11,11
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),8,12,12,12
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),9,11,11,11
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),10,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),11,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),12,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),13,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),14,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),15,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),16,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),17,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),18,12,12,12
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),19,11,11,11
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),20,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),21,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),22,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),23,8,8,8
+name:srt thung song hong [dark red line),SRT Thung Song Hong [Dark Red Line),24,1,1,1
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),5,7,7,7
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),6,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),7,11,11,11
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),8,12,12,12
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),9,11,11,11
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),10,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),11,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),12,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),13,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),14,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),15,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),16,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),17,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),18,12,12,12
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),19,11,11,11
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),20,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),21,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),22,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),23,8,8,8
+name:srt wat samian nari (dark red line),SRT Wat Samian Nari (Dark Red Line),24,1,1,1

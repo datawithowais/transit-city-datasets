@@ -1,0 +1,217 @@
+line,count_point,count_direction,clock_hour,weekday_departures,saturday_departures,sunday_departures
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,0,0,0,0
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,1,0,0,0
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,2,0,0,0
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,3,0,0,0
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,4,0,0,0
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,5,2,2,2
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,6,5,4,4
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,7,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,8,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,9,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,10,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,11,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,12,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,13,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,14,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,15,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,16,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,17,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,18,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,19,6,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,20,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,21,5,5,5
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,22,4,4,4
+ARL,ARL Ban Thap Chang,towards ARL Hua Mak,23,4,4,4
+Blue,MRT Bang Khae,towards MRT lak Song,0,8,8,8
+Blue,MRT Bang Khae,towards MRT lak Song,1,0,0,0
+Blue,MRT Bang Khae,towards MRT lak Song,2,0,0,0
+Blue,MRT Bang Khae,towards MRT lak Song,3,0,0,0
+Blue,MRT Bang Khae,towards MRT lak Song,4,0,0,0
+Blue,MRT Bang Khae,towards MRT lak Song,5,5,5,5
+Blue,MRT Bang Khae,towards MRT lak Song,6,16,16,16
+Blue,MRT Bang Khae,towards MRT lak Song,7,21,21,21
+Blue,MRT Bang Khae,towards MRT lak Song,8,19,19,19
+Blue,MRT Bang Khae,towards MRT lak Song,9,17,17,17
+Blue,MRT Bang Khae,towards MRT lak Song,10,19,19,19
+Blue,MRT Bang Khae,towards MRT lak Song,11,18,18,18
+Blue,MRT Bang Khae,towards MRT lak Song,12,18,18,18
+Blue,MRT Bang Khae,towards MRT lak Song,13,18,18,18
+Blue,MRT Bang Khae,towards MRT lak Song,14,18,18,18
+Blue,MRT Bang Khae,towards MRT lak Song,15,18,18,18
+Blue,MRT Bang Khae,towards MRT lak Song,16,20,20,20
+Blue,MRT Bang Khae,towards MRT lak Song,17,23,23,23
+Blue,MRT Bang Khae,towards MRT lak Song,18,30,30,30
+Blue,MRT Bang Khae,towards MRT lak Song,19,30,30,30
+Blue,MRT Bang Khae,towards MRT lak Song,20,26,26,26
+Blue,MRT Bang Khae,towards MRT lak Song,21,20,20,20
+Blue,MRT Bang Khae,towards MRT lak Song,22,17,17,17
+Blue,MRT Bang Khae,towards MRT lak Song,23,17,17,17
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,0,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,1,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,2,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,3,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,4,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,5,0,0,0
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,6,8,8,8
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,7,10,7,7
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,8,10,8,8
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,9,8,7,7
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,10,7,8,8
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,11,8,7,7
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,12,7,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,13,8,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,14,7,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,15,8,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,16,7,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,17,10,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,18,10,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,19,10,10,10
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,20,8,8,8
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,21,7,7,7
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,22,5,5,5
+Gold,BTS Charoen Nakhon,towards BTS Khlong San,23,5,5,5
+Pink,MRT Bang Chan,towards MRT Nopparat,0,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,1,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,2,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,3,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,4,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,5,0,0,0
+Pink,MRT Bang Chan,towards MRT Nopparat,6,8,8,8
+Pink,MRT Bang Chan,towards MRT Nopparat,7,12,12,12
+Pink,MRT Bang Chan,towards MRT Nopparat,8,10,10,10
+Pink,MRT Bang Chan,towards MRT Nopparat,9,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,10,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,11,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,12,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,13,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,14,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,15,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,16,8,8,8
+Pink,MRT Bang Chan,towards MRT Nopparat,17,12,12,12
+Pink,MRT Bang Chan,towards MRT Nopparat,18,12,12,12
+Pink,MRT Bang Chan,towards MRT Nopparat,19,10,10,10
+Pink,MRT Bang Chan,towards MRT Nopparat,20,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,21,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,22,6,6,6
+Pink,MRT Bang Chan,towards MRT Nopparat,23,6,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,0,1,1,1
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,1,0,0,0
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,2,0,0,0
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,3,0,0,0
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,4,0,0,0
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,5,2,0,0
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,6,9,4,4
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,7,12,7,7
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,8,13,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,9,9,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,10,7,7,7
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,11,7,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,12,8,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,13,7,7,7
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,14,7,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,15,7,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,16,7,7,7
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,17,10,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,18,13,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,19,12,7,7
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,20,11,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,21,8,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,22,7,6,6
+Purple,MRT Bang Krasor,towards MRT Nonthaburi Civic Center,23,6,7,7
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),0,0,0,0
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),1,0,0,0
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),2,0,0,0
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),3,0,0,0
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),4,0,0,0
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),5,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),6,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),7,6,6,6
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),8,6,6,6
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),9,5,5,5
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),10,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),11,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),12,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),13,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),14,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),15,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),16,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),17,6,6,6
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),18,6,6,6
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),19,5,5,5
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),20,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),21,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),22,4,4,4
+Red,SRT Bang Khen (Dark Red Line),towards SRT Thung Song Hong [Dark Red Line),23,4,4,4
+Silom,BTS Bang Wa,towards BTS Wutthakat,0,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,1,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,2,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,3,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,4,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,5,0,0,0
+Silom,BTS Bang Wa,towards BTS Wutthakat,6,10,9,9
+Silom,BTS Bang Wa,towards BTS Wutthakat,7,18,9,9
+Silom,BTS Bang Wa,towards BTS Wutthakat,8,17,9,9
+Silom,BTS Bang Wa,towards BTS Wutthakat,9,10,12,12
+Silom,BTS Bang Wa,towards BTS Wutthakat,10,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,11,10,12,12
+Silom,BTS Bang Wa,towards BTS Wutthakat,12,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,13,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,14,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,15,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,16,10,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,17,18,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,18,17,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,19,18,11,11
+Silom,BTS Bang Wa,towards BTS Wutthakat,20,10,12,12
+Silom,BTS Bang Wa,towards BTS Wutthakat,21,10,9,9
+Silom,BTS Bang Wa,towards BTS Wutthakat,22,8,8,8
+Silom,BTS Bang Wa,towards BTS Wutthakat,23,7,7,7
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,0,2,1,1
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,1,0,0,0
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,2,0,0,0
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,3,0,0,0
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,4,0,0,0
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,5,0,0,0
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,6,19,7,7
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,7,16,8,8
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,8,13,11,11
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,9,21,10,10
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,10,18,10,10
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,11,18,11,11
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,12,17,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,13,18,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,14,17,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,15,19,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,16,19,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,17,13,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,18,12,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,19,13,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,20,22,12,12
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,21,21,10,10
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,22,17,8,8
+Sukhumvit,BTS 11th Infantry Regiment,towards BTS Bang Bau,23,17,8,8
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,0,4,4,4
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,1,0,0,0
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,2,0,0,0
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,3,0,0,0
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,4,0,0,0
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,5,0,0,0
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,6,2,2,2
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,7,7,7,7
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,8,12,12,12
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,9,11,11,11
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,10,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,11,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,12,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,13,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,14,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,15,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,16,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,17,7,7,7
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,18,12,12,12
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,19,12,12,12
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,20,11,11,11
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,21,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,22,6,6,6
+Yellow,MRT Bang Kapi,towards MRT Lad Phrao 101,23,6,6,6

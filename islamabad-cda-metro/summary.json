@@ -1,0 +1,62 @@
+{
+  "pack": "islamabad-cda-metro",
+  "network_name": "Islamabad CDA Metro",
+  "source": {
+    "publisher": "PakBus (https://pakbus.app/data)",
+    "feed_id": "mdb-3638",
+    "download_url": "https://pakbus.app/gtfs/pakbus.zip",
+    "downloaded_on": "2026-12-18",
+    "sha256": "10677193a36cc65d80f45a0da3ee99d5e515f5babd3fd3a184041f8458803143",
+    "feed_calendar_from": "20261216",
+    "feed_calendar_to": "20270115",
+    "licence": "No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.",
+    "population": "Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0",
+    "boundaries": "Kontur Boundaries / OpenStreetMap, ODbL 1.0"
+  },
+  "web_page": "https://datawithowais.github.io/pakistan-transit-open-data/islamabad.html",
+  "code": "https://github.com/datawithowais/transit-city-datasets",
+  "study_numbers": {
+    "city": "Islamabad",
+    "study_area": "Islamabad Capital Territory",
+    "area_population_kontur": 2357000,
+    "routes": 18,
+    "distinct_alignments": 18,
+    "networks": 2,
+    "stop_records": 722,
+    "stop_locations": 384,
+    "stop_records_outside_area": 10,
+    "total_route_km": 268.0,
+    "route_km_distinct_alignments": 268.0,
+    "routes_with_straight_line_length": 7,
+    "median_stop_spacing_m": 540.0,
+    "stop_locations_2plus_routes_pct": 18.2,
+    "max_routes_at_one_location": 7,
+    "population_within_500m": 572400,
+    "share_within_500m_pct": 24.3,
+    "routes_with_timetable": 15,
+    "routes_with_stated_headway": 0,
+    "women_only_routes": 0,
+    "excluded_routes": 4
+  },
+  "added_in_this_pack": {
+    "weekday_trips_both_directions": 1782,
+    "saturday_trips_both_directions": 1800,
+    "sunday_trips_both_directions": 1800,
+    "weekday_first_departure": "06:00",
+    "weekday_last_departure": "23:00",
+    "peak_buses_in_service_weekday": 94,
+    "peak_in_service_time": "09:20",
+    "share_of_stop_times_marked_timepoint": 0.05
+  },
+  "files": [
+    "lines.csv",
+    "departures_by_hour.csv",
+    "buses_in_service_5min.csv",
+    "trip_runtimes.csv",
+    "networks.csv",
+    "catchment.csv",
+    "stop_sharing.csv",
+    "fares_in_feed.csv",
+    "excluded_routes.csv"
+  ]
+}

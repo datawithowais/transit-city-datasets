@@ -1,0 +1,12 @@
+slug,kaggle_dataset_title,kaggle_notebook_title,expected_input_path
+paris-metro,Paris Metro GTFS Service Data,"Paris metro in 10 charts: frequency, service hours and busiest stations",/kaggle/input/paris-metro-gtfs-service-data/
+new-york-subway,New York Subway GTFS Service Data,"New York subway in 10 charts: frequency, service hours and busiest stations",/kaggle/input/new-york-subway-gtfs-service-data/
+tokyo-toei-subway,Tokyo Toei Subway GTFS Service Data,"Tokyo Toei subway in 10 charts: frequency, service hours and busiest stations",/kaggle/input/tokyo-toei-subway-gtfs-service-data/
+madrid-metro,Madrid Metro GTFS Service Data,"Madrid metro in 10 charts: frequency, service hours and busiest stations",/kaggle/input/madrid-metro-gtfs-service-data/
+berlin-ubahn,Berlin U-Bahn GTFS Service Data,"Berlin U-Bahn in 10 charts: frequency, service hours and busiest stations",/kaggle/input/berlin-u-bahn-gtfs-service-data/
+santiago-metro,Santiago Metro GTFS Service Data,"Santiago metro in 10 charts: frequency, service hours and busiest stations",/kaggle/input/santiago-metro-gtfs-service-data/
+bangkok-rail-transit,Bangkok Rail Transit GTFS Service Data,"Bangkok rail transit in 10 charts: frequency, service hours and busiest stations",/kaggle/input/bangkok-rail-transit-gtfs-service-data/
+kuala-lumpur-rail-transit,Kuala Lumpur Rail Transit GTFS Service Data,"Kuala Lumpur rail transit in 10 charts: frequency, service hours and busiest stations",/kaggle/input/kuala-lumpur-rail-transit-gtfs-service-data/
+karachi-bus-network,Karachi Bus Network GTFS Service Data,"Karachi bus network in 8 charts: routes, stops and timetable coverage",/kaggle/input/karachi-bus-network-gtfs-service-data/
+islamabad-cda-metro,Islamabad CDA Metro GTFS Service Data,"Islamabad CDA Metro in 9 charts: frequency, service hours and coverage",/kaggle/input/islamabad-cda-metro-gtfs-service-data/
+peshawar-brt,Peshawar BRT GTFS Service Data,"Peshawar BRT in 8 charts: routes, stated frequency and coverage",/kaggle/input/peshawar-brt-gtfs-service-data/

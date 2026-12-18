@@ -1,0 +1,1966 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+1,0,towards Château de Vincennes,5,weekday,9,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,6,weekday,16,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,7,weekday,33,33.5,33.5,16.5,25,29.6
+1,0,towards Château de Vincennes,8,weekday,36,33.5,33.5,16.5,25,29.6
+1,0,towards Château de Vincennes,9,weekday,33,33.5,36.0,16.5,25,29.6
+1,0,towards Château de Vincennes,10,weekday,24,36.0,36.2,16.5,25,27.5
+1,0,towards Château de Vincennes,11,weekday,18,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,12,weekday,18,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,13,weekday,18,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,14,weekday,20,36.2,37.5,16.5,25,27.4
+1,0,towards Château de Vincennes,15,weekday,24,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,16,weekday,26,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,17,weekday,32,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,18,weekday,35,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,19,weekday,32,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,20,weekday,24,37.5,37.5,16.5,25,26.4
+1,0,towards Château de Vincennes,21,weekday,14,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,22,weekday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,23,weekday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,24,weekday,8,36.2,36.2,16.5,25,27.4
+1,1,towards La Défense,5,weekday,13,31.9,36.6,14.2,22,26.6
+1,1,towards La Défense,6,weekday,27,35.7,36.6,16.4,25,27.7
+1,1,towards La Défense,7,weekday,34,35.7,35.7,16.4,25,27.7
+1,1,towards La Défense,8,weekday,37,35.7,35.7,16.4,25,27.7
+1,1,towards La Défense,9,weekday,33,38.4,38.4,16.4,25,25.7
+1,1,towards La Défense,10,weekday,21,36.6,38.4,16.4,25,26.9
+1,1,towards La Défense,11,weekday,18,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,12,weekday,18,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,13,weekday,18,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,14,weekday,21,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,15,weekday,27,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,16,weekday,30,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,17,weekday,33,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,18,weekday,34,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,19,weekday,30,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,20,weekday,21,36.8,36.8,16.4,25,26.8
+1,1,towards La Défense,21,weekday,13,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,22,weekday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,23,weekday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,24,weekday,8,36.6,36.6,16.4,25,26.9
+10,0,towards Boulogne Pont de Saint-Cloud,5,weekday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,6,weekday,11,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,7,weekday,17,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,8,weekday,20,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,9,weekday,19,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,10,weekday,14,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,11,weekday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,12,weekday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,13,weekday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,14,weekday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,15,weekday,18,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,16,weekday,20,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,17,weekday,19,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,18,weekday,18,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,19,weekday,12,29.2,29.2,11.7,20,24.1
+10,0,towards Boulogne Pont de Saint-Cloud,20,weekday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,21,weekday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,22,weekday,8,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,23,weekday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,24,weekday,5,28.3,28.3,11.7,20,24.9
+10,1,towards Gare d'Austerlitz,5,weekday,5,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,6,weekday,11,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,7,weekday,20,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,8,weekday,20,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,9,weekday,19,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,10,weekday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,11,weekday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,12,weekday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,13,weekday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,14,weekday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,15,weekday,19,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,16,weekday,19,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,17,weekday,20,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,18,weekday,16,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,19,weekday,12,27.8,27.8,11.5,20,24.9
+10,1,towards Gare d'Austerlitz,20,weekday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,21,weekday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,22,weekday,8,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,23,weekday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,24,weekday,4,27.2,27.2,11.5,20,25.4
+11,0,towards Rosny Bois Perrier,5,weekday,5,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,6,weekday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,7,weekday,25,24.2,24.3,12.2,19,30.1
+11,0,towards Rosny Bois Perrier,8,weekday,30,24.2,24.2,12.2,19,30.1
+11,0,towards Rosny Bois Perrier,9,weekday,30,24.2,24.2,12.2,19,30.1
+11,0,towards Rosny Bois Perrier,10,weekday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,11,weekday,16,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,12,weekday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,13,weekday,16,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,14,weekday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,15,weekday,29,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,16,weekday,28,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,17,weekday,29,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,18,weekday,29,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,19,weekday,28,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,20,weekday,20,24.3,25.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,21,weekday,15,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,22,weekday,15,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,23,weekday,15,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,24,weekday,14,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,25,weekday,6,23.5,23.5,12.2,19,31.0
+11,1,towards Châtelet,5,weekday,7,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,6,weekday,16,23.7,25.2,12.2,19,30.8
+11,1,towards Châtelet,7,weekday,26,25.2,25.2,12.2,19,29.0
+11,1,towards Châtelet,8,weekday,30,25.2,25.2,12.2,19,29.0
+11,1,towards Châtelet,9,weekday,27,25.2,25.2,12.2,19,29.0
+11,1,towards Châtelet,10,weekday,18,23.7,25.2,12.2,19,30.8
+11,1,towards Châtelet,11,weekday,16,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,12,weekday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,13,weekday,16,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,14,weekday,21,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,15,weekday,28,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,16,weekday,29,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,17,weekday,29,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,18,weekday,29,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,19,weekday,26,23.8,24.0,12.2,19,30.6
+11,1,towards Châtelet,20,weekday,18,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,21,weekday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,22,weekday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,23,weekday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,24,weekday,13,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,25,weekday,6,23.2,23.2,12.2,19,31.5
+12,0,towards Mairie d'Issy,5,weekday,9,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,6,weekday,18,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,7,weekday,23,43.8,43.8,17.0,31,23.3
+12,0,towards Mairie d'Issy,8,weekday,25,43.8,43.8,17.0,31,23.3
+12,0,towards Mairie d'Issy,9,weekday,22,43.8,43.8,17.0,31,23.3
+12,0,towards Mairie d'Issy,10,weekday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,11,weekday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,12,weekday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,13,weekday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,14,weekday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,15,weekday,18,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,16,weekday,22,43.4,43.4,17.0,31,23.5
+12,0,towards Mairie d'Issy,17,weekday,22,43.4,43.4,17.0,31,23.5
+12,0,towards Mairie d'Issy,18,weekday,23,43.4,43.4,17.0,31,23.5
+12,0,towards Mairie d'Issy,19,weekday,18,43.4,43.4,17.0,31,23.5
+12,0,towards Mairie d'Issy,20,weekday,12,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,21,weekday,12,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,22,weekday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,23,weekday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,24,weekday,6,41.8,41.8,17.0,31,24.4
+12,1,towards Mairie d'Aubervilliers,5,weekday,6,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,6,weekday,15,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,7,weekday,23,43.0,43.0,17.0,31,23.7
+12,1,towards Mairie d'Aubervilliers,8,weekday,25,43.0,43.0,17.0,31,23.7
+12,1,towards Mairie d'Aubervilliers,9,weekday,21,43.0,43.0,17.0,31,23.7
+12,1,towards Mairie d'Aubervilliers,10,weekday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,11,weekday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,12,weekday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,13,weekday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,14,weekday,18,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,15,weekday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,16,weekday,22,43.2,43.2,17.0,31,23.6
+12,1,towards Mairie d'Aubervilliers,17,weekday,23,43.2,43.2,17.0,31,23.6
+12,1,towards Mairie d'Aubervilliers,18,weekday,22,43.2,43.2,17.0,31,23.6
+12,1,towards Mairie d'Aubervilliers,19,weekday,18,43.2,43.2,17.0,31,23.6
+12,1,towards Mairie d'Aubervilliers,20,weekday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,21,weekday,11,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,22,weekday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,23,weekday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,24,weekday,6,41.6,41.6,17.0,31,24.5
+13,0,towards Châtillon - Montrouge,5,weekday,8,39.5,41.1,17.4,25,26.3
+13,0,towards Châtillon - Montrouge,6,weekday,27,41.1,41.1,18.1,26,26.5
+13,0,towards Châtillon - Montrouge,7,weekday,35,38.0,41.1,16.6,24,26.2
+13,0,towards Châtillon - Montrouge,8,weekday,35,41.1,41.1,18.1,26,26.5
+13,0,towards Châtillon - Montrouge,9,weekday,33,38.0,41.1,16.6,24,26.2
+13,0,towards Châtillon - Montrouge,10,weekday,20,38.8,39.5,17.4,25,26.9
+13,0,towards Châtillon - Montrouge,11,weekday,22,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,12,weekday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,13,weekday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,14,weekday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,15,weekday,26,38.5,40.6,17.4,25,27.1
+13,0,towards Châtillon - Montrouge,16,weekday,32,39.0,40.6,17.4,25,26.7
+13,0,towards Châtillon - Montrouge,17,weekday,34,39.0,40.6,17.4,25,26.7
+13,0,towards Châtillon - Montrouge,18,weekday,36,39.0,40.6,17.4,25,26.7
+13,0,towards Châtillon - Montrouge,19,weekday,28,38.5,40.6,17.4,25,27.1
+13,0,towards Châtillon - Montrouge,20,weekday,16,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,21,weekday,14,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,22,weekday,14,37.4,38.4,17.4,25,27.8
+13,0,towards Châtillon - Montrouge,23,weekday,12,36.9,38.4,17.4,25,28.2
+13,0,towards Châtillon - Montrouge,24,weekday,8,36.9,38.4,17.4,25,28.2
+13,1,towards Saint-Denis - Université,5,weekday,10,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,6,weekday,33,37.6,40.3,16.5,24,26.4
+13,1,towards Saint-Denis - Université,7,weekday,36,37.6,40.3,16.5,24,26.4
+13,1,towards Saint-Denis - Université,8,weekday,34,39.0,40.3,17.3,25,26.7
+13,1,towards Saint-Denis - Université,9,weekday,29,39.2,40.3,18.1,26,27.8
+13,1,towards Saint-Denis - Université,10,weekday,21,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,11,weekday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,12,weekday,21,39.2,39.2,18.1,26,27.8
+13,1,towards Saint-Denis - Université,13,weekday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,14,weekday,22,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,15,weekday,28,37.5,40.4,16.5,24,26.5
+13,1,towards Saint-Denis - Université,16,weekday,34,37.5,40.4,16.5,24,26.5
+13,1,towards Saint-Denis - Université,17,weekday,36,39.0,40.4,17.3,25,26.7
+13,1,towards Saint-Denis - Université,18,weekday,33,40.4,40.4,18.1,26,26.9
+13,1,towards Saint-Denis - Université,19,weekday,27,37.5,40.4,16.5,24,26.5
+13,1,towards Saint-Denis - Université,20,weekday,18,39.0,40.4,17.3,25,26.7
+13,1,towards Saint-Denis - Université,21,weekday,14,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,22,weekday,12,36.3,37.8,17.3,25,28.7
+13,1,towards Saint-Denis - Université,23,weekday,13,37.8,37.8,18.1,26,28.8
+13,1,towards Saint-Denis - Université,24,weekday,9,34.8,37.8,16.5,24,28.5
+14,0,towards Saint-Denis - Pleyel,5,weekday,14,34.5,42.1,21.9,18,38.1
+14,0,towards Saint-Denis - Pleyel,6,weekday,16,39.1,42.1,27.7,21,42.6
+14,0,towards Saint-Denis - Pleyel,7,weekday,31,39.1,39.1,27.7,21,42.6
+14,0,towards Saint-Denis - Pleyel,8,weekday,40,39.1,39.1,27.7,21,42.6
+14,0,towards Saint-Denis - Pleyel,9,weekday,32,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,10,weekday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,11,weekday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,12,weekday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,13,weekday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,14,weekday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,15,weekday,22,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,16,weekday,31,39.3,40.4,27.7,21,42.3
+14,0,towards Saint-Denis - Pleyel,17,weekday,37,39.3,39.3,27.7,21,42.3
+14,0,towards Saint-Denis - Pleyel,18,weekday,36,39.3,39.3,27.7,21,42.3
+14,0,towards Saint-Denis - Pleyel,19,weekday,24,39.3,40.4,27.7,21,42.3
+14,0,towards Saint-Denis - Pleyel,20,weekday,17,40.4,42.1,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,21,weekday,12,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,22,weekday,12,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,23,weekday,12,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,24,weekday,6,42.1,42.1,27.7,21,39.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),5,weekday,15,36.4,42.7,23.6,18,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),6,weekday,16,38.6,42.7,27.7,21,43.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),7,weekday,24,38.6,38.6,27.7,21,43.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),8,weekday,38,38.6,38.6,27.7,21,43.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),9,weekday,34,38.6,40.3,27.7,21,43.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),10,weekday,20,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),11,weekday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),12,weekday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),13,weekday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),14,weekday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),15,weekday,23,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),16,weekday,27,39.5,39.5,27.7,21,42.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),17,weekday,37,39.5,39.5,27.7,21,42.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),18,weekday,38,39.5,39.5,27.7,21,42.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),19,weekday,29,39.5,39.5,27.7,21,42.1
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),20,weekday,16,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),21,weekday,12,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),22,weekday,12,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),23,weekday,12,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),24,weekday,6,42.7,42.7,27.7,21,38.9
+2,0,towards Nation,5,weekday,6,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,6,weekday,12,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,7,weekday,26,33.0,33.2,12.3,25,22.4
+2,0,towards Nation,8,weekday,32,33.2,33.2,12.3,25,22.3
+2,0,towards Nation,9,weekday,29,33.2,33.2,12.3,25,22.3
+2,0,towards Nation,10,weekday,20,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,11,weekday,20,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,12,weekday,20,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,13,weekday,20,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,14,weekday,20,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,15,weekday,21,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,16,weekday,30,35.0,35.0,12.3,25,21.2
+2,0,towards Nation,17,weekday,28,35.0,35.0,12.3,25,21.2
+2,0,towards Nation,18,weekday,29,35.0,35.0,12.3,25,21.2
+2,0,towards Nation,19,weekday,18,35.0,35.0,12.3,25,21.2
+2,0,towards Nation,20,weekday,15,32.6,32.8,12.3,25,22.7
+2,0,towards Nation,21,weekday,12,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,22,weekday,10,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,23,weekday,10,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,24,weekday,6,32.6,32.7,12.3,25,22.7
+2,1,towards Porte Dauphine,5,weekday,7,34.2,34.2,12.2,25,21.5
+2,1,towards Porte Dauphine,6,weekday,19,34.2,34.2,12.2,25,21.5
+2,1,towards Porte Dauphine,7,weekday,30,34.2,34.2,12.2,25,21.5
+2,1,towards Porte Dauphine,8,weekday,31,34.2,34.2,12.2,25,21.5
+2,1,towards Porte Dauphine,9,weekday,24,34.2,34.2,12.2,25,21.5
+2,1,towards Porte Dauphine,10,weekday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,11,weekday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,12,weekday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,13,weekday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,14,weekday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,15,weekday,25,32.4,33.6,12.2,25,22.6
+2,1,towards Porte Dauphine,16,weekday,29,33.6,33.6,12.2,25,21.9
+2,1,towards Porte Dauphine,17,weekday,29,33.6,33.6,12.2,25,21.9
+2,1,towards Porte Dauphine,18,weekday,22,32.4,33.6,12.2,25,22.6
+2,1,towards Porte Dauphine,19,weekday,17,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,20,weekday,12,32.2,32.4,12.2,25,22.8
+2,1,towards Porte Dauphine,21,weekday,12,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,22,weekday,10,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,23,weekday,10,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,24,weekday,7,32.2,33.0,12.2,25,22.8
+3,0,towards Gallieni,5,weekday,6,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,6,weekday,17,32.0,32.0,11.6,25,21.8
+3,0,towards Gallieni,7,weekday,28,32.0,32.0,11.6,25,21.8
+3,0,towards Gallieni,8,weekday,30,32.0,32.0,11.6,25,21.8
+3,0,towards Gallieni,9,weekday,28,32.0,32.0,11.6,25,21.8
+3,0,towards Gallieni,10,weekday,18,31.6,32.0,11.6,25,22.1
+3,0,towards Gallieni,11,weekday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,12,weekday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,13,weekday,16,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,14,weekday,21,31.3,33.0,11.6,25,22.3
+3,0,towards Gallieni,15,weekday,24,33.0,33.0,11.6,25,21.1
+3,0,towards Gallieni,16,weekday,28,33.0,33.0,11.6,25,21.1
+3,0,towards Gallieni,17,weekday,30,33.0,33.0,11.6,25,21.1
+3,0,towards Gallieni,18,weekday,30,33.0,33.0,11.6,25,21.1
+3,0,towards Gallieni,19,weekday,22,33.0,33.0,11.6,25,21.1
+3,0,towards Gallieni,20,weekday,13,31.3,33.0,11.6,25,22.3
+3,0,towards Gallieni,21,weekday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,22,weekday,8,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,23,weekday,8,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,24,weekday,6,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,5,weekday,7,32.8,32.8,11.6,25,21.3
+3,1,towards Pont de Levallois - Bécon,6,weekday,17,32.8,32.8,11.6,25,21.3
+3,1,towards Pont de Levallois - Bécon,7,weekday,28,32.8,32.8,11.6,25,21.3
+3,1,towards Pont de Levallois - Bécon,8,weekday,30,32.8,32.8,11.6,25,21.3
+3,1,towards Pont de Levallois - Bécon,9,weekday,28,32.8,32.8,11.6,25,21.3
+3,1,towards Pont de Levallois - Bécon,10,weekday,18,30.6,32.8,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,11,weekday,17,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,12,weekday,16,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,13,weekday,17,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,14,weekday,19,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,15,weekday,23,31.6,31.6,11.6,25,22.1
+3,1,towards Pont de Levallois - Bécon,16,weekday,30,31.6,31.6,11.6,25,22.1
+3,1,towards Pont de Levallois - Bécon,17,weekday,30,31.6,31.6,11.6,25,22.1
+3,1,towards Pont de Levallois - Bécon,18,weekday,30,31.6,31.6,11.6,25,22.1
+3,1,towards Pont de Levallois - Bécon,19,weekday,22,31.6,31.6,11.6,25,22.1
+3,1,towards Pont de Levallois - Bécon,20,weekday,13,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,21,weekday,11,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,22,weekday,8,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,23,weekday,8,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,24,weekday,7,29.8,29.8,11.6,25,23.4
+3B,0,towards Porte des Lilas,5,weekday,6,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,6,weekday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,7,weekday,16,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,8,weekday,19,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,9,weekday,16,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,10,weekday,14,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,11,weekday,14,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,12,weekday,14,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,13,weekday,14,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,14,weekday,14,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,15,weekday,17,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,16,weekday,17,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,17,weekday,18,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,18,weekday,20,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,19,weekday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,20,weekday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,21,weekday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,22,weekday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,23,weekday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,24,weekday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,25,weekday,2,3.2,3.2,1.3,4,24.7
+3B,1,towards Gambetta,5,weekday,6,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,6,weekday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,7,weekday,16,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,8,weekday,18,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,9,weekday,17,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,10,weekday,14,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,11,weekday,14,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,12,weekday,14,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,13,weekday,14,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,14,weekday,14,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,15,weekday,16,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,16,weekday,17,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,17,weekday,19,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,18,weekday,20,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,19,weekday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,20,weekday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,21,weekday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,22,weekday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,23,weekday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,24,weekday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,25,weekday,1,3.4,3.4,1.3,4,23.5
+4,0,towards Porte de Clignancourt,5,weekday,8,35.8,35.8,13.2,29,22.1
+4,0,towards Porte de Clignancourt,6,weekday,17,35.8,35.8,13.2,29,22.1
+4,0,towards Porte de Clignancourt,7,weekday,28,35.8,35.8,13.2,29,22.1
+4,0,towards Porte de Clignancourt,8,weekday,30,35.8,35.8,13.2,29,22.1
+4,0,towards Porte de Clignancourt,9,weekday,29,35.8,35.8,13.2,29,22.1
+4,0,towards Porte de Clignancourt,10,weekday,21,35.0,35.8,13.2,29,22.7
+4,0,towards Porte de Clignancourt,11,weekday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,12,weekday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,13,weekday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,14,weekday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,15,weekday,25,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,16,weekday,29,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,17,weekday,31,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,18,weekday,29,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,19,weekday,26,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,20,weekday,20,36.6,36.6,13.2,29,21.7
+4,0,towards Porte de Clignancourt,21,weekday,15,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,22,weekday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,23,weekday,12,33.7,33.7,13.2,29,23.6
+4,0,towards Porte de Clignancourt,24,weekday,9,33.7,33.7,13.2,29,23.6
+4,1,towards Bagneux - Lucie Aubrac,5,weekday,8,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,6,weekday,19,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,7,weekday,29,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,8,weekday,30,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,9,weekday,29,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,10,weekday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,11,weekday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,12,weekday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,13,weekday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,14,weekday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,15,weekday,25,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,16,weekday,30,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,17,weekday,30,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,18,weekday,30,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,19,weekday,27,36.6,36.6,13.2,29,21.7
+4,1,towards Bagneux - Lucie Aubrac,20,weekday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,21,weekday,15,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,22,weekday,14,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,23,weekday,12,33.4,33.4,13.2,29,23.8
+4,1,towards Bagneux - Lucie Aubrac,24,weekday,9,33.4,33.4,13.2,29,23.8
+5,0,towards Bobigny - Pablo Picasso,5,weekday,5,34.3,34.3,14.6,22,25.5
+5,0,towards Bobigny - Pablo Picasso,6,weekday,14,34.3,34.3,14.6,22,25.5
+5,0,towards Bobigny - Pablo Picasso,7,weekday,30,34.3,34.3,14.6,22,25.5
+5,0,towards Bobigny - Pablo Picasso,8,weekday,33,34.3,34.3,14.6,22,25.5
+5,0,towards Bobigny - Pablo Picasso,9,weekday,31,34.3,34.3,14.6,22,25.5
+5,0,towards Bobigny - Pablo Picasso,10,weekday,19,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,11,weekday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,12,weekday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,13,weekday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,14,weekday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,15,weekday,24,33.5,35.3,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,16,weekday,30,35.3,35.3,14.6,22,24.8
+5,0,towards Bobigny - Pablo Picasso,17,weekday,31,35.3,35.3,14.6,22,24.8
+5,0,towards Bobigny - Pablo Picasso,18,weekday,31,35.3,35.3,14.6,22,24.8
+5,0,towards Bobigny - Pablo Picasso,19,weekday,25,35.3,35.3,14.6,22,24.8
+5,0,towards Bobigny - Pablo Picasso,20,weekday,15,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,21,weekday,15,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,22,weekday,12,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,23,weekday,12,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,24,weekday,8,32.8,32.8,14.6,22,26.7
+5,1,towards Place d'Italie,5,weekday,5,36.1,36.1,14.7,22,24.4
+5,1,towards Place d'Italie,6,weekday,21,36.1,36.1,14.7,22,24.4
+5,1,towards Place d'Italie,7,weekday,34,36.1,36.1,14.7,22,24.4
+5,1,towards Place d'Italie,8,weekday,32,36.1,36.1,14.7,22,24.4
+5,1,towards Place d'Italie,9,weekday,24,35.2,36.1,14.7,22,25.0
+5,1,towards Place d'Italie,10,weekday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,11,weekday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,12,weekday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,13,weekday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,14,weekday,20,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,15,weekday,28,34.3,34.6,14.7,22,25.7
+5,1,towards Place d'Italie,16,weekday,31,35.2,35.2,14.7,22,25.1
+5,1,towards Place d'Italie,17,weekday,31,35.2,35.2,14.7,22,25.1
+5,1,towards Place d'Italie,18,weekday,28,35.2,35.2,14.7,22,25.1
+5,1,towards Place d'Italie,19,weekday,23,35.2,35.2,14.7,22,25.1
+5,1,towards Place d'Italie,20,weekday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,21,weekday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,22,weekday,12,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,23,weekday,11,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,24,weekday,5,33.8,33.8,14.7,22,26.1
+6,0,towards Nation,5,weekday,8,33.0,34.3,13.4,28,24.3
+6,0,towards Nation,6,weekday,16,36.9,37.9,13.6,28,22.2
+6,0,towards Nation,7,weekday,27,35.9,37.0,13.6,28,22.8
+6,0,towards Nation,8,weekday,30,36.1,36.9,13.6,28,22.6
+6,0,towards Nation,9,weekday,25,36.1,36.7,13.6,28,22.6
+6,0,towards Nation,10,weekday,19,36.0,37.6,13.6,28,22.7
+6,0,towards Nation,11,weekday,18,36.1,36.1,13.6,28,22.7
+6,0,towards Nation,12,weekday,18,36.1,36.1,13.6,28,22.7
+6,0,towards Nation,13,weekday,18,36.1,36.1,13.6,28,22.7
+6,0,towards Nation,14,weekday,18,36.1,36.1,13.6,28,22.7
+6,0,towards Nation,15,weekday,22,36.2,37.7,13.6,28,22.6
+6,0,towards Nation,16,weekday,28,37.0,37.4,13.6,28,22.1
+6,0,towards Nation,17,weekday,30,36.5,36.5,13.6,28,22.4
+6,0,towards Nation,18,weekday,30,36.5,36.5,13.6,28,22.4
+6,0,towards Nation,19,weekday,29,37.6,38.3,13.6,28,21.8
+6,0,towards Nation,20,weekday,20,36.0,38.0,13.6,28,22.7
+6,0,towards Nation,21,weekday,15,36.8,37.6,13.6,28,22.2
+6,0,towards Nation,22,weekday,12,35.0,35.0,13.6,28,23.4
+6,0,towards Nation,23,weekday,12,35.0,35.0,13.6,28,23.4
+6,0,towards Nation,24,weekday,8,35.0,35.1,13.6,28,23.4
+6,1,towards Charles de Gaulle - Étoile,5,weekday,8,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,6,weekday,14,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,7,weekday,26,35.9,35.9,13.6,28,22.7
+6,1,towards Charles de Gaulle - Étoile,8,weekday,30,35.9,35.9,13.6,28,22.7
+6,1,towards Charles de Gaulle - Étoile,9,weekday,26,35.9,35.9,13.6,28,22.7
+6,1,towards Charles de Gaulle - Étoile,10,weekday,20,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,11,weekday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,12,weekday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,13,weekday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,14,weekday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,15,weekday,18,34.5,35.2,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,16,weekday,30,35.2,35.2,13.6,28,23.1
+6,1,towards Charles de Gaulle - Étoile,17,weekday,30,35.2,35.2,13.6,28,23.1
+6,1,towards Charles de Gaulle - Étoile,18,weekday,30,35.2,35.2,13.6,28,23.1
+6,1,towards Charles de Gaulle - Étoile,19,weekday,28,35.2,35.2,13.6,28,23.1
+6,1,towards Charles de Gaulle - Étoile,20,weekday,22,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,21,weekday,14,34.1,34.5,13.6,28,23.9
+6,1,towards Charles de Gaulle - Étoile,22,weekday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,23,weekday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,24,weekday,9,33.7,33.7,13.6,28,24.2
+7,0,towards La Courneuve - 8 Mai 1945,5,weekday,11,47.7,47.7,18.5,33,23.2
+7,0,towards La Courneuve - 8 Mai 1945,6,weekday,21,47.7,48.3,18.5,33,23.2
+7,0,towards La Courneuve - 8 Mai 1945,7,weekday,37,48.3,48.3,18.5,33,22.9
+7,0,towards La Courneuve - 8 Mai 1945,8,weekday,35,48.3,48.3,18.5,34,22.9
+7,0,towards La Courneuve - 8 Mai 1945,9,weekday,27,48.3,48.3,19.8,33,24.6
+7,0,towards La Courneuve - 8 Mai 1945,10,weekday,17,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,11,weekday,17,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,12,weekday,17,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,13,weekday,18,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,14,weekday,18,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,15,weekday,27,49.8,49.8,19.8,33,23.9
+7,0,towards La Courneuve - 8 Mai 1945,16,weekday,31,49.8,49.8,18.5,34,22.3
+7,0,towards La Courneuve - 8 Mai 1945,17,weekday,31,49.8,49.8,19.8,33,23.9
+7,0,towards La Courneuve - 8 Mai 1945,18,weekday,32,49.8,49.8,19.1,34,23.1
+7,0,towards La Courneuve - 8 Mai 1945,19,weekday,20,47.7,49.8,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,20,weekday,13,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,21,weekday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,22,weekday,9,46.7,46.7,19.8,33,25.4
+7,0,towards La Courneuve - 8 Mai 1945,23,weekday,10,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,24,weekday,5,46.7,46.7,18.5,33,23.7
+7,1,towards Mairie d'Ivry,5,weekday,8,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,6,weekday,19,47.8,47.8,19.8,33,24.9
+7,1,towards Mairie d'Ivry,7,weekday,37,47.8,47.8,19.8,33,24.9
+7,1,towards Mairie d'Ivry,8,weekday,33,47.8,47.8,21.1,33,26.5
+7,1,towards Mairie d'Ivry,9,weekday,24,47.5,47.8,20.5,34,25.9
+7,1,towards Mairie d'Ivry,10,weekday,17,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,11,weekday,17,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,12,weekday,17,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,13,weekday,18,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,14,weekday,18,47.1,48.3,20.5,34,26.1
+7,1,towards Mairie d'Ivry,15,weekday,31,48.3,48.3,19.8,33,24.6
+7,1,towards Mairie d'Ivry,16,weekday,33,48.3,48.3,19.8,33,24.6
+7,1,towards Mairie d'Ivry,17,weekday,31,48.3,48.3,19.8,34,24.6
+7,1,towards Mairie d'Ivry,18,weekday,30,48.3,48.3,20.5,34,25.4
+7,1,towards Mairie d'Ivry,19,weekday,19,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,20,weekday,14,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,21,weekday,12,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,22,weekday,10,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,23,weekday,10,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,24,weekday,5,45.9,45.9,19.8,34,25.9
+7B,0,towards Pré-Saint-Gervais,5,weekday,3,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,6,weekday,8,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,7,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,8,weekday,12,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,9,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,10,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,11,weekday,12,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,12,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,13,weekday,12,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,14,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,15,weekday,12,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,16,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,17,weekday,11,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,18,weekday,12,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,19,weekday,7,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,20,weekday,8,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,21,weekday,7,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,22,weekday,7,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,23,weekday,7,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,24,weekday,7,8.4,8.4,3.2,7,23.0
+7B,0,towards Pré-Saint-Gervais,25,weekday,1,8.4,8.4,3.2,7,23.0
+7B,1,towards Louis Blanc,5,weekday,4,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,6,weekday,9,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,7,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,8,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,9,weekday,12,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,10,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,11,weekday,12,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,12,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,13,weekday,12,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,14,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,15,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,16,weekday,12,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,17,weekday,11,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,18,weekday,12,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,19,weekday,7,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,20,weekday,7,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,21,weekday,7,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,22,weekday,7,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,23,weekday,7,7.8,7.8,2.9,7,22.3
+7B,1,towards Louis Blanc,24,weekday,7,7.8,7.8,2.9,7,22.3
+8,0,towards Balard,5,weekday,7,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,6,weekday,19,53.1,53.1,23.2,38,26.2
+8,0,towards Balard,7,weekday,25,53.1,53.1,23.2,38,26.2
+8,0,towards Balard,8,weekday,25,53.1,53.1,23.2,38,26.2
+8,0,towards Balard,9,weekday,19,53.1,53.1,23.2,38,26.2
+8,0,towards Balard,10,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,11,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,12,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,13,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,14,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,15,weekday,16,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,16,weekday,23,52.4,52.4,23.2,38,26.5
+8,0,towards Balard,17,weekday,25,52.4,52.4,23.2,38,26.5
+8,0,towards Balard,18,weekday,24,52.4,52.4,23.2,38,26.5
+8,0,towards Balard,19,weekday,14,52.1,52.4,23.2,38,26.7
+8,0,towards Balard,20,weekday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,21,weekday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,22,weekday,10,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,23,weekday,10,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,24,weekday,3,50.8,51.8,23.2,38,27.3
+8,1,towards Pointe du Lac,5,weekday,6,50.8,51.4,23.0,38,27.1
+8,1,towards Pointe du Lac,6,weekday,12,51.9,51.9,23.2,38,26.8
+8,1,towards Pointe du Lac,7,weekday,23,51.9,51.9,23.2,38,26.8
+8,1,towards Pointe du Lac,8,weekday,25,51.9,51.9,23.2,38,26.8
+8,1,towards Pointe du Lac,9,weekday,22,51.9,51.9,23.2,38,26.8
+8,1,towards Pointe du Lac,10,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,11,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,12,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,13,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,14,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,15,weekday,16,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,16,weekday,22,53.2,53.2,23.2,38,26.1
+8,1,towards Pointe du Lac,17,weekday,24,53.2,53.2,23.2,38,26.1
+8,1,towards Pointe du Lac,18,weekday,25,53.2,53.2,23.2,38,26.1
+8,1,towards Pointe du Lac,19,weekday,20,51.4,53.2,23.2,38,27.0
+8,1,towards Pointe du Lac,20,weekday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,21,weekday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,22,weekday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,23,weekday,10,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,24,weekday,4,50.7,51.2,23.2,38,27.4
+9,0,towards Pont de Sèvres,5,weekday,10,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,6,weekday,18,50.8,50.8,19.6,37,23.1
+9,0,towards Pont de Sèvres,7,weekday,30,50.8,50.8,19.6,37,23.1
+9,0,towards Pont de Sèvres,8,weekday,33,50.8,50.8,19.6,37,23.1
+9,0,towards Pont de Sèvres,9,weekday,26,50.8,50.8,19.6,37,23.1
+9,0,towards Pont de Sèvres,10,weekday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,11,weekday,18,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,12,weekday,17,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,13,weekday,17,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,14,weekday,19,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,15,weekday,22,50.2,50.2,19.6,37,23.4
+9,0,towards Pont de Sèvres,16,weekday,28,50.2,50.2,19.6,37,23.4
+9,0,towards Pont de Sèvres,17,weekday,30,50.2,50.2,19.6,37,23.4
+9,0,towards Pont de Sèvres,18,weekday,30,50.2,50.2,19.6,37,23.4
+9,0,towards Pont de Sèvres,19,weekday,23,49.2,50.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,20,weekday,13,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,21,weekday,12,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,22,weekday,10,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,23,weekday,10,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,24,weekday,5,47.5,47.5,19.6,37,24.7
+9,1,towards Mairie de Montreuil,5,weekday,10,48.2,50.8,18.5,36,23.0
+9,1,towards Mairie de Montreuil,6,weekday,21,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,7,weekday,32,50.4,50.4,19.6,37,23.3
+9,1,towards Mairie de Montreuil,8,weekday,34,50.4,50.4,19.6,37,23.3
+9,1,towards Mairie de Montreuil,9,weekday,21,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,10,weekday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,11,weekday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,12,weekday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,13,weekday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,14,weekday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,15,weekday,25,51.7,51.7,19.6,37,22.7
+9,1,towards Mairie de Montreuil,16,weekday,31,51.7,51.7,19.6,37,22.7
+9,1,towards Mairie de Montreuil,17,weekday,30,51.7,51.7,19.6,37,22.7
+9,1,towards Mairie de Montreuil,18,weekday,28,51.7,51.7,19.6,37,22.7
+9,1,towards Mairie de Montreuil,19,weekday,20,50.8,51.7,19.6,37,23.1
+9,1,towards Mairie de Montreuil,20,weekday,13,48.2,50.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,21,weekday,12,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,22,weekday,10,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,23,weekday,10,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,24,weekday,5,48.2,48.2,19.6,37,24.3
+1,0,towards Château de Vincennes,5,saturday,5,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,6,saturday,8,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,7,saturday,7,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,8,saturday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,9,saturday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,10,saturday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,11,saturday,18,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,12,saturday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,13,saturday,27,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,14,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,15,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,16,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,17,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,18,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,19,saturday,30,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,20,saturday,25,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,21,saturday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,22,saturday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,23,saturday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,24,saturday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,25,saturday,8,35.4,35.4,16.5,25,28.0
+1,1,towards La Défense,5,saturday,6,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,6,saturday,8,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,7,saturday,8,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,8,saturday,19,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,9,saturday,15,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,10,saturday,15,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,11,saturday,22,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,12,saturday,20,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,13,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,14,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,15,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,16,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,17,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,18,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,19,saturday,30,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,20,saturday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,21,saturday,18,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,22,saturday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,23,saturday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,24,saturday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,25,saturday,8,35.8,35.8,16.4,25,27.6
+10,0,towards Boulogne Pont de Saint-Cloud,5,saturday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,6,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,7,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,8,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,9,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,10,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,11,saturday,10,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,12,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,13,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,14,saturday,14,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,15,saturday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,16,saturday,14,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,17,saturday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,18,saturday,13,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,19,saturday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,20,saturday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,21,saturday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,22,saturday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,23,saturday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,24,saturday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,25,saturday,6,28.3,28.3,11.7,20,24.9
+10,1,towards Gare d'Austerlitz,5,saturday,5,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,6,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,7,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,8,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,9,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,10,saturday,10,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,11,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,12,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,13,saturday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,14,saturday,11,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,15,saturday,14,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,16,saturday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,17,saturday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,18,saturday,13,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,19,saturday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,20,saturday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,21,saturday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,22,saturday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,23,saturday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,24,saturday,8,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,25,saturday,6,27.2,27.2,11.5,20,25.4
+11,0,towards Rosny Bois Perrier,5,saturday,5,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,6,saturday,8,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,7,saturday,11,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,8,saturday,13,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,9,saturday,13,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,10,saturday,14,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,11,saturday,13,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,12,saturday,13,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,13,saturday,14,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,14,saturday,17,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,15,saturday,21,24.3,25.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,16,saturday,24,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,17,saturday,24,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,18,saturday,24,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,19,saturday,24,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,20,saturday,20,25.3,25.3,12.2,19,28.8
+11,0,towards Rosny Bois Perrier,21,saturday,15,23.5,24.3,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,22,saturday,15,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,23,saturday,15,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,24,saturday,14,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,25,saturday,6,23.5,23.5,12.2,19,31.0
+11,1,towards Châtelet,5,saturday,5,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,6,saturday,9,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,7,saturday,11,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,8,saturday,14,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,9,saturday,13,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,10,saturday,13,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,11,saturday,14,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,12,saturday,13,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,13,saturday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,14,saturday,17,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,15,saturday,20,23.7,24.0,12.2,19,30.8
+11,1,towards Châtelet,16,saturday,24,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,17,saturday,24,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,18,saturday,24,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,19,saturday,24,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,20,saturday,19,24.0,24.0,12.2,19,30.4
+11,1,towards Châtelet,21,saturday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,22,saturday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,23,saturday,15,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,24,saturday,12,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,25,saturday,6,23.2,23.2,12.2,19,31.5
+12,0,towards Mairie d'Issy,5,saturday,8,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,6,saturday,10,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,7,saturday,14,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,8,saturday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,9,saturday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,10,saturday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,11,saturday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,12,saturday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,13,saturday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,14,saturday,18,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,15,saturday,18,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,16,saturday,19,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,17,saturday,18,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,18,saturday,19,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,19,saturday,17,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,20,saturday,14,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,21,saturday,14,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,22,saturday,14,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,23,saturday,14,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,24,saturday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,25,saturday,4,41.8,41.8,17.0,31,24.4
+12,1,towards Mairie d'Aubervilliers,5,saturday,5,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,6,saturday,10,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,7,saturday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,8,saturday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,9,saturday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,10,saturday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,11,saturday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,12,saturday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,13,saturday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,14,saturday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,15,saturday,19,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,16,saturday,18,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,17,saturday,19,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,18,saturday,18,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,19,saturday,17,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,20,saturday,14,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,21,saturday,14,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,22,saturday,14,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,23,saturday,14,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,24,saturday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,25,saturday,4,41.6,41.6,17.0,31,24.5
+13,0,towards Châtillon - Montrouge,5,saturday,7,38.0,40.1,16.6,24,26.2
+13,0,towards Châtillon - Montrouge,6,saturday,12,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,7,saturday,13,39.5,39.5,18.1,26,27.5
+13,0,towards Châtillon - Montrouge,8,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,9,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,10,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,11,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,12,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,13,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,14,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,15,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,16,saturday,24,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,17,saturday,26,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,18,saturday,28,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,19,saturday,24,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,20,saturday,20,38.0,39.5,17.4,25,27.4
+13,0,towards Châtillon - Montrouge,21,saturday,15,36.4,38.4,16.6,24,27.3
+13,0,towards Châtillon - Montrouge,22,saturday,15,38.4,38.4,18.1,26,28.3
+13,0,towards Châtillon - Montrouge,23,saturday,13,35.3,38.4,16.6,24,28.1
+13,0,towards Châtillon - Montrouge,24,saturday,13,38.4,38.4,18.1,26,28.3
+13,0,towards Châtillon - Montrouge,25,saturday,9,10.6,38.4,6.0,7,33.9
+13,1,towards Saint-Denis - Université,5,saturday,7,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,6,saturday,13,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,7,saturday,14,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,8,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,9,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,10,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,11,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,12,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,13,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,14,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,15,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,16,saturday,26,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,17,saturday,27,36.2,39.2,16.5,24,27.4
+13,1,towards Saint-Denis - Université,18,saturday,27,39.2,39.2,18.1,26,27.8
+13,1,towards Saint-Denis - Université,19,saturday,26,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,20,saturday,20,37.7,39.2,17.3,25,27.6
+13,1,towards Saint-Denis - Université,21,saturday,15,34.8,37.8,16.5,24,28.5
+13,1,towards Saint-Denis - Université,22,saturday,14,36.3,37.8,17.3,25,28.7
+13,1,towards Saint-Denis - Université,23,saturday,12,36.3,37.8,17.3,25,28.7
+13,1,towards Saint-Denis - Université,24,saturday,11,37.8,37.8,18.1,26,28.8
+13,1,towards Saint-Denis - Université,25,saturday,10,24.3,37.8,12.0,16,29.7
+13,1,towards Saint-Denis - Université,26,saturday,1,10.9,10.9,5.9,7,32.7
+14,0,towards Saint-Denis - Pleyel,5,saturday,14,34.5,42.1,21.9,18,38.1
+14,0,towards Saint-Denis - Pleyel,6,saturday,15,40.4,42.1,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,7,saturday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,8,saturday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,9,saturday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,10,saturday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,11,saturday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,12,saturday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,13,saturday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,14,saturday,21,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,15,saturday,21,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,16,saturday,22,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,17,saturday,21,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,18,saturday,21,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,19,saturday,21,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,20,saturday,17,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,21,saturday,16,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,22,saturday,15,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,23,saturday,14,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,24,saturday,12,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,25,saturday,6,42.1,42.1,27.7,21,39.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),5,saturday,15,36.4,42.7,23.6,18,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),6,saturday,15,41.1,42.7,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),7,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),8,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),9,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),10,saturday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),11,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),12,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),13,saturday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),14,saturday,21,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),15,saturday,21,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),16,saturday,22,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),17,saturday,21,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),18,saturday,21,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),19,saturday,21,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),20,saturday,17,41.1,42.7,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),21,saturday,16,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),22,saturday,15,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),23,saturday,13,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),24,saturday,12,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),25,saturday,6,42.7,42.7,27.7,21,38.9
+2,0,towards Nation,5,saturday,6,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,6,saturday,10,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,7,saturday,12,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,8,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,9,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,10,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,11,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,12,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,13,saturday,14,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,14,saturday,17,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,15,saturday,22,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,16,saturday,21,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,17,saturday,21,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,18,saturday,21,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,19,saturday,19,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,20,saturday,13,32.6,32.8,12.3,25,22.7
+2,0,towards Nation,21,saturday,12,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,22,saturday,12,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,23,saturday,12,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,24,saturday,9,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,25,saturday,5,32.6,32.6,12.3,25,22.7
+2,1,towards Porte Dauphine,5,saturday,6,32.4,33.3,12.2,25,22.6
+2,1,towards Porte Dauphine,6,saturday,10,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,7,saturday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,8,saturday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,9,saturday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,10,saturday,13,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,11,saturday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,12,saturday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,13,saturday,15,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,14,saturday,20,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,15,saturday,21,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,16,saturday,21,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,17,saturday,21,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,18,saturday,21,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,19,saturday,16,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,20,saturday,12,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,21,saturday,12,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,22,saturday,12,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,23,saturday,12,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,24,saturday,9,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,25,saturday,5,32.2,32.2,12.2,25,22.8
+3,0,towards Gallieni,5,saturday,6,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,6,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,7,saturday,11,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,8,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,9,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,10,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,11,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,12,saturday,12,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,13,saturday,11,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,14,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,15,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,16,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,17,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,18,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,19,saturday,17,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,20,saturday,13,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,21,saturday,12,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,22,saturday,12,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,23,saturday,12,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,24,saturday,11,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,25,saturday,5,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,5,saturday,7,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,6,saturday,11,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,7,saturday,11,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,8,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,9,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,10,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,11,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,12,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,13,saturday,13,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,14,saturday,16,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,15,saturday,17,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,16,saturday,17,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,17,saturday,18,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,18,saturday,17,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,19,saturday,16,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,20,saturday,12,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,21,saturday,12,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,22,saturday,12,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,23,saturday,12,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,24,saturday,11,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,25,saturday,5,29.8,29.8,11.6,25,23.4
+3B,0,towards Porte des Lilas,5,saturday,4,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,6,saturday,10,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,7,saturday,10,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,8,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,9,saturday,10,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,10,saturday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,11,saturday,9,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,12,saturday,10,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,13,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,14,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,15,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,16,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,17,saturday,10,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,18,saturday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,19,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,20,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,21,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,22,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,23,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,24,saturday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,25,saturday,6,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,26,saturday,2,3.2,3.2,1.3,4,24.7
+3B,1,towards Gambetta,5,saturday,5,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,6,saturday,9,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,7,saturday,10,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,8,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,9,saturday,10,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,10,saturday,9,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,11,saturday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,12,saturday,10,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,13,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,14,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,15,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,16,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,17,saturday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,18,saturday,10,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,19,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,20,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,21,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,22,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,23,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,24,saturday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,25,saturday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,26,saturday,1,3.4,3.4,1.3,4,23.5
+4,0,towards Porte de Clignancourt,5,saturday,5,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,6,saturday,13,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,7,saturday,15,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,8,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,9,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,10,saturday,15,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,11,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,12,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,13,saturday,26,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,14,saturday,26,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,15,saturday,27,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,16,saturday,27,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,17,saturday,26,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,18,saturday,27,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,19,saturday,21,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,20,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,21,saturday,16,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,22,saturday,15,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,23,saturday,10,33.7,35.0,13.2,29,23.6
+4,0,towards Porte de Clignancourt,24,saturday,6,33.7,33.7,13.2,29,23.6
+4,0,towards Porte de Clignancourt,25,saturday,5,33.7,33.7,13.2,29,23.6
+4,1,towards Bagneux - Lucie Aubrac,5,saturday,6,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,6,saturday,12,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,7,saturday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,8,saturday,15,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,9,saturday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,10,saturday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,11,saturday,15,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,12,saturday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,13,saturday,23,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,14,saturday,27,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,15,saturday,26,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,16,saturday,27,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,17,saturday,27,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,18,saturday,26,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,19,saturday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,20,saturday,19,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,21,saturday,16,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,22,saturday,15,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,23,saturday,9,33.4,35.0,13.2,29,23.8
+4,1,towards Bagneux - Lucie Aubrac,24,saturday,8,33.4,33.4,13.2,29,23.8
+4,1,towards Bagneux - Lucie Aubrac,25,saturday,5,33.4,33.4,13.2,29,23.8
+5,0,towards Bobigny - Pablo Picasso,5,saturday,5,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,6,saturday,8,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,7,saturday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,8,saturday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,9,saturday,15,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,10,saturday,14,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,11,saturday,15,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,12,saturday,15,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,13,saturday,17,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,14,saturday,19,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,15,saturday,20,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,16,saturday,19,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,17,saturday,20,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,18,saturday,19,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,19,saturday,19,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,20,saturday,16,32.8,33.1,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,21,saturday,15,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,22,saturday,15,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,23,saturday,15,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,24,saturday,11,32.8,32.8,14.6,22,26.7
+5,0,towards Bobigny - Pablo Picasso,25,saturday,5,32.8,32.8,14.6,22,26.7
+5,1,towards Place d'Italie,5,saturday,4,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,6,saturday,10,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,7,saturday,12,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,8,saturday,14,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,9,saturday,15,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,10,saturday,14,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,11,saturday,15,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,12,saturday,15,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,13,saturday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,14,saturday,19,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,15,saturday,20,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,16,saturday,19,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,17,saturday,20,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,18,saturday,19,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,19,saturday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,20,saturday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,21,saturday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,22,saturday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,23,saturday,15,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,24,saturday,10,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,25,saturday,4,33.8,33.8,14.7,22,26.1
+6,0,towards Nation,5,saturday,9,32.1,32.6,13.1,27,24.5
+6,0,towards Nation,6,saturday,10,35.2,37.4,13.6,28,23.2
+6,0,towards Nation,7,saturday,12,36.6,38.6,13.6,28,22.4
+6,0,towards Nation,8,saturday,14,37.9,41.9,13.6,28,21.6
+6,0,towards Nation,9,saturday,15,34.8,35.6,13.6,28,23.5
+6,0,towards Nation,10,saturday,16,35.6,35.6,13.6,28,23.0
+6,0,towards Nation,11,saturday,16,35.1,35.1,13.6,28,23.3
+6,0,towards Nation,12,saturday,16,35.1,35.2,13.6,28,23.3
+6,0,towards Nation,13,saturday,19,36.7,37.9,13.6,28,22.3
+6,0,towards Nation,14,saturday,18,37.4,38.2,13.6,28,21.9
+6,0,towards Nation,15,saturday,20,35.2,36.5,13.6,28,23.2
+6,0,towards Nation,16,saturday,22,38.2,38.2,13.6,28,21.4
+6,0,towards Nation,17,saturday,20,37.3,37.3,13.6,28,21.9
+6,0,towards Nation,18,saturday,21,37.3,37.3,13.6,28,21.9
+6,0,towards Nation,19,saturday,21,37.3,37.3,13.6,28,21.9
+6,0,towards Nation,20,saturday,14,37.1,38.4,13.6,28,22.1
+6,0,towards Nation,21,saturday,12,36.3,38.3,13.6,28,22.5
+6,0,towards Nation,22,saturday,12,36.2,36.2,13.6,28,22.6
+6,0,towards Nation,23,saturday,12,36.2,36.2,13.6,28,22.6
+6,0,towards Nation,24,saturday,11,36.2,37.5,13.6,28,22.6
+6,0,towards Nation,25,saturday,5,37.0,39.1,13.6,28,22.1
+6,1,towards Charles de Gaulle - Étoile,5,saturday,7,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,6,saturday,10,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,7,saturday,10,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,8,saturday,15,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,9,saturday,15,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,10,saturday,16,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,11,saturday,16,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,12,saturday,15,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,13,saturday,19,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,14,saturday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,15,saturday,20,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,16,saturday,21,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,17,saturday,20,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,18,saturday,21,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,19,saturday,20,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,20,saturday,16,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,21,saturday,13,33.7,34.5,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,22,saturday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,23,saturday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,24,saturday,10,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,25,saturday,7,33.7,33.7,13.6,28,24.2
+7,0,towards La Courneuve - 8 Mai 1945,5,saturday,8,47.7,47.7,18.5,33,23.2
+7,0,towards La Courneuve - 8 Mai 1945,6,saturday,12,47.7,47.7,19.1,33,24.1
+7,0,towards La Courneuve - 8 Mai 1945,7,saturday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,8,saturday,13,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,9,saturday,13,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,10,saturday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,11,saturday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,12,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,13,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,14,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,15,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,16,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,17,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,18,saturday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,19,saturday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,20,saturday,12,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,21,saturday,12,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,22,saturday,12,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,23,saturday,12,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,24,saturday,12,46.7,46.7,18.5,34,23.7
+7,0,towards La Courneuve - 8 Mai 1945,25,saturday,6,28.3,46.7,11.8,20,25.0
+7,1,towards Mairie d'Ivry,5,saturday,7,47.1,47.1,19.8,33,25.2
+7,1,towards Mairie d'Ivry,6,saturday,11,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,7,saturday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,8,saturday,13,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,9,saturday,14,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,10,saturday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,11,saturday,13,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,12,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,13,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,14,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,15,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,16,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,17,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,18,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,19,saturday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,20,saturday,12,45.9,47.0,20.5,34,26.8
+7,1,towards Mairie d'Ivry,21,saturday,12,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,22,saturday,12,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,23,saturday,12,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,24,saturday,10,45.9,45.9,19.8,34,25.9
+7,1,towards Mairie d'Ivry,25,saturday,9,9.2,45.9,5.1,7,33.6
+7,1,towards Mairie d'Ivry,26,saturday,1,9.2,9.2,5.1,7,33.6
+7B,0,towards Pré-Saint-Gervais,5,saturday,2,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,6,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,7,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,8,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,9,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,10,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,11,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,12,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,13,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,14,saturday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,15,saturday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,16,saturday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,17,saturday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,18,saturday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,19,saturday,9,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,20,saturday,9,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,21,saturday,9,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,22,saturday,9,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,23,saturday,9,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,24,saturday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,25,saturday,6,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,26,saturday,1,7.9,7.9,3.2,7,24.5
+7B,1,towards Louis Blanc,5,saturday,4,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,6,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,7,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,8,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,9,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,10,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,11,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,12,saturday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,13,saturday,9,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,14,saturday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,15,saturday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,16,saturday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,17,saturday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,18,saturday,10,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,19,saturday,8,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,20,saturday,9,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,21,saturday,9,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,22,saturday,9,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,23,saturday,9,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,24,saturday,7,7.2,7.2,2.9,7,23.9
+7B,1,towards Louis Blanc,25,saturday,6,7.2,7.2,2.9,7,23.9
+8,0,towards Balard,5,saturday,6,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,6,saturday,8,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,7,saturday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,8,saturday,12,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,9,saturday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,10,saturday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,11,saturday,12,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,12,saturday,15,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,13,saturday,15,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,14,saturday,15,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,15,saturday,17,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,16,saturday,17,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,17,saturday,17,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,18,saturday,17,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,19,saturday,15,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,20,saturday,12,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,21,saturday,12,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,22,saturday,12,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,23,saturday,12,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,24,saturday,7,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,25,saturday,3,50.8,50.8,23.2,38,27.3
+8,1,towards Pointe du Lac,5,saturday,6,50.8,51.4,23.0,38,27.1
+8,1,towards Pointe du Lac,6,saturday,8,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,7,saturday,8,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,8,saturday,12,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,9,saturday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,10,saturday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,11,saturday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,12,saturday,13,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,13,saturday,15,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,14,saturday,15,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,15,saturday,17,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,16,saturday,17,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,17,saturday,18,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,18,saturday,17,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,19,saturday,17,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,20,saturday,13,50.7,51.4,23.2,38,27.4
+8,1,towards Pointe du Lac,21,saturday,12,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,22,saturday,12,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,23,saturday,12,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,24,saturday,9,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,25,saturday,3,50.7,50.7,23.2,38,27.4
+9,0,towards Pont de Sèvres,5,saturday,7,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,6,saturday,9,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,7,saturday,15,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,8,saturday,12,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,9,saturday,15,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,10,saturday,15,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,11,saturday,14,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,12,saturday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,13,saturday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,14,saturday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,15,saturday,19,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,16,saturday,20,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,17,saturday,20,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,18,saturday,20,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,19,saturday,19,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,20,saturday,14,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,21,saturday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,22,saturday,14,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,23,saturday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,24,saturday,9,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,25,saturday,4,47.5,47.5,19.6,37,24.7
+9,1,towards Mairie de Montreuil,5,saturday,6,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,6,saturday,11,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,7,saturday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,8,saturday,12,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,9,saturday,14,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,10,saturday,14,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,11,saturday,14,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,12,saturday,15,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,13,saturday,15,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,14,saturday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,15,saturday,17,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,16,saturday,20,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,17,saturday,20,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,18,saturday,20,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,19,saturday,18,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,20,saturday,14,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,21,saturday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,22,saturday,14,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,23,saturday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,24,saturday,9,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,25,saturday,4,48.2,48.2,19.6,37,24.3
+1,0,towards Château de Vincennes,5,sunday,5,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,6,sunday,8,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,7,sunday,7,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,8,sunday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,9,sunday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,10,sunday,15,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,11,sunday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,12,sunday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,13,sunday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,14,sunday,23,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,15,sunday,24,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,16,sunday,24,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,17,sunday,24,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,18,sunday,24,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,19,sunday,21,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,20,sunday,20,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,21,sunday,16,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,22,sunday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,23,sunday,12,36.2,36.2,16.5,25,27.4
+1,0,towards Château de Vincennes,24,sunday,8,36.2,36.2,16.5,25,27.4
+1,1,towards La Défense,5,sunday,6,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,6,sunday,8,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,7,sunday,8,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,8,sunday,19,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,9,sunday,15,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,10,sunday,17,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,11,sunday,21,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,12,sunday,20,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,13,sunday,20,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,14,sunday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,15,sunday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,16,sunday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,17,sunday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,18,sunday,24,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,19,sunday,20,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,20,sunday,20,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,21,sunday,15,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,22,sunday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,23,sunday,12,36.6,36.6,16.4,25,26.9
+1,1,towards La Défense,24,sunday,8,36.6,36.6,16.4,25,26.9
+10,0,towards Boulogne Pont de Saint-Cloud,5,sunday,6,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,6,sunday,10,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,7,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,8,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,9,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,10,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,11,sunday,10,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,12,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,13,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,14,sunday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,15,sunday,11,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,16,sunday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,17,sunday,12,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,18,sunday,11,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,19,sunday,9,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,20,sunday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,21,sunday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,22,sunday,8,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,23,sunday,7,28.3,28.3,11.7,20,24.9
+10,0,towards Boulogne Pont de Saint-Cloud,24,sunday,5,28.3,28.3,11.7,20,24.9
+10,1,towards Gare d'Austerlitz,5,sunday,5,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,6,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,7,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,8,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,9,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,10,sunday,10,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,11,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,12,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,13,sunday,9,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,14,sunday,10,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,15,sunday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,16,sunday,11,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,17,sunday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,18,sunday,12,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,19,sunday,8,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,20,sunday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,21,sunday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,22,sunday,8,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,23,sunday,7,27.2,27.2,11.5,20,25.4
+10,1,towards Gare d'Austerlitz,24,sunday,4,27.2,27.2,11.5,20,25.4
+11,0,towards Rosny Bois Perrier,5,sunday,5,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,6,sunday,7,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,7,sunday,11,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,8,sunday,12,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,9,sunday,12,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,10,sunday,12,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,11,sunday,12,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,12,sunday,14,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,13,sunday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,14,sunday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,15,sunday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,16,sunday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,17,sunday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,18,sunday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,19,sunday,18,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,20,sunday,15,24.3,24.3,12.2,19,30.0
+11,0,towards Rosny Bois Perrier,21,sunday,12,23.5,24.2,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,22,sunday,12,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,23,sunday,12,23.5,23.5,12.2,19,31.0
+11,0,towards Rosny Bois Perrier,24,sunday,7,23.5,23.5,12.2,19,31.0
+11,1,towards Châtelet,5,sunday,4,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,6,sunday,9,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,7,sunday,11,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,8,sunday,12,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,9,sunday,12,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,10,sunday,12,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,11,sunday,12,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,12,sunday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,13,sunday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,14,sunday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,15,sunday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,16,sunday,17,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,17,sunday,18,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,18,sunday,18,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,19,sunday,18,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,20,sunday,15,23.7,23.7,12.2,19,30.8
+11,1,towards Châtelet,21,sunday,12,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,22,sunday,12,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,23,sunday,10,23.2,23.2,12.2,19,31.5
+11,1,towards Châtelet,24,sunday,7,23.2,23.2,12.2,19,31.5
+12,0,towards Mairie d'Issy,5,sunday,8,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,6,sunday,8,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,7,sunday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,8,sunday,13,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,9,sunday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,10,sunday,11,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,11,sunday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,12,sunday,11,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,13,sunday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,14,sunday,12,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,15,sunday,15,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,16,sunday,15,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,17,sunday,15,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,18,sunday,15,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,19,sunday,14,42.6,42.6,17.0,31,24.0
+12,0,towards Mairie d'Issy,20,sunday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,21,sunday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,22,sunday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,23,sunday,10,41.8,41.8,17.0,31,24.4
+12,0,towards Mairie d'Issy,24,sunday,6,41.8,41.8,17.0,31,24.4
+12,1,towards Mairie d'Aubervilliers,5,sunday,5,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,6,sunday,9,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,7,sunday,11,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,8,sunday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,9,sunday,11,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,10,sunday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,11,sunday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,12,sunday,11,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,13,sunday,12,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,14,sunday,11,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,15,sunday,15,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,16,sunday,15,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,17,sunday,15,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,18,sunday,15,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,19,sunday,13,42.5,42.5,17.0,31,24.0
+12,1,towards Mairie d'Aubervilliers,20,sunday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,21,sunday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,22,sunday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,23,sunday,10,41.6,41.6,17.0,31,24.5
+12,1,towards Mairie d'Aubervilliers,24,sunday,6,41.6,41.6,17.0,31,24.5
+13,0,towards Châtillon - Montrouge,5,sunday,6,38.6,40.2,17.4,25,27.0
+13,0,towards Châtillon - Montrouge,6,sunday,12,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,7,sunday,14,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,8,sunday,14,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,9,sunday,16,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,10,sunday,14,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,11,sunday,16,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,12,sunday,14,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,13,sunday,18,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,14,sunday,16,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,15,sunday,18,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,16,sunday,16,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,17,sunday,18,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,18,sunday,16,37.9,39.4,17.4,25,27.5
+13,0,towards Châtillon - Montrouge,19,sunday,18,37.4,39.4,17.4,25,27.9
+13,0,towards Châtillon - Montrouge,20,sunday,13,35.3,38.4,16.6,24,28.1
+13,0,towards Châtillon - Montrouge,21,sunday,13,38.4,38.4,18.1,26,28.3
+13,0,towards Châtillon - Montrouge,22,sunday,14,36.9,38.4,17.4,25,28.2
+13,0,towards Châtillon - Montrouge,23,sunday,13,35.3,38.4,16.6,24,28.1
+13,0,towards Châtillon - Montrouge,24,sunday,9,38.4,38.4,18.1,26,28.3
+13,1,towards Saint-Denis - Université,5,sunday,7,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,6,sunday,12,37.5,39.0,17.3,25,27.7
+13,1,towards Saint-Denis - Université,7,sunday,14,37.5,39.0,17.3,25,27.7
+13,1,towards Saint-Denis - Université,8,sunday,15,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,9,sunday,15,39.0,39.0,18.1,26,27.9
+13,1,towards Saint-Denis - Université,10,sunday,15,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,11,sunday,15,39.0,39.0,18.1,26,27.9
+13,1,towards Saint-Denis - Université,12,sunday,16,37.5,39.0,17.3,25,27.7
+13,1,towards Saint-Denis - Université,13,sunday,17,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,14,sunday,17,39.0,39.0,18.1,26,27.9
+13,1,towards Saint-Denis - Université,15,sunday,17,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,16,sunday,17,39.0,39.0,18.1,26,27.9
+13,1,towards Saint-Denis - Université,17,sunday,17,36.1,39.0,16.5,24,27.5
+13,1,towards Saint-Denis - Université,18,sunday,17,39.0,39.0,18.1,26,27.9
+13,1,towards Saint-Denis - Université,19,sunday,16,36.9,39.0,17.3,25,28.2
+13,1,towards Saint-Denis - Université,20,sunday,13,34.8,37.8,16.5,24,28.5
+13,1,towards Saint-Denis - Université,21,sunday,14,36.3,37.8,17.3,25,28.7
+13,1,towards Saint-Denis - Université,22,sunday,13,37.8,37.8,18.1,26,28.8
+13,1,towards Saint-Denis - Université,23,sunday,13,34.8,37.8,16.5,24,28.5
+13,1,towards Saint-Denis - Université,24,sunday,10,36.3,37.8,17.3,25,28.7
+14,0,towards Saint-Denis - Pleyel,5,sunday,14,34.5,42.1,21.9,18,38.1
+14,0,towards Saint-Denis - Pleyel,6,sunday,14,41.3,42.1,27.7,21,40.3
+14,0,towards Saint-Denis - Pleyel,7,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,8,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,9,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,10,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,11,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,12,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,13,sunday,15,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,14,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,15,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,16,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,17,sunday,18,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,18,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,19,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,20,sunday,17,40.4,40.4,27.7,21,41.1
+14,0,towards Saint-Denis - Pleyel,21,sunday,16,41.3,42.1,27.7,21,40.3
+14,0,towards Saint-Denis - Pleyel,22,sunday,13,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,23,sunday,12,42.1,42.1,27.7,21,39.5
+14,0,towards Saint-Denis - Pleyel,24,sunday,8,42.1,42.1,27.7,21,39.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),5,sunday,15,36.4,42.7,23.6,18,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),6,sunday,14,41.9,42.7,27.7,21,39.7
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),7,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),8,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),9,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),10,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),11,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),12,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),13,sunday,15,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),14,sunday,16,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),15,sunday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),16,sunday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),17,sunday,18,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),18,sunday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),19,sunday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),20,sunday,17,41.1,41.1,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),21,sunday,15,41.1,42.7,27.7,21,40.5
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),22,sunday,13,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),23,sunday,13,42.7,42.7,27.7,21,38.9
+14,1,towards Aéroport d’Orly (Terminaux 1-2-3),24,sunday,7,42.7,42.7,27.7,21,38.9
+2,0,towards Nation,5,sunday,6,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,6,sunday,7,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,7,sunday,7,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,8,sunday,9,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,9,sunday,11,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,10,sunday,10,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,11,sunday,11,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,12,sunday,11,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,13,sunday,11,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,14,sunday,15,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,15,sunday,16,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,16,sunday,16,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,17,sunday,16,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,18,sunday,16,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,19,sunday,13,32.8,32.8,12.3,25,22.6
+2,0,towards Nation,20,sunday,10,32.6,32.8,12.3,25,22.7
+2,0,towards Nation,21,sunday,10,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,22,sunday,9,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,23,sunday,10,32.6,32.6,12.3,25,22.7
+2,0,towards Nation,24,sunday,6,32.6,32.7,12.3,25,22.7
+2,1,towards Porte Dauphine,5,sunday,4,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,6,sunday,7,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,7,sunday,8,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,8,sunday,11,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,9,sunday,10,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,10,sunday,11,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,11,sunday,11,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,12,sunday,11,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,13,sunday,11,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,14,sunday,16,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,15,sunday,16,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,16,sunday,16,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,17,sunday,16,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,18,sunday,14,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,19,sunday,12,32.4,32.4,12.2,25,22.6
+2,1,towards Porte Dauphine,20,sunday,10,32.2,32.4,12.2,25,22.8
+2,1,towards Porte Dauphine,21,sunday,10,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,22,sunday,9,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,23,sunday,10,32.2,32.2,12.2,25,22.8
+2,1,towards Porte Dauphine,24,sunday,7,32.2,33.0,12.2,25,22.8
+3,0,towards Gallieni,5,sunday,5,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,6,sunday,8,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,7,sunday,8,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,8,sunday,8,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,9,sunday,10,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,10,sunday,10,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,11,sunday,11,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,12,sunday,10,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,13,sunday,11,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,14,sunday,13,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,15,sunday,13,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,16,sunday,14,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,17,sunday,13,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,18,sunday,13,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,19,sunday,11,31.3,31.3,11.6,25,22.3
+3,0,towards Gallieni,20,sunday,9,30.6,31.3,11.6,25,22.8
+3,0,towards Gallieni,21,sunday,8,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,22,sunday,8,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,23,sunday,8,30.6,30.6,11.6,25,22.8
+3,0,towards Gallieni,24,sunday,6,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,5,sunday,5,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,6,sunday,8,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,7,sunday,8,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,8,sunday,8,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,9,sunday,11,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,10,sunday,10,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,11,sunday,10,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,12,sunday,11,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,13,sunday,10,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,14,sunday,13,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,15,sunday,14,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,16,sunday,13,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,17,sunday,13,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,18,sunday,14,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,19,sunday,10,30.6,30.6,11.6,25,22.8
+3,1,towards Pont de Levallois - Bécon,20,sunday,8,29.8,30.6,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,21,sunday,8,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,22,sunday,8,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,23,sunday,8,29.8,29.8,11.6,25,23.4
+3,1,towards Pont de Levallois - Bécon,24,sunday,7,29.8,29.8,11.6,25,23.4
+3B,0,towards Porte des Lilas,5,sunday,4,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,6,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,7,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,8,sunday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,9,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,10,sunday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,11,sunday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,12,sunday,9,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,13,sunday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,14,sunday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,15,sunday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,16,sunday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,17,sunday,12,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,18,sunday,11,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,19,sunday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,20,sunday,8,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,21,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,22,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,23,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,24,sunday,7,3.2,3.2,1.3,4,24.7
+3B,0,towards Porte des Lilas,25,sunday,2,3.2,3.2,1.3,4,24.7
+3B,1,towards Gambetta,5,sunday,4,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,6,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,7,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,8,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,9,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,10,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,11,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,12,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,13,sunday,11,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,14,sunday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,15,sunday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,16,sunday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,17,sunday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,18,sunday,12,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,19,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,20,sunday,8,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,21,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,22,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,23,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,24,sunday,7,3.4,3.4,1.3,4,23.5
+3B,1,towards Gambetta,25,sunday,1,3.4,3.4,1.3,4,23.5
+4,0,towards Porte de Clignancourt,5,sunday,6,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,6,sunday,10,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,7,sunday,12,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,8,sunday,13,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,9,sunday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,10,sunday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,11,sunday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,12,sunday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,13,sunday,17,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,14,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,15,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,16,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,17,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,18,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,19,sunday,20,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,20,sunday,14,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,21,sunday,12,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,22,sunday,12,35.0,35.0,13.2,29,22.7
+4,0,towards Porte de Clignancourt,23,sunday,10,34.3,35.0,13.2,29,23.1
+4,0,towards Porte de Clignancourt,24,sunday,6,33.7,33.7,13.2,29,23.6
+4,1,towards Bagneux - Lucie Aubrac,5,sunday,5,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,6,sunday,11,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,7,sunday,13,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,8,sunday,14,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,9,sunday,14,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,10,sunday,14,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,11,sunday,13,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,12,sunday,14,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,13,sunday,15,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,14,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,15,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,16,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,17,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,18,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,19,sunday,20,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,20,sunday,13,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,21,sunday,12,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,22,sunday,12,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,23,sunday,12,35.0,35.0,13.2,29,22.6
+4,1,towards Bagneux - Lucie Aubrac,24,sunday,6,33.4,33.4,13.2,29,23.8
+5,0,towards Bobigny - Pablo Picasso,5,sunday,4,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,6,sunday,7,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,7,sunday,11,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,8,sunday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,9,sunday,13,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,10,sunday,14,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,11,sunday,13,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,12,sunday,13,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,13,sunday,16,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,14,sunday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,15,sunday,17,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,16,sunday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,17,sunday,17,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,18,sunday,18,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,19,sunday,17,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,20,sunday,13,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,21,sunday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,22,sunday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,23,sunday,12,33.5,33.5,14.6,22,26.1
+5,0,towards Bobigny - Pablo Picasso,24,sunday,8,33.5,33.5,14.6,22,26.1
+5,1,towards Place d'Italie,5,sunday,3,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,6,sunday,8,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,7,sunday,12,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,8,sunday,14,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,9,sunday,13,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,10,sunday,13,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,11,sunday,14,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,12,sunday,13,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,13,sunday,16,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,14,sunday,17,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,15,sunday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,16,sunday,17,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,17,sunday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,18,sunday,17,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,19,sunday,18,34.3,34.3,14.7,22,25.7
+5,1,towards Place d'Italie,20,sunday,14,34.0,34.3,14.7,22,25.9
+5,1,towards Place d'Italie,21,sunday,12,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,22,sunday,12,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,23,sunday,11,33.8,33.8,14.7,22,26.1
+5,1,towards Place d'Italie,24,sunday,5,33.8,33.8,14.7,22,26.1
+6,0,towards Nation,5,sunday,9,32.1,32.6,13.1,27,24.5
+6,0,towards Nation,6,sunday,9,39.6,39.6,13.6,28,20.7
+6,0,towards Nation,7,sunday,12,37.2,38.9,13.6,28,22.0
+6,0,towards Nation,8,sunday,12,34.9,35.5,13.6,28,23.4
+6,0,towards Nation,9,sunday,14,34.9,35.2,13.6,28,23.4
+6,0,towards Nation,10,sunday,14,34.9,34.9,13.6,28,23.4
+6,0,towards Nation,11,sunday,14,34.9,34.9,13.6,28,23.4
+6,0,towards Nation,12,sunday,14,34.9,34.9,13.6,28,23.4
+6,0,towards Nation,13,sunday,14,34.9,34.9,13.6,28,23.4
+6,0,towards Nation,14,sunday,13,34.9,34.9,13.6,28,23.4
+6,0,towards Nation,15,sunday,17,35.6,37.5,13.6,28,23.0
+6,0,towards Nation,16,sunday,18,34.7,34.8,13.6,28,23.6
+6,0,towards Nation,17,sunday,18,34.7,34.7,13.6,28,23.6
+6,0,towards Nation,18,sunday,18,34.7,34.8,13.6,28,23.6
+6,0,towards Nation,19,sunday,19,34.7,34.7,13.6,28,23.6
+6,0,towards Nation,20,sunday,17,34.9,37.4,13.6,28,23.4
+6,0,towards Nation,21,sunday,13,37.3,39.8,13.6,28,21.9
+6,0,towards Nation,22,sunday,12,37.2,37.2,13.6,28,22.0
+6,0,towards Nation,23,sunday,12,37.2,37.2,13.6,28,22.0
+6,0,towards Nation,24,sunday,8,37.2,37.5,13.6,28,22.0
+6,1,towards Charles de Gaulle - Étoile,5,sunday,7,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,6,sunday,8,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,7,sunday,11,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,8,sunday,14,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,9,sunday,14,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,10,sunday,14,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,11,sunday,15,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,12,sunday,13,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,13,sunday,13,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,14,sunday,14,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,15,sunday,16,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,16,sunday,17,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,17,sunday,19,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,18,sunday,19,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,19,sunday,17,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,20,sunday,18,34.5,34.5,13.6,28,23.6
+6,1,towards Charles de Gaulle - Étoile,21,sunday,13,33.7,34.3,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,22,sunday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,23,sunday,12,33.7,33.7,13.6,28,24.2
+6,1,towards Charles de Gaulle - Étoile,24,sunday,9,33.7,33.7,13.6,28,24.2
+7,0,towards La Courneuve - 8 Mai 1945,5,sunday,8,47.7,47.7,18.5,33,23.2
+7,0,towards La Courneuve - 8 Mai 1945,6,sunday,12,47.7,47.7,19.1,33,24.1
+7,0,towards La Courneuve - 8 Mai 1945,7,sunday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,8,sunday,13,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,9,sunday,13,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,10,sunday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,11,sunday,13,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,12,sunday,13,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,13,sunday,14,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,14,sunday,13,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,15,sunday,15,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,16,sunday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,17,sunday,15,47.7,47.7,18.5,34,23.2
+7,0,towards La Courneuve - 8 Mai 1945,18,sunday,16,47.7,47.7,19.1,34,24.1
+7,0,towards La Courneuve - 8 Mai 1945,19,sunday,11,47.7,47.7,19.8,33,24.9
+7,0,towards La Courneuve - 8 Mai 1945,20,sunday,10,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,21,sunday,10,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,22,sunday,10,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,23,sunday,10,46.7,46.7,19.1,34,24.6
+7,0,towards La Courneuve - 8 Mai 1945,24,sunday,5,46.7,46.7,18.5,33,23.7
+7,1,towards Mairie d'Ivry,5,sunday,7,47.1,47.1,19.8,33,25.2
+7,1,towards Mairie d'Ivry,6,sunday,11,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,7,sunday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,8,sunday,13,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,9,sunday,14,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,10,sunday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,11,sunday,13,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,12,sunday,14,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,13,sunday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,14,sunday,13,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,15,sunday,14,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,16,sunday,15,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,17,sunday,16,47.1,47.1,20.5,34,26.1
+7,1,towards Mairie d'Ivry,18,sunday,15,47.1,47.1,19.8,34,25.2
+7,1,towards Mairie d'Ivry,19,sunday,13,47.1,47.1,21.1,33,26.9
+7,1,towards Mairie d'Ivry,20,sunday,10,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,21,sunday,10,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,22,sunday,10,45.9,45.9,20.5,34,26.8
+7,1,towards Mairie d'Ivry,23,sunday,9,45.9,45.9,19.8,34,25.9
+7,1,towards Mairie d'Ivry,24,sunday,6,45.9,45.9,20.5,34,26.8
+7B,0,towards Pré-Saint-Gervais,5,sunday,2,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,6,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,7,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,8,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,9,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,10,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,11,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,12,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,13,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,14,sunday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,15,sunday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,16,sunday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,17,sunday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,18,sunday,10,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,19,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,20,sunday,7,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,21,sunday,7,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,22,sunday,7,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,23,sunday,6,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,24,sunday,8,7.9,7.9,3.2,7,24.5
+7B,0,towards Pré-Saint-Gervais,25,sunday,1,7.9,7.9,3.2,7,24.5
+7B,1,towards Louis Blanc,5,sunday,4,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,6,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,7,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,8,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,9,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,10,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,11,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,12,sunday,8,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,13,sunday,9,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,14,sunday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,15,sunday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,16,sunday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,17,sunday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,18,sunday,10,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,19,sunday,7,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,20,sunday,7,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,21,sunday,6,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,22,sunday,7,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,23,sunday,7,7.2,7.2,2.9,7,24.0
+7B,1,towards Louis Blanc,24,sunday,7,7.2,7.2,2.9,7,24.0
+8,0,towards Balard,5,sunday,6,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,6,sunday,9,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,7,sunday,9,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,8,sunday,10,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,9,sunday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,10,sunday,10,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,11,sunday,11,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,12,sunday,13,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,13,sunday,12,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,14,sunday,14,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,15,sunday,14,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,16,sunday,14,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,17,sunday,14,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,18,sunday,13,52.1,52.1,23.2,38,26.7
+8,0,towards Balard,19,sunday,9,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,20,sunday,9,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,21,sunday,9,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,22,sunday,9,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,23,sunday,7,50.8,50.8,23.2,38,27.3
+8,0,towards Balard,24,sunday,3,50.8,50.8,23.2,38,27.3
+8,1,towards Pointe du Lac,5,sunday,6,50.8,51.4,23.0,38,27.1
+8,1,towards Pointe du Lac,6,sunday,8,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,7,sunday,9,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,8,sunday,9,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,9,sunday,10,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,10,sunday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,11,sunday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,12,sunday,11,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,13,sunday,12,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,14,sunday,14,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,15,sunday,14,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,16,sunday,13,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,17,sunday,14,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,18,sunday,14,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,19,sunday,13,51.4,51.4,23.2,38,27.0
+8,1,towards Pointe du Lac,20,sunday,9,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,21,sunday,9,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,22,sunday,8,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,23,sunday,7,50.7,50.7,23.2,38,27.4
+8,1,towards Pointe du Lac,24,sunday,4,50.7,50.7,23.2,38,27.4
+9,0,towards Pont de Sèvres,5,sunday,6,46.7,49.2,18.3,36,23.5
+9,0,towards Pont de Sèvres,6,sunday,9,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,7,sunday,9,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,8,sunday,10,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,9,sunday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,10,sunday,12,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,11,sunday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,12,sunday,13,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,13,sunday,12,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,14,sunday,15,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,15,sunday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,16,sunday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,17,sunday,15,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,18,sunday,16,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,19,sunday,14,49.2,49.2,19.6,37,23.9
+9,0,towards Pont de Sèvres,20,sunday,12,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,21,sunday,12,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,22,sunday,12,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,23,sunday,10,47.5,47.5,19.6,37,24.7
+9,0,towards Pont de Sèvres,24,sunday,6,47.5,47.5,19.6,37,24.7
+9,1,towards Mairie de Montreuil,5,sunday,6,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,6,sunday,8,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,7,sunday,9,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,8,sunday,9,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,9,sunday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,10,sunday,12,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,11,sunday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,12,sunday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,13,sunday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,14,sunday,16,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,15,sunday,16,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,16,sunday,15,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,17,sunday,16,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,18,sunday,15,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,19,sunday,13,50.8,50.8,19.6,37,23.1
+9,1,towards Mairie de Montreuil,20,sunday,12,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,21,sunday,12,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,22,sunday,12,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,23,sunday,11,48.2,48.2,19.6,37,24.3
+9,1,towards Mairie de Montreuil,24,sunday,5,48.2,48.2,19.6,37,24.3

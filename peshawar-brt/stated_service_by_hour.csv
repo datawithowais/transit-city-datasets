@@ -1,0 +1,146 @@
+route,route_name,hour,minutes_of_service,stated_headway_min,estimated_buses_per_hour_one_direction
+DR-03A,Dabgari Gardens to Kohat Adda,6,45.0,10.0,4.5
+DR-03A,Dabgari Gardens to Kohat Adda,7,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,8,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,9,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,10,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,11,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,12,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,13,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,14,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,15,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,16,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,17,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,18,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,19,60.0,10.0,6.0
+DR-03A,Dabgari Gardens to Kohat Adda,20,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,6,45.0,10.0,4.5
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,7,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,8,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,9,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,10,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,11,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,12,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,13,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,14,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,15,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,16,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,17,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,18,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,19,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,20,60.0,10.0,6.0
+DR-03B,Malik Saad Shaheed to Shah Alam Pul,21,60.0,10.0,6.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,6,45.0,15.0,3.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,7,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,8,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,9,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,10,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,11,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,12,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,13,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,14,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,15,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,16,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,17,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,18,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,19,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,20,60.0,15.0,4.0
+DR-05,Mall of Hayatabad to Phase 6 Terminal,21,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,6,45.0,15.0,3.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,7,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,8,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,9,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,10,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,11,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,12,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,13,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,14,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,15,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,16,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,17,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,18,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,19,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,20,60.0,15.0,4.0
+DR-06,Mall of Hayatabad to Phase 7 Terminal,21,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,7,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,8,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,9,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,10,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,11,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,12,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,13,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,14,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,15,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,16,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,17,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,18,60.0,15.0,4.0
+DR-07,Karkhano to Phase 7 Terminal,19,60.0,15.0,4.0
+ER-01,Chamkani to Karkhano,6,30.0,6.0,5.0
+ER-01,Chamkani to Karkhano,7,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,8,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,9,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,10,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,11,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,12,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,13,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,14,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,15,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,16,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,17,60.0,6.0,10.0
+ER-01,Chamkani to Karkhano,18,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,7,35.0,6.0,5.8
+ER-09,Gulbahar Chowk to Phase 6 Terminal,8,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,9,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,10,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,11,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,12,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,13,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,14,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,15,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,16,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,17,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,18,60.0,6.0,10.0
+ER-09,Gulbahar Chowk to Phase 6 Terminal,19,50.0,6.0,8.3
+ER-10,Hospital Chowk to Kohat Adda,7,10.0,6.0,1.7
+ER-10,Hospital Chowk to Kohat Adda,8,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,9,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,10,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,11,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,12,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,13,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,14,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,15,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,16,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,17,60.0,6.0,10.0
+ER-10,Hospital Chowk to Kohat Adda,18,10.0,6.0,1.7
+SR-02,Chamkani to Karkhano,6,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,7,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,8,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,9,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,10,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,11,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,12,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,13,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,14,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,15,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,16,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,17,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,18,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,19,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,20,60.0,6.0,10.0
+SR-02,Chamkani to Karkhano,21,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,7,20.0,6.0,3.3
+SR-08,Gulbahar Chowk to Mall of Hayatabad,8,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,9,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,10,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,11,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,12,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,13,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,14,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,15,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,16,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,17,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,18,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,19,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,20,60.0,6.0,10.0
+SR-08,Gulbahar Chowk to Mall of Hayatabad,21,10.0,6.0,1.7

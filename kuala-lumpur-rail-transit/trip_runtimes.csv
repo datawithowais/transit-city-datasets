@@ -1,0 +1,749 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+AGL,0,towards SENTUL TIMUR,6,weekday,20,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,7,weekday,20,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,8,weekday,20,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,9,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,10,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,11,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,12,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,13,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,14,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,15,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,16,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,17,weekday,20,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,18,weekday,20,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,19,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,20,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,21,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,22,weekday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,23,weekday,5,27.5,27.5,14.9,18,32.6
+AGL,1,towards AMPANG,6,weekday,20,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,7,weekday,20,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,8,weekday,20,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,9,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,10,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,11,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,12,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,13,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,14,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,15,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,16,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,17,weekday,20,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,18,weekday,20,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,19,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,20,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,21,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,22,weekday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,23,weekday,5,27.7,27.7,14.9,18,32.3
+KGL,0,towards KAJANG,6,weekday,10,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,7,weekday,10,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,8,weekday,10,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,9,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,10,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,11,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,12,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,13,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,14,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,15,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,16,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,17,weekday,10,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,18,weekday,10,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,19,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,20,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,21,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,22,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,23,weekday,6,87.9,87.9,51.5,29,35.1
+KGL,1,towards KWASA DAMANSARA,6,weekday,10,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,7,weekday,10,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,8,weekday,10,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,9,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,10,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,11,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,12,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,13,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,14,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,15,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,16,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,17,weekday,10,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,18,weekday,10,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,19,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,20,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,21,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,22,weekday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,23,weekday,6,88.1,88.1,51.5,29,35.0
+KJL,0,towards GOMBAK,6,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,7,weekday,15,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,8,weekday,15,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,9,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,10,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,11,weekday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,12,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,13,weekday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,14,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,15,weekday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,16,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,17,weekday,15,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,18,weekday,15,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,19,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,20,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,21,weekday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,22,weekday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,23,weekday,2,97.8,97.8,45.8,37,28.1
+KJL,1,towards PUTRA HEIGHTS,6,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,7,weekday,15,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,8,weekday,15,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,9,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,10,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,11,weekday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,12,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,13,weekday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,14,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,15,weekday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,16,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,17,weekday,15,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,18,weekday,15,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,19,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,20,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,21,weekday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,22,weekday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,23,weekday,2,97.9,97.9,45.8,37,28.0
+MRL,0,towards TITIWANGSA,6,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,7,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,8,weekday,8,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,9,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,10,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,11,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,12,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,13,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,14,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,15,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,16,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,17,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,18,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,19,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,20,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,21,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,22,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,23,weekday,3,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,6,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,7,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,8,weekday,8,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,9,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,10,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,11,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,12,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,13,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,14,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,15,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,16,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,17,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,18,weekday,9,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,19,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,20,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,21,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,22,weekday,6,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,23,weekday,3,25.7,25.7,8.6,11,20.2
+PYL,0,towards PUTRAJAYA SENTRAL,6,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,7,weekday,12,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,8,weekday,12,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,9,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,10,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,11,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,12,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,13,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,14,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,15,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,16,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,17,weekday,12,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,18,weekday,12,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,19,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,20,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,21,weekday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,22,weekday,5,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,23,weekday,5,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,6,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,7,weekday,15,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,8,weekday,15,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,9,weekday,13,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,10,weekday,8,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,11,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,12,weekday,8,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,13,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,14,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,15,weekday,8,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,16,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,17,weekday,15,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,18,weekday,15,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,19,weekday,13,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,20,weekday,8,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,21,weekday,9,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,22,weekday,5,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,23,weekday,4,67.9,67.9,57.0,36,50.4
+SAL,0,towards JOHAN SETIA,6,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,7,weekday,8,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,8,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,9,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,10,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,11,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,12,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,13,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,14,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,15,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,16,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,17,weekday,8,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,18,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,19,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,20,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,21,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,22,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,23,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,6,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,7,weekday,8,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,8,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,9,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,10,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,11,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,12,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,13,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,14,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,15,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,16,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,17,weekday,8,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,18,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,19,weekday,7,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,20,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,21,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,22,weekday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,23,weekday,4,65.6,65.6,37.5,20,34.3
+SPL,0,towards SENTUL TIMUR,6,weekday,20,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,7,weekday,20,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,8,weekday,20,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,9,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,10,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,11,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,12,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,13,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,14,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,15,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,16,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,17,weekday,20,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,18,weekday,20,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,19,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,20,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,21,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,22,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,23,weekday,12,59.5,59.5,37.3,29,37.7
+SPL,1,towards PUTRA HEIGHTS,6,weekday,20,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,7,weekday,20,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,8,weekday,20,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,9,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,10,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,11,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,12,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,13,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,14,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,15,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,16,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,17,weekday,20,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,18,weekday,20,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,19,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,20,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,21,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,22,weekday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,23,weekday,12,59.9,59.9,37.3,29,37.4
+AGL,0,towards SENTUL TIMUR,6,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,7,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,8,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,9,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,10,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,11,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,12,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,13,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,14,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,15,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,16,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,17,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,18,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,19,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,20,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,21,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,22,saturday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,23,saturday,5,27.5,27.5,14.9,18,32.6
+AGL,1,towards AMPANG,6,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,7,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,8,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,9,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,10,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,11,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,12,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,13,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,14,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,15,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,16,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,17,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,18,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,19,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,20,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,21,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,22,saturday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,23,saturday,5,27.7,27.7,14.9,18,32.3
+KGL,0,towards KAJANG,6,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,7,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,8,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,9,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,10,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,11,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,12,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,13,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,14,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,15,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,16,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,17,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,18,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,19,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,20,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,21,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,22,saturday,6,87.9,87.9,51.5,29,35.1
+KGL,1,towards KWASA DAMANSARA,6,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,7,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,8,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,9,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,10,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,11,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,12,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,13,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,14,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,15,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,16,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,17,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,18,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,19,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,20,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,21,saturday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,22,saturday,6,88.1,88.1,51.5,29,35.0
+KJL,0,towards GOMBAK,6,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,7,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,8,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,9,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,10,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,11,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,12,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,13,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,14,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,15,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,16,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,17,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,18,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,19,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,20,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,21,saturday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,22,saturday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,23,saturday,2,97.8,97.8,45.8,37,28.1
+KJL,1,towards PUTRA HEIGHTS,6,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,7,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,8,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,9,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,10,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,11,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,12,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,13,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,14,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,15,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,16,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,17,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,18,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,19,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,20,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,21,saturday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,22,saturday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,23,saturday,2,97.9,97.9,45.8,37,28.0
+MRL,0,towards TITIWANGSA,6,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,7,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,8,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,9,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,10,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,11,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,12,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,13,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,14,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,15,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,16,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,17,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,18,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,19,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,20,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,21,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,22,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,23,saturday,3,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,6,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,7,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,8,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,9,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,10,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,11,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,12,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,13,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,14,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,15,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,16,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,17,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,18,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,19,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,20,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,21,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,22,saturday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,23,saturday,3,25.7,25.7,8.6,11,20.2
+PYL,0,towards PUTRAJAYA SENTRAL,6,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,7,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,8,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,9,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,10,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,11,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,12,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,13,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,14,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,15,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,16,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,17,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,18,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,19,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,20,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,21,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,22,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,6,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,7,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,8,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,9,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,10,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,11,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,12,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,13,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,14,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,15,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,16,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,17,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,18,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,19,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,20,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,21,saturday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,22,saturday,6,67.9,67.9,57.0,36,50.4
+SAL,0,towards JOHAN SETIA,6,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,7,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,8,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,9,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,10,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,11,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,12,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,13,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,14,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,15,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,16,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,17,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,18,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,19,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,20,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,21,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,22,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,23,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,6,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,7,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,8,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,9,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,10,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,11,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,12,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,13,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,14,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,15,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,16,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,17,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,18,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,19,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,20,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,21,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,22,saturday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,23,saturday,4,65.6,65.6,37.5,20,34.3
+SPL,0,towards SENTUL TIMUR,6,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,7,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,8,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,9,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,10,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,11,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,12,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,13,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,14,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,15,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,16,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,17,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,18,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,19,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,20,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,21,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,22,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,23,saturday,12,59.5,59.5,37.3,29,37.7
+SPL,1,towards PUTRA HEIGHTS,6,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,7,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,8,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,9,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,10,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,11,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,12,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,13,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,14,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,15,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,16,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,17,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,18,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,19,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,20,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,21,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,22,saturday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,23,saturday,12,59.9,59.9,37.3,29,37.4
+AGL,0,towards SENTUL TIMUR,6,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,7,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,8,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,9,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,10,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,11,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,12,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,13,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,14,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,15,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,16,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,17,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,18,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,19,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,20,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,21,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,22,sunday,12,27.5,27.5,14.9,18,32.6
+AGL,0,towards SENTUL TIMUR,23,sunday,5,27.5,27.5,14.9,18,32.6
+AGL,1,towards AMPANG,6,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,7,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,8,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,9,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,10,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,11,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,12,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,13,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,14,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,15,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,16,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,17,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,18,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,19,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,20,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,21,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,22,sunday,12,27.7,27.7,14.9,18,32.3
+AGL,1,towards AMPANG,23,sunday,5,27.7,27.7,14.9,18,32.3
+KGL,0,towards KAJANG,6,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,7,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,8,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,9,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,10,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,11,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,12,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,13,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,14,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,15,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,16,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,17,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,18,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,19,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,20,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,21,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,0,towards KAJANG,22,sunday,6,87.9,87.9,51.5,29,35.1
+KGL,1,towards KWASA DAMANSARA,6,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,7,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,8,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,9,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,10,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,11,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,12,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,13,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,14,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,15,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,16,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,17,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,18,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,19,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,20,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,21,sunday,6,88.1,88.1,51.5,29,35.0
+KGL,1,towards KWASA DAMANSARA,22,sunday,6,88.1,88.1,51.5,29,35.0
+KJL,0,towards GOMBAK,6,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,7,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,8,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,9,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,10,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,11,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,12,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,13,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,14,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,15,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,16,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,17,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,18,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,19,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,20,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,21,sunday,9,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,22,sunday,8,97.8,97.8,45.8,37,28.1
+KJL,0,towards GOMBAK,23,sunday,2,97.8,97.8,45.8,37,28.1
+KJL,1,towards PUTRA HEIGHTS,6,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,7,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,8,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,9,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,10,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,11,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,12,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,13,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,14,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,15,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,16,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,17,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,18,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,19,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,20,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,21,sunday,9,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,22,sunday,8,97.9,97.9,45.8,37,28.0
+KJL,1,towards PUTRA HEIGHTS,23,sunday,2,97.9,97.9,45.8,37,28.0
+MRL,0,towards TITIWANGSA,6,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,7,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,8,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,9,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,10,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,11,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,12,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,13,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,14,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,15,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,16,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,17,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,18,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,19,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,20,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,21,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,22,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,0,towards TITIWANGSA,23,sunday,3,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,6,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,7,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,8,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,9,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,10,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,11,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,12,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,13,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,14,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,15,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,16,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,17,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,18,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,19,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,20,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,21,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,22,sunday,5,25.7,25.7,8.6,11,20.2
+MRL,1,towards KL SENTRAL,23,sunday,3,25.7,25.7,8.6,11,20.2
+PYL,0,towards PUTRAJAYA SENTRAL,6,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,7,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,8,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,9,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,10,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,11,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,12,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,13,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,14,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,15,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,16,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,17,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,18,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,19,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,20,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,21,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,0,towards PUTRAJAYA SENTRAL,22,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,6,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,7,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,8,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,9,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,10,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,11,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,12,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,13,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,14,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,15,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,16,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,17,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,18,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,19,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,20,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,21,sunday,6,67.9,67.9,57.0,36,50.4
+PYL,1,towards KWASA DAMANSARA,22,sunday,6,67.9,67.9,57.0,36,50.4
+SAL,0,towards JOHAN SETIA,6,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,7,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,8,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,9,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,10,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,11,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,12,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,13,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,14,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,15,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,16,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,17,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,18,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,19,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,20,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,21,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,22,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,0,towards JOHAN SETIA,23,sunday,3,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,6,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,7,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,8,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,9,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,10,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,11,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,12,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,13,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,14,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,15,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,16,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,17,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,18,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,19,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,20,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,21,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,22,sunday,6,65.6,65.6,37.5,20,34.3
+SAL,1,towards BANDAR UTAMA,23,sunday,1,65.6,65.6,37.5,20,34.3
+SPL,0,towards SENTUL TIMUR,6,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,7,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,8,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,9,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,10,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,11,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,12,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,13,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,14,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,15,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,16,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,17,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,18,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,19,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,20,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,21,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,22,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,0,towards SENTUL TIMUR,23,sunday,12,59.5,59.5,37.3,29,37.7
+SPL,1,towards PUTRA HEIGHTS,6,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,7,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,8,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,9,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,10,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,11,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,12,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,13,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,14,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,15,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,16,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,17,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,18,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,19,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,20,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,21,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,22,sunday,12,59.9,59.9,37.3,29,37.4
+SPL,1,towards PUTRA HEIGHTS,23,sunday,12,59.9,59.9,37.3,29,37.4

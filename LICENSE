@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 Muhammad Owais
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+Data
+
+The MIT licence covers the code in src/ and the code cells in notebooks/.
+The CSV, JSON and PNG files in each city folder are derived from GTFS feeds
+published by transit operators, authorities or third parties, and each
+folder keeps the licence of its source, stated in that folder's README.md:
+
+- paris-metro: Licence Mobilites (ODbL-based, share-alike), Ile-de-France Mobilites
+- tokyo-toei-subway, berlin-ubahn, bangkok-rail-transit: CC BY 4.0, with
+  attribution to the publisher named in the README
+- new-york-subway, madrid-metro, santiago-metro, kuala-lumpur-rail-transit:
+  the publisher's own terms (see README)
+- karachi-bus-network, islamabad-cda-metro, peshawar-brt: derived from the
+  PakBus GTFS feed, non-commercial use only; population figures from Kontur
+  (CC BY 4.0) and boundaries from OpenStreetMap (ODbL 1.0)
+
+The src/atlas_method files are copied from the World Metro Atlas repository
+by the same author, under the same MIT licence.

@@ -1,0 +1,2942 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+1,0,towards Van Cortlandt Park-242 St,3,weekday,3,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,4,weekday,3,57.0,57.0,23.5,38,24.8
+1,0,towards Van Cortlandt Park-242 St,5,weekday,3,55.0,55.4,23.5,38,25.7
+1,0,towards Van Cortlandt Park-242 St,6,weekday,7,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,7,weekday,9,55.0,55.2,23.5,38,25.7
+1,0,towards Van Cortlandt Park-242 St,8,weekday,16,56.0,56.5,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,9,weekday,16,57.5,57.8,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,10,weekday,12,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,11,weekday,11,58.5,60.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,12,weekday,10,60.5,60.5,23.5,38,23.3
+1,0,towards Van Cortlandt Park-242 St,13,weekday,10,60.8,61.0,23.5,38,23.2
+1,0,towards Van Cortlandt Park-242 St,14,weekday,10,56.0,57.6,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,15,weekday,11,56.0,58.0,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,16,weekday,13,57.5,59.0,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,17,weekday,15,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,18,weekday,15,58.5,59.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,19,weekday,15,57.0,58.8,23.5,38,24.8
+1,0,towards Van Cortlandt Park-242 St,20,weekday,13,55.5,56.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,21,weekday,12,56.0,56.4,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,22,weekday,10,56.5,56.6,23.5,38,25.0
+1,0,towards Van Cortlandt Park-242 St,23,weekday,6,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,24,weekday,5,57.5,57.8,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,25,weekday,3,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,26,weekday,3,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,3,weekday,3,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,4,weekday,4,55.5,56.6,23.5,38,25.4
+1,1,towards South Ferry,5,weekday,7,55.5,55.5,23.5,38,25.4
+1,1,towards South Ferry,6,weekday,9,55.5,55.7,23.5,38,25.4
+1,1,towards South Ferry,7,weekday,15,58.0,59.5,23.5,38,24.3
+1,1,towards South Ferry,8,weekday,16,58.5,60.5,23.5,38,24.1
+1,1,towards South Ferry,9,weekday,13,57.5,58.5,23.5,38,24.5
+1,1,towards South Ferry,10,weekday,11,58.5,58.5,23.5,38,24.1
+1,1,towards South Ferry,11,weekday,10,58.5,58.5,23.5,38,24.1
+1,1,towards South Ferry,12,weekday,10,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,13,weekday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,14,weekday,11,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,15,weekday,12,56.5,56.5,23.5,38,25.0
+1,1,towards South Ferry,16,weekday,15,56.5,56.5,23.5,38,25.0
+1,1,towards South Ferry,17,weekday,15,56.5,56.5,23.5,38,25.0
+1,1,towards South Ferry,18,weekday,15,56.5,56.5,23.5,38,25.0
+1,1,towards South Ferry,19,weekday,14,55.5,56.0,23.5,38,25.4
+1,1,towards South Ferry,20,weekday,12,55.5,56.0,23.5,38,25.4
+1,1,towards South Ferry,21,weekday,9,56.0,56.5,23.5,38,25.2
+1,1,towards South Ferry,22,weekday,6,56.2,56.5,23.5,38,25.1
+1,1,towards South Ferry,23,weekday,5,57.0,58.0,23.5,38,24.8
+1,1,towards South Ferry,24,weekday,3,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,25,weekday,3,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,26,weekday,3,57.0,57.0,23.5,38,24.8
+2,0,towards Wakefield-241 St,3,weekday,3,106.5,108.1,40.9,61,23.0
+2,0,towards Wakefield-241 St,4,weekday,3,104.0,105.2,40.9,61,23.6
+2,0,towards Wakefield-241 St,5,weekday,4,95.5,101.8,40.9,49,25.7
+2,0,towards Wakefield-241 St,6,weekday,6,96.0,97.8,40.9,49,25.5
+2,0,towards Wakefield-241 St,7,weekday,10,100.2,102.0,40.9,49,24.5
+2,0,towards Wakefield-241 St,8,weekday,9,102.0,102.6,40.9,49,24.0
+2,0,towards Wakefield-241 St,9,weekday,9,103.0,104.0,40.9,49,23.8
+2,0,towards Wakefield-241 St,10,weekday,7,101.5,103.0,40.9,49,24.2
+2,0,towards Wakefield-241 St,11,weekday,8,101.5,102.2,40.9,49,24.2
+2,0,towards Wakefield-241 St,12,weekday,7,100.0,101.0,40.9,49,24.5
+2,0,towards Wakefield-241 St,13,weekday,7,98.0,99.7,40.9,49,25.0
+2,0,towards Wakefield-241 St,14,weekday,8,98.8,99.4,40.9,49,24.8
+2,0,towards Wakefield-241 St,15,weekday,10,100.5,106.2,40.9,49,24.4
+2,0,towards Wakefield-241 St,16,weekday,9,103.0,108.5,40.9,49,23.8
+2,0,towards Wakefield-241 St,17,weekday,8,102.2,103.4,40.9,49,24.0
+2,0,towards Wakefield-241 St,18,weekday,9,101.0,102.8,40.9,49,24.3
+2,0,towards Wakefield-241 St,19,weekday,9,98.5,99.5,40.9,49,24.9
+2,0,towards Wakefield-241 St,20,weekday,9,97.5,98.0,40.9,49,25.2
+2,0,towards Wakefield-241 St,21,weekday,7,97.5,97.7,40.9,49,25.2
+2,0,towards Wakefield-241 St,22,weekday,6,99.0,101.0,40.9,49,24.8
+2,0,towards Wakefield-241 St,23,weekday,4,102.0,103.0,40.9,49,24.0
+2,0,towards Wakefield-241 St,24,weekday,4,109.5,110.2,40.9,61,22.4
+2,0,towards Wakefield-241 St,25,weekday,3,109.5,109.5,40.9,61,22.4
+2,0,towards Wakefield-241 St,26,weekday,3,109.5,109.5,40.9,61,22.4
+2,1,towards Flatbush Av-Brooklyn College,3,weekday,3,106.0,109.2,40.9,61,23.1
+2,1,towards Flatbush Av-Brooklyn College,4,weekday,4,102.8,104.5,40.9,58,23.9
+2,1,towards Flatbush Av-Brooklyn College,5,weekday,6,96.2,97.8,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,6,weekday,11,99.5,102.0,40.9,49,24.7
+2,1,towards Flatbush Av-Brooklyn College,7,weekday,11,104.0,106.5,40.9,49,23.6
+2,1,towards Flatbush Av-Brooklyn College,8,weekday,9,102.0,105.7,40.9,49,24.0
+2,1,towards Flatbush Av-Brooklyn College,9,weekday,8,101.0,101.6,40.9,49,24.3
+2,1,towards Flatbush Av-Brooklyn College,10,weekday,7,101.5,102.6,40.9,49,24.2
+2,1,towards Flatbush Av-Brooklyn College,11,weekday,8,101.5,101.5,40.9,49,24.2
+2,1,towards Flatbush Av-Brooklyn College,12,weekday,7,101.5,101.7,40.9,49,24.2
+2,1,towards Flatbush Av-Brooklyn College,13,weekday,8,101.5,101.5,40.9,49,24.2
+2,1,towards Flatbush Av-Brooklyn College,14,weekday,7,101.0,101.6,40.9,49,24.3
+2,1,towards Flatbush Av-Brooklyn College,15,weekday,8,100.5,102.2,40.9,49,24.4
+2,1,towards Flatbush Av-Brooklyn College,16,weekday,10,102.5,104.0,40.9,49,23.9
+2,1,towards Flatbush Av-Brooklyn College,17,weekday,9,99.0,99.6,40.9,49,24.8
+2,1,towards Flatbush Av-Brooklyn College,18,weekday,8,98.2,99.8,40.9,49,25.0
+2,1,towards Flatbush Av-Brooklyn College,19,weekday,8,97.0,97.5,40.9,49,25.3
+2,1,towards Flatbush Av-Brooklyn College,20,weekday,6,97.5,98.5,40.9,49,25.2
+2,1,towards Flatbush Av-Brooklyn College,21,weekday,5,98.0,99.3,40.9,49,25.0
+2,1,towards Flatbush Av-Brooklyn College,22,weekday,6,106.5,108.8,40.9,56,23.0
+2,1,towards Flatbush Av-Brooklyn College,23,weekday,4,111.0,112.4,40.9,58,22.1
+2,1,towards Flatbush Av-Brooklyn College,24,weekday,3,112.0,112.0,40.9,61,21.9
+2,1,towards Flatbush Av-Brooklyn College,25,weekday,3,112.0,112.0,40.9,61,21.9
+2,1,towards Flatbush Av-Brooklyn College,26,weekday,3,112.0,112.0,40.9,61,21.9
+3,0,towards Harlem-148 St,3,weekday,3,28.0,28.0,10.6,10,22.7
+3,0,towards Harlem-148 St,4,weekday,3,28.0,28.0,10.6,10,22.7
+3,0,towards Harlem-148 St,5,weekday,5,23.0,67.0,10.6,10,27.7
+3,0,towards Harlem-148 St,6,weekday,7,67.5,68.7,29.2,34,26.0
+3,0,towards Harlem-148 St,7,weekday,8,71.5,73.2,29.2,34,24.5
+3,0,towards Harlem-148 St,8,weekday,8,73.8,74.0,29.2,34,23.8
+3,0,towards Harlem-148 St,9,weekday,8,72.2,73.8,29.2,34,24.3
+3,0,towards Harlem-148 St,10,weekday,7,72.0,73.1,29.2,34,24.4
+3,0,towards Harlem-148 St,11,weekday,8,72.5,72.5,29.2,34,24.2
+3,0,towards Harlem-148 St,12,weekday,7,72.0,72.0,29.2,34,24.4
+3,0,towards Harlem-148 St,13,weekday,8,70.5,72.0,29.2,34,24.9
+3,0,towards Harlem-148 St,14,weekday,7,69.5,69.9,29.2,34,25.2
+3,0,towards Harlem-148 St,15,weekday,8,70.5,70.6,29.2,34,24.9
+3,0,towards Harlem-148 St,16,weekday,10,71.5,72.0,29.2,34,24.5
+3,0,towards Harlem-148 St,17,weekday,10,73.5,74.0,29.2,34,23.9
+3,0,towards Harlem-148 St,18,weekday,7,69.0,70.7,29.2,34,25.4
+3,0,towards Harlem-148 St,19,weekday,9,68.0,71.0,29.2,34,25.8
+3,0,towards Harlem-148 St,20,weekday,7,69.0,69.5,29.2,34,25.4
+3,0,towards Harlem-148 St,21,weekday,7,69.5,69.9,29.2,34,25.2
+3,0,towards Harlem-148 St,22,weekday,3,71.0,71.0,29.2,34,24.7
+3,0,towards Harlem-148 St,23,weekday,2,27.0,27.4,10.6,10,23.6
+3,0,towards Harlem-148 St,24,weekday,3,27.5,27.9,10.6,10,23.2
+3,0,towards Harlem-148 St,25,weekday,3,28.0,28.0,10.6,10,22.7
+3,0,towards Harlem-148 St,26,weekday,3,28.0,28.0,10.6,10,22.7
+3,1,towards New Lots Av,3,weekday,3,25.5,25.5,10.6,10,25.0
+3,1,towards New Lots Av,4,weekday,3,25.5,25.5,10.6,10,25.0
+3,1,towards New Lots Av,5,weekday,7,65.5,67.5,29.2,34,26.8
+3,1,towards New Lots Av,6,weekday,6,67.0,67.5,29.2,34,26.2
+3,1,towards New Lots Av,7,weekday,11,69.5,71.0,29.2,34,25.2
+3,1,towards New Lots Av,8,weekday,8,71.0,71.3,29.2,34,24.7
+3,1,towards New Lots Av,9,weekday,9,70.5,72.6,29.2,34,24.9
+3,1,towards New Lots Av,10,weekday,7,70.0,70.2,29.2,34,25.0
+3,1,towards New Lots Av,11,weekday,8,69.0,69.3,29.2,34,25.4
+3,1,towards New Lots Av,12,weekday,7,69.0,69.0,29.2,34,25.4
+3,1,towards New Lots Av,13,weekday,8,69.0,69.0,29.2,34,25.4
+3,1,towards New Lots Av,14,weekday,7,69.0,70.2,29.2,34,25.4
+3,1,towards New Lots Av,15,weekday,8,69.5,70.5,29.2,34,25.2
+3,1,towards New Lots Av,16,weekday,8,70.2,70.6,29.2,34,25.0
+3,1,towards New Lots Av,17,weekday,8,70.0,70.6,29.2,34,25.0
+3,1,towards New Lots Av,18,weekday,9,69.0,69.1,29.2,34,25.4
+3,1,towards New Lots Av,19,weekday,8,69.0,69.0,29.2,34,25.4
+3,1,towards New Lots Av,20,weekday,6,68.0,68.0,29.2,34,25.8
+3,1,towards New Lots Av,21,weekday,5,67.0,67.8,29.2,34,26.2
+3,1,towards New Lots Av,22,weekday,3,24.5,60.1,10.6,10,26.0
+3,1,towards New Lots Av,23,weekday,3,24.5,25.7,10.6,10,26.0
+3,1,towards New Lots Av,24,weekday,3,25.5,25.5,10.6,10,25.0
+3,1,towards New Lots Av,25,weekday,3,25.5,25.5,10.6,10,25.0
+3,1,towards New Lots Av,26,weekday,3,25.5,25.5,10.6,10,25.0
+4,0,towards Woodlawn,3,weekday,3,100.0,100.0,36.8,54,22.1
+4,0,towards Woodlawn,4,weekday,3,93.5,93.5,36.8,54,23.6
+4,0,towards Woodlawn,5,weekday,7,81.0,82.0,36.8,37,27.3
+4,0,towards Woodlawn,6,weekday,6,67.0,78.8,32.3,28,28.9
+4,0,towards Woodlawn,7,weekday,13,69.0,71.5,32.3,28,28.1
+4,0,towards Woodlawn,8,weekday,11,71.5,71.5,32.3,28,27.1
+4,0,towards Woodlawn,9,weekday,11,70.0,71.5,32.3,28,27.7
+4,0,towards Woodlawn,10,weekday,8,70.2,71.6,32.3,28,27.6
+4,0,towards Woodlawn,11,weekday,7,69.0,69.2,32.3,28,28.1
+4,0,towards Woodlawn,12,weekday,8,68.5,68.6,32.3,28,28.3
+4,0,towards Woodlawn,13,weekday,7,69.0,70.0,32.3,28,28.1
+4,0,towards Woodlawn,14,weekday,8,67.2,67.6,32.3,28,28.8
+4,0,towards Woodlawn,15,weekday,11,68.0,69.0,32.3,28,28.5
+4,0,towards Woodlawn,16,weekday,10,70.5,72.2,32.3,27,27.5
+4,0,towards Woodlawn,17,weekday,13,72.5,73.4,32.3,27,26.7
+4,0,towards Woodlawn,18,weekday,9,66.5,68.1,32.3,28,29.1
+4,0,towards Woodlawn,19,weekday,10,66.5,66.6,32.3,28,29.1
+4,0,towards Woodlawn,20,weekday,10,66.5,66.5,32.3,28,29.1
+4,0,towards Woodlawn,21,weekday,7,67.5,67.5,32.3,28,28.7
+4,0,towards Woodlawn,22,weekday,8,77.8,85.8,34.6,34,26.7
+4,0,towards Woodlawn,23,weekday,4,87.5,87.5,36.8,40,25.3
+4,0,towards Woodlawn,24,weekday,4,88.0,95.9,36.8,40,25.1
+4,0,towards Woodlawn,25,weekday,3,99.0,99.8,36.8,54,22.3
+4,0,towards Woodlawn,26,weekday,3,100.0,100.0,36.8,54,22.1
+4,1,towards Crown Hts-Utica Av,3,weekday,3,99.5,99.5,36.8,54,22.2
+4,1,towards Crown Hts-Utica Av,4,weekday,5,82.5,89.5,36.8,40,26.8
+4,1,towards Crown Hts-Utica Av,5,weekday,9,65.0,66.3,32.3,28,29.8
+4,1,towards Crown Hts-Utica Av,6,weekday,10,68.0,69.6,32.3,28,28.5
+4,1,towards Crown Hts-Utica Av,7,weekday,14,72.0,75.5,32.3,27,26.9
+4,1,towards Crown Hts-Utica Av,8,weekday,10,75.5,76.0,32.3,27,25.6
+4,1,towards Crown Hts-Utica Av,9,weekday,8,70.2,72.0,32.3,28,27.6
+4,1,towards Crown Hts-Utica Av,10,weekday,7,70.0,70.2,32.3,28,27.7
+4,1,towards Crown Hts-Utica Av,11,weekday,8,70.0,70.0,32.3,28,27.7
+4,1,towards Crown Hts-Utica Av,12,weekday,8,69.5,69.5,32.3,28,27.9
+4,1,towards Crown Hts-Utica Av,13,weekday,8,68.2,68.5,32.3,28,28.4
+4,1,towards Crown Hts-Utica Av,14,weekday,8,68.5,68.6,32.3,28,28.3
+4,1,towards Crown Hts-Utica Av,15,weekday,11,70.0,72.0,32.3,28,27.7
+4,1,towards Crown Hts-Utica Av,16,weekday,14,73.5,82.8,32.3,28,26.3
+4,1,towards Crown Hts-Utica Av,17,weekday,9,69.5,70.1,32.3,28,27.9
+4,1,towards Crown Hts-Utica Av,18,weekday,10,67.8,68.5,32.3,28,28.6
+4,1,towards Crown Hts-Utica Av,19,weekday,9,67.0,67.1,32.3,28,28.9
+4,1,towards Crown Hts-Utica Av,20,weekday,8,66.8,70.2,32.3,28,29.0
+4,1,towards Crown Hts-Utica Av,21,weekday,6,82.5,83.2,36.8,40,26.8
+4,1,towards Crown Hts-Utica Av,22,weekday,5,85.0,86.5,36.8,40,26.0
+4,1,towards Crown Hts-Utica Av,23,weekday,4,88.5,88.8,36.8,40,25.0
+4,1,towards Crown Hts-Utica Av,24,weekday,4,99.5,99.5,36.8,54,22.2
+4,1,towards Crown Hts-Utica Av,25,weekday,3,99.5,99.5,36.8,54,22.2
+4,1,towards Crown Hts-Utica Av,26,weekday,3,99.5,99.5,36.8,54,22.2
+5,0,towards Eastchester-Dyre Av,3,weekday,3,11.0,11.0,6.3,6,34.5
+5,0,towards Eastchester-Dyre Av,4,weekday,3,11.0,11.0,6.3,6,34.5
+5,0,towards Eastchester-Dyre Av,5,weekday,4,11.0,64.2,6.3,6,34.5
+5,0,towards Eastchester-Dyre Av,6,weekday,11,83.0,84.5,38.8,36,28.0
+5,0,towards Eastchester-Dyre Av,7,weekday,10,86.5,90.0,38.8,36,26.9
+5,0,towards Eastchester-Dyre Av,8,weekday,12,89.8,91.0,38.8,36,25.9
+5,0,towards Eastchester-Dyre Av,9,weekday,9,90.0,90.6,38.8,36,25.8
+5,0,towards Eastchester-Dyre Av,10,weekday,9,89.0,91.1,38.8,36,26.1
+5,0,towards Eastchester-Dyre Av,11,weekday,8,87.8,88.5,38.8,36,26.5
+5,0,towards Eastchester-Dyre Av,12,weekday,7,88.5,89.2,38.8,36,26.3
+5,0,towards Eastchester-Dyre Av,13,weekday,8,85.5,86.2,38.8,36,27.2
+5,0,towards Eastchester-Dyre Av,14,weekday,7,85.0,85.0,38.8,36,27.4
+5,0,towards Eastchester-Dyre Av,15,weekday,8,85.0,85.6,38.8,29,27.4
+5,0,towards Eastchester-Dyre Av,16,weekday,11,86.0,90.0,38.8,29,27.0
+5,0,towards Eastchester-Dyre Av,17,weekday,12,87.0,91.0,38.8,29,26.7
+5,0,towards Eastchester-Dyre Av,18,weekday,10,81.8,84.9,38.8,29,28.5
+5,0,towards Eastchester-Dyre Av,19,weekday,7,85.0,85.7,38.8,36,27.4
+5,0,towards Eastchester-Dyre Av,20,weekday,4,84.0,84.7,38.8,36,27.7
+5,0,towards Eastchester-Dyre Av,21,weekday,6,58.2,59.5,27.5,25,28.3
+5,0,towards Eastchester-Dyre Av,22,weekday,2,58.0,58.0,27.5,25,28.4
+5,0,towards Eastchester-Dyre Av,23,weekday,4,11.2,11.5,6.3,6,33.7
+5,0,towards Eastchester-Dyre Av,24,weekday,3,11.0,11.0,6.3,6,34.5
+5,0,towards Eastchester-Dyre Av,25,weekday,3,11.0,11.0,6.3,6,34.5
+5,0,towards Eastchester-Dyre Av,26,weekday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,3,weekday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,4,weekday,4,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,5,weekday,8,82.2,82.8,38.8,36,28.3
+5,1,towards Bowling Green,6,weekday,13,83.0,87.4,38.8,29,28.0
+5,1,towards Bowling Green,7,weekday,12,86.0,92.4,38.8,29,27.0
+5,1,towards Bowling Green,8,weekday,9,90.5,92.2,38.8,29,25.7
+5,1,towards Bowling Green,9,weekday,8,87.8,89.2,38.8,36,26.5
+5,1,towards Bowling Green,10,weekday,8,88.5,90.1,38.8,36,26.3
+5,1,towards Bowling Green,11,weekday,7,88.0,88.5,38.8,36,26.4
+5,1,towards Bowling Green,12,weekday,7,87.5,87.5,38.8,36,26.6
+5,1,towards Bowling Green,13,weekday,8,86.8,87.5,38.8,36,26.8
+5,1,towards Bowling Green,14,weekday,8,86.8,87.5,38.8,36,26.8
+5,1,towards Bowling Green,15,weekday,11,90.0,92.5,38.8,36,25.8
+5,1,towards Bowling Green,16,weekday,13,88.5,93.0,38.8,36,26.3
+5,1,towards Bowling Green,17,weekday,7,88.0,89.7,38.8,36,26.4
+5,1,towards Bowling Green,18,weekday,7,85.5,86.2,38.8,36,27.2
+5,1,towards Bowling Green,19,weekday,5,75.0,80.4,36.2,30,28.9
+5,1,towards Bowling Green,20,weekday,6,57.0,57.5,27.5,25,28.9
+5,1,towards Bowling Green,21,weekday,5,11.0,38.6,6.3,6,34.5
+5,1,towards Bowling Green,22,weekday,4,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,23,weekday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,24,weekday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,25,weekday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,26,weekday,3,11.0,11.0,6.3,6,34.5
+6,0,towards Pelham Bay Park,3,weekday,3,66.0,66.0,24.1,38,21.9
+6,0,towards Pelham Bay Park,4,weekday,3,64.0,65.6,24.1,38,22.6
+6,0,towards Pelham Bay Park,5,weekday,4,58.5,58.5,24.1,38,24.7
+6,0,towards Pelham Bay Park,6,weekday,8,58.5,59.0,24.1,38,24.7
+6,0,towards Pelham Bay Park,7,weekday,14,54.2,59.0,22.2,35,24.6
+6,0,towards Pelham Bay Park,8,weekday,19,52.5,61.2,20.4,32,23.3
+6,0,towards Pelham Bay Park,9,weekday,18,62.5,63.1,24.1,38,23.1
+6,0,towards Pelham Bay Park,10,weekday,15,52.0,62.5,20.4,32,23.5
+6,0,towards Pelham Bay Park,11,weekday,15,62.5,62.5,24.1,38,23.1
+6,0,towards Pelham Bay Park,12,weekday,11,52.0,62.5,20.4,32,23.5
+6,0,towards Pelham Bay Park,13,weekday,7,52.0,52.7,20.4,32,23.5
+6,0,towards Pelham Bay Park,14,weekday,8,50.5,53.5,20.4,32,24.2
+6,0,towards Pelham Bay Park,15,weekday,7,51.0,51.0,20.4,32,24.0
+6,0,towards Pelham Bay Park,16,weekday,9,51.5,51.5,20.4,32,23.8
+6,0,towards Pelham Bay Park,17,weekday,7,51.0,51.5,20.4,32,24.0
+6,0,towards Pelham Bay Park,18,weekday,7,51.0,51.5,20.4,32,24.0
+6,0,towards Pelham Bay Park,19,weekday,8,54.5,59.0,22.2,35,24.5
+6,0,towards Pelham Bay Park,20,weekday,10,60.0,60.6,24.1,38,24.1
+6,0,towards Pelham Bay Park,21,weekday,12,61.5,62.0,24.1,38,23.5
+6,0,towards Pelham Bay Park,22,weekday,8,63.5,65.0,24.1,38,22.8
+6,0,towards Pelham Bay Park,23,weekday,6,63.5,63.8,24.1,38,22.8
+6,0,towards Pelham Bay Park,24,weekday,6,64.0,64.0,24.1,38,22.6
+6,0,towards Pelham Bay Park,25,weekday,4,66.0,66.0,24.1,38,21.9
+6,0,towards Pelham Bay Park,26,weekday,3,66.0,66.0,24.1,38,21.9
+6,1,towards Brooklyn Bridge-City Hall,3,weekday,3,64.0,64.0,24.1,38,22.6
+6,1,towards Brooklyn Bridge-City Hall,4,weekday,4,57.8,58.0,24.1,38,25.0
+6,1,towards Brooklyn Bridge-City Hall,5,weekday,8,58.5,58.5,24.1,38,24.7
+6,1,towards Brooklyn Bridge-City Hall,6,weekday,7,50.0,51.5,20.4,32,24.5
+6,1,towards Brooklyn Bridge-City Hall,7,weekday,8,54.0,54.6,20.4,32,22.7
+6,1,towards Brooklyn Bridge-City Hall,8,weekday,9,55.0,55.6,20.4,32,22.2
+6,1,towards Brooklyn Bridge-City Hall,9,weekday,9,52.5,53.7,20.4,32,23.3
+6,1,towards Brooklyn Bridge-City Hall,10,weekday,7,53.0,53.5,20.4,32,23.1
+6,1,towards Brooklyn Bridge-City Hall,11,weekday,8,53.0,53.5,20.4,32,23.1
+6,1,towards Brooklyn Bridge-City Hall,12,weekday,13,53.0,64.0,20.4,32,23.1
+6,1,towards Brooklyn Bridge-City Hall,13,weekday,16,58.2,63.8,22.2,35,22.9
+6,1,towards Brooklyn Bridge-City Hall,14,weekday,14,59.0,64.0,22.2,35,22.6
+6,1,towards Brooklyn Bridge-City Hall,15,weekday,18,58.0,63.5,22.2,35,23.0
+6,1,towards Brooklyn Bridge-City Hall,16,weekday,18,62.5,63.5,24.1,38,23.1
+6,1,towards Brooklyn Bridge-City Hall,17,weekday,16,58.0,63.5,22.2,35,23.0
+6,1,towards Brooklyn Bridge-City Hall,18,weekday,14,61.0,62.5,24.1,38,23.7
+6,1,towards Brooklyn Bridge-City Hall,19,weekday,12,55.8,62.0,22.2,35,23.9
+6,1,towards Brooklyn Bridge-City Hall,20,weekday,12,60.0,60.4,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,21,weekday,8,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,22,weekday,6,60.5,61.5,24.1,38,23.9
+6,1,towards Brooklyn Bridge-City Hall,23,weekday,6,62.0,62.0,24.1,38,23.3
+6,1,towards Brooklyn Bridge-City Hall,24,weekday,4,64.0,64.0,24.1,38,22.6
+6,1,towards Brooklyn Bridge-City Hall,25,weekday,3,64.0,64.0,24.1,38,22.6
+6,1,towards Brooklyn Bridge-City Hall,26,weekday,3,64.0,64.0,24.1,38,22.6
+6X,0,towards Pelham Bay Park,12,weekday,4,59.0,59.0,24.1,29,24.5
+6X,0,towards Pelham Bay Park,13,weekday,8,59.0,60.3,24.1,29,24.5
+6X,0,towards Pelham Bay Park,14,weekday,7,59.0,61.2,24.1,29,24.5
+6X,0,towards Pelham Bay Park,15,weekday,8,56.5,57.1,24.1,29,25.6
+6X,0,towards Pelham Bay Park,16,weekday,8,57.0,57.5,24.1,29,25.4
+6X,0,towards Pelham Bay Park,17,weekday,11,57.5,58.5,24.1,29,25.1
+6X,0,towards Pelham Bay Park,18,weekday,9,59.0,59.7,24.1,29,24.5
+6X,0,towards Pelham Bay Park,19,weekday,7,57.5,58.9,24.1,29,25.1
+6X,0,towards Pelham Bay Park,20,weekday,2,59.0,59.8,24.1,29,24.5
+6X,1,towards Brooklyn Bridge-City Hall,6,weekday,7,56.0,57.4,24.1,29,25.8
+6X,1,towards Brooklyn Bridge-City Hall,7,weekday,11,59.5,60.0,24.1,29,24.3
+6X,1,towards Brooklyn Bridge-City Hall,8,weekday,8,60.5,62.1,24.1,29,23.9
+6X,1,towards Brooklyn Bridge-City Hall,9,weekday,7,59.5,60.5,24.1,29,24.3
+6X,1,towards Brooklyn Bridge-City Hall,10,weekday,8,60.5,61.2,24.1,29,23.9
+6X,1,towards Brooklyn Bridge-City Hall,11,weekday,7,61.0,61.0,24.1,29,23.7
+6X,1,towards Brooklyn Bridge-City Hall,12,weekday,2,61.0,61.0,24.1,29,23.7
+7,0,towards Flushing-Main St,3,weekday,3,35.0,35.0,16.5,20,28.4
+7,0,towards Flushing-Main St,4,weekday,3,35.0,35.0,16.5,20,28.4
+7,0,towards Flushing-Main St,5,weekday,5,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,6,weekday,18,37.0,38.3,16.5,20,26.8
+7,0,towards Flushing-Main St,7,weekday,25,38.0,39.0,16.5,20,26.1
+7,0,towards Flushing-Main St,8,weekday,28,38.2,40.3,16.5,20,26.0
+7,0,towards Flushing-Main St,9,weekday,16,38.0,38.5,16.5,20,26.1
+7,0,towards Flushing-Main St,10,weekday,12,41.0,43.0,16.5,20,24.2
+7,0,towards Flushing-Main St,11,weekday,12,43.0,43.0,16.5,20,23.1
+7,0,towards Flushing-Main St,12,weekday,12,43.0,43.0,16.5,20,23.1
+7,0,towards Flushing-Main St,13,weekday,12,43.0,43.0,16.5,20,23.1
+7,0,towards Flushing-Main St,14,weekday,10,42.0,43.0,16.5,20,23.6
+7,0,towards Flushing-Main St,15,weekday,8,39.5,39.5,16.5,20,25.1
+7,0,towards Flushing-Main St,16,weekday,10,41.0,43.0,16.5,20,24.2
+7,0,towards Flushing-Main St,17,weekday,13,37.0,41.5,15.1,19,24.5
+7,0,towards Flushing-Main St,18,weekday,9,38.5,39.0,16.5,20,25.8
+7,0,towards Flushing-Main St,19,weekday,10,38.0,38.0,16.5,20,26.1
+7,0,towards Flushing-Main St,20,weekday,7,37.0,37.6,16.5,20,26.8
+7,0,towards Flushing-Main St,21,weekday,9,37.0,37.0,16.5,20,26.8
+7,0,towards Flushing-Main St,22,weekday,12,36.5,37.0,16.5,20,27.2
+7,0,towards Flushing-Main St,23,weekday,9,36.5,36.5,16.5,20,27.2
+7,0,towards Flushing-Main St,24,weekday,6,35.2,36.0,16.5,20,28.2
+7,0,towards Flushing-Main St,25,weekday,4,35.0,35.0,16.5,20,28.4
+7,0,towards Flushing-Main St,26,weekday,3,35.0,35.0,16.5,20,28.4
+7,1,towards 34 St-Hudson Yards,3,weekday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,4,weekday,5,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,5,weekday,9,36.0,36.0,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,6,weekday,13,36.0,38.5,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,7,weekday,14,38.0,41.0,15.8,22,25.0
+7,1,towards 34 St-Hudson Yards,8,weekday,12,39.5,41.4,16.5,22,25.1
+7,1,towards 34 St-Hudson Yards,9,weekday,8,39.5,42.6,16.5,22,25.1
+7,1,towards 34 St-Hudson Yards,10,weekday,12,42.5,42.5,16.5,22,23.4
+7,1,towards 34 St-Hudson Yards,11,weekday,12,42.5,42.5,16.5,22,23.4
+7,1,towards 34 St-Hudson Yards,12,weekday,12,42.5,42.5,16.5,22,23.4
+7,1,towards 34 St-Hudson Yards,13,weekday,12,42.5,42.5,16.5,22,23.4
+7,1,towards 34 St-Hudson Yards,14,weekday,12,40.2,42.5,16.5,22,24.7
+7,1,towards 34 St-Hudson Yards,15,weekday,15,37.5,40.0,16.5,22,26.5
+7,1,towards 34 St-Hudson Yards,16,weekday,22,37.8,39.0,16.5,22,26.3
+7,1,towards 34 St-Hudson Yards,17,weekday,24,37.2,40.0,16.5,22,26.7
+7,1,towards 34 St-Hudson Yards,18,weekday,19,38.5,39.6,16.5,22,25.8
+7,1,towards 34 St-Hudson Yards,19,weekday,17,36.0,37.2,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,20,weekday,17,35.5,37.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,21,weekday,12,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,22,weekday,11,35.5,38.0,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,23,weekday,9,36.5,39.0,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,24,weekday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,25,weekday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,26,weekday,3,35.5,35.5,16.5,22,28.0
+7X,0,towards Flushing-Main St,14,weekday,2,36.0,36.0,16.5,15,27.6
+7X,0,towards Flushing-Main St,15,weekday,7,36.0,36.0,16.5,15,27.6
+7X,0,towards Flushing-Main St,16,weekday,10,36.5,38.0,16.5,15,27.2
+7X,0,towards Flushing-Main St,17,weekday,13,37.0,37.8,16.5,15,26.8
+7X,0,towards Flushing-Main St,18,weekday,10,36.2,36.6,16.5,15,27.4
+7X,0,towards Flushing-Main St,19,weekday,9,35.0,36.2,16.5,15,28.4
+7X,0,towards Flushing-Main St,20,weekday,8,35.0,35.6,16.5,15,28.4
+7X,0,towards Flushing-Main St,21,weekday,6,35.0,36.2,16.5,15,28.4
+7X,1,towards 34 St-Hudson Yards,6,weekday,9,38.0,38.1,16.5,18,26.1
+7X,1,towards 34 St-Hudson Yards,7,weekday,13,38.5,38.5,16.5,18,25.8
+7X,1,towards 34 St-Hudson Yards,8,weekday,13,38.5,39.5,16.5,18,25.8
+7X,1,towards 34 St-Hudson Yards,9,weekday,7,38.0,39.5,16.5,18,26.1
+A,0,towards Inwood-207 St,3,weekday,6,62.0,113.0,28.4,34,27.5
+A,0,towards Inwood-207 St,4,weekday,6,112.5,113.5,51.8,59,27.6
+A,0,towards Inwood-207 St,5,weekday,6,93.2,100.2,44.9,37,28.9
+A,0,towards Inwood-207 St,6,weekday,11,95.0,100.5,49.4,35,31.2
+A,0,towards Inwood-207 St,7,weekday,15,96.5,101.7,49.4,35,30.7
+A,0,towards Inwood-207 St,8,weekday,12,82.8,99.2,37.9,30,27.5
+A,0,towards Inwood-207 St,9,weekday,7,76.5,99.6,37.9,30,29.7
+A,0,towards Inwood-207 St,10,weekday,9,78.0,101.7,37.9,30,29.1
+A,0,towards Inwood-207 St,11,weekday,6,89.2,102.2,44.9,34,30.2
+A,0,towards Inwood-207 St,12,weekday,8,88.2,101.5,44.9,34,30.5
+A,0,towards Inwood-207 St,13,weekday,8,86.8,98.5,44.9,34,31.0
+A,0,towards Inwood-207 St,14,weekday,8,86.0,97.5,44.9,34,31.3
+A,0,towards Inwood-207 St,15,weekday,10,86.0,99.0,44.9,34,31.3
+A,0,towards Inwood-207 St,16,weekday,9,78.5,99.7,37.9,30,29.0
+A,0,towards Inwood-207 St,17,weekday,8,86.5,99.6,44.9,34,31.1
+A,0,towards Inwood-207 St,18,weekday,8,85.8,96.6,44.9,34,31.4
+A,0,towards Inwood-207 St,19,weekday,8,85.5,98.2,44.9,34,31.5
+A,0,towards Inwood-207 St,20,weekday,7,76.5,97.7,37.9,30,29.7
+A,0,towards Inwood-207 St,21,weekday,8,76.2,99.1,37.9,30,29.8
+A,0,towards Inwood-207 St,22,weekday,5,95.0,114.2,37.9,52,23.9
+A,0,towards Inwood-207 St,23,weekday,4,103.0,113.0,44.9,56,26.1
+A,0,towards Inwood-207 St,24,weekday,7,93.0,113.0,37.9,52,24.4
+A,0,towards Inwood-207 St,25,weekday,6,62.0,113.0,28.4,34,27.5
+A,0,towards Inwood-207 St,26,weekday,6,62.0,113.0,28.4,34,27.5
+A,1,towards Far Rockaway-Mott Av,3,weekday,6,62.8,117.0,28.4,33,27.1
+A,1,towards Far Rockaway-Mott Av,4,weekday,6,61.0,114.8,28.4,33,27.9
+A,1,towards Far Rockaway-Mott Av,5,weekday,7,74.5,97.6,37.9,30,30.5
+A,1,towards Far Rockaway-Mott Av,6,weekday,11,76.0,95.5,37.9,30,29.9
+A,1,towards Far Rockaway-Mott Av,7,weekday,9,76.5,98.2,37.9,30,29.7
+A,1,towards Far Rockaway-Mott Av,8,weekday,10,80.2,99.1,37.9,30,28.3
+A,1,towards Far Rockaway-Mott Av,9,weekday,10,89.2,101.0,44.9,33,30.2
+A,1,towards Far Rockaway-Mott Av,10,weekday,7,101.0,101.5,51.8,36,30.8
+A,1,towards Far Rockaway-Mott Av,11,weekday,8,88.8,101.0,44.9,33,30.3
+A,1,towards Far Rockaway-Mott Av,12,weekday,7,75.0,98.5,37.9,30,30.3
+A,1,towards Far Rockaway-Mott Av,13,weekday,8,85.2,96.0,44.9,33,31.6
+A,1,towards Far Rockaway-Mott Av,14,weekday,8,86.0,96.0,44.9,33,31.3
+A,1,towards Far Rockaway-Mott Av,15,weekday,8,86.2,96.3,44.9,33,31.2
+A,1,towards Far Rockaway-Mott Av,16,weekday,14,85.0,98.4,45.6,30,32.2
+A,1,towards Far Rockaway-Mott Av,17,weekday,13,86.0,99.3,45.6,30,31.8
+A,1,towards Far Rockaway-Mott Av,18,weekday,11,95.0,97.0,51.8,36,32.7
+A,1,towards Far Rockaway-Mott Av,19,weekday,9,76.0,96.0,37.9,30,29.9
+A,1,towards Far Rockaway-Mott Av,20,weekday,7,95.5,96.1,51.8,36,32.6
+A,1,towards Far Rockaway-Mott Av,21,weekday,5,78.5,97.8,37.9,30,29.0
+A,1,towards Far Rockaway-Mott Av,22,weekday,7,96.0,113.2,37.9,52,23.7
+A,1,towards Far Rockaway-Mott Av,23,weekday,5,114.0,114.8,51.8,58,27.3
+A,1,towards Far Rockaway-Mott Av,24,weekday,3,117.0,117.0,51.8,58,26.6
+A,1,towards Far Rockaway-Mott Av,25,weekday,6,64.2,117.0,28.4,33,26.5
+A,1,towards Far Rockaway-Mott Av,26,weekday,6,64.2,117.0,28.4,33,26.5
+B,0,towards Bedford Park Blvd,5,weekday,1,83.0,83.0,38.8,37,28.1
+B,0,towards Bedford Park Blvd,6,weekday,7,82.5,83.5,38.8,37,28.2
+B,0,towards Bedford Park Blvd,7,weekday,9,85.0,85.5,38.8,37,27.4
+B,0,towards Bedford Park Blvd,8,weekday,8,83.5,85.0,38.4,36,27.6
+B,0,towards Bedford Park Blvd,9,weekday,7,65.5,83.9,30.6,27,28.1
+B,0,towards Bedford Park Blvd,10,weekday,8,75.0,84.6,34.7,32,27.8
+B,0,towards Bedford Park Blvd,11,weekday,7,84.0,84.5,38.8,37,27.7
+B,0,towards Bedford Park Blvd,12,weekday,8,74.5,84.2,34.7,32,28.0
+B,0,towards Bedford Park Blvd,13,weekday,7,64.5,83.5,30.6,27,28.5
+B,0,towards Bedford Park Blvd,14,weekday,8,83.0,83.6,38.8,37,28.1
+B,0,towards Bedford Park Blvd,15,weekday,7,83.5,83.7,38.8,37,27.9
+B,0,towards Bedford Park Blvd,16,weekday,7,84.5,84.7,38.8,37,27.6
+B,0,towards Bedford Park Blvd,17,weekday,6,83.8,84.0,38.8,37,27.8
+B,0,towards Bedford Park Blvd,18,weekday,6,65.0,66.5,30.6,27,28.3
+B,0,towards Bedford Park Blvd,19,weekday,6,66.5,66.8,30.6,27,27.6
+B,0,towards Bedford Park Blvd,20,weekday,6,66.0,66.5,30.6,27,27.8
+B,0,towards Bedford Park Blvd,21,weekday,2,64.8,65.0,30.6,27,28.4
+B,1,towards Brighton Beach,5,weekday,4,81.0,81.0,38.8,37,28.8
+B,1,towards Brighton Beach,6,weekday,6,82.2,83.5,38.8,37,28.3
+B,1,towards Brighton Beach,7,weekday,6,83.2,84.2,38.8,37,28.0
+B,1,towards Brighton Beach,8,weekday,8,83.2,85.6,38.8,37,28.0
+B,1,towards Brighton Beach,9,weekday,6,84.2,84.5,38.8,37,27.6
+B,1,towards Brighton Beach,10,weekday,8,75.0,84.5,34.7,32,27.8
+B,1,towards Brighton Beach,11,weekday,7,66.0,83.5,30.6,27,27.8
+B,1,towards Brighton Beach,12,weekday,7,82.5,83.1,38.8,37,28.2
+B,1,towards Brighton Beach,13,weekday,8,73.2,82.5,34.7,32,28.4
+B,1,towards Brighton Beach,14,weekday,8,73.8,83.2,34.7,32,28.3
+B,1,towards Brighton Beach,15,weekday,8,75.0,84.1,34.7,32,27.8
+B,1,towards Brighton Beach,16,weekday,8,84.0,84.3,38.8,37,27.7
+B,1,towards Brighton Beach,17,weekday,8,84.2,85.4,38.8,37,27.6
+B,1,towards Brighton Beach,18,weekday,4,82.8,83.4,38.8,37,28.2
+B,1,towards Brighton Beach,19,weekday,6,64.0,65.8,30.6,27,28.7
+B,1,towards Brighton Beach,20,weekday,6,63.0,63.2,30.6,27,29.2
+B,1,towards Brighton Beach,21,weekday,2,62.8,63.0,30.6,27,29.3
+C,0,towards 168 St,5,weekday,2,71.0,71.0,29.9,40,25.3
+C,0,towards 168 St,6,weekday,7,72.5,73.2,29.9,40,24.8
+C,0,towards 168 St,7,weekday,6,75.0,75.0,29.9,40,23.9
+C,0,towards 168 St,8,weekday,7,74.5,75.7,29.9,40,24.1
+C,0,towards 168 St,9,weekday,5,71.5,73.1,29.9,40,25.1
+C,0,towards 168 St,10,weekday,8,71.0,72.4,29.9,40,25.3
+C,0,towards 168 St,11,weekday,8,70.8,71.3,29.9,40,25.4
+C,0,towards 168 St,12,weekday,7,72.0,73.1,29.9,40,24.9
+C,0,towards 168 St,13,weekday,7,72.0,72.4,29.9,40,24.9
+C,0,towards 168 St,14,weekday,8,71.5,72.4,29.9,40,25.1
+C,0,towards 168 St,15,weekday,7,72.5,72.5,29.9,40,24.8
+C,0,towards 168 St,16,weekday,6,73.2,74.5,29.9,40,24.5
+C,0,towards 168 St,17,weekday,6,72.8,73.5,29.9,40,24.7
+C,0,towards 168 St,18,weekday,5,71.5,71.5,29.9,40,25.1
+C,0,towards 168 St,19,weekday,7,72.5,73.7,29.9,40,24.8
+C,0,towards 168 St,20,weekday,7,71.5,72.1,29.9,40,25.1
+C,0,towards 168 St,21,weekday,6,70.5,71.2,29.9,40,25.5
+C,0,towards 168 St,22,weekday,2,71.2,71.8,29.9,40,25.2
+C,1,towards Euclid Av,5,weekday,4,69.5,69.5,29.9,40,25.8
+C,1,towards Euclid Av,6,weekday,6,70.8,71.8,29.9,40,25.4
+C,1,towards Euclid Av,7,weekday,6,72.2,73.0,29.9,40,24.8
+C,1,towards Euclid Av,8,weekday,6,70.5,72.2,29.9,40,25.5
+C,1,towards Euclid Av,9,weekday,7,70.5,70.5,29.9,40,25.5
+C,1,towards Euclid Av,10,weekday,8,69.5,69.5,29.9,40,25.8
+C,1,towards Euclid Av,11,weekday,7,69.5,70.9,29.9,40,25.8
+C,1,towards Euclid Av,12,weekday,8,69.5,70.1,29.9,40,25.8
+C,1,towards Euclid Av,13,weekday,7,69.5,69.5,29.9,40,25.8
+C,1,towards Euclid Av,14,weekday,7,70.0,70.7,29.9,40,25.6
+C,1,towards Euclid Av,15,weekday,6,70.5,71.2,29.9,40,25.5
+C,1,towards Euclid Av,16,weekday,6,71.5,73.0,29.9,40,25.1
+C,1,towards Euclid Av,17,weekday,6,72.0,73.0,29.9,40,24.9
+C,1,towards Euclid Av,18,weekday,7,71.0,71.4,29.9,40,25.3
+C,1,towards Euclid Av,19,weekday,6,71.2,71.8,29.9,40,25.2
+C,1,towards Euclid Av,20,weekday,6,71.0,71.2,29.9,40,25.3
+C,1,towards Euclid Av,21,weekday,7,70.0,70.7,29.9,40,25.6
+C,1,towards Euclid Av,22,weekday,1,70.0,70.0,29.9,40,25.6
+D,0,towards Norwood-205 St,3,weekday,3,99.0,99.4,41.3,41,25.0
+D,0,towards Norwood-205 St,4,weekday,3,94.5,96.9,41.3,41,26.2
+D,0,towards Norwood-205 St,5,weekday,5,94.5,95.6,41.3,41,26.2
+D,0,towards Norwood-205 St,6,weekday,7,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,7,weekday,10,94.2,94.5,41.3,36,26.3
+D,0,towards Norwood-205 St,8,weekday,7,94.0,94.5,41.3,36,26.3
+D,0,towards Norwood-205 St,9,weekday,7,93.0,94.0,41.3,36,26.6
+D,0,towards Norwood-205 St,10,weekday,9,94.0,94.6,41.3,36,26.3
+D,0,towards Norwood-205 St,11,weekday,7,94.0,94.5,41.3,36,26.3
+D,0,towards Norwood-205 St,12,weekday,8,94.0,94.8,41.3,36,26.3
+D,0,towards Norwood-205 St,13,weekday,8,92.8,93.5,41.3,36,26.7
+D,0,towards Norwood-205 St,14,weekday,7,92.0,94.2,41.3,36,26.9
+D,0,towards Norwood-205 St,15,weekday,7,91.0,92.1,41.3,30,27.2
+D,0,towards Norwood-205 St,16,weekday,8,90.0,92.2,41.3,30,27.5
+D,0,towards Norwood-205 St,17,weekday,8,90.8,93.6,41.3,33,27.3
+D,0,towards Norwood-205 St,18,weekday,7,94.0,95.9,41.3,36,26.3
+D,0,towards Norwood-205 St,19,weekday,8,95.2,96.2,41.3,36,26.0
+D,0,towards Norwood-205 St,20,weekday,6,97.8,100.2,41.3,38,25.3
+D,0,towards Norwood-205 St,21,weekday,5,99.5,99.8,41.3,41,24.9
+D,0,towards Norwood-205 St,22,weekday,4,100.0,101.4,41.3,41,24.8
+D,0,towards Norwood-205 St,23,weekday,5,99.5,100.0,41.3,41,24.9
+D,0,towards Norwood-205 St,24,weekday,3,99.5,99.5,41.3,41,24.9
+D,0,towards Norwood-205 St,25,weekday,3,99.5,99.5,41.3,41,24.9
+D,0,towards Norwood-205 St,26,weekday,3,99.0,99.0,41.3,41,25.0
+D,1,towards Coney Island-Stillwell Av,3,weekday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,4,weekday,3,99.5,99.5,41.3,41,24.9
+D,1,towards Coney Island-Stillwell Av,5,weekday,5,95.5,96.3,41.3,41,25.9
+D,1,towards Coney Island-Stillwell Av,6,weekday,6,88.8,89.5,41.3,30,27.9
+D,1,towards Coney Island-Stillwell Av,7,weekday,6,89.0,89.5,41.3,30,27.8
+D,1,towards Coney Island-Stillwell Av,8,weekday,10,91.0,94.1,41.3,30,27.2
+D,1,towards Coney Island-Stillwell Av,9,weekday,8,95.0,95.3,41.3,36,26.1
+D,1,towards Coney Island-Stillwell Av,10,weekday,8,95.8,96.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,11,weekday,7,96.0,96.0,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,12,weekday,8,95.5,95.5,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,13,weekday,7,95.5,96.0,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,14,weekday,8,96.2,98.5,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,15,weekday,7,94.0,95.0,41.3,36,26.3
+D,1,towards Coney Island-Stillwell Av,16,weekday,9,95.5,96.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,17,weekday,8,98.5,99.6,41.3,36,25.1
+D,1,towards Coney Island-Stillwell Av,18,weekday,7,94.5,98.7,41.3,36,26.2
+D,1,towards Coney Island-Stillwell Av,19,weekday,7,92.0,94.4,41.3,36,26.9
+D,1,towards Coney Island-Stillwell Av,20,weekday,6,93.5,94.0,41.3,36,26.5
+D,1,towards Coney Island-Stillwell Av,21,weekday,7,96.0,98.4,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,22,weekday,5,100.0,100.5,41.3,41,24.8
+D,1,towards Coney Island-Stillwell Av,23,weekday,4,98.2,98.8,41.3,41,25.2
+D,1,towards Coney Island-Stillwell Av,24,weekday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,25,weekday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,26,weekday,3,100.5,100.5,41.3,41,24.6
+E,0,towards Jamaica Center-York College,3,weekday,3,57.5,57.5,25.4,32,26.5
+E,0,towards Jamaica Center-York College,4,weekday,3,57.0,57.0,25.4,32,26.7
+E,0,towards Jamaica Center-York College,5,weekday,4,55.0,56.0,25.4,32,27.7
+E,0,towards Jamaica Center-York College,6,weekday,6,49.5,51.2,24.9,22,30.2
+E,0,towards Jamaica Center-York College,7,weekday,12,48.5,49.4,24.9,20,30.8
+E,0,towards Jamaica Center-York College,8,weekday,15,49.5,51.0,24.9,20,30.2
+E,0,towards Jamaica Center-York College,9,weekday,11,49.0,49.5,24.9,20,30.5
+E,0,towards Jamaica Center-York College,10,weekday,11,48.5,50.5,24.9,20,30.8
+E,0,towards Jamaica Center-York College,11,weekday,10,47.0,48.6,24.9,20,31.8
+E,0,towards Jamaica Center-York College,12,weekday,9,47.0,47.8,24.9,20,31.8
+E,0,towards Jamaica Center-York College,13,weekday,8,46.5,48.4,24.9,20,32.1
+E,0,towards Jamaica Center-York College,14,weekday,10,47.5,49.0,24.9,20,31.4
+E,0,towards Jamaica Center-York College,15,weekday,10,48.5,49.6,24.9,20,30.8
+E,0,towards Jamaica Center-York College,16,weekday,13,50.5,51.9,24.9,20,29.6
+E,0,towards Jamaica Center-York College,17,weekday,14,49.5,50.4,24.9,20,30.2
+E,0,towards Jamaica Center-York College,18,weekday,12,48.2,49.4,24.9,20,31.0
+E,0,towards Jamaica Center-York College,19,weekday,12,49.0,50.5,24.9,22,30.5
+E,0,towards Jamaica Center-York College,20,weekday,11,49.5,51.5,24.9,22,30.2
+E,0,towards Jamaica Center-York College,21,weekday,8,51.0,60.8,24.9,22,29.3
+E,0,towards Jamaica Center-York College,22,weekday,7,61.0,61.5,25.4,32,25.0
+E,0,towards Jamaica Center-York College,23,weekday,5,61.5,61.5,25.4,32,24.8
+E,0,towards Jamaica Center-York College,24,weekday,5,62.5,62.8,25.4,32,24.4
+E,0,towards Jamaica Center-York College,25,weekday,3,57.5,57.9,25.4,32,26.5
+E,0,towards Jamaica Center-York College,26,weekday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,3,weekday,3,60.5,60.5,25.4,32,25.2
+E,1,towards World Trade Center,4,weekday,3,57.5,59.9,25.4,32,26.5
+E,1,towards World Trade Center,5,weekday,6,45.0,46.0,24.9,22,33.2
+E,1,towards World Trade Center,6,weekday,10,46.0,47.0,24.9,20,32.5
+E,1,towards World Trade Center,7,weekday,15,47.5,48.0,24.9,20,31.4
+E,1,towards World Trade Center,8,weekday,13,48.0,49.3,24.9,20,31.1
+E,1,towards World Trade Center,9,weekday,10,47.2,49.0,24.9,20,31.6
+E,1,towards World Trade Center,10,weekday,10,45.2,47.0,24.9,20,33.0
+E,1,towards World Trade Center,11,weekday,10,45.0,47.0,24.9,20,33.2
+E,1,towards World Trade Center,12,weekday,8,45.0,46.0,24.9,20,33.2
+E,1,towards World Trade Center,13,weekday,9,45.0,45.7,24.9,20,33.2
+E,1,towards World Trade Center,14,weekday,10,45.0,47.0,24.9,20,33.2
+E,1,towards World Trade Center,15,weekday,13,46.0,47.9,24.9,20,32.5
+E,1,towards World Trade Center,16,weekday,14,47.0,47.4,24.9,20,31.8
+E,1,towards World Trade Center,17,weekday,12,47.0,49.0,24.9,20,31.8
+E,1,towards World Trade Center,18,weekday,12,48.5,49.5,24.9,22,30.8
+E,1,towards World Trade Center,19,weekday,12,48.0,49.0,24.9,22,31.1
+E,1,towards World Trade Center,20,weekday,9,48.5,50.8,24.9,22,30.8
+E,1,towards World Trade Center,21,weekday,6,49.5,50.0,24.9,22,30.2
+E,1,towards World Trade Center,22,weekday,6,52.2,58.2,25.1,27,28.9
+E,1,towards World Trade Center,23,weekday,5,56.0,56.0,25.4,32,27.2
+E,1,towards World Trade Center,24,weekday,3,62.5,62.5,25.4,32,24.4
+E,1,towards World Trade Center,25,weekday,3,60.5,60.5,25.4,32,25.2
+E,1,towards World Trade Center,26,weekday,3,60.5,60.5,25.4,32,25.2
+F,0,towards Jamaica-179 St,3,weekday,3,106.0,109.2,44.3,55,25.1
+F,0,towards Jamaica-179 St,4,weekday,4,99.2,101.2,44.3,55,26.8
+F,0,towards Jamaica-179 St,5,weekday,5,91.0,91.0,43.5,45,28.7
+F,0,towards Jamaica-179 St,6,weekday,9,91.5,93.0,43.5,45,28.5
+F,0,towards Jamaica-179 St,7,weekday,10,94.0,95.0,43.5,45,27.7
+F,0,towards Jamaica-179 St,8,weekday,12,91.8,96.5,41.6,42,27.2
+F,0,towards Jamaica-179 St,9,weekday,9,97.0,100.1,43.5,45,26.9
+F,0,towards Jamaica-179 St,10,weekday,9,100.0,100.6,43.5,45,26.1
+F,0,towards Jamaica-179 St,11,weekday,9,99.0,100.3,43.5,45,26.3
+F,0,towards Jamaica-179 St,12,weekday,9,99.0,100.3,43.5,45,26.3
+F,0,towards Jamaica-179 St,13,weekday,9,97.5,100.1,43.5,45,26.7
+F,0,towards Jamaica-179 St,14,weekday,9,94.0,94.7,43.5,45,27.7
+F,0,towards Jamaica-179 St,15,weekday,12,94.5,95.5,43.5,45,27.6
+F,0,towards Jamaica-179 St,16,weekday,14,91.0,98.1,41.6,42,27.5
+F,0,towards Jamaica-179 St,17,weekday,12,89.5,95.0,41.6,42,27.9
+F,0,towards Jamaica-179 St,18,weekday,11,93.0,95.5,43.5,45,28.0
+F,0,towards Jamaica-179 St,19,weekday,12,95.0,96.0,43.5,45,27.5
+F,0,towards Jamaica-179 St,20,weekday,9,100.5,107.6,43.5,45,25.9
+F,0,towards Jamaica-179 St,21,weekday,7,108.5,111.2,44.3,55,24.5
+F,0,towards Jamaica-179 St,22,weekday,6,108.2,109.5,44.3,55,24.5
+F,0,towards Jamaica-179 St,23,weekday,5,108.5,108.5,44.3,55,24.5
+F,0,towards Jamaica-179 St,24,weekday,3,105.5,106.7,44.3,55,25.2
+F,0,towards Jamaica-179 St,25,weekday,3,105.5,105.5,44.3,55,25.2
+F,0,towards Jamaica-179 St,26,weekday,3,110.0,110.8,44.3,55,24.2
+F,1,towards Coney Island-Stillwell Av,3,weekday,3,109.5,109.9,44.3,55,24.3
+F,1,towards Coney Island-Stillwell Av,4,weekday,2,103.5,104.7,44.3,55,25.7
+F,1,towards Coney Island-Stillwell Av,5,weekday,6,93.0,93.8,43.5,45,28.0
+F,1,towards Coney Island-Stillwell Av,6,weekday,11,93.0,95.0,43.5,45,28.0
+F,1,towards Coney Island-Stillwell Av,7,weekday,15,96.0,97.5,43.5,45,27.2
+F,1,towards Coney Island-Stillwell Av,8,weekday,13,98.0,99.9,43.5,45,26.6
+F,1,towards Coney Island-Stillwell Av,9,weekday,10,100.2,101.5,43.5,45,26.0
+F,1,towards Coney Island-Stillwell Av,10,weekday,10,100.8,101.5,43.5,45,25.9
+F,1,towards Coney Island-Stillwell Av,11,weekday,8,101.5,102.2,43.5,45,25.7
+F,1,towards Coney Island-Stillwell Av,12,weekday,9,98.5,99.8,43.5,45,26.5
+F,1,towards Coney Island-Stillwell Av,13,weekday,9,96.5,97.6,43.5,45,27.0
+F,1,towards Coney Island-Stillwell Av,14,weekday,8,93.8,94.6,43.5,45,27.8
+F,1,towards Coney Island-Stillwell Av,15,weekday,9,93.5,95.3,43.5,45,27.9
+F,1,towards Coney Island-Stillwell Av,16,weekday,10,86.2,96.0,39.8,40,27.7
+F,1,towards Coney Island-Stillwell Av,17,weekday,12,94.8,96.0,43.5,45,27.5
+F,1,towards Coney Island-Stillwell Av,18,weekday,12,97.0,97.5,43.5,45,26.9
+F,1,towards Coney Island-Stillwell Av,19,weekday,11,96.0,97.5,43.5,45,27.2
+F,1,towards Coney Island-Stillwell Av,20,weekday,9,97.5,99.9,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,21,weekday,6,96.5,99.2,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,22,weekday,7,106.0,107.8,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,23,weekday,4,109.5,111.6,44.3,55,24.3
+F,1,towards Coney Island-Stillwell Av,24,weekday,4,111.0,111.7,44.3,55,23.9
+F,1,towards Coney Island-Stillwell Av,25,weekday,3,112.0,112.0,44.3,55,23.7
+F,1,towards Coney Island-Stillwell Av,26,weekday,3,112.0,112.0,44.3,55,23.7
+FX,0,towards Jamaica-179 St,7,weekday,2,86.5,86.5,43.3,39,30.0
+FX,1,towards Coney Island-Stillwell Av,16,weekday,2,90.8,92.2,43.3,39,28.6
+G,0,towards Court Sq,3,weekday,3,36.5,36.5,16.9,21,27.8
+G,0,towards Court Sq,4,weekday,3,35.5,35.5,16.9,21,28.6
+G,0,towards Court Sq,5,weekday,6,34.8,35.0,16.9,21,29.2
+G,0,towards Court Sq,6,weekday,8,35.5,36.5,16.9,21,28.6
+G,0,towards Court Sq,7,weekday,8,37.0,37.0,16.9,21,27.4
+G,0,towards Court Sq,8,weekday,8,37.0,37.0,16.9,21,27.4
+G,0,towards Court Sq,9,weekday,7,36.5,36.7,16.9,21,27.8
+G,0,towards Court Sq,10,weekday,8,36.5,36.5,16.9,21,27.8
+G,0,towards Court Sq,11,weekday,7,36.5,37.0,16.9,21,27.8
+G,0,towards Court Sq,12,weekday,8,36.5,36.5,16.9,21,27.8
+G,0,towards Court Sq,13,weekday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,14,weekday,7,35.5,36.0,16.9,21,28.6
+G,0,towards Court Sq,15,weekday,8,36.0,36.6,16.9,21,28.2
+G,0,towards Court Sq,16,weekday,7,37.5,37.5,16.9,21,27.0
+G,0,towards Court Sq,17,weekday,7,37.5,37.5,16.9,21,27.0
+G,0,towards Court Sq,18,weekday,8,36.5,36.6,16.9,21,27.8
+G,0,towards Court Sq,19,weekday,7,35.5,36.0,16.9,21,28.6
+G,0,towards Court Sq,20,weekday,8,35.0,35.3,16.9,21,29.0
+G,0,towards Court Sq,21,weekday,6,35.5,35.8,16.9,21,28.6
+G,0,towards Court Sq,22,weekday,5,35.5,37.0,16.9,21,28.6
+G,0,towards Court Sq,23,weekday,3,37.0,37.8,16.9,21,27.4
+G,0,towards Court Sq,24,weekday,3,37.0,37.0,16.9,21,27.4
+G,0,towards Court Sq,25,weekday,3,37.0,37.0,16.9,21,27.4
+G,0,towards Court Sq,26,weekday,3,37.0,37.0,16.9,21,27.4
+G,1,towards Church Av,3,weekday,3,37.5,37.5,16.9,21,27.0
+G,1,towards Church Av,4,weekday,3,36.0,36.0,16.9,21,28.2
+G,1,towards Church Av,5,weekday,4,35.2,35.5,16.9,21,28.8
+G,1,towards Church Av,6,weekday,5,36.0,36.0,16.9,21,28.2
+G,1,towards Church Av,7,weekday,9,36.5,37.0,16.9,21,27.8
+G,1,towards Church Av,8,weekday,8,36.8,37.3,16.9,21,27.6
+G,1,towards Church Av,9,weekday,7,37.0,37.0,16.9,21,27.4
+G,1,towards Church Av,10,weekday,8,37.8,39.0,16.9,21,26.9
+G,1,towards Church Av,11,weekday,7,37.0,39.0,16.9,21,27.4
+G,1,towards Church Av,12,weekday,8,37.0,37.2,16.9,21,27.4
+G,1,towards Church Av,13,weekday,7,37.0,37.9,16.9,21,27.4
+G,1,towards Church Av,14,weekday,8,36.0,37.0,16.9,21,28.2
+G,1,towards Church Av,15,weekday,8,36.5,36.5,16.9,21,27.8
+G,1,towards Church Av,16,weekday,7,36.5,36.5,16.9,21,27.8
+G,1,towards Church Av,17,weekday,7,36.5,36.5,16.9,21,27.8
+G,1,towards Church Av,18,weekday,8,37.0,38.6,16.9,21,27.4
+G,1,towards Church Av,19,weekday,8,37.8,38.5,16.9,21,26.9
+G,1,towards Church Av,20,weekday,7,36.5,37.9,16.9,21,27.8
+G,1,towards Church Av,21,weekday,8,36.5,37.8,16.9,21,27.8
+G,1,towards Church Av,22,weekday,5,35.5,36.4,16.9,21,28.6
+G,1,towards Church Av,23,weekday,5,36.5,36.8,16.9,21,27.8
+G,1,towards Church Av,24,weekday,3,33.0,33.0,16.9,21,30.7
+G,1,towards Church Av,25,weekday,3,33.0,35.0,16.9,21,30.7
+G,1,towards Church Av,26,weekday,3,37.5,37.9,16.9,21,27.0
+J,0,towards Jamaica Center-York College,3,weekday,3,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,4,weekday,3,53.5,54.3,21.4,30,24.0
+J,0,towards Jamaica Center-York College,5,weekday,3,53.0,53.0,21.4,30,24.2
+J,0,towards Jamaica Center-York College,6,weekday,6,53.2,53.5,21.4,30,24.1
+J,0,towards Jamaica Center-York College,7,weekday,7,53.5,54.0,21.4,30,24.0
+J,0,towards Jamaica Center-York College,8,weekday,11,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,9,weekday,8,57.0,58.5,21.4,30,22.5
+J,0,towards Jamaica Center-York College,10,weekday,7,58.5,59.0,21.4,30,22.0
+J,0,towards Jamaica Center-York College,11,weekday,8,58.0,59.0,21.4,30,22.1
+J,0,towards Jamaica Center-York College,12,weekday,7,57.5,57.5,21.4,30,22.3
+J,0,towards Jamaica Center-York College,13,weekday,8,55.8,56.3,21.4,27,23.0
+J,0,towards Jamaica Center-York College,14,weekday,7,55.0,55.0,21.4,27,23.3
+J,0,towards Jamaica Center-York College,15,weekday,8,52.5,53.3,21.4,27,24.5
+J,0,towards Jamaica Center-York College,16,weekday,7,53.5,53.7,21.4,27,24.0
+J,0,towards Jamaica Center-York College,17,weekday,6,50.5,52.0,21.4,20,25.4
+J,0,towards Jamaica Center-York College,18,weekday,7,53.0,54.0,21.4,27,24.2
+J,0,towards Jamaica Center-York College,19,weekday,6,52.8,53.5,21.4,27,24.3
+J,0,towards Jamaica Center-York College,20,weekday,6,53.2,53.5,21.4,30,24.1
+J,0,towards Jamaica Center-York College,21,weekday,6,53.0,53.0,21.4,30,24.2
+J,0,towards Jamaica Center-York College,22,weekday,6,53.0,54.0,21.4,30,24.2
+J,0,towards Jamaica Center-York College,23,weekday,4,53.5,54.4,21.4,30,24.0
+J,0,towards Jamaica Center-York College,24,weekday,4,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,25,weekday,3,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,26,weekday,3,54.5,54.5,21.4,30,23.6
+J,1,towards Broad St,3,weekday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,4,weekday,3,53.0,53.4,21.4,30,24.2
+J,1,towards Broad St,5,weekday,4,53.0,53.4,21.4,30,24.2
+J,1,towards Broad St,6,weekday,7,52.0,53.5,21.4,27,24.7
+J,1,towards Broad St,7,weekday,6,49.8,51.5,21.4,20,25.8
+J,1,towards Broad St,8,weekday,7,52.5,53.5,21.4,27,24.5
+J,1,towards Broad St,9,weekday,8,52.0,54.0,21.4,27,24.7
+J,1,towards Broad St,10,weekday,8,55.0,55.8,21.4,27,23.3
+J,1,towards Broad St,11,weekday,7,55.0,55.5,21.4,27,23.3
+J,1,towards Broad St,12,weekday,8,55.5,55.5,21.4,30,23.1
+J,1,towards Broad St,13,weekday,7,55.5,55.5,21.4,30,23.1
+J,1,towards Broad St,14,weekday,8,54.0,55.0,21.4,30,23.8
+J,1,towards Broad St,15,weekday,8,53.5,54.0,21.4,30,24.0
+J,1,towards Broad St,16,weekday,10,52.5,53.6,21.4,30,24.5
+J,1,towards Broad St,17,weekday,7,52.5,53.1,21.4,30,24.5
+J,1,towards Broad St,18,weekday,6,52.0,52.2,21.4,30,24.7
+J,1,towards Broad St,19,weekday,6,52.0,52.2,21.4,30,24.7
+J,1,towards Broad St,20,weekday,6,52.0,52.2,21.4,30,24.7
+J,1,towards Broad St,21,weekday,5,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,22,weekday,4,52.0,52.4,21.4,30,24.7
+J,1,towards Broad St,23,weekday,4,52.0,52.7,21.4,30,24.7
+J,1,towards Broad St,24,weekday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,25,weekday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,26,weekday,3,53.5,53.5,21.4,30,24.0
+L,0,towards 8 Av,3,weekday,3,41.5,41.5,16.3,24,23.6
+L,0,towards 8 Av,4,weekday,4,39.0,40.0,16.3,24,25.1
+L,0,towards 8 Av,5,weekday,9,36.0,36.5,16.3,24,27.2
+L,0,towards 8 Av,6,weekday,12,36.0,37.0,16.3,24,27.2
+L,0,towards 8 Av,7,weekday,16,38.0,39.0,16.3,24,25.7
+L,0,towards 8 Av,8,weekday,19,37.0,39.1,16.3,24,26.4
+L,0,towards 8 Av,9,weekday,19,37.0,38.0,16.3,24,26.4
+L,0,towards 8 Av,10,weekday,15,38.0,38.0,16.3,24,25.7
+L,0,towards 8 Av,11,weekday,14,38.0,38.0,16.3,24,25.7
+L,0,towards 8 Av,12,weekday,12,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,13,weekday,12,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,14,weekday,12,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,15,weekday,13,36.0,36.5,16.3,24,27.2
+L,0,towards 8 Av,16,weekday,16,35.5,35.5,16.3,24,27.5
+L,0,towards 8 Av,17,weekday,17,35.5,35.5,16.3,24,27.5
+L,0,towards 8 Av,18,weekday,16,35.5,36.2,16.3,24,27.5
+L,0,towards 8 Av,19,weekday,15,36.5,36.5,16.3,24,26.8
+L,0,towards 8 Av,20,weekday,15,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,21,weekday,13,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,22,weekday,9,36.0,39.6,16.3,24,27.2
+L,0,towards 8 Av,23,weekday,6,40.0,40.5,16.3,24,24.4
+L,0,towards 8 Av,24,weekday,4,41.0,42.0,16.3,24,23.8
+L,0,towards 8 Av,25,weekday,3,42.5,42.5,16.3,24,23.0
+L,0,towards 8 Av,26,weekday,3,42.0,42.4,16.3,24,23.3
+L,1,towards Canarsie-Rockaway Pkwy,3,weekday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,4,weekday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,5,weekday,4,37.0,39.1,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,6,weekday,10,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,7,weekday,14,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,8,weekday,20,36.5,37.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,9,weekday,18,39.0,39.6,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,10,weekday,17,38.5,38.7,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,11,weekday,15,38.0,38.5,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,12,weekday,12,38.0,38.0,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,13,weekday,12,38.0,38.0,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,14,weekday,12,38.0,38.0,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,15,weekday,12,38.0,38.0,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,16,weekday,15,38.0,38.0,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,17,weekday,17,38.5,38.7,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,18,weekday,17,38.0,38.7,16.3,24,25.7
+L,1,towards Canarsie-Rockaway Pkwy,19,weekday,15,37.5,37.5,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,20,weekday,15,37.5,37.5,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,21,weekday,15,37.5,37.5,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,22,weekday,11,37.5,40.0,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,23,weekday,7,40.0,40.5,16.3,24,24.4
+L,1,towards Canarsie-Rockaway Pkwy,24,weekday,6,40.5,40.5,16.3,24,24.1
+L,1,towards Canarsie-Rockaway Pkwy,25,weekday,4,41.0,41.5,16.3,24,23.8
+L,1,towards Canarsie-Rockaway Pkwy,26,weekday,3,41.5,41.5,16.3,24,23.6
+M,0,towards Delancey St-Essex St,3,weekday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,4,weekday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,5,weekday,8,69.5,70.3,29.6,36,25.5
+M,0,towards Delancey St-Essex St,6,weekday,7,71.0,72.2,29.6,36,25.0
+M,0,towards Delancey St-Essex St,7,weekday,7,72.5,73.7,29.6,36,24.5
+M,0,towards Delancey St-Essex St,8,weekday,9,72.0,73.2,29.6,36,24.7
+M,0,towards Delancey St-Essex St,9,weekday,8,71.5,72.2,29.6,36,24.8
+M,0,towards Delancey St-Essex St,10,weekday,7,72.5,74.7,29.6,36,24.5
+M,0,towards Delancey St-Essex St,11,weekday,7,73.5,74.2,29.6,36,24.2
+M,0,towards Delancey St-Essex St,12,weekday,8,72.5,74.0,29.6,36,24.5
+M,0,towards Delancey St-Essex St,13,weekday,7,71.5,71.7,29.6,36,24.8
+M,0,towards Delancey St-Essex St,14,weekday,8,71.5,72.6,29.6,36,24.8
+M,0,towards Delancey St-Essex St,15,weekday,7,71.0,72.5,29.6,36,25.0
+M,0,towards Delancey St-Essex St,16,weekday,8,72.0,73.0,29.6,36,24.7
+M,0,towards Delancey St-Essex St,17,weekday,8,72.5,73.0,29.6,36,24.5
+M,0,towards Delancey St-Essex St,18,weekday,8,71.8,72.8,29.6,36,24.7
+M,0,towards Delancey St-Essex St,19,weekday,6,71.5,73.5,29.6,36,24.8
+M,0,towards Delancey St-Essex St,20,weekday,6,71.0,73.5,29.6,36,25.0
+M,0,towards Delancey St-Essex St,21,weekday,6,26.5,26.5,9.5,13,21.6
+M,0,towards Delancey St-Essex St,22,weekday,6,26.5,26.5,9.5,13,21.6
+M,0,towards Delancey St-Essex St,23,weekday,4,13.0,22.1,4.5,8,20.9
+M,0,towards Delancey St-Essex St,24,weekday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,25,weekday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,26,weekday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,3,weekday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,4,weekday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,5,weekday,8,69.0,70.0,29.6,36,25.7
+M,1,towards Middle Village-Metropolitan Av,6,weekday,7,70.0,72.9,29.6,36,25.4
+M,1,towards Middle Village-Metropolitan Av,7,weekday,10,74.0,75.6,29.6,36,24.0
+M,1,towards Middle Village-Metropolitan Av,8,weekday,8,73.2,74.0,29.6,36,24.2
+M,1,towards Middle Village-Metropolitan Av,9,weekday,7,71.5,72.4,29.6,36,24.8
+M,1,towards Middle Village-Metropolitan Av,10,weekday,8,71.5,71.5,29.6,36,24.8
+M,1,towards Middle Village-Metropolitan Av,11,weekday,7,72.0,75.5,29.6,36,24.7
+M,1,towards Middle Village-Metropolitan Av,12,weekday,8,73.5,74.6,29.6,36,24.2
+M,1,towards Middle Village-Metropolitan Av,13,weekday,7,73.5,73.7,29.6,36,24.2
+M,1,towards Middle Village-Metropolitan Av,14,weekday,8,72.2,72.6,29.6,36,24.6
+M,1,towards Middle Village-Metropolitan Av,15,weekday,7,73.0,73.5,29.6,36,24.3
+M,1,towards Middle Village-Metropolitan Av,16,weekday,7,73.0,74.5,29.6,36,24.3
+M,1,towards Middle Village-Metropolitan Av,17,weekday,9,71.5,73.2,29.6,36,24.8
+M,1,towards Middle Village-Metropolitan Av,18,weekday,7,72.5,73.0,29.6,36,24.5
+M,1,towards Middle Village-Metropolitan Av,19,weekday,7,72.5,72.7,29.6,36,24.5
+M,1,towards Middle Village-Metropolitan Av,20,weekday,4,71.2,71.8,29.6,36,24.9
+M,1,towards Middle Village-Metropolitan Av,21,weekday,3,25.5,25.5,9.5,13,22.4
+M,1,towards Middle Village-Metropolitan Av,22,weekday,6,25.5,25.5,9.5,13,22.4
+M,1,towards Middle Village-Metropolitan Av,23,weekday,4,25.5,25.5,9.5,13,22.4
+M,1,towards Middle Village-Metropolitan Av,24,weekday,4,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,25,weekday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,26,weekday,3,13.0,13.0,4.5,8,20.9
+N,0,towards Astoria-Ditmars Blvd,3,weekday,3,88.5,88.5,34.8,45,23.6
+N,0,towards Astoria-Ditmars Blvd,4,weekday,3,86.0,88.0,34.8,45,24.3
+N,0,towards Astoria-Ditmars Blvd,5,weekday,5,76.5,77.3,32.6,35,25.6
+N,0,towards Astoria-Ditmars Blvd,6,weekday,7,73.0,75.2,32.6,28,26.8
+N,0,towards Astoria-Ditmars Blvd,7,weekday,10,74.8,76.6,31.8,28,25.5
+N,0,towards Astoria-Ditmars Blvd,8,weekday,8,75.0,76.0,32.6,28,26.1
+N,0,towards Astoria-Ditmars Blvd,9,weekday,6,75.2,76.2,32.6,28,26.0
+N,0,towards Astoria-Ditmars Blvd,10,weekday,8,76.0,77.4,32.6,28,25.8
+N,0,towards Astoria-Ditmars Blvd,11,weekday,8,76.2,77.2,32.6,28,25.7
+N,0,towards Astoria-Ditmars Blvd,12,weekday,7,75.5,76.2,32.6,28,25.9
+N,0,towards Astoria-Ditmars Blvd,13,weekday,7,75.5,77.6,32.6,28,25.9
+N,0,towards Astoria-Ditmars Blvd,14,weekday,7,75.5,76.6,32.6,28,25.9
+N,0,towards Astoria-Ditmars Blvd,15,weekday,10,74.5,75.0,32.6,28,26.3
+N,0,towards Astoria-Ditmars Blvd,16,weekday,8,75.5,77.6,32.6,28,25.9
+N,0,towards Astoria-Ditmars Blvd,17,weekday,7,75.5,77.7,32.6,28,25.9
+N,0,towards Astoria-Ditmars Blvd,18,weekday,6,78.0,81.0,32.6,32,25.1
+N,0,towards Astoria-Ditmars Blvd,19,weekday,5,81.5,83.2,32.6,35,24.0
+N,0,towards Astoria-Ditmars Blvd,20,weekday,5,80.0,81.1,32.6,35,24.5
+N,0,towards Astoria-Ditmars Blvd,21,weekday,5,80.0,80.3,32.6,35,24.5
+N,0,towards Astoria-Ditmars Blvd,22,weekday,5,85.5,86.5,34.8,45,24.4
+N,0,towards Astoria-Ditmars Blvd,23,weekday,4,87.5,88.0,34.8,45,23.8
+N,0,towards Astoria-Ditmars Blvd,24,weekday,3,89.0,89.0,34.8,45,23.4
+N,0,towards Astoria-Ditmars Blvd,25,weekday,3,89.0,89.0,34.8,45,23.4
+N,0,towards Astoria-Ditmars Blvd,26,weekday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,3,weekday,3,89.0,89.0,34.8,45,23.4
+N,1,towards Coney Island-Stillwell Av,4,weekday,3,89.0,89.0,34.8,45,23.4
+N,1,towards Coney Island-Stillwell Av,5,weekday,4,79.0,83.7,32.6,35,24.8
+N,1,towards Coney Island-Stillwell Av,6,weekday,6,74.2,78.8,32.6,28,26.4
+N,1,towards Coney Island-Stillwell Av,7,weekday,6,74.8,75.8,32.6,28,26.2
+N,1,towards Coney Island-Stillwell Av,8,weekday,8,76.2,78.2,32.6,28,25.7
+N,1,towards Coney Island-Stillwell Av,9,weekday,8,76.0,77.6,32.6,28,25.8
+N,1,towards Coney Island-Stillwell Av,10,weekday,7,75.0,76.3,32.6,28,26.1
+N,1,towards Coney Island-Stillwell Av,11,weekday,7,76.0,77.7,32.6,28,25.8
+N,1,towards Coney Island-Stillwell Av,12,weekday,8,74.5,75.8,32.6,28,26.3
+N,1,towards Coney Island-Stillwell Av,13,weekday,7,74.5,77.2,32.6,28,26.3
+N,1,towards Coney Island-Stillwell Av,14,weekday,8,75.5,78.4,32.6,28,25.9
+N,1,towards Coney Island-Stillwell Av,15,weekday,7,75.0,75.2,32.6,28,26.1
+N,1,towards Coney Island-Stillwell Av,16,weekday,9,75.0,76.3,32.6,28,26.1
+N,1,towards Coney Island-Stillwell Av,17,weekday,9,76.0,76.7,32.6,28,25.8
+N,1,towards Coney Island-Stillwell Av,18,weekday,7,75.5,76.0,32.6,28,25.9
+N,1,towards Coney Island-Stillwell Av,19,weekday,7,74.5,74.9,32.6,28,26.3
+N,1,towards Coney Island-Stillwell Av,20,weekday,5,79.5,83.0,32.6,28,24.6
+N,1,towards Coney Island-Stillwell Av,21,weekday,4,77.0,78.9,32.6,29,25.4
+N,1,towards Coney Island-Stillwell Av,22,weekday,6,79.0,84.0,32.6,30,24.8
+N,1,towards Coney Island-Stillwell Av,23,weekday,4,88.0,88.0,34.8,45,23.7
+N,1,towards Coney Island-Stillwell Av,24,weekday,3,89.0,89.0,34.8,45,23.4
+N,1,towards Coney Island-Stillwell Av,25,weekday,3,89.0,89.0,34.8,45,23.4
+N,1,towards Coney Island-Stillwell Av,26,weekday,3,89.0,89.0,34.8,45,23.4
+Q,0,towards 96 St,3,weekday,3,65.5,65.5,28.8,34,26.4
+Q,0,towards 96 St,4,weekday,4,64.0,64.4,28.8,34,27.0
+Q,0,towards 96 St,5,weekday,5,63.5,64.6,28.8,29,27.2
+Q,0,towards 96 St,6,weekday,8,63.8,65.6,28.8,29,27.1
+Q,0,towards 96 St,7,weekday,9,67.0,67.6,28.8,29,25.8
+Q,0,towards 96 St,8,weekday,9,66.0,67.6,28.8,29,26.2
+Q,0,towards 96 St,9,weekday,7,66.5,69.2,28.8,29,26.0
+Q,0,towards 96 St,10,weekday,8,67.5,68.2,28.8,29,25.6
+Q,0,towards 96 St,11,weekday,7,67.5,68.5,28.8,29,25.6
+Q,0,towards 96 St,12,weekday,8,66.5,66.6,28.8,29,26.0
+Q,0,towards 96 St,13,weekday,7,66.0,66.0,28.8,29,26.2
+Q,0,towards 96 St,14,weekday,8,65.2,65.8,28.8,29,26.5
+Q,0,towards 96 St,15,weekday,7,65.0,65.2,28.8,29,26.6
+Q,0,towards 96 St,16,weekday,9,65.5,66.6,28.8,29,26.4
+Q,0,towards 96 St,17,weekday,8,66.0,66.2,28.8,29,26.2
+Q,0,towards 96 St,18,weekday,10,66.8,67.5,28.8,29,25.9
+Q,0,towards 96 St,19,weekday,8,66.8,67.2,28.8,29,25.9
+Q,0,towards 96 St,20,weekday,8,65.8,67.2,28.8,29,26.3
+Q,0,towards 96 St,21,weekday,6,63.8,64.8,28.8,29,27.1
+Q,0,towards 96 St,22,weekday,5,63.0,63.8,28.8,29,27.4
+Q,0,towards 96 St,23,weekday,4,65.8,66.0,28.8,34,26.3
+Q,0,towards 96 St,24,weekday,3,65.5,65.5,28.8,34,26.4
+Q,0,towards 96 St,25,weekday,3,65.5,65.5,28.8,34,26.4
+Q,0,towards 96 St,26,weekday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,3,weekday,3,66.5,66.5,28.8,34,26.0
+Q,1,towards Coney Island-Stillwell Av,4,weekday,3,66.5,66.5,28.8,34,26.0
+Q,1,towards Coney Island-Stillwell Av,5,weekday,4,65.5,68.4,28.8,32,26.4
+Q,1,towards Coney Island-Stillwell Av,6,weekday,7,65.0,66.7,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,7,weekday,7,65.5,66.9,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,8,weekday,10,66.5,68.0,28.8,29,26.0
+Q,1,towards Coney Island-Stillwell Av,9,weekday,8,66.2,67.0,28.8,29,26.1
+Q,1,towards Coney Island-Stillwell Av,10,weekday,7,65.5,66.2,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,11,weekday,8,65.5,65.6,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,12,weekday,7,65.0,65.2,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,13,weekday,8,65.0,65.0,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,14,weekday,7,65.0,65.7,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,15,weekday,8,66.0,67.5,28.8,29,26.2
+Q,1,towards Coney Island-Stillwell Av,16,weekday,8,68.8,70.8,28.8,29,25.1
+Q,1,towards Coney Island-Stillwell Av,17,weekday,9,68.0,68.6,28.8,29,25.4
+Q,1,towards Coney Island-Stillwell Av,18,weekday,9,67.0,67.7,28.8,29,25.8
+Q,1,towards Coney Island-Stillwell Av,19,weekday,9,65.5,66.0,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,20,weekday,8,65.0,65.6,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,21,weekday,8,65.0,65.8,28.8,29,26.6
+Q,1,towards Coney Island-Stillwell Av,22,weekday,5,64.0,64.0,28.8,29,27.0
+Q,1,towards Coney Island-Stillwell Av,23,weekday,6,66.2,68.0,28.8,34,26.1
+Q,1,towards Coney Island-Stillwell Av,24,weekday,3,66.5,66.5,28.8,34,26.0
+Q,1,towards Coney Island-Stillwell Av,25,weekday,3,66.5,66.5,28.8,34,26.0
+Q,1,towards Coney Island-Stillwell Av,26,weekday,3,66.5,66.5,28.8,34,26.0
+R,0,towards Forest Hills-71 Av,3,weekday,3,33.0,33.0,12.8,17,23.3
+R,0,towards Forest Hills-71 Av,4,weekday,3,33.0,33.0,12.8,17,23.3
+R,0,towards Forest Hills-71 Av,5,weekday,5,85.0,86.3,34.8,45,24.5
+R,0,towards Forest Hills-71 Av,6,weekday,7,87.5,88.9,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,7,weekday,9,89.0,89.6,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,8,weekday,8,89.0,90.2,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,9,weekday,8,88.2,88.6,34.8,45,23.6
+R,0,towards Forest Hills-71 Av,10,weekday,8,89.0,90.2,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,11,weekday,7,89.0,90.0,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,12,weekday,8,89.2,91.0,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,13,weekday,7,89.5,91.2,34.8,45,23.3
+R,0,towards Forest Hills-71 Av,14,weekday,8,89.5,91.5,34.8,45,23.3
+R,0,towards Forest Hills-71 Av,15,weekday,9,89.0,90.4,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,16,weekday,8,91.0,91.5,34.8,45,22.9
+R,0,towards Forest Hills-71 Av,17,weekday,9,90.5,91.6,34.8,45,23.0
+R,0,towards Forest Hills-71 Av,18,weekday,8,88.5,89.0,34.8,45,23.6
+R,0,towards Forest Hills-71 Av,19,weekday,7,89.0,89.7,34.8,45,23.4
+R,0,towards Forest Hills-71 Av,20,weekday,7,88.5,88.5,34.8,45,23.6
+R,0,towards Forest Hills-71 Av,21,weekday,4,66.5,68.2,25.4,33,22.9
+R,0,towards Forest Hills-71 Av,22,weekday,6,64.5,66.0,25.4,33,23.6
+R,0,towards Forest Hills-71 Av,23,weekday,3,33.0,33.0,12.8,17,23.3
+R,0,towards Forest Hills-71 Av,24,weekday,3,33.0,33.0,12.8,17,23.3
+R,0,towards Forest Hills-71 Av,25,weekday,3,33.0,33.0,12.8,17,23.3
+R,0,towards Forest Hills-71 Av,26,weekday,3,33.0,33.0,12.8,17,23.3
+R,1,towards Bay Ridge-95 St,3,weekday,3,34.5,34.5,12.8,17,22.3
+R,1,towards Bay Ridge-95 St,4,weekday,3,34.5,34.5,12.8,17,22.3
+R,1,towards Bay Ridge-95 St,5,weekday,10,59.8,85.6,23.8,31,23.9
+R,1,towards Bay Ridge-95 St,6,weekday,8,87.2,87.6,34.8,45,23.9
+R,1,towards Bay Ridge-95 St,7,weekday,9,88.5,89.1,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,8,weekday,8,89.5,90.6,34.8,45,23.3
+R,1,towards Bay Ridge-95 St,9,weekday,8,87.8,88.5,34.8,45,23.8
+R,1,towards Bay Ridge-95 St,10,weekday,7,87.0,87.7,34.8,45,24.0
+R,1,towards Bay Ridge-95 St,11,weekday,8,87.0,88.2,34.8,45,24.0
+R,1,towards Bay Ridge-95 St,12,weekday,7,87.0,87.7,34.8,45,24.0
+R,1,towards Bay Ridge-95 St,13,weekday,8,87.0,87.6,34.8,45,24.0
+R,1,towards Bay Ridge-95 St,14,weekday,7,87.0,88.0,34.8,45,24.0
+R,1,towards Bay Ridge-95 St,15,weekday,8,87.2,88.0,34.8,45,23.9
+R,1,towards Bay Ridge-95 St,16,weekday,10,89.0,89.2,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,17,weekday,8,88.5,89.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,18,weekday,7,88.0,89.2,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,19,weekday,6,86.2,87.0,34.8,45,24.2
+R,1,towards Bay Ridge-95 St,20,weekday,7,86.0,86.7,34.8,45,24.3
+R,1,towards Bay Ridge-95 St,21,weekday,6,85.2,86.0,34.8,45,24.5
+R,1,towards Bay Ridge-95 St,22,weekday,3,85.0,85.4,34.8,45,24.5
+R,1,towards Bay Ridge-95 St,23,weekday,2,33.8,34.4,12.8,17,22.8
+R,1,towards Bay Ridge-95 St,24,weekday,3,34.5,34.5,12.8,17,22.3
+R,1,towards Bay Ridge-95 St,25,weekday,3,34.5,34.5,12.8,17,22.3
+R,1,towards Bay Ridge-95 St,26,weekday,3,34.5,34.5,12.8,17,22.3
+S,0,towards Times Sq-42 St,3,weekday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,4,weekday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,5,weekday,8,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,6,weekday,20,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,7,weekday,24,1.5,8.7,0.7,2,27.9
+S,0,towards Times Sq-42 St,8,weekday,29,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,9,weekday,26,1.5,8.5,0.7,2,27.9
+S,0,towards Times Sq-42 St,10,weekday,24,1.5,11.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,11,weekday,22,1.5,11.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,12,weekday,21,1.5,11.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,13,weekday,22,1.5,10.5,0.7,2,27.9
+S,0,towards Times Sq-42 St,14,weekday,22,1.5,10.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,15,weekday,26,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,16,weekday,26,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,17,weekday,28,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,18,weekday,27,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,19,weekday,23,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,20,weekday,22,1.5,8.8,0.7,2,27.9
+S,0,towards Times Sq-42 St,21,weekday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,22,weekday,19,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,23,weekday,18,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,24,weekday,5,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,25,weekday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,26,weekday,6,8.0,9.0,3.4,4,25.2
+S,1,towards Grand Central-42 St,3,weekday,6,8.0,9.5,3.4,4,25.2
+S,1,towards Grand Central-42 St,4,weekday,6,7.8,9.2,3.4,4,26.0
+S,1,towards Grand Central-42 St,5,weekday,8,6.5,9.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,6,weekday,20,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,7,weekday,23,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,8,weekday,28,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,9,weekday,27,1.5,7.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,10,weekday,23,1.5,8.8,0.7,2,27.9
+S,1,towards Grand Central-42 St,11,weekday,22,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,12,weekday,22,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,13,weekday,22,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,14,weekday,21,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,15,weekday,26,1.5,8.8,0.7,2,27.9
+S,1,towards Grand Central-42 St,16,weekday,26,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,17,weekday,28,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,18,weekday,27,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,19,weekday,23,1.5,8.9,0.7,2,27.9
+S,1,towards Grand Central-42 St,20,weekday,24,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,21,weekday,20,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,22,weekday,20,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,23,weekday,18,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,24,weekday,5,6.5,8.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,25,weekday,6,8.0,9.8,3.4,4,25.2
+S,1,towards Grand Central-42 St,26,weekday,6,8.0,9.5,3.4,4,25.2
+W,0,towards Astoria-Ditmars Blvd,7,weekday,6,42.5,64.2,15.6,23,22.0
+W,0,towards Astoria-Ditmars Blvd,8,weekday,6,43.5,43.5,15.6,23,21.5
+W,0,towards Astoria-Ditmars Blvd,9,weekday,6,43.8,44.2,15.6,23,21.4
+W,0,towards Astoria-Ditmars Blvd,10,weekday,6,43.2,43.5,15.6,23,21.7
+W,0,towards Astoria-Ditmars Blvd,11,weekday,6,44.0,44.0,15.6,23,21.3
+W,0,towards Astoria-Ditmars Blvd,12,weekday,6,43.5,44.8,15.6,23,21.5
+W,0,towards Astoria-Ditmars Blvd,13,weekday,6,43.2,44.8,15.6,23,21.7
+W,0,towards Astoria-Ditmars Blvd,14,weekday,6,43.0,43.8,15.6,23,21.8
+W,0,towards Astoria-Ditmars Blvd,15,weekday,6,42.5,43.2,15.6,23,22.0
+W,0,towards Astoria-Ditmars Blvd,16,weekday,8,44.0,57.4,15.6,23,21.3
+W,0,towards Astoria-Ditmars Blvd,17,weekday,6,45.0,46.0,15.6,23,20.8
+W,0,towards Astoria-Ditmars Blvd,18,weekday,5,44.0,44.8,15.6,23,21.3
+W,0,towards Astoria-Ditmars Blvd,19,weekday,7,42.5,43.7,15.6,23,22.0
+W,0,towards Astoria-Ditmars Blvd,20,weekday,6,42.0,43.0,15.6,23,22.3
+W,0,towards Astoria-Ditmars Blvd,21,weekday,5,42.0,42.0,15.6,23,22.3
+W,0,towards Astoria-Ditmars Blvd,22,weekday,2,42.0,42.0,15.6,23,22.3
+W,1,towards Whitehall St-South Ferry,6,weekday,4,41.5,41.5,15.6,23,22.6
+W,1,towards Whitehall St-South Ferry,7,weekday,6,42.5,43.2,15.6,23,22.0
+W,1,towards Whitehall St-South Ferry,8,weekday,7,44.0,57.7,15.6,23,21.3
+W,1,towards Whitehall St-South Ferry,9,weekday,8,43.0,53.7,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,10,weekday,5,43.0,43.3,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,11,weekday,6,43.5,44.2,15.6,23,21.5
+W,1,towards Whitehall St-South Ferry,12,weekday,6,43.0,43.5,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,13,weekday,6,43.0,43.2,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,14,weekday,6,43.5,43.5,15.6,23,21.5
+W,1,towards Whitehall St-South Ferry,15,weekday,6,43.0,43.2,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,16,weekday,6,43.2,43.5,15.6,23,21.7
+W,1,towards Whitehall St-South Ferry,17,weekday,6,43.8,44.5,15.6,23,21.4
+W,1,towards Whitehall St-South Ferry,18,weekday,7,43.0,43.4,15.6,23,21.8
+W,1,towards Whitehall St-South Ferry,19,weekday,6,41.2,41.5,15.6,23,22.7
+W,1,towards Whitehall St-South Ferry,20,weekday,6,41.0,65.0,15.6,23,22.8
+W,1,towards Whitehall St-South Ferry,21,weekday,3,41.0,41.0,15.6,23,22.8
+Z,0,towards Jamaica Center-York College,16,weekday,1,50.5,50.5,21.4,21,25.4
+Z,0,towards Jamaica Center-York College,17,weekday,5,50.5,50.5,21.4,21,25.4
+Z,1,towards Broad St,7,weekday,4,50.2,51.7,21.4,21,25.6
+Z,1,towards Broad St,8,weekday,2,49.5,49.5,21.4,21,25.9
+1,0,towards Van Cortlandt Park-242 St,3,saturday,3,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,4,saturday,3,55.5,57.9,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,5,saturday,3,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,6,saturday,5,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,7,saturday,7,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,8,saturday,7,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,9,saturday,8,58.0,58.5,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,10,saturday,9,58.0,58.1,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,11,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,12,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,13,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,14,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,15,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,16,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,17,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,18,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,19,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,20,saturday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,21,saturday,10,58.0,58.5,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,22,saturday,9,58.0,58.1,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,23,saturday,8,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,24,saturday,7,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,25,saturday,4,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,26,saturday,3,58.5,58.5,23.5,38,24.1
+1,1,towards South Ferry,3,saturday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,4,saturday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,5,saturday,6,55.0,55.0,23.5,38,25.7
+1,1,towards South Ferry,6,saturday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,7,saturday,8,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,8,saturday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,9,saturday,9,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,10,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,11,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,12,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,13,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,14,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,15,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,16,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,17,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,18,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,19,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,20,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,21,saturday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,22,saturday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,23,saturday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,24,saturday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,25,saturday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,26,saturday,3,58.0,58.0,23.5,38,24.3
+2,0,towards Wakefield-241 St,3,saturday,3,108.0,108.0,40.9,61,22.7
+2,0,towards Wakefield-241 St,4,saturday,3,108.0,108.0,40.9,61,22.7
+2,0,towards Wakefield-241 St,5,saturday,3,98.0,98.0,40.9,61,25.0
+2,0,towards Wakefield-241 St,6,saturday,5,87.5,87.5,40.9,49,28.0
+2,0,towards Wakefield-241 St,7,saturday,6,89.5,90.2,40.9,49,27.4
+2,0,towards Wakefield-241 St,8,saturday,8,93.5,94.0,40.9,49,26.2
+2,0,towards Wakefield-241 St,9,saturday,7,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,10,saturday,8,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,11,saturday,7,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,12,saturday,8,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,13,saturday,7,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,14,saturday,8,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,15,saturday,7,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,16,saturday,8,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,17,saturday,7,92.0,94.0,40.9,49,26.7
+2,0,towards Wakefield-241 St,18,saturday,8,89.0,89.0,40.9,49,27.6
+2,0,towards Wakefield-241 St,19,saturday,7,86.5,86.7,40.9,49,28.4
+2,0,towards Wakefield-241 St,20,saturday,5,86.0,86.0,40.9,49,28.5
+2,0,towards Wakefield-241 St,21,saturday,5,86.0,86.0,40.9,49,28.5
+2,0,towards Wakefield-241 St,22,saturday,5,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,23,saturday,5,93.5,102.1,40.9,49,26.2
+2,0,towards Wakefield-241 St,24,saturday,3,106.0,106.0,40.9,61,23.1
+2,0,towards Wakefield-241 St,25,saturday,3,106.0,106.0,40.9,61,23.1
+2,0,towards Wakefield-241 St,26,saturday,3,108.0,108.0,40.9,61,22.7
+2,1,towards Flatbush Av-Brooklyn College,3,saturday,3,112.5,112.5,40.9,61,21.8
+2,1,towards Flatbush Av-Brooklyn College,4,saturday,3,107.0,107.8,40.9,61,22.9
+2,1,towards Flatbush Av-Brooklyn College,5,saturday,5,90.0,92.4,40.9,49,27.3
+2,1,towards Flatbush Av-Brooklyn College,6,saturday,7,92.5,93.0,40.9,49,26.5
+2,1,towards Flatbush Av-Brooklyn College,7,saturday,8,92.0,93.2,40.9,49,26.7
+2,1,towards Flatbush Av-Brooklyn College,8,saturday,7,93.0,94.9,40.9,49,26.4
+2,1,towards Flatbush Av-Brooklyn College,9,saturday,8,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,10,saturday,7,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,11,saturday,8,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,12,saturday,7,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,13,saturday,8,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,14,saturday,7,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,15,saturday,8,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,16,saturday,7,95.5,95.5,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,17,saturday,8,93.5,95.5,40.9,49,26.2
+2,1,towards Flatbush Av-Brooklyn College,18,saturday,5,88.5,92.1,40.9,49,27.7
+2,1,towards Flatbush Av-Brooklyn College,19,saturday,5,88.5,88.5,40.9,49,27.7
+2,1,towards Flatbush Av-Brooklyn College,20,saturday,5,88.0,88.5,40.9,49,27.9
+2,1,towards Flatbush Av-Brooklyn College,21,saturday,5,88.0,88.0,40.9,49,27.9
+2,1,towards Flatbush Av-Brooklyn College,22,saturday,5,96.0,96.0,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,23,saturday,4,102.2,107.4,40.9,55,24.0
+2,1,towards Flatbush Av-Brooklyn College,24,saturday,3,112.5,112.5,40.9,61,21.8
+2,1,towards Flatbush Av-Brooklyn College,25,saturday,3,112.5,112.5,40.9,61,21.8
+2,1,towards Flatbush Av-Brooklyn College,26,saturday,3,112.5,112.5,40.9,61,21.8
+3,0,towards Harlem-148 St,3,saturday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,4,saturday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,5,saturday,3,23.0,23.8,10.6,10,27.7
+3,0,towards Harlem-148 St,6,saturday,7,61.5,61.9,29.2,34,28.5
+3,0,towards Harlem-148 St,7,saturday,5,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,8,saturday,5,64.0,67.0,29.2,34,27.4
+3,0,towards Harlem-148 St,9,saturday,6,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,10,saturday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,11,saturday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,12,saturday,6,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,13,saturday,6,63.8,64.0,29.2,34,27.5
+3,0,towards Harlem-148 St,14,saturday,6,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,15,saturday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,16,saturday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,17,saturday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,18,saturday,6,63.8,65.0,29.2,34,27.5
+3,0,towards Harlem-148 St,19,saturday,6,62.0,63.0,29.2,34,28.3
+3,0,towards Harlem-148 St,20,saturday,6,62.0,62.5,29.2,34,28.3
+3,0,towards Harlem-148 St,21,saturday,5,62.0,63.6,29.2,34,28.3
+3,0,towards Harlem-148 St,22,saturday,5,66.0,66.6,29.2,34,26.6
+3,0,towards Harlem-148 St,23,saturday,2,64.5,64.5,29.2,34,27.2
+3,0,towards Harlem-148 St,24,saturday,2,26.0,26.8,10.6,10,24.5
+3,0,towards Harlem-148 St,25,saturday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,26,saturday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,3,saturday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,4,saturday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,5,saturday,4,60.5,61.6,29.2,34,29.0
+3,1,towards New Lots Av,6,saturday,5,61.5,64.0,29.2,34,28.5
+3,1,towards New Lots Av,7,saturday,5,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,8,saturday,5,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,9,saturday,5,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,10,saturday,6,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,11,saturday,6,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,12,saturday,6,63.8,64.0,29.2,34,27.5
+3,1,towards New Lots Av,13,saturday,6,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,14,saturday,6,63.8,64.0,29.2,34,27.5
+3,1,towards New Lots Av,15,saturday,6,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,16,saturday,6,64.0,64.0,29.2,34,27.4
+3,1,towards New Lots Av,17,saturday,6,63.5,64.0,29.2,34,27.6
+3,1,towards New Lots Av,18,saturday,6,62.5,63.5,29.2,34,28.1
+3,1,towards New Lots Av,19,saturday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,20,saturday,6,63.5,63.5,29.2,34,27.6
+3,1,towards New Lots Av,21,saturday,6,63.5,63.5,29.2,34,27.6
+3,1,towards New Lots Av,22,saturday,3,61.5,61.5,29.2,34,28.5
+3,1,towards New Lots Av,23,saturday,3,21.0,52.6,10.6,10,30.3
+3,1,towards New Lots Av,24,saturday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,25,saturday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,26,saturday,3,25.0,25.0,10.6,10,25.5
+4,0,towards Woodlawn,3,saturday,3,94.0,94.0,36.8,54,23.5
+4,0,towards Woodlawn,4,saturday,3,90.0,91.6,36.8,54,24.6
+4,0,towards Woodlawn,5,saturday,3,86.0,86.0,36.8,54,25.7
+4,0,towards Woodlawn,6,saturday,4,67.0,74.9,34.6,32,30.9
+4,0,towards Woodlawn,7,saturday,7,61.5,61.5,32.3,28,31.5
+4,0,towards Woodlawn,8,saturday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,9,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,10,saturday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,11,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,12,saturday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,13,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,14,saturday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,15,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,16,saturday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,17,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,18,saturday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,19,saturday,7,60.5,62.5,32.3,28,32.0
+4,0,towards Woodlawn,20,saturday,5,60.5,60.5,32.3,28,32.0
+4,0,towards Woodlawn,21,saturday,5,60.5,60.5,32.3,28,32.0
+4,0,towards Woodlawn,22,saturday,5,66.5,68.5,32.3,28,29.1
+4,0,towards Woodlawn,23,saturday,6,81.5,81.5,36.8,37,27.1
+4,0,towards Woodlawn,24,saturday,4,83.5,90.9,36.8,40,26.5
+4,0,towards Woodlawn,25,saturday,3,94.0,94.0,36.8,54,23.5
+4,0,towards Woodlawn,26,saturday,3,94.0,94.0,36.8,54,23.5
+4,1,towards Crown Hts-Utica Av,3,saturday,3,90.5,92.1,36.8,54,24.4
+4,1,towards Crown Hts-Utica Av,4,saturday,3,86.5,86.5,36.8,54,25.6
+4,1,towards Crown Hts-Utica Av,5,saturday,4,61.5,68.5,32.3,28,31.5
+4,1,towards Crown Hts-Utica Av,6,saturday,7,62.0,63.7,32.3,28,31.2
+4,1,towards Crown Hts-Utica Av,7,saturday,8,62.5,64.2,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,8,saturday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,9,saturday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,10,saturday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,11,saturday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,12,saturday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,13,saturday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,14,saturday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,15,saturday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,16,saturday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,17,saturday,8,62.5,64.2,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,18,saturday,7,63.0,63.7,32.3,28,30.7
+4,1,towards Crown Hts-Utica Av,19,saturday,5,63.0,63.0,32.3,28,30.7
+4,1,towards Crown Hts-Utica Av,20,saturday,5,63.0,64.5,32.3,28,30.7
+4,1,towards Crown Hts-Utica Av,21,saturday,5,64.5,64.5,32.3,33,30.0
+4,1,towards Crown Hts-Utica Av,22,saturday,5,77.0,77.0,36.8,40,28.7
+4,1,towards Crown Hts-Utica Av,23,saturday,4,81.0,83.0,36.8,40,27.3
+4,1,towards Crown Hts-Utica Av,24,saturday,4,94.5,94.5,36.8,54,23.4
+4,1,towards Crown Hts-Utica Av,25,saturday,3,94.5,94.5,36.8,54,23.4
+4,1,towards Crown Hts-Utica Av,26,saturday,3,94.5,94.5,36.8,54,23.4
+5,0,towards Eastchester-Dyre Av,3,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,4,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,5,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,6,saturday,4,12.0,41.4,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,7,saturday,7,54.0,54.5,27.5,25,30.5
+5,0,towards Eastchester-Dyre Av,8,saturday,6,54.5,57.2,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,9,saturday,6,55.5,56.5,27.5,25,29.7
+5,0,towards Eastchester-Dyre Av,10,saturday,6,54.5,56.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,11,saturday,6,54.5,55.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,12,saturday,7,54.5,56.9,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,13,saturday,7,55.5,57.9,27.5,25,29.7
+5,0,towards Eastchester-Dyre Av,14,saturday,5,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,15,saturday,6,55.0,56.5,27.5,25,30.0
+5,0,towards Eastchester-Dyre Av,16,saturday,6,56.5,58.5,27.5,25,29.2
+5,0,towards Eastchester-Dyre Av,17,saturday,6,55.5,56.5,27.5,25,29.7
+5,0,towards Eastchester-Dyre Av,18,saturday,6,56.5,56.5,27.5,25,29.2
+5,0,towards Eastchester-Dyre Av,19,saturday,6,55.8,56.2,27.5,25,29.6
+5,0,towards Eastchester-Dyre Av,20,saturday,6,54.0,54.0,27.5,25,30.5
+5,0,towards Eastchester-Dyre Av,21,saturday,5,53.5,53.5,27.5,25,30.8
+5,0,towards Eastchester-Dyre Av,22,saturday,4,53.5,53.5,27.5,25,30.8
+5,0,towards Eastchester-Dyre Av,23,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,24,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,25,saturday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,26,saturday,3,12.0,12.0,6.3,6,31.6
+5,1,towards Bowling Green,3,saturday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,4,saturday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,5,saturday,5,11.0,54.0,6.3,6,34.5
+5,1,towards Bowling Green,6,saturday,6,54.0,54.0,27.5,25,30.5
+5,1,towards Bowling Green,7,saturday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,8,saturday,7,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,9,saturday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,10,saturday,7,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,11,saturday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,12,saturday,7,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,13,saturday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,14,saturday,7,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,15,saturday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,16,saturday,7,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,17,saturday,6,54.0,54.5,27.5,25,30.5
+5,1,towards Bowling Green,18,saturday,7,54.0,54.0,27.5,25,30.5
+5,1,towards Bowling Green,19,saturday,5,54.0,54.0,27.5,25,30.5
+5,1,towards Bowling Green,20,saturday,5,53.5,54.0,27.5,25,30.8
+5,1,towards Bowling Green,21,saturday,6,32.2,53.5,16.9,16,31.4
+5,1,towards Bowling Green,22,saturday,5,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,23,saturday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,24,saturday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,25,saturday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,26,saturday,3,11.0,11.0,6.3,6,34.5
+6,0,towards Pelham Bay Park,3,saturday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,4,saturday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,5,saturday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,6,saturday,4,57.0,57.4,24.1,38,25.4
+6,0,towards Pelham Bay Park,7,saturday,8,57.5,58.0,24.1,38,25.1
+6,0,towards Pelham Bay Park,8,saturday,7,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,9,saturday,8,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,10,saturday,9,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,11,saturday,10,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,12,saturday,10,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,13,saturday,10,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,14,saturday,10,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,15,saturday,10,58.0,58.5,24.1,38,24.9
+6,0,towards Pelham Bay Park,16,saturday,10,58.5,58.5,24.1,38,24.7
+6,0,towards Pelham Bay Park,17,saturday,10,59.5,59.5,24.1,38,24.3
+6,0,towards Pelham Bay Park,18,saturday,10,57.5,59.5,24.1,38,25.1
+6,0,towards Pelham Bay Park,19,saturday,10,57.5,57.5,24.1,38,25.1
+6,0,towards Pelham Bay Park,20,saturday,7,57.0,57.6,24.1,38,25.4
+6,0,towards Pelham Bay Park,21,saturday,8,57.0,57.4,24.1,38,25.4
+6,0,towards Pelham Bay Park,22,saturday,7,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,23,saturday,6,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,24,saturday,5,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,25,saturday,4,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,26,saturday,3,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,3,saturday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,4,saturday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,5,saturday,5,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,6,saturday,7,58.0,58.2,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,7,saturday,8,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,8,saturday,7,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,9,saturday,9,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,10,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,11,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,12,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,13,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,14,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,15,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,16,saturday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,17,saturday,10,59.5,59.5,24.1,38,24.3
+6,1,towards Brooklyn Bridge-City Hall,18,saturday,10,58.5,59.5,24.1,38,24.7
+6,1,towards Brooklyn Bridge-City Hall,19,saturday,8,58.0,58.5,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,20,saturday,7,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,21,saturday,7,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,22,saturday,6,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,23,saturday,5,57.5,57.5,24.1,38,25.1
+6,1,towards Brooklyn Bridge-City Hall,24,saturday,4,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,25,saturday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,26,saturday,3,58.0,58.0,24.1,38,24.9
+7,0,towards Flushing-Main St,3,saturday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,4,saturday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,5,saturday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,6,saturday,8,36.0,36.5,16.5,20,27.6
+7,0,towards Flushing-Main St,7,saturday,12,38.5,38.5,16.5,20,25.8
+7,0,towards Flushing-Main St,8,saturday,12,38.5,38.5,16.5,20,25.8
+7,0,towards Flushing-Main St,9,saturday,12,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,10,saturday,10,38.0,38.0,16.5,20,26.1
+7,0,towards Flushing-Main St,11,saturday,10,38.0,38.0,16.5,20,26.1
+7,0,towards Flushing-Main St,12,saturday,10,38.0,38.0,16.5,20,26.1
+7,0,towards Flushing-Main St,13,saturday,11,38.0,38.5,16.5,20,26.1
+7,0,towards Flushing-Main St,14,saturday,12,37.5,38.5,16.5,20,26.5
+7,0,towards Flushing-Main St,15,saturday,14,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,16,saturday,15,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,17,saturday,15,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,18,saturday,15,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,19,saturday,15,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,20,saturday,10,36.5,37.5,16.5,20,27.2
+7,0,towards Flushing-Main St,21,saturday,8,36.5,36.5,16.5,20,27.2
+7,0,towards Flushing-Main St,22,saturday,7,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,23,saturday,8,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,24,saturday,5,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,25,saturday,4,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,26,saturday,3,35.5,35.5,16.5,20,28.0
+7,1,towards 34 St-Hudson Yards,3,saturday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,4,saturday,4,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,5,saturday,5,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,6,saturday,11,36.5,37.0,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,7,saturday,12,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,8,saturday,12,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,9,saturday,11,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,10,saturday,10,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,11,saturday,10,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,12,saturday,10,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,13,saturday,11,37.0,38.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,14,saturday,12,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,15,saturday,15,38.5,38.5,16.5,22,25.8
+7,1,towards 34 St-Hudson Yards,16,saturday,15,38.5,38.5,16.5,22,25.8
+7,1,towards 34 St-Hudson Yards,17,saturday,15,38.5,38.5,16.5,22,25.8
+7,1,towards 34 St-Hudson Yards,18,saturday,15,36.5,38.3,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,19,saturday,13,36.0,36.5,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,20,saturday,10,36.0,36.1,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,21,saturday,8,35.5,36.0,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,22,saturday,7,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,23,saturday,7,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,24,saturday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,25,saturday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,26,saturday,3,35.5,35.5,16.5,22,28.0
+A,0,towards Inwood-207 St,3,saturday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,4,saturday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,5,saturday,7,76.5,103.1,37.9,30,29.7
+A,0,towards Inwood-207 St,6,saturday,5,101.5,101.5,51.8,37,30.6
+A,0,towards Inwood-207 St,7,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,8,saturday,6,90.2,101.5,44.9,34,29.8
+A,0,towards Inwood-207 St,9,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,10,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,11,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,12,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,13,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,14,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,15,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,16,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,17,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,18,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,19,saturday,6,90.8,101.5,44.9,34,29.7
+A,0,towards Inwood-207 St,20,saturday,6,89.0,99.8,44.9,34,30.2
+A,0,towards Inwood-207 St,21,saturday,6,87.2,98.0,44.9,34,30.8
+A,0,towards Inwood-207 St,22,saturday,5,88.0,107.0,37.9,52,25.8
+A,0,towards Inwood-207 St,23,saturday,6,97.5,107.0,44.9,56,27.6
+A,0,towards Inwood-207 St,24,saturday,5,107.0,107.0,51.8,59,29.1
+A,0,towards Inwood-207 St,25,saturday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,26,saturday,6,59.0,107.0,28.4,34,28.8
+A,1,towards Far Rockaway-Mott Av,3,saturday,6,61.2,111.5,28.4,33,27.8
+A,1,towards Far Rockaway-Mott Av,4,saturday,6,61.2,111.5,28.4,33,27.8
+A,1,towards Far Rockaway-Mott Av,5,saturday,6,54.5,106.0,28.4,22,31.2
+A,1,towards Far Rockaway-Mott Av,6,saturday,10,76.5,96.5,37.9,30,29.7
+A,1,towards Far Rockaway-Mott Av,7,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,8,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,9,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,10,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,11,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,12,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,13,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,14,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,15,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,16,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,17,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,18,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,19,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,20,saturday,6,86.5,97.0,44.9,33,31.1
+A,1,towards Far Rockaway-Mott Av,21,saturday,6,87.5,98.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,22,saturday,5,110.0,110.0,51.8,58,28.3
+A,1,towards Far Rockaway-Mott Av,23,saturday,5,106.0,110.0,51.8,58,29.3
+A,1,towards Far Rockaway-Mott Av,24,saturday,4,111.5,112.5,51.8,58,27.9
+A,1,towards Far Rockaway-Mott Av,25,saturday,6,61.8,112.5,28.4,33,27.6
+A,1,towards Far Rockaway-Mott Av,26,saturday,6,61.8,112.5,28.4,33,27.6
+C,0,towards 168 St,5,saturday,1,68.0,68.0,29.9,40,26.4
+C,0,towards 168 St,6,saturday,3,67.5,68.7,29.9,40,26.6
+C,0,towards 168 St,7,saturday,5,69.0,69.3,29.9,40,26.0
+C,0,towards 168 St,8,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,9,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,10,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,11,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,12,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,13,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,14,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,15,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,16,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,17,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,18,saturday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,19,saturday,5,68.0,68.0,29.9,40,26.4
+C,0,towards 168 St,20,saturday,5,67.5,67.8,29.9,40,26.6
+C,0,towards 168 St,21,saturday,5,67.5,67.5,29.9,40,26.6
+C,0,towards 168 St,22,saturday,2,68.2,68.8,29.9,40,26.3
+C,1,towards Euclid Av,5,saturday,2,68.5,68.9,29.9,40,26.2
+C,1,towards Euclid Av,6,saturday,3,69.0,69.4,29.9,40,26.0
+C,1,towards Euclid Av,7,saturday,5,68.0,68.6,29.9,40,26.4
+C,1,towards Euclid Av,8,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,9,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,10,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,11,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,12,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,13,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,14,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,15,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,16,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,17,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,18,saturday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,19,saturday,5,67.5,67.5,29.9,40,26.6
+C,1,towards Euclid Av,20,saturday,5,67.5,67.5,29.9,40,26.6
+C,1,towards Euclid Av,21,saturday,5,67.5,67.5,29.9,40,26.6
+C,1,towards Euclid Av,22,saturday,1,67.5,67.5,29.9,40,26.6
+D,0,towards Norwood-205 St,3,saturday,3,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,4,saturday,3,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,5,saturday,3,97.5,99.5,41.3,41,25.4
+D,0,towards Norwood-205 St,6,saturday,4,93.0,93.4,41.3,36,26.6
+D,0,towards Norwood-205 St,7,saturday,5,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,8,saturday,5,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,9,saturday,6,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,10,saturday,4,93.2,94.2,41.3,36,26.6
+D,0,towards Norwood-205 St,11,saturday,6,93.0,93.8,41.3,36,26.6
+D,0,towards Norwood-205 St,12,saturday,4,93.2,94.2,41.3,36,26.6
+D,0,towards Norwood-205 St,13,saturday,6,93.0,93.8,41.3,36,26.6
+D,0,towards Norwood-205 St,14,saturday,4,93.2,94.2,41.3,36,26.6
+D,0,towards Norwood-205 St,15,saturday,6,93.0,93.8,41.3,36,26.6
+D,0,towards Norwood-205 St,16,saturday,4,93.2,94.2,41.3,36,26.6
+D,0,towards Norwood-205 St,17,saturday,5,93.0,93.8,41.3,36,26.6
+D,0,towards Norwood-205 St,18,saturday,5,94.0,94.0,41.3,36,26.3
+D,0,towards Norwood-205 St,19,saturday,6,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,20,saturday,5,93.0,93.5,41.3,36,26.6
+D,0,towards Norwood-205 St,21,saturday,4,93.0,93.4,41.3,36,26.6
+D,0,towards Norwood-205 St,22,saturday,5,93.0,94.1,41.3,36,26.6
+D,0,towards Norwood-205 St,23,saturday,5,93.0,93.8,41.3,41,26.6
+D,0,towards Norwood-205 St,24,saturday,4,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,25,saturday,3,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,26,saturday,3,96.0,96.0,41.3,41,25.8
+D,1,towards Coney Island-Stillwell Av,3,saturday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,4,saturday,3,100.5,100.9,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,5,saturday,3,96.5,96.9,41.3,41,25.7
+D,1,towards Coney Island-Stillwell Av,6,saturday,5,96.5,97.9,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,7,saturday,5,97.0,97.9,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,8,saturday,5,97.0,97.9,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,9,saturday,5,96.0,97.0,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,10,saturday,5,97.0,97.6,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,11,saturday,5,96.0,97.6,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,12,saturday,5,97.0,98.0,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,13,saturday,5,96.0,97.6,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,14,saturday,5,97.0,98.0,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,15,saturday,5,96.0,97.6,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,16,saturday,5,97.0,98.0,41.3,36,25.5
+D,1,towards Coney Island-Stillwell Av,17,saturday,5,96.0,97.6,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,18,saturday,5,96.0,98.0,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,19,saturday,5,96.0,96.6,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,20,saturday,5,96.0,97.4,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,21,saturday,5,95.5,96.5,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,22,saturday,5,95.0,98.4,41.3,36,26.1
+D,1,towards Coney Island-Stillwell Av,23,saturday,5,98.5,99.4,41.3,41,25.1
+D,1,towards Coney Island-Stillwell Av,24,saturday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,25,saturday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,26,saturday,3,100.5,100.5,41.3,41,24.6
+E,0,towards Jamaica Center-York College,3,saturday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,4,saturday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,5,saturday,3,59.5,59.5,25.4,32,25.6
+E,0,towards Jamaica Center-York College,6,saturday,4,56.5,57.0,24.9,27,26.4
+E,0,towards Jamaica Center-York College,7,saturday,5,54.5,55.1,24.9,22,27.4
+E,0,towards Jamaica Center-York College,8,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,9,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,10,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,11,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,12,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,13,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,14,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,15,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,16,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,17,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,18,saturday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,19,saturday,5,54.5,55.1,24.9,22,27.4
+E,0,towards Jamaica Center-York College,20,saturday,5,53.5,53.5,24.9,22,27.9
+E,0,towards Jamaica Center-York College,21,saturday,5,57.0,60.0,24.9,22,26.2
+E,0,towards Jamaica Center-York College,22,saturday,5,60.0,60.0,25.4,32,25.4
+E,0,towards Jamaica Center-York College,23,saturday,4,60.0,60.0,25.4,32,25.4
+E,0,towards Jamaica Center-York College,24,saturday,5,61.0,61.0,25.4,32,25.0
+E,0,towards Jamaica Center-York College,25,saturday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,26,saturday,3,60.5,60.5,25.4,32,25.2
+E,1,towards World Trade Center,3,saturday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,4,saturday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,5,saturday,3,52.0,55.6,24.9,22,28.7
+E,1,towards World Trade Center,6,saturday,5,50.0,50.6,24.9,22,29.9
+E,1,towards World Trade Center,7,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,8,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,9,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,10,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,11,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,12,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,13,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,14,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,15,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,16,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,17,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,18,saturday,5,51.0,51.0,24.9,22,29.3
+E,1,towards World Trade Center,19,saturday,5,50.5,50.5,24.9,22,29.6
+E,1,towards World Trade Center,20,saturday,5,49.5,50.1,24.9,22,30.2
+E,1,towards World Trade Center,21,saturday,5,48.5,49.0,24.9,22,30.8
+E,1,towards World Trade Center,22,saturday,5,56.0,56.0,25.4,32,27.2
+E,1,towards World Trade Center,23,saturday,5,55.5,56.3,25.4,32,27.5
+E,1,towards World Trade Center,24,saturday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,25,saturday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,26,saturday,3,57.5,57.5,25.4,32,26.5
+F,0,towards Jamaica-179 St,3,saturday,3,104.0,104.0,44.3,55,25.6
+F,0,towards Jamaica-179 St,4,saturday,3,99.0,99.0,44.3,55,26.8
+F,0,towards Jamaica-179 St,5,saturday,4,96.0,98.2,43.8,50,27.4
+F,0,towards Jamaica-179 St,6,saturday,4,96.0,97.2,43.8,45,27.4
+F,0,towards Jamaica-179 St,7,saturday,5,95.5,96.7,43.8,45,27.5
+F,0,towards Jamaica-179 St,8,saturday,5,95.5,96.7,43.8,45,27.5
+F,0,towards Jamaica-179 St,9,saturday,5,95.5,96.1,43.8,45,27.5
+F,0,towards Jamaica-179 St,10,saturday,6,96.0,96.5,43.8,45,27.4
+F,0,towards Jamaica-179 St,11,saturday,4,95.5,96.2,43.8,45,27.5
+F,0,towards Jamaica-179 St,12,saturday,6,96.0,96.5,43.8,45,27.4
+F,0,towards Jamaica-179 St,13,saturday,4,95.5,96.2,43.8,45,27.5
+F,0,towards Jamaica-179 St,14,saturday,6,96.0,96.5,43.8,45,27.4
+F,0,towards Jamaica-179 St,15,saturday,4,95.5,96.2,43.8,45,27.5
+F,0,towards Jamaica-179 St,16,saturday,6,96.0,96.5,43.8,45,27.4
+F,0,towards Jamaica-179 St,17,saturday,4,95.5,96.2,43.8,45,27.5
+F,0,towards Jamaica-179 St,18,saturday,5,95.5,96.5,43.8,45,27.5
+F,0,towards Jamaica-179 St,19,saturday,5,94.0,95.4,43.8,45,28.0
+F,0,towards Jamaica-179 St,20,saturday,5,94.0,94.0,43.8,45,28.0
+F,0,towards Jamaica-179 St,21,saturday,5,100.5,100.5,44.3,55,26.4
+F,0,towards Jamaica-179 St,22,saturday,5,100.5,101.1,44.3,55,26.4
+F,0,towards Jamaica-179 St,23,saturday,5,100.0,100.3,44.3,55,26.6
+F,0,towards Jamaica-179 St,24,saturday,3,104.0,104.0,44.3,55,25.6
+F,0,towards Jamaica-179 St,25,saturday,3,104.0,104.0,44.3,55,25.6
+F,0,towards Jamaica-179 St,26,saturday,3,104.0,104.0,44.3,55,25.6
+F,1,towards Coney Island-Stillwell Av,3,saturday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,4,saturday,3,100.5,104.9,44.3,55,26.4
+F,1,towards Coney Island-Stillwell Av,5,saturday,4,95.8,96.8,43.8,45,27.4
+F,1,towards Coney Island-Stillwell Av,6,saturday,5,98.5,100.0,43.8,45,26.7
+F,1,towards Coney Island-Stillwell Av,7,saturday,5,97.5,99.4,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,8,saturday,5,97.5,99.4,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,9,saturday,5,97.5,99.4,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,10,saturday,5,99.5,100.5,43.8,45,26.4
+F,1,towards Coney Island-Stillwell Av,11,saturday,5,98.5,99.1,43.8,45,26.7
+F,1,towards Coney Island-Stillwell Av,12,saturday,5,98.5,98.5,43.8,45,26.7
+F,1,towards Coney Island-Stillwell Av,13,saturday,5,97.5,98.5,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,14,saturday,5,98.5,98.5,43.8,45,26.7
+F,1,towards Coney Island-Stillwell Av,15,saturday,5,97.5,98.5,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,16,saturday,5,98.5,98.5,43.8,45,26.7
+F,1,towards Coney Island-Stillwell Av,17,saturday,5,97.5,98.5,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,18,saturday,5,97.5,98.5,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,19,saturday,5,96.5,98.1,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,20,saturday,4,98.0,98.5,43.8,45,26.8
+F,1,towards Coney Island-Stillwell Av,21,saturday,5,97.5,97.5,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,22,saturday,6,101.0,103.0,44.0,50,26.2
+F,1,towards Coney Island-Stillwell Av,23,saturday,4,104.2,107.0,44.3,55,25.5
+F,1,towards Coney Island-Stillwell Av,24,saturday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,25,saturday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,26,saturday,3,106.0,106.0,44.3,55,25.1
+G,0,towards Court Sq,3,saturday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,4,saturday,4,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,5,saturday,4,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,6,saturday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,7,saturday,6,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,8,saturday,6,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,9,saturday,6,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,10,saturday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,11,saturday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,12,saturday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,13,saturday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,14,saturday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,15,saturday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,16,saturday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,17,saturday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,18,saturday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,19,saturday,6,35.8,36.0,16.9,21,28.4
+G,0,towards Court Sq,20,saturday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,21,saturday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,22,saturday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,23,saturday,3,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,24,saturday,3,34.5,34.9,16.9,21,29.4
+G,0,towards Court Sq,25,saturday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,26,saturday,3,34.5,34.5,16.9,21,29.4
+G,1,towards Church Av,3,saturday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,4,saturday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,5,saturday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,6,saturday,4,33.5,34.6,16.9,21,30.3
+G,1,towards Church Av,7,saturday,6,35.0,35.0,16.9,21,29.0
+G,1,towards Church Av,8,saturday,6,35.0,35.0,16.9,21,29.0
+G,1,towards Church Av,9,saturday,6,35.0,35.0,16.9,21,29.0
+G,1,towards Church Av,10,saturday,7,35.0,35.0,16.9,21,29.0
+G,1,towards Church Av,11,saturday,7,35.0,35.0,16.9,21,29.0
+G,1,towards Church Av,12,saturday,8,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,13,saturday,7,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,14,saturday,8,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,15,saturday,7,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,16,saturday,8,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,17,saturday,7,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,18,saturday,8,35.0,37.0,16.9,21,29.0
+G,1,towards Church Av,19,saturday,6,35.0,36.0,16.9,21,29.0
+G,1,towards Church Av,20,saturday,6,34.2,36.5,16.9,21,29.6
+G,1,towards Church Av,21,saturday,5,34.0,34.3,16.9,21,29.8
+G,1,towards Church Av,22,saturday,5,34.0,34.3,16.9,21,29.8
+G,1,towards Church Av,23,saturday,4,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,24,saturday,4,33.0,33.7,16.9,21,30.7
+G,1,towards Church Av,25,saturday,3,33.0,33.4,16.9,21,30.7
+G,1,towards Church Av,26,saturday,3,33.5,33.5,16.9,21,30.3
+J,0,towards Jamaica Center-York College,3,saturday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,4,saturday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,5,saturday,3,52.0,53.6,21.4,30,24.7
+J,0,towards Jamaica Center-York College,6,saturday,4,53.5,54.8,21.4,30,24.0
+J,0,towards Jamaica Center-York College,7,saturday,5,55.0,55.3,21.4,30,23.3
+J,0,towards Jamaica Center-York College,8,saturday,6,56.5,57.2,21.4,30,22.7
+J,0,towards Jamaica Center-York College,9,saturday,6,56.5,57.0,21.4,30,22.7
+J,0,towards Jamaica Center-York College,10,saturday,7,56.5,57.3,21.4,30,22.7
+J,0,towards Jamaica Center-York College,11,saturday,7,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,12,saturday,8,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,13,saturday,7,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,14,saturday,8,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,15,saturday,7,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,16,saturday,8,56.5,56.5,21.4,30,22.7
+J,0,towards Jamaica Center-York College,17,saturday,7,56.5,56.7,21.4,30,22.7
+J,0,towards Jamaica Center-York College,18,saturday,7,56.5,57.3,21.4,30,22.7
+J,0,towards Jamaica Center-York College,19,saturday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,20,saturday,5,54.5,55.0,21.4,30,23.6
+J,0,towards Jamaica Center-York College,21,saturday,5,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,22,saturday,4,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,23,saturday,4,52.2,53.9,21.4,30,24.6
+J,0,towards Jamaica Center-York College,24,saturday,4,52.0,52.0,21.4,30,24.7
+J,0,towards Jamaica Center-York College,25,saturday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,26,saturday,3,54.0,54.0,21.4,30,23.8
+J,1,towards Broad St,3,saturday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,4,saturday,3,51.5,53.1,21.4,30,24.9
+J,1,towards Broad St,5,saturday,5,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,6,saturday,5,51.5,51.8,21.4,30,24.9
+J,1,towards Broad St,7,saturday,6,53.0,53.2,21.4,30,24.2
+J,1,towards Broad St,8,saturday,6,53.0,55.2,21.4,30,24.2
+J,1,towards Broad St,9,saturday,7,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,10,saturday,7,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,11,saturday,8,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,12,saturday,7,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,13,saturday,8,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,14,saturday,7,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,15,saturday,8,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,16,saturday,7,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,17,saturday,7,53.0,53.6,21.4,30,24.2
+J,1,towards Broad St,18,saturday,6,53.0,55.2,21.4,30,24.2
+J,1,towards Broad St,19,saturday,5,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,20,saturday,4,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,21,saturday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,22,saturday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,23,saturday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,24,saturday,3,51.5,53.1,21.4,30,24.9
+J,1,towards Broad St,25,saturday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,26,saturday,3,53.5,53.5,21.4,30,24.0
+L,0,towards 8 Av,3,saturday,3,41.0,41.4,16.3,24,23.8
+L,0,towards 8 Av,4,saturday,4,39.0,40.0,16.3,24,25.1
+L,0,towards 8 Av,5,saturday,5,36.5,36.5,16.3,24,26.8
+L,0,towards 8 Av,6,saturday,7,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,7,saturday,9,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,8,saturday,11,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,9,saturday,12,36.5,36.5,16.3,24,26.8
+L,0,towards 8 Av,10,saturday,13,36.5,37.4,16.3,24,26.8
+L,0,towards 8 Av,11,saturday,14,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,12,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,13,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,14,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,15,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,16,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,17,saturday,15,37.5,37.5,16.3,24,26.1
+L,0,towards 8 Av,18,saturday,15,37.0,37.5,16.3,24,26.4
+L,0,towards 8 Av,19,saturday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,20,saturday,13,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,21,saturday,12,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,22,saturday,9,38.5,40.0,16.3,24,25.4
+L,0,towards 8 Av,23,saturday,7,40.0,40.7,16.3,24,24.4
+L,0,towards 8 Av,24,saturday,4,41.0,42.0,16.3,24,23.8
+L,0,towards 8 Av,25,saturday,3,42.5,42.5,16.3,24,23.0
+L,0,towards 8 Av,26,saturday,3,42.0,42.4,16.3,24,23.3
+L,1,towards Canarsie-Rockaway Pkwy,3,saturday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,4,saturday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,5,saturday,3,37.0,39.4,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,6,saturday,6,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,7,saturday,8,36.5,37.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,8,saturday,9,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,9,saturday,12,37.0,37.4,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,10,saturday,13,37.5,39.1,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,11,saturday,13,39.0,39.5,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,12,saturday,14,38.5,39.8,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,13,saturday,15,38.5,38.5,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,14,saturday,15,38.5,38.5,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,15,saturday,15,38.5,38.5,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,16,saturday,15,38.5,38.5,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,17,saturday,15,38.5,39.0,16.3,24,25.4
+L,1,towards Canarsie-Rockaway Pkwy,18,saturday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,19,saturday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,20,saturday,15,37.0,37.0,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,21,saturday,12,37.2,37.5,16.3,24,26.2
+L,1,towards Canarsie-Rockaway Pkwy,22,saturday,11,37.5,40.0,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,23,saturday,9,40.0,40.5,16.3,24,24.4
+L,1,towards Canarsie-Rockaway Pkwy,24,saturday,6,40.5,40.5,16.3,24,24.1
+L,1,towards Canarsie-Rockaway Pkwy,25,saturday,4,41.0,41.5,16.3,24,23.8
+L,1,towards Canarsie-Rockaway Pkwy,26,saturday,3,41.5,41.5,16.3,24,23.6
+M,0,towards Delancey St-Essex St,3,saturday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,4,saturday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,5,saturday,4,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,6,saturday,8,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,7,saturday,5,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,8,saturday,6,27.5,28.8,9.5,13,20.8
+M,0,towards Delancey St-Essex St,9,saturday,8,27.8,28.0,9.5,13,20.6
+M,0,towards Delancey St-Essex St,10,saturday,7,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,11,saturday,8,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,12,saturday,7,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,13,saturday,8,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,14,saturday,7,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,15,saturday,8,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,16,saturday,7,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,17,saturday,8,28.0,28.0,9.5,13,20.4
+M,0,towards Delancey St-Essex St,18,saturday,7,27.5,27.7,9.5,13,20.8
+M,0,towards Delancey St-Essex St,19,saturday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,20,saturday,5,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,21,saturday,4,27.8,28.0,9.5,13,20.6
+M,0,towards Delancey St-Essex St,22,saturday,4,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,23,saturday,4,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,24,saturday,4,12.5,13.0,4.5,8,21.7
+M,0,towards Delancey St-Essex St,25,saturday,3,12.0,12.0,4.5,8,22.6
+M,0,towards Delancey St-Essex St,26,saturday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,3,saturday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,4,saturday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,5,saturday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,6,saturday,7,13.0,27.5,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,7,saturday,5,27.5,28.4,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,8,saturday,6,27.5,28.0,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,9,saturday,7,27.5,28.9,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,10,saturday,7,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,11,saturday,8,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,12,saturday,7,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,13,saturday,8,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,14,saturday,7,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,15,saturday,8,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,16,saturday,7,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,17,saturday,8,27.5,28.0,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,18,saturday,7,28.5,29.5,9.5,13,20.1
+M,1,towards Middle Village-Metropolitan Av,19,saturday,7,27.5,28.2,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,20,saturday,5,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,21,saturday,5,27.5,28.1,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,22,saturday,4,28.5,29.5,9.5,13,20.1
+M,1,towards Middle Village-Metropolitan Av,23,saturday,5,13.0,26.7,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,24,saturday,4,12.0,12.0,4.5,8,22.6
+M,1,towards Middle Village-Metropolitan Av,25,saturday,3,12.0,12.0,4.5,8,22.6
+M,1,towards Middle Village-Metropolitan Av,26,saturday,3,13.0,13.0,4.5,8,20.9
+N,0,towards Astoria-Ditmars Blvd,3,saturday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,4,saturday,3,83.5,86.3,34.8,45,25.0
+N,0,towards Astoria-Ditmars Blvd,5,saturday,4,72.5,74.4,32.6,32,27.0
+N,0,towards Astoria-Ditmars Blvd,6,saturday,5,73.5,74.4,32.6,32,26.6
+N,0,towards Astoria-Ditmars Blvd,7,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,8,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,9,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,10,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,11,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,12,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,13,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,14,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,15,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,16,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,17,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,18,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,19,saturday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,20,saturday,5,74.5,74.5,32.6,32,26.3
+N,0,towards Astoria-Ditmars Blvd,21,saturday,5,73.5,74.1,32.6,32,26.6
+N,0,towards Astoria-Ditmars Blvd,22,saturday,6,80.5,83.5,34.8,45,25.9
+N,0,towards Astoria-Ditmars Blvd,23,saturday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,24,saturday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,25,saturday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,26,saturday,3,87.0,87.0,34.8,45,24.0
+N,1,towards Coney Island-Stillwell Av,3,saturday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,4,saturday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,5,saturday,4,74.0,81.5,32.6,34,26.5
+N,1,towards Coney Island-Stillwell Av,6,saturday,4,74.8,75.0,32.6,34,26.2
+N,1,towards Coney Island-Stillwell Av,7,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,8,saturday,5,75.0,75.3,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,9,saturday,5,75.0,75.8,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,10,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,11,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,12,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,13,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,14,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,15,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,16,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,17,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,18,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,19,saturday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,20,saturday,5,74.0,75.0,32.6,32,26.5
+N,1,towards Coney Island-Stillwell Av,21,saturday,5,72.0,73.4,32.6,32,27.2
+N,1,towards Coney Island-Stillwell Av,22,saturday,6,72.8,81.0,32.6,34,26.9
+N,1,towards Coney Island-Stillwell Av,23,saturday,4,81.0,83.1,34.8,45,25.8
+N,1,towards Coney Island-Stillwell Av,24,saturday,3,89.0,89.0,34.8,45,23.4
+N,1,towards Coney Island-Stillwell Av,25,saturday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,26,saturday,3,88.5,88.5,34.8,45,23.6
+Q,0,towards 96 St,3,saturday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,4,saturday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,5,saturday,5,60.5,63.3,28.8,29,28.6
+Q,0,towards 96 St,6,saturday,6,60.2,61.0,28.8,29,28.7
+Q,0,towards 96 St,7,saturday,6,60.5,61.0,28.8,29,28.6
+Q,0,towards 96 St,8,saturday,6,60.5,61.0,28.8,29,28.6
+Q,0,towards 96 St,9,saturday,6,60.5,62.5,28.8,29,28.6
+Q,0,towards 96 St,10,saturday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,11,saturday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,12,saturday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,13,saturday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,14,saturday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,15,saturday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,16,saturday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,17,saturday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,18,saturday,8,62.5,63.5,28.8,29,27.6
+Q,0,towards 96 St,19,saturday,7,62.5,62.9,28.8,29,27.6
+Q,0,towards 96 St,20,saturday,6,59.5,61.5,28.8,29,29.0
+Q,0,towards 96 St,21,saturday,6,59.5,61.0,28.8,29,29.0
+Q,0,towards 96 St,22,saturday,5,59.5,61.0,28.8,29,29.0
+Q,0,towards 96 St,23,saturday,4,65.2,66.0,28.8,34,26.5
+Q,0,towards 96 St,24,saturday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,25,saturday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,26,saturday,3,66.0,66.0,28.8,34,26.2
+Q,1,towards Coney Island-Stillwell Av,3,saturday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,4,saturday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,5,saturday,3,64.5,64.5,28.8,34,26.8
+Q,1,towards Coney Island-Stillwell Av,6,saturday,5,62.0,62.0,28.8,29,27.9
+Q,1,towards Coney Island-Stillwell Av,7,saturday,6,63.0,63.2,28.8,29,27.4
+Q,1,towards Coney Island-Stillwell Av,8,saturday,6,63.5,63.5,28.8,29,27.2
+Q,1,towards Coney Island-Stillwell Av,9,saturday,6,63.5,63.5,28.8,29,27.2
+Q,1,towards Coney Island-Stillwell Av,10,saturday,6,63.5,63.5,28.8,29,27.2
+Q,1,towards Coney Island-Stillwell Av,11,saturday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,12,saturday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,13,saturday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,14,saturday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,15,saturday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,16,saturday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,17,saturday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,18,saturday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,19,saturday,7,64.5,64.5,28.8,29,26.8
+Q,1,towards Coney Island-Stillwell Av,20,saturday,8,64.5,64.5,28.8,29,26.8
+Q,1,towards Coney Island-Stillwell Av,21,saturday,6,63.5,64.5,28.8,29,27.2
+Q,1,towards Coney Island-Stillwell Av,22,saturday,6,62.5,63.5,28.8,29,27.6
+Q,1,towards Coney Island-Stillwell Av,23,saturday,6,64.5,65.2,28.8,34,26.8
+Q,1,towards Coney Island-Stillwell Av,24,saturday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,25,saturday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,26,saturday,3,65.5,65.5,28.8,34,26.4
+R,0,towards Forest Hills-71 Av,3,saturday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,4,saturday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,5,saturday,4,85.5,87.8,34.8,45,24.4
+R,0,towards Forest Hills-71 Av,6,saturday,5,86.0,86.5,34.8,45,24.3
+R,0,towards Forest Hills-71 Av,7,saturday,5,87.0,87.8,34.8,45,24.0
+R,0,towards Forest Hills-71 Av,8,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,9,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,10,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,11,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,12,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,13,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,14,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,15,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,16,saturday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,17,saturday,5,87.5,87.8,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,18,saturday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,19,saturday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,20,saturday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,21,saturday,5,64.0,64.0,25.4,33,23.8
+R,0,towards Forest Hills-71 Av,22,saturday,6,62.5,64.2,25.4,33,24.4
+R,0,towards Forest Hills-71 Av,23,saturday,3,31.5,32.3,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,24,saturday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,25,saturday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,26,saturday,3,31.5,31.5,12.8,17,24.4
+R,1,towards Bay Ridge-95 St,3,saturday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,4,saturday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,5,saturday,7,86.0,87.2,34.8,45,24.3
+R,1,towards Bay Ridge-95 St,6,saturday,5,88.0,88.5,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,7,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,8,saturday,5,89.0,89.3,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,9,saturday,5,89.0,89.3,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,10,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,11,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,12,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,13,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,14,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,15,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,16,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,17,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,18,saturday,5,89.0,89.9,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,19,saturday,5,89.0,90.1,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,20,saturday,5,89.0,89.5,34.8,45,23.4
+R,1,towards Bay Ridge-95 St,21,saturday,5,88.0,88.0,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,22,saturday,4,83.8,86.4,34.8,45,24.9
+R,1,towards Bay Ridge-95 St,23,saturday,2,33.5,33.5,12.8,17,23.0
+R,1,towards Bay Ridge-95 St,24,saturday,3,35.0,36.6,12.8,17,22.0
+R,1,towards Bay Ridge-95 St,25,saturday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,26,saturday,3,37.0,37.0,12.8,17,20.8
+S,0,towards Times Sq-42 St,3,saturday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,4,saturday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,5,saturday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,6,saturday,14,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,7,saturday,20,4.2,9.0,1.4,3,20.3
+S,0,towards Times Sq-42 St,8,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,9,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,10,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,11,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,12,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,13,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,14,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,15,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,16,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,17,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,18,saturday,22,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,19,saturday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,20,saturday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,21,saturday,14,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,22,saturday,13,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,23,saturday,11,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,24,saturday,6,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,25,saturday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,26,saturday,6,8.0,9.0,3.4,4,25.2
+S,1,towards Grand Central-42 St,3,saturday,6,7.2,8.0,3.4,4,27.8
+S,1,towards Grand Central-42 St,4,saturday,6,7.2,8.0,3.4,4,27.8
+S,1,towards Grand Central-42 St,5,saturday,6,7.2,8.0,3.4,4,27.8
+S,1,towards Grand Central-42 St,6,saturday,14,6.5,8.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,7,saturday,19,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,8,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,9,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,10,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,11,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,12,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,13,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,14,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,15,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,16,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,17,saturday,23,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,18,saturday,22,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,19,saturday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,20,saturday,15,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,21,saturday,14,6.5,8.4,2.2,4,20.2
+S,1,towards Grand Central-42 St,22,saturday,13,6.5,8.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,23,saturday,11,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,24,saturday,6,6.5,8.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,25,saturday,6,8.0,9.8,3.4,4,25.2
+S,1,towards Grand Central-42 St,26,saturday,6,7.2,8.8,3.4,4,27.8
+1,0,towards Van Cortlandt Park-242 St,3,sunday,3,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,4,sunday,3,55.5,57.9,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,5,sunday,3,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,6,sunday,3,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,7,sunday,3,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,8,sunday,5,55.5,55.5,23.5,38,25.4
+1,0,towards Van Cortlandt Park-242 St,9,sunday,5,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,10,sunday,7,58.0,58.4,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,11,sunday,10,58.0,58.1,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,12,sunday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,13,sunday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,14,sunday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,15,sunday,10,58.0,58.0,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,16,sunday,10,58.0,58.5,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,17,sunday,9,58.0,58.5,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,18,sunday,8,58.0,58.5,23.5,38,24.3
+1,0,towards Van Cortlandt Park-242 St,19,sunday,8,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,20,sunday,7,56.0,56.4,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,21,sunday,8,56.0,56.5,23.5,38,25.2
+1,0,towards Van Cortlandt Park-242 St,22,sunday,6,57.2,57.5,23.5,38,24.6
+1,0,towards Van Cortlandt Park-242 St,23,sunday,5,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,24,sunday,4,57.5,57.5,23.5,38,24.5
+1,0,towards Van Cortlandt Park-242 St,25,sunday,4,58.5,58.5,23.5,38,24.1
+1,0,towards Van Cortlandt Park-242 St,26,sunday,3,58.5,58.5,23.5,38,24.1
+1,1,towards South Ferry,3,sunday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,4,sunday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,5,sunday,3,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,6,sunday,4,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,7,sunday,5,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,8,sunday,6,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,9,sunday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,10,sunday,9,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,11,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,12,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,13,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,14,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,15,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,16,sunday,10,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,17,sunday,8,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,18,sunday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,19,sunday,8,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,20,sunday,7,57.5,57.5,23.5,38,24.5
+1,1,towards South Ferry,21,sunday,6,57.0,57.2,23.5,38,24.8
+1,1,towards South Ferry,22,sunday,5,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,23,sunday,4,57.0,57.0,23.5,38,24.8
+1,1,towards South Ferry,24,sunday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,25,sunday,3,58.0,58.0,23.5,38,24.3
+1,1,towards South Ferry,26,sunday,3,58.0,58.0,23.5,38,24.3
+2,0,towards Wakefield-241 St,3,sunday,3,106.0,106.0,40.9,61,23.1
+2,0,towards Wakefield-241 St,4,sunday,3,104.0,104.0,40.9,61,23.6
+2,0,towards Wakefield-241 St,5,sunday,3,96.0,97.6,40.9,61,25.5
+2,0,towards Wakefield-241 St,6,sunday,4,96.5,96.5,40.9,61,25.4
+2,0,towards Wakefield-241 St,7,sunday,4,86.8,93.6,40.9,49,28.3
+2,0,towards Wakefield-241 St,8,sunday,5,89.5,92.4,40.9,49,27.4
+2,0,towards Wakefield-241 St,9,sunday,5,94.0,94.5,40.9,49,26.1
+2,0,towards Wakefield-241 St,10,sunday,5,94.5,94.5,40.9,49,26.0
+2,0,towards Wakefield-241 St,11,sunday,7,94.5,94.5,40.9,49,26.0
+2,0,towards Wakefield-241 St,12,sunday,7,94.5,94.5,40.9,49,26.0
+2,0,towards Wakefield-241 St,13,sunday,8,94.5,94.5,40.9,49,26.0
+2,0,towards Wakefield-241 St,14,sunday,7,94.5,94.5,40.9,49,26.0
+2,0,towards Wakefield-241 St,15,sunday,8,94.0,94.2,40.9,49,26.1
+2,0,towards Wakefield-241 St,16,sunday,7,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,17,sunday,8,92.0,94.0,40.9,49,26.7
+2,0,towards Wakefield-241 St,18,sunday,6,89.0,89.0,40.9,49,27.6
+2,0,towards Wakefield-241 St,19,sunday,5,87.0,88.6,40.9,49,28.2
+2,0,towards Wakefield-241 St,20,sunday,5,86.5,86.5,40.9,49,28.4
+2,0,towards Wakefield-241 St,21,sunday,5,86.5,86.5,40.9,49,28.4
+2,0,towards Wakefield-241 St,22,sunday,5,94.0,94.0,40.9,49,26.1
+2,0,towards Wakefield-241 St,23,sunday,4,95.5,104.2,40.9,49,25.7
+2,0,towards Wakefield-241 St,24,sunday,3,108.5,108.5,40.9,61,22.6
+2,0,towards Wakefield-241 St,25,sunday,3,108.5,108.5,40.9,61,22.6
+2,0,towards Wakefield-241 St,26,sunday,3,106.0,108.0,40.9,61,23.1
+2,1,towards Flatbush Av-Brooklyn College,3,sunday,3,105.5,105.5,40.9,61,23.2
+2,1,towards Flatbush Av-Brooklyn College,4,sunday,3,105.5,105.5,40.9,61,23.2
+2,1,towards Flatbush Av-Brooklyn College,5,sunday,3,99.0,99.4,40.9,61,24.8
+2,1,towards Flatbush Av-Brooklyn College,6,sunday,4,90.5,95.4,40.9,49,27.1
+2,1,towards Flatbush Av-Brooklyn College,7,sunday,5,88.5,90.3,40.9,49,27.7
+2,1,towards Flatbush Av-Brooklyn College,8,sunday,5,89.5,92.5,40.9,49,27.4
+2,1,towards Flatbush Av-Brooklyn College,9,sunday,6,94.5,94.5,40.9,49,26.0
+2,1,towards Flatbush Av-Brooklyn College,10,sunday,8,94.5,94.6,40.9,49,26.0
+2,1,towards Flatbush Av-Brooklyn College,11,sunday,7,94.5,94.7,40.9,49,26.0
+2,1,towards Flatbush Av-Brooklyn College,12,sunday,8,95.5,95.6,40.9,49,25.7
+2,1,towards Flatbush Av-Brooklyn College,13,sunday,7,96.0,96.0,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,14,sunday,8,96.0,96.0,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,15,sunday,7,96.0,96.0,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,16,sunday,7,96.0,96.2,40.9,49,25.5
+2,1,towards Flatbush Av-Brooklyn College,17,sunday,5,93.5,94.9,40.9,49,26.2
+2,1,towards Flatbush Av-Brooklyn College,18,sunday,5,91.5,91.5,40.9,49,26.8
+2,1,towards Flatbush Av-Brooklyn College,19,sunday,5,89.0,89.0,40.9,49,27.6
+2,1,towards Flatbush Av-Brooklyn College,20,sunday,5,88.5,89.0,40.9,49,27.7
+2,1,towards Flatbush Av-Brooklyn College,21,sunday,5,88.5,88.5,40.9,49,27.7
+2,1,towards Flatbush Av-Brooklyn College,22,sunday,4,92.0,96.0,40.9,49,26.7
+2,1,towards Flatbush Av-Brooklyn College,23,sunday,4,102.5,107.7,40.9,55,23.9
+2,1,towards Flatbush Av-Brooklyn College,24,sunday,3,107.5,107.5,40.9,61,22.8
+2,1,towards Flatbush Av-Brooklyn College,25,sunday,3,107.5,107.5,40.9,61,22.8
+2,1,towards Flatbush Av-Brooklyn College,26,sunday,3,107.5,107.5,40.9,61,22.8
+3,0,towards Harlem-148 St,3,sunday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,4,sunday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,5,sunday,3,23.0,23.8,10.6,10,27.7
+3,0,towards Harlem-148 St,6,sunday,3,21.0,22.6,10.6,10,30.3
+3,0,towards Harlem-148 St,7,sunday,4,21.5,23.2,10.6,10,29.6
+3,0,towards Harlem-148 St,8,sunday,5,61.5,62.8,29.2,34,28.5
+3,0,towards Harlem-148 St,9,sunday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,10,sunday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,11,sunday,6,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,12,sunday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,13,sunday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,14,sunday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,15,sunday,6,64.0,64.0,29.2,34,27.4
+3,0,towards Harlem-148 St,16,sunday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,17,sunday,6,64.0,64.5,29.2,34,27.4
+3,0,towards Harlem-148 St,18,sunday,6,64.0,65.0,29.2,34,27.4
+3,0,towards Harlem-148 St,19,sunday,6,63.0,63.8,29.2,34,27.8
+3,0,towards Harlem-148 St,20,sunday,6,62.5,63.0,29.2,34,28.1
+3,0,towards Harlem-148 St,21,sunday,5,62.5,64.1,29.2,34,28.1
+3,0,towards Harlem-148 St,22,sunday,5,65.5,66.1,29.2,34,26.8
+3,0,towards Harlem-148 St,23,sunday,2,64.2,64.4,29.2,34,27.3
+3,0,towards Harlem-148 St,24,sunday,2,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,25,sunday,3,25.0,25.0,10.6,10,25.5
+3,0,towards Harlem-148 St,26,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,3,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,4,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,5,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,6,sunday,3,22.0,22.8,10.6,10,29.0
+3,1,towards New Lots Av,7,sunday,4,41.5,62.4,19.9,22,28.8
+3,1,towards New Lots Av,8,sunday,5,63.5,63.8,29.2,34,27.6
+3,1,towards New Lots Av,9,sunday,5,63.5,63.5,29.2,34,27.6
+3,1,towards New Lots Av,10,sunday,6,63.5,63.5,29.2,34,27.6
+3,1,towards New Lots Av,11,sunday,6,63.5,63.5,29.2,34,27.6
+3,1,towards New Lots Av,12,sunday,6,63.5,64.5,29.2,34,27.6
+3,1,towards New Lots Av,13,sunday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,14,sunday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,15,sunday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,16,sunday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,17,sunday,6,64.5,64.5,29.2,34,27.2
+3,1,towards New Lots Av,18,sunday,6,62.3,62.5,29.2,34,28.2
+3,1,towards New Lots Av,19,sunday,6,62.5,62.5,29.2,34,28.1
+3,1,towards New Lots Av,20,sunday,6,62.5,62.5,29.2,34,28.1
+3,1,towards New Lots Av,21,sunday,6,62.5,62.5,29.2,34,28.1
+3,1,towards New Lots Av,22,sunday,3,60.5,60.5,29.2,34,29.0
+3,1,towards New Lots Av,23,sunday,3,25.0,53.4,10.6,10,25.5
+3,1,towards New Lots Av,24,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,25,sunday,3,25.0,25.0,10.6,10,25.5
+3,1,towards New Lots Av,26,sunday,3,25.0,25.0,10.6,10,25.5
+4,0,towards Woodlawn,3,sunday,3,96.0,96.0,36.8,54,23.0
+4,0,towards Woodlawn,4,sunday,3,90.0,91.6,36.8,54,24.6
+4,0,towards Woodlawn,5,sunday,3,86.0,86.0,36.8,54,25.7
+4,0,towards Woodlawn,6,sunday,4,76.2,77.0,36.8,40,29.0
+4,0,towards Woodlawn,7,sunday,4,77.0,77.0,36.8,40,28.7
+4,0,towards Woodlawn,8,sunday,4,74.8,75.7,36.8,37,29.6
+4,0,towards Woodlawn,9,sunday,5,62.0,62.0,32.3,28,31.2
+4,0,towards Woodlawn,10,sunday,6,61.0,62.5,32.3,28,31.7
+4,0,towards Woodlawn,11,sunday,8,61.5,63.2,32.3,28,31.5
+4,0,towards Woodlawn,12,sunday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,13,sunday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,14,sunday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,15,sunday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,16,sunday,7,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,17,sunday,8,61.5,63.5,32.3,28,31.5
+4,0,towards Woodlawn,18,sunday,7,61.0,63.0,32.3,28,31.7
+4,0,towards Woodlawn,19,sunday,5,60.5,60.5,32.3,28,32.0
+4,0,towards Woodlawn,20,sunday,5,60.5,60.5,32.3,28,32.0
+4,0,towards Woodlawn,21,sunday,5,60.5,60.8,32.3,28,32.0
+4,0,towards Woodlawn,22,sunday,5,65.5,67.7,32.3,28,29.6
+4,0,towards Woodlawn,23,sunday,4,75.0,82.6,34.6,32,27.6
+4,0,towards Woodlawn,24,sunday,4,86.0,95.9,36.8,40,25.7
+4,0,towards Woodlawn,25,sunday,3,99.0,99.0,36.8,54,22.3
+4,0,towards Woodlawn,26,sunday,3,96.0,96.0,36.8,54,23.0
+4,1,towards Crown Hts-Utica Av,3,sunday,3,88.5,90.1,36.8,54,25.0
+4,1,towards Crown Hts-Utica Av,4,sunday,3,86.5,86.5,36.8,54,25.6
+4,1,towards Crown Hts-Utica Av,5,sunday,3,86.5,86.5,36.8,54,25.6
+4,1,towards Crown Hts-Utica Av,6,sunday,4,75.2,76.6,36.8,40,29.4
+4,1,towards Crown Hts-Utica Av,7,sunday,5,62.0,75.0,32.3,28,31.2
+4,1,towards Crown Hts-Utica Av,8,sunday,5,63.0,63.0,32.3,28,30.7
+4,1,towards Crown Hts-Utica Av,9,sunday,6,62.3,63.5,32.3,28,31.1
+4,1,towards Crown Hts-Utica Av,10,sunday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,11,sunday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,12,sunday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,13,sunday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,14,sunday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,15,sunday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,16,sunday,7,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,17,sunday,8,62.5,64.5,32.3,28,31.0
+4,1,towards Crown Hts-Utica Av,18,sunday,5,61.5,61.8,32.3,28,31.5
+4,1,towards Crown Hts-Utica Av,19,sunday,5,61.5,61.5,32.3,28,31.5
+4,1,towards Crown Hts-Utica Av,20,sunday,5,61.5,64.5,32.3,28,31.5
+4,1,towards Crown Hts-Utica Av,21,sunday,5,64.5,64.5,32.3,33,30.0
+4,1,towards Crown Hts-Utica Av,22,sunday,4,80.0,81.0,36.8,40,27.6
+4,1,towards Crown Hts-Utica Av,23,sunday,3,83.0,84.2,36.8,40,26.6
+4,1,towards Crown Hts-Utica Av,24,sunday,4,94.5,94.5,36.8,54,23.4
+4,1,towards Crown Hts-Utica Av,25,sunday,3,94.5,94.5,36.8,54,23.4
+4,1,towards Crown Hts-Utica Av,26,sunday,3,94.5,94.5,36.8,54,23.4
+5,0,towards Eastchester-Dyre Av,3,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,4,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,5,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,6,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,7,sunday,4,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,8,sunday,5,12.0,37.2,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,9,sunday,6,55.2,55.5,27.5,25,29.8
+5,0,towards Eastchester-Dyre Av,10,sunday,6,55.0,56.2,27.5,25,30.0
+5,0,towards Eastchester-Dyre Av,11,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,12,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,13,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,14,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,15,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,16,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,17,sunday,6,54.5,54.5,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,18,sunday,6,54.5,55.0,27.5,25,30.2
+5,0,towards Eastchester-Dyre Av,19,sunday,6,54.0,54.5,27.5,25,30.5
+5,0,towards Eastchester-Dyre Av,20,sunday,6,53.8,54.0,27.5,25,30.7
+5,0,towards Eastchester-Dyre Av,21,sunday,6,53.5,53.5,27.5,25,30.8
+5,0,towards Eastchester-Dyre Av,22,sunday,3,53.5,53.5,27.5,25,30.8
+5,0,towards Eastchester-Dyre Av,23,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,24,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,25,sunday,3,12.0,12.0,6.3,6,31.6
+5,0,towards Eastchester-Dyre Av,26,sunday,3,12.0,12.0,6.3,6,31.6
+5,1,towards Bowling Green,3,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,4,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,5,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,6,sunday,4,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,7,sunday,4,32.8,54.5,16.9,16,31.0
+5,1,towards Bowling Green,8,sunday,5,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,9,sunday,6,54.5,56.8,27.5,25,30.2
+5,1,towards Bowling Green,10,sunday,6,54.5,54.8,27.5,25,30.2
+5,1,towards Bowling Green,11,sunday,6,54.8,56.5,27.5,25,30.1
+5,1,towards Bowling Green,12,sunday,6,54.5,55.8,27.5,25,30.2
+5,1,towards Bowling Green,13,sunday,6,54.5,56.5,27.5,25,30.2
+5,1,towards Bowling Green,14,sunday,6,54.5,55.8,27.5,25,30.2
+5,1,towards Bowling Green,15,sunday,6,54.5,56.5,27.5,25,30.2
+5,1,towards Bowling Green,16,sunday,6,54.5,55.8,27.5,25,30.2
+5,1,towards Bowling Green,17,sunday,6,54.5,54.5,27.5,25,30.2
+5,1,towards Bowling Green,18,sunday,6,54.0,54.8,27.5,25,30.5
+5,1,towards Bowling Green,19,sunday,6,54.0,54.8,27.5,25,30.5
+5,1,towards Bowling Green,20,sunday,6,53.8,54.5,27.5,25,30.7
+5,1,towards Bowling Green,21,sunday,5,11.0,53.5,6.3,6,34.5
+5,1,towards Bowling Green,22,sunday,4,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,23,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,24,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,25,sunday,3,11.0,11.0,6.3,6,34.5
+5,1,towards Bowling Green,26,sunday,3,11.0,11.0,6.3,6,34.5
+6,0,towards Pelham Bay Park,3,sunday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,4,sunday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,5,sunday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,6,sunday,3,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,7,sunday,4,57.0,57.4,24.1,38,25.4
+6,0,towards Pelham Bay Park,8,sunday,5,58.0,58.0,24.1,38,24.9
+6,0,towards Pelham Bay Park,9,sunday,6,58.5,60.5,24.1,38,24.7
+6,0,towards Pelham Bay Park,10,sunday,7,59.0,61.0,24.1,38,24.5
+6,0,towards Pelham Bay Park,11,sunday,9,59.0,59.4,24.1,38,24.5
+6,0,towards Pelham Bay Park,12,sunday,10,59.0,59.0,24.1,38,24.5
+6,0,towards Pelham Bay Park,13,sunday,10,59.0,59.0,24.1,38,24.5
+6,0,towards Pelham Bay Park,14,sunday,10,59.0,59.0,24.1,38,24.5
+6,0,towards Pelham Bay Park,15,sunday,10,59.0,59.0,24.1,38,24.5
+6,0,towards Pelham Bay Park,16,sunday,10,59.5,61.5,24.1,38,24.3
+6,0,towards Pelham Bay Park,17,sunday,10,58.5,60.6,24.1,38,24.7
+6,0,towards Pelham Bay Park,18,sunday,8,57.5,57.8,24.1,38,25.1
+6,0,towards Pelham Bay Park,19,sunday,8,57.5,57.5,24.1,38,25.1
+6,0,towards Pelham Bay Park,20,sunday,7,57.0,58.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,21,sunday,8,57.0,57.6,24.1,38,25.4
+6,0,towards Pelham Bay Park,22,sunday,5,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,23,sunday,4,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,24,sunday,4,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,25,sunday,4,57.0,57.0,24.1,38,25.4
+6,0,towards Pelham Bay Park,26,sunday,3,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,3,sunday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,4,sunday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,5,sunday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,6,sunday,4,58.0,58.4,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,7,sunday,5,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,8,sunday,6,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,9,sunday,8,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,10,sunday,9,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,11,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,12,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,13,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,14,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,15,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,16,sunday,10,60.0,60.0,24.1,38,24.1
+6,1,towards Brooklyn Bridge-City Hall,17,sunday,8,59.5,59.5,24.1,38,24.3
+6,1,towards Brooklyn Bridge-City Hall,18,sunday,7,58.5,59.5,24.1,38,24.7
+6,1,towards Brooklyn Bridge-City Hall,19,sunday,7,58.0,58.5,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,20,sunday,8,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,21,sunday,5,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,22,sunday,4,57.0,57.0,24.1,38,25.4
+6,1,towards Brooklyn Bridge-City Hall,23,sunday,4,57.5,57.5,24.1,38,25.1
+6,1,towards Brooklyn Bridge-City Hall,24,sunday,4,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,25,sunday,3,58.0,58.0,24.1,38,24.9
+6,1,towards Brooklyn Bridge-City Hall,26,sunday,3,58.0,58.0,24.1,38,24.9
+7,0,towards Flushing-Main St,3,sunday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,4,sunday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,5,sunday,3,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,6,sunday,5,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,7,sunday,8,35.8,36.0,16.5,20,27.8
+7,0,towards Flushing-Main St,8,sunday,9,36.0,36.0,16.5,20,27.6
+7,0,towards Flushing-Main St,9,sunday,10,36.0,36.5,16.5,20,27.6
+7,0,towards Flushing-Main St,10,sunday,10,37.2,37.6,16.5,20,26.7
+7,0,towards Flushing-Main St,11,sunday,9,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,12,sunday,8,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,13,sunday,8,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,14,sunday,8,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,15,sunday,10,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,16,sunday,12,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,17,sunday,12,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,18,sunday,12,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,19,sunday,11,37.5,37.5,16.5,20,26.5
+7,0,towards Flushing-Main St,20,sunday,9,35.5,36.0,16.5,20,28.0
+7,0,towards Flushing-Main St,21,sunday,7,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,22,sunday,6,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,23,sunday,6,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,24,sunday,5,36.0,36.0,16.5,20,27.6
+7,0,towards Flushing-Main St,25,sunday,4,35.5,35.5,16.5,20,28.0
+7,0,towards Flushing-Main St,26,sunday,3,35.5,35.5,16.5,20,28.0
+7,1,towards 34 St-Hudson Yards,3,sunday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,4,sunday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,5,sunday,4,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,6,sunday,8,35.8,36.5,16.5,22,27.8
+7,1,towards 34 St-Hudson Yards,7,sunday,8,36.5,36.8,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,8,sunday,10,36.5,36.6,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,9,sunday,10,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,10,sunday,9,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,11,sunday,8,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,12,sunday,8,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,13,sunday,8,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,14,sunday,9,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,15,sunday,10,37.0,38.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,16,sunday,12,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,17,sunday,12,37.0,37.0,16.5,22,26.8
+7,1,towards 34 St-Hudson Yards,18,sunday,12,36.5,36.5,16.5,22,27.2
+7,1,towards 34 St-Hudson Yards,19,sunday,11,36.0,36.5,16.5,22,27.6
+7,1,towards 34 St-Hudson Yards,20,sunday,8,35.5,36.0,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,21,sunday,7,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,22,sunday,6,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,23,sunday,6,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,24,sunday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,25,sunday,3,35.5,35.5,16.5,22,28.0
+7,1,towards 34 St-Hudson Yards,26,sunday,3,35.5,35.5,16.5,22,28.0
+A,0,towards Inwood-207 St,3,sunday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,4,sunday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,5,sunday,8,59.0,107.5,28.4,34,28.8
+A,0,towards Inwood-207 St,6,sunday,4,92.2,104.6,44.9,44,29.2
+A,0,towards Inwood-207 St,7,sunday,6,87.5,98.0,44.9,34,30.8
+A,0,towards Inwood-207 St,8,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,9,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,10,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,11,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,12,sunday,6,87.0,97.0,44.9,34,30.9
+A,0,towards Inwood-207 St,13,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,14,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,15,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,16,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,17,sunday,6,87.5,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,18,sunday,6,87.2,97.0,44.9,34,30.8
+A,0,towards Inwood-207 St,19,sunday,5,96.5,96.5,51.8,37,32.2
+A,0,towards Inwood-207 St,20,sunday,5,75.5,95.9,37.9,30,30.1
+A,0,towards Inwood-207 St,21,sunday,5,96.5,102.6,51.8,37,32.2
+A,0,towards Inwood-207 St,22,sunday,3,83.5,103.9,37.9,52,27.2
+A,0,towards Inwood-207 St,23,sunday,4,97.5,109.0,44.9,56,27.6
+A,0,towards Inwood-207 St,24,sunday,6,96.5,107.0,44.9,56,27.9
+A,0,towards Inwood-207 St,25,sunday,6,59.0,107.0,28.4,34,28.8
+A,0,towards Inwood-207 St,26,sunday,6,59.0,107.0,28.4,34,28.8
+A,1,towards Far Rockaway-Mott Av,3,sunday,6,61.2,111.5,28.4,33,27.8
+A,1,towards Far Rockaway-Mott Av,4,sunday,6,61.2,111.5,28.4,33,27.8
+A,1,towards Far Rockaway-Mott Av,5,sunday,6,61.2,111.5,28.4,33,27.8
+A,1,towards Far Rockaway-Mott Av,6,sunday,7,78.0,111.7,37.9,30,29.1
+A,1,towards Far Rockaway-Mott Av,7,sunday,7,76.0,98.1,37.9,30,29.9
+A,1,towards Far Rockaway-Mott Av,8,sunday,5,96.5,96.5,51.8,36,32.2
+A,1,towards Far Rockaway-Mott Av,9,sunday,5,76.0,96.5,37.9,30,29.9
+A,1,towards Far Rockaway-Mott Av,10,sunday,6,87.0,96.5,44.9,33,30.9
+A,1,towards Far Rockaway-Mott Av,11,sunday,6,86.2,96.5,44.9,33,31.2
+A,1,towards Far Rockaway-Mott Av,12,sunday,6,86.2,96.5,44.9,33,31.2
+A,1,towards Far Rockaway-Mott Av,13,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,14,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,15,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,16,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,17,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,18,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,19,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,20,sunday,6,87.2,96.5,44.9,33,30.8
+A,1,towards Far Rockaway-Mott Av,21,sunday,5,96.5,97.1,51.8,36,32.2
+A,1,towards Far Rockaway-Mott Av,22,sunday,6,100.0,110.2,44.9,55,26.9
+A,1,towards Far Rockaway-Mott Av,23,sunday,4,108.8,112.8,51.8,58,28.6
+A,1,towards Far Rockaway-Mott Av,24,sunday,4,112.5,112.5,51.8,58,27.6
+A,1,towards Far Rockaway-Mott Av,25,sunday,6,61.8,112.5,28.4,33,27.6
+A,1,towards Far Rockaway-Mott Av,26,sunday,6,61.8,112.5,28.4,33,27.6
+C,0,towards 168 St,7,sunday,3,67.0,67.4,29.9,40,26.8
+C,0,towards 168 St,8,sunday,6,67.0,68.0,29.9,40,26.8
+C,0,towards 168 St,9,sunday,5,67.0,67.3,29.9,40,26.8
+C,0,towards 168 St,10,sunday,4,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,11,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,12,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,13,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,14,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,15,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,16,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,17,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,18,sunday,5,67.0,67.0,29.9,40,26.8
+C,0,towards 168 St,19,sunday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,20,sunday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,21,sunday,5,69.0,69.0,29.9,40,26.0
+C,0,towards 168 St,22,sunday,2,67.0,67.0,29.9,40,26.8
+C,1,towards Euclid Av,6,sunday,1,68.5,68.5,29.9,40,26.2
+C,1,towards Euclid Av,7,sunday,3,69.0,69.0,29.9,40,26.0
+C,1,towards Euclid Av,8,sunday,5,68.0,68.8,29.9,40,26.4
+C,1,towards Euclid Av,9,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,10,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,11,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,12,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,13,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,14,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,15,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,16,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,17,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,18,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,19,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,20,sunday,5,68.0,68.0,29.9,40,26.4
+C,1,towards Euclid Av,21,sunday,5,68.0,68.8,29.9,40,26.4
+C,1,towards Euclid Av,22,sunday,1,68.0,68.0,29.9,40,26.4
+D,0,towards Norwood-205 St,3,sunday,3,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,4,sunday,3,96.0,96.0,41.3,41,25.8
+D,0,towards Norwood-205 St,5,sunday,3,96.5,96.9,41.3,36,25.7
+D,0,towards Norwood-205 St,6,sunday,4,93.0,94.0,41.3,36,26.6
+D,0,towards Norwood-205 St,7,sunday,5,93.0,93.6,41.3,36,26.6
+D,0,towards Norwood-205 St,8,sunday,5,93.5,95.9,41.3,36,26.5
+D,0,towards Norwood-205 St,9,sunday,5,93.0,95.9,41.3,36,26.6
+D,0,towards Norwood-205 St,10,sunday,5,95.5,96.7,41.3,36,25.9
+D,0,towards Norwood-205 St,11,sunday,5,93.0,95.9,41.3,36,26.6
+D,0,towards Norwood-205 St,12,sunday,5,93.0,96.2,41.3,36,26.6
+D,0,towards Norwood-205 St,13,sunday,5,93.0,95.7,41.3,36,26.6
+D,0,towards Norwood-205 St,14,sunday,5,95.0,96.5,41.3,36,26.1
+D,0,towards Norwood-205 St,15,sunday,5,93.0,95.9,41.3,36,26.6
+D,0,towards Norwood-205 St,16,sunday,5,95.0,96.5,41.3,36,26.1
+D,0,towards Norwood-205 St,17,sunday,5,93.5,95.9,41.3,36,26.5
+D,0,towards Norwood-205 St,18,sunday,5,93.0,96.3,41.3,36,26.6
+D,0,towards Norwood-205 St,19,sunday,5,93.0,93.9,41.3,36,26.6
+D,0,towards Norwood-205 St,20,sunday,5,93.0,93.9,41.3,36,26.6
+D,0,towards Norwood-205 St,21,sunday,6,93.0,94.0,41.3,36,26.6
+D,0,towards Norwood-205 St,22,sunday,5,95.0,95.6,41.3,41,26.1
+D,0,towards Norwood-205 St,23,sunday,4,93.2,93.5,41.3,41,26.6
+D,0,towards Norwood-205 St,24,sunday,4,97.2,97.5,41.3,41,25.5
+D,0,towards Norwood-205 St,25,sunday,3,97.5,97.5,41.3,41,25.4
+D,0,towards Norwood-205 St,26,sunday,3,96.0,96.0,41.3,41,25.8
+D,1,towards Coney Island-Stillwell Av,3,sunday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,4,sunday,3,100.5,100.9,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,5,sunday,3,95.5,98.7,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,6,sunday,5,96.0,98.4,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,7,sunday,5,95.5,96.0,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,8,sunday,5,95.5,96.7,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,9,sunday,5,96.0,96.3,41.3,36,25.8
+D,1,towards Coney Island-Stillwell Av,10,sunday,5,96.5,97.6,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,11,sunday,5,96.5,97.3,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,12,sunday,5,96.5,97.8,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,13,sunday,5,95.5,97.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,14,sunday,5,96.5,97.8,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,15,sunday,5,95.5,97.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,16,sunday,5,96.5,97.8,41.3,36,25.7
+D,1,towards Coney Island-Stillwell Av,17,sunday,5,95.5,97.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,18,sunday,5,97.5,97.8,41.3,36,25.4
+D,1,towards Coney Island-Stillwell Av,19,sunday,5,95.0,95.6,41.3,36,26.1
+D,1,towards Coney Island-Stillwell Av,20,sunday,5,95.0,95.5,41.3,36,26.1
+D,1,towards Coney Island-Stillwell Av,21,sunday,5,95.5,95.5,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,22,sunday,5,95.5,99.6,41.3,36,25.9
+D,1,towards Coney Island-Stillwell Av,23,sunday,5,98.0,99.5,41.3,41,25.3
+D,1,towards Coney Island-Stillwell Av,24,sunday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,25,sunday,3,100.5,100.5,41.3,41,24.6
+D,1,towards Coney Island-Stillwell Av,26,sunday,3,100.5,100.5,41.3,41,24.6
+E,0,towards Jamaica Center-York College,3,sunday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,4,sunday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,5,sunday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,6,sunday,3,55.5,57.1,24.9,27,26.9
+E,0,towards Jamaica Center-York College,7,sunday,3,58.5,58.9,24.9,27,25.5
+E,0,towards Jamaica Center-York College,8,sunday,4,53.8,54.4,24.9,22,27.8
+E,0,towards Jamaica Center-York College,9,sunday,5,54.5,54.8,24.9,22,27.4
+E,0,towards Jamaica Center-York College,10,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,11,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,12,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,13,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,14,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,15,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,16,sunday,5,54.5,54.5,24.9,22,27.4
+E,0,towards Jamaica Center-York College,17,sunday,5,53.5,54.1,24.9,22,27.9
+E,0,towards Jamaica Center-York College,18,sunday,5,53.0,53.5,24.9,22,28.2
+E,0,towards Jamaica Center-York College,19,sunday,5,53.0,53.0,24.9,22,28.2
+E,0,towards Jamaica Center-York College,20,sunday,5,54.0,54.3,24.9,22,27.7
+E,0,towards Jamaica Center-York College,21,sunday,5,54.0,59.6,24.9,22,27.7
+E,0,towards Jamaica Center-York College,22,sunday,5,60.0,61.0,25.4,32,25.4
+E,0,towards Jamaica Center-York College,23,sunday,4,60.2,61.2,25.4,32,25.3
+E,0,towards Jamaica Center-York College,24,sunday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,25,sunday,3,60.5,60.5,25.4,32,25.2
+E,0,towards Jamaica Center-York College,26,sunday,3,60.5,60.5,25.4,32,25.2
+E,1,towards World Trade Center,3,sunday,3,58.0,58.0,25.4,32,26.3
+E,1,towards World Trade Center,4,sunday,3,58.0,58.0,25.4,32,26.3
+E,1,towards World Trade Center,5,sunday,3,51.5,52.3,24.9,22,29.0
+E,1,towards World Trade Center,6,sunday,3,51.0,51.4,24.9,22,29.3
+E,1,towards World Trade Center,7,sunday,4,49.0,51.1,24.9,22,30.5
+E,1,towards World Trade Center,8,sunday,5,49.5,50.0,24.9,22,30.2
+E,1,towards World Trade Center,9,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,10,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,11,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,12,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,13,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,14,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,15,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,16,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,17,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,18,sunday,5,50.0,50.0,24.9,22,29.9
+E,1,towards World Trade Center,19,sunday,5,49.5,49.5,24.9,22,30.2
+E,1,towards World Trade Center,20,sunday,5,49.5,49.5,24.9,22,30.2
+E,1,towards World Trade Center,21,sunday,4,49.5,49.5,24.9,22,30.2
+E,1,towards World Trade Center,22,sunday,5,55.0,55.6,25.4,32,27.7
+E,1,towards World Trade Center,23,sunday,3,57.5,57.5,25.4,32,26.5
+E,1,towards World Trade Center,24,sunday,3,58.0,58.0,25.4,32,26.3
+E,1,towards World Trade Center,25,sunday,3,58.0,58.0,25.4,32,26.3
+E,1,towards World Trade Center,26,sunday,3,58.0,58.0,25.4,32,26.3
+F,0,towards Jamaica-179 St,3,sunday,3,104.0,104.0,44.3,55,25.6
+F,0,towards Jamaica-179 St,4,sunday,3,99.0,99.0,44.3,55,26.8
+F,0,towards Jamaica-179 St,5,sunday,3,95.5,98.3,43.8,50,27.5
+F,0,towards Jamaica-179 St,6,sunday,3,95.5,95.5,43.8,50,27.5
+F,0,towards Jamaica-179 St,7,sunday,4,95.5,97.0,43.8,48,27.5
+F,0,towards Jamaica-179 St,8,sunday,5,94.0,94.3,43.8,45,28.0
+F,0,towards Jamaica-179 St,9,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,10,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,11,sunday,5,95.0,95.0,43.8,45,27.7
+F,0,towards Jamaica-179 St,12,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,13,sunday,5,95.0,95.0,43.8,45,27.7
+F,0,towards Jamaica-179 St,14,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,15,sunday,5,95.0,95.0,43.8,45,27.7
+F,0,towards Jamaica-179 St,16,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,17,sunday,5,95.0,95.0,43.8,45,27.7
+F,0,towards Jamaica-179 St,18,sunday,5,94.0,94.6,43.8,45,28.0
+F,0,towards Jamaica-179 St,19,sunday,5,94.0,94.0,43.8,45,28.0
+F,0,towards Jamaica-179 St,20,sunday,5,94.0,97.9,43.8,45,28.0
+F,0,towards Jamaica-179 St,21,sunday,4,100.5,101.9,44.3,55,26.4
+F,0,towards Jamaica-179 St,22,sunday,4,100.5,100.5,44.3,55,26.4
+F,0,towards Jamaica-179 St,23,sunday,3,100.0,100.4,44.3,55,26.6
+F,0,towards Jamaica-179 St,24,sunday,3,105.5,105.5,44.3,55,25.2
+F,0,towards Jamaica-179 St,25,sunday,3,105.5,105.5,44.3,55,25.2
+F,0,towards Jamaica-179 St,26,sunday,3,104.0,105.2,44.3,55,25.6
+F,1,towards Coney Island-Stillwell Av,3,sunday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,4,sunday,3,104.0,105.6,44.3,55,25.6
+F,1,towards Coney Island-Stillwell Av,5,sunday,3,101.0,101.0,43.8,45,26.0
+F,1,towards Coney Island-Stillwell Av,6,sunday,3,97.0,97.0,43.8,45,27.1
+F,1,towards Coney Island-Stillwell Av,7,sunday,4,96.0,96.7,43.8,45,27.4
+F,1,towards Coney Island-Stillwell Av,8,sunday,4,96.5,97.0,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,9,sunday,5,96.5,97.5,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,10,sunday,5,96.5,98.7,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,11,sunday,5,96.5,97.1,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,12,sunday,5,96.5,98.7,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,13,sunday,5,96.5,97.1,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,14,sunday,5,96.5,98.7,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,15,sunday,5,96.5,97.1,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,16,sunday,5,96.5,98.7,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,17,sunday,5,96.5,97.1,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,18,sunday,5,97.5,98.7,43.8,45,26.9
+F,1,towards Coney Island-Stillwell Av,19,sunday,5,96.5,96.5,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,20,sunday,5,96.5,96.5,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,21,sunday,5,96.5,96.5,43.8,45,27.2
+F,1,towards Coney Island-Stillwell Av,22,sunday,4,100.0,103.8,44.0,50,26.4
+F,1,towards Coney Island-Stillwell Av,23,sunday,3,106.5,107.3,44.3,55,25.0
+F,1,towards Coney Island-Stillwell Av,24,sunday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,25,sunday,3,106.0,106.0,44.3,55,25.1
+F,1,towards Coney Island-Stillwell Av,26,sunday,3,106.0,106.0,44.3,55,25.1
+G,0,towards Court Sq,3,sunday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,4,sunday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,5,sunday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,6,sunday,4,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,7,sunday,4,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,8,sunday,4,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,9,sunday,6,35.0,35.5,16.9,21,29.0
+G,0,towards Court Sq,10,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,11,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,12,sunday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,13,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,14,sunday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,15,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,16,sunday,8,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,17,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,18,sunday,7,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,19,sunday,5,36.0,36.0,16.9,21,28.2
+G,0,towards Court Sq,20,sunday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,21,sunday,5,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,22,sunday,4,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,23,sunday,3,35.0,35.0,16.9,21,29.0
+G,0,towards Court Sq,24,sunday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,25,sunday,3,34.5,34.5,16.9,21,29.4
+G,0,towards Court Sq,26,sunday,3,34.5,34.5,16.9,21,29.4
+G,1,towards Church Av,3,sunday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,4,sunday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,5,sunday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,6,sunday,3,33.5,33.9,16.9,21,30.3
+G,1,towards Church Av,7,sunday,3,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,8,sunday,4,34.0,34.4,16.9,21,29.8
+G,1,towards Church Av,9,sunday,5,34.5,34.5,16.9,21,29.4
+G,1,towards Church Av,10,sunday,6,34.5,34.5,16.9,21,29.4
+G,1,towards Church Av,11,sunday,7,34.5,35.5,16.9,21,29.4
+G,1,towards Church Av,12,sunday,7,34.5,34.9,16.9,21,29.4
+G,1,towards Church Av,13,sunday,8,34.5,35.5,16.9,21,29.4
+G,1,towards Church Av,14,sunday,7,34.5,34.9,16.9,21,29.4
+G,1,towards Church Av,15,sunday,8,34.5,35.5,16.9,21,29.4
+G,1,towards Church Av,16,sunday,7,34.5,34.9,16.9,21,29.4
+G,1,towards Church Av,17,sunday,8,34.5,35.5,16.9,21,29.4
+G,1,towards Church Av,18,sunday,7,34.5,34.9,16.9,21,29.4
+G,1,towards Church Av,19,sunday,7,34.5,34.5,16.9,21,29.4
+G,1,towards Church Av,20,sunday,5,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,21,sunday,5,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,22,sunday,5,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,23,sunday,4,34.0,34.0,16.9,21,29.8
+G,1,towards Church Av,24,sunday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,25,sunday,3,33.5,33.5,16.9,21,30.3
+G,1,towards Church Av,26,sunday,3,33.5,33.5,16.9,21,30.3
+J,0,towards Jamaica Center-York College,3,sunday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,4,sunday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,5,sunday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,6,sunday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,7,sunday,4,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,8,sunday,4,55.0,55.7,21.4,30,23.3
+J,0,towards Jamaica Center-York College,9,sunday,4,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,10,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,11,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,12,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,13,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,14,sunday,6,56.0,56.5,21.4,30,22.9
+J,0,towards Jamaica Center-York College,15,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,16,sunday,7,55.0,57.0,21.4,30,23.3
+J,0,towards Jamaica Center-York College,17,sunday,8,56.5,57.3,21.4,30,22.7
+J,0,towards Jamaica Center-York College,18,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,19,sunday,6,56.0,56.0,21.4,30,22.9
+J,0,towards Jamaica Center-York College,20,sunday,6,55.8,56.0,21.4,30,23.0
+J,0,towards Jamaica Center-York College,21,sunday,5,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,22,sunday,4,54.5,54.5,21.4,30,23.6
+J,0,towards Jamaica Center-York College,23,sunday,4,52.5,53.9,21.4,30,24.5
+J,0,towards Jamaica Center-York College,24,sunday,4,52.0,52.0,21.4,30,24.7
+J,0,towards Jamaica Center-York College,25,sunday,3,54.0,54.0,21.4,30,23.8
+J,0,towards Jamaica Center-York College,26,sunday,3,54.0,54.0,21.4,30,23.8
+J,1,towards Broad St,3,sunday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,4,sunday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,5,sunday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,6,sunday,4,51.5,52.9,21.4,30,24.9
+J,1,towards Broad St,7,sunday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,8,sunday,5,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,9,sunday,5,53.0,54.6,21.4,30,24.2
+J,1,towards Broad St,10,sunday,6,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,11,sunday,6,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,12,sunday,6,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,13,sunday,6,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,14,sunday,6,52.0,52.5,21.4,30,24.7
+J,1,towards Broad St,15,sunday,8,53.0,53.5,21.4,30,24.2
+J,1,towards Broad St,16,sunday,8,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,17,sunday,6,53.0,53.5,21.4,30,24.2
+J,1,towards Broad St,18,sunday,6,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,19,sunday,6,53.0,53.0,21.4,30,24.2
+J,1,towards Broad St,20,sunday,4,52.0,52.0,21.4,30,24.7
+J,1,towards Broad St,21,sunday,4,51.5,51.8,21.4,30,24.9
+J,1,towards Broad St,22,sunday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,23,sunday,4,51.5,51.5,21.4,30,24.9
+J,1,towards Broad St,24,sunday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,25,sunday,3,53.5,53.5,21.4,30,24.0
+J,1,towards Broad St,26,sunday,3,53.5,53.5,21.4,30,24.0
+L,0,towards 8 Av,3,sunday,3,41.0,41.4,16.3,24,23.8
+L,0,towards 8 Av,4,sunday,3,40.0,40.0,16.3,24,24.4
+L,0,towards 8 Av,5,sunday,3,36.5,36.5,16.3,24,26.8
+L,0,towards 8 Av,6,sunday,4,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,7,sunday,7,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,8,sunday,9,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,9,sunday,10,36.0,36.5,16.3,24,27.2
+L,0,towards 8 Av,10,sunday,11,36.5,36.5,16.3,24,26.8
+L,0,towards 8 Av,11,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,12,sunday,15,37.0,37.5,16.3,24,26.4
+L,0,towards 8 Av,13,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,14,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,15,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,16,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,17,sunday,15,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,18,sunday,12,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,19,sunday,12,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,20,sunday,12,37.0,37.0,16.3,24,26.4
+L,0,towards 8 Av,21,sunday,10,36.0,36.0,16.3,24,27.2
+L,0,towards 8 Av,22,sunday,6,37.2,39.8,16.3,24,26.2
+L,0,towards 8 Av,23,sunday,6,40.0,40.8,16.3,24,24.4
+L,0,towards 8 Av,24,sunday,4,41.0,42.0,16.3,24,23.8
+L,0,towards 8 Av,25,sunday,3,42.5,42.5,16.3,24,23.0
+L,0,towards 8 Av,26,sunday,3,42.0,42.4,16.3,24,23.3
+L,1,towards Canarsie-Rockaway Pkwy,3,sunday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,4,sunday,3,41.5,41.5,16.3,24,23.6
+L,1,towards Canarsie-Rockaway Pkwy,5,sunday,3,37.0,39.4,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,6,sunday,3,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,7,sunday,4,36.5,36.5,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,8,sunday,7,36.5,36.7,16.3,24,26.8
+L,1,towards Canarsie-Rockaway Pkwy,9,sunday,10,37.0,37.1,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,10,sunday,11,37.5,37.5,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,11,sunday,12,37.5,39.0,16.3,24,26.1
+L,1,towards Canarsie-Rockaway Pkwy,12,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,13,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,14,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,15,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,16,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,17,sunday,15,39.0,39.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,18,sunday,14,37.0,37.7,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,19,sunday,12,37.0,37.0,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,20,sunday,12,37.0,37.9,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,21,sunday,11,37.0,37.5,16.3,24,26.4
+L,1,towards Canarsie-Rockaway Pkwy,22,sunday,9,39.0,40.0,16.3,24,25.1
+L,1,towards Canarsie-Rockaway Pkwy,23,sunday,6,40.0,40.5,16.3,24,24.4
+L,1,towards Canarsie-Rockaway Pkwy,24,sunday,6,40.5,40.5,16.3,24,24.1
+L,1,towards Canarsie-Rockaway Pkwy,25,sunday,4,41.0,41.5,16.3,24,23.8
+L,1,towards Canarsie-Rockaway Pkwy,26,sunday,3,41.5,41.5,16.3,24,23.6
+M,0,towards Delancey St-Essex St,3,sunday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,4,sunday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,5,sunday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,6,sunday,4,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,7,sunday,4,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,8,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,9,sunday,5,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,10,sunday,5,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,11,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,12,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,13,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,14,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,15,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,16,sunday,8,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,17,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,18,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,19,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,20,sunday,6,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,21,sunday,4,27.5,27.5,9.5,13,20.8
+M,0,towards Delancey St-Essex St,22,sunday,4,27.8,28.0,9.5,13,20.6
+M,0,towards Delancey St-Essex St,23,sunday,4,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,24,sunday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,25,sunday,3,13.0,13.0,4.5,8,20.9
+M,0,towards Delancey St-Essex St,26,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,3,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,4,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,5,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,6,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,7,sunday,4,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,8,sunday,5,13.0,27.5,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,9,sunday,4,29.0,29.7,9.5,13,19.7
+M,1,towards Middle Village-Metropolitan Av,10,sunday,5,28.0,29.0,9.5,13,20.4
+M,1,towards Middle Village-Metropolitan Av,11,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,12,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,13,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,14,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,15,sunday,6,27.5,28.8,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,16,sunday,8,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,17,sunday,7,27.5,27.9,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,18,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,19,sunday,6,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,20,sunday,6,27.5,29.0,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,21,sunday,5,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,22,sunday,4,27.5,27.5,9.5,13,20.8
+M,1,towards Middle Village-Metropolitan Av,23,sunday,5,13.0,27.5,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,24,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,25,sunday,3,13.0,13.0,4.5,8,20.9
+M,1,towards Middle Village-Metropolitan Av,26,sunday,3,13.0,13.0,4.5,8,20.9
+N,0,towards Astoria-Ditmars Blvd,3,sunday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,4,sunday,3,83.5,86.3,34.8,45,25.0
+N,0,towards Astoria-Ditmars Blvd,5,sunday,4,73.0,74.7,32.6,32,26.8
+N,0,towards Astoria-Ditmars Blvd,6,sunday,5,73.5,74.8,32.6,32,26.6
+N,0,towards Astoria-Ditmars Blvd,7,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,8,sunday,5,75.0,75.6,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,9,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,10,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,11,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,12,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,13,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,14,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,15,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,16,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,17,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,18,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,19,sunday,5,75.0,75.0,32.6,32,26.1
+N,0,towards Astoria-Ditmars Blvd,20,sunday,5,74.5,74.5,32.6,32,26.3
+N,0,towards Astoria-Ditmars Blvd,21,sunday,5,73.5,74.1,32.6,32,26.6
+N,0,towards Astoria-Ditmars Blvd,22,sunday,6,80.5,83.5,34.8,45,25.9
+N,0,towards Astoria-Ditmars Blvd,23,sunday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,24,sunday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,25,sunday,3,87.0,87.0,34.8,45,24.0
+N,0,towards Astoria-Ditmars Blvd,26,sunday,3,87.0,87.0,34.8,45,24.0
+N,1,towards Coney Island-Stillwell Av,3,sunday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,4,sunday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,5,sunday,4,72.0,80.8,32.6,34,27.2
+N,1,towards Coney Island-Stillwell Av,6,sunday,4,74.8,75.4,32.6,34,26.2
+N,1,towards Coney Island-Stillwell Av,7,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,8,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,9,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,10,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,11,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,12,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,13,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,14,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,15,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,16,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,17,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,18,sunday,5,75.0,75.3,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,19,sunday,5,75.0,75.0,32.6,32,26.1
+N,1,towards Coney Island-Stillwell Av,20,sunday,5,74.0,75.0,32.6,32,26.5
+N,1,towards Coney Island-Stillwell Av,21,sunday,5,72.5,74.0,32.6,32,27.0
+N,1,towards Coney Island-Stillwell Av,22,sunday,6,74.5,81.0,32.6,34,26.3
+N,1,towards Coney Island-Stillwell Av,23,sunday,4,81.0,81.4,34.8,45,25.8
+N,1,towards Coney Island-Stillwell Av,24,sunday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,25,sunday,3,88.5,88.5,34.8,45,23.6
+N,1,towards Coney Island-Stillwell Av,26,sunday,3,88.5,88.5,34.8,45,23.6
+Q,0,towards 96 St,3,sunday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,4,sunday,3,66.0,66.4,28.8,34,26.2
+Q,0,towards 96 St,5,sunday,4,59.0,63.7,28.8,29,29.3
+Q,0,towards 96 St,6,sunday,4,58.8,59.4,28.8,29,29.4
+Q,0,towards 96 St,7,sunday,6,59.5,59.5,28.8,29,29.0
+Q,0,towards 96 St,8,sunday,6,59.8,60.0,28.8,29,28.9
+Q,0,towards 96 St,9,sunday,6,60.2,61.2,28.8,29,28.7
+Q,0,towards 96 St,10,sunday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,11,sunday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,12,sunday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,13,sunday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,14,sunday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,15,sunday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,16,sunday,7,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,17,sunday,8,62.5,62.5,28.8,29,27.6
+Q,0,towards 96 St,18,sunday,7,62.5,63.5,28.8,29,27.6
+Q,0,towards 96 St,19,sunday,6,62.5,63.2,28.8,29,27.6
+Q,0,towards 96 St,20,sunday,5,62.0,62.0,28.8,29,27.9
+Q,0,towards 96 St,21,sunday,5,60.0,60.0,28.8,29,28.8
+Q,0,towards 96 St,22,sunday,5,63.0,63.9,28.8,29,27.4
+Q,0,towards 96 St,23,sunday,3,65.0,65.8,28.8,34,26.6
+Q,0,towards 96 St,24,sunday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,25,sunday,3,66.0,66.0,28.8,34,26.2
+Q,0,towards 96 St,26,sunday,3,66.0,66.0,28.8,34,26.2
+Q,1,towards Coney Island-Stillwell Av,3,sunday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,4,sunday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,5,sunday,3,64.5,64.5,28.8,34,26.8
+Q,1,towards Coney Island-Stillwell Av,6,sunday,4,62.0,62.0,28.8,29,27.9
+Q,1,towards Coney Island-Stillwell Av,7,sunday,5,62.0,62.6,28.8,29,27.9
+Q,1,towards Coney Island-Stillwell Av,8,sunday,5,62.0,62.5,28.8,29,27.9
+Q,1,towards Coney Island-Stillwell Av,9,sunday,6,63.0,64.2,28.8,29,27.4
+Q,1,towards Coney Island-Stillwell Av,10,sunday,6,63.5,63.5,28.8,29,27.2
+Q,1,towards Coney Island-Stillwell Av,11,sunday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,12,sunday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,13,sunday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,14,sunday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,15,sunday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,16,sunday,8,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,17,sunday,7,65.5,65.5,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,18,sunday,8,65.5,65.8,28.8,29,26.4
+Q,1,towards Coney Island-Stillwell Av,19,sunday,7,64.5,64.5,28.8,29,26.8
+Q,1,towards Coney Island-Stillwell Av,20,sunday,6,62.5,63.8,28.8,29,27.6
+Q,1,towards Coney Island-Stillwell Av,21,sunday,5,62.5,64.5,28.8,29,27.6
+Q,1,towards Coney Island-Stillwell Av,22,sunday,5,62.0,62.9,28.8,29,27.9
+Q,1,towards Coney Island-Stillwell Av,23,sunday,5,64.5,64.5,28.8,34,26.8
+Q,1,towards Coney Island-Stillwell Av,24,sunday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,25,sunday,3,65.5,65.5,28.8,34,26.4
+Q,1,towards Coney Island-Stillwell Av,26,sunday,3,65.5,65.5,28.8,34,26.4
+R,0,towards Forest Hills-71 Av,3,sunday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,4,sunday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,5,sunday,4,85.5,86.7,34.8,45,24.4
+R,0,towards Forest Hills-71 Av,6,sunday,5,86.0,86.3,34.8,45,24.3
+R,0,towards Forest Hills-71 Av,7,sunday,5,86.5,86.5,34.8,45,24.1
+R,0,towards Forest Hills-71 Av,8,sunday,5,86.5,86.8,34.8,45,24.1
+R,0,towards Forest Hills-71 Av,9,sunday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,10,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,11,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,12,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,13,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,14,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,15,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,16,sunday,5,88.0,88.0,34.8,45,23.7
+R,0,towards Forest Hills-71 Av,17,sunday,5,87.5,87.8,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,18,sunday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,19,sunday,5,87.5,87.5,34.8,45,23.8
+R,0,towards Forest Hills-71 Av,20,sunday,5,86.0,86.6,34.8,45,24.3
+R,0,towards Forest Hills-71 Av,21,sunday,5,63.0,63.0,25.4,33,24.2
+R,0,towards Forest Hills-71 Av,22,sunday,6,63.0,63.0,25.4,33,24.2
+R,0,towards Forest Hills-71 Av,23,sunday,3,32.0,33.6,12.8,17,24.1
+R,0,towards Forest Hills-71 Av,24,sunday,3,32.0,32.0,12.8,17,24.1
+R,0,towards Forest Hills-71 Av,25,sunday,3,31.5,31.5,12.8,17,24.4
+R,0,towards Forest Hills-71 Av,26,sunday,3,31.5,31.5,12.8,17,24.4
+R,1,towards Bay Ridge-95 St,3,sunday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,4,sunday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,5,sunday,7,86.0,86.0,34.8,45,24.3
+R,1,towards Bay Ridge-95 St,6,sunday,5,86.5,86.5,34.8,45,24.1
+R,1,towards Bay Ridge-95 St,7,sunday,5,86.5,87.1,34.8,45,24.1
+R,1,towards Bay Ridge-95 St,8,sunday,5,87.5,87.5,34.8,45,23.8
+R,1,towards Bay Ridge-95 St,9,sunday,5,88.0,88.0,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,10,sunday,5,88.0,88.0,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,11,sunday,5,88.0,88.0,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,12,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,13,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,14,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,15,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,16,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,17,sunday,5,88.5,88.5,34.8,45,23.6
+R,1,towards Bay Ridge-95 St,18,sunday,5,88.0,88.3,34.8,45,23.7
+R,1,towards Bay Ridge-95 St,19,sunday,5,87.5,87.5,34.8,45,23.8
+R,1,towards Bay Ridge-95 St,20,sunday,5,87.5,89.0,34.8,45,23.8
+R,1,towards Bay Ridge-95 St,21,sunday,5,87.5,88.5,34.8,45,23.8
+R,1,towards Bay Ridge-95 St,22,sunday,4,85.2,87.4,34.8,45,24.5
+R,1,towards Bay Ridge-95 St,23,sunday,2,34.0,34.4,12.8,17,22.6
+R,1,towards Bay Ridge-95 St,24,sunday,3,35.0,36.6,12.8,17,22.0
+R,1,towards Bay Ridge-95 St,25,sunday,3,37.0,37.0,12.8,17,20.8
+R,1,towards Bay Ridge-95 St,26,sunday,3,37.0,37.0,12.8,17,20.8
+S,0,towards Times Sq-42 St,3,sunday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,4,sunday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,5,sunday,7,9.0,9.0,4.5,5,30.3
+S,0,towards Times Sq-42 St,6,sunday,14,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,7,sunday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,8,sunday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,9,sunday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,10,sunday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,11,sunday,18,4.2,9.0,1.4,3,20.3
+S,0,towards Times Sq-42 St,12,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,13,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,14,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,15,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,16,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,17,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,18,sunday,21,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,19,sunday,18,4.2,9.0,1.4,3,20.3
+S,0,towards Times Sq-42 St,20,sunday,15,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,21,sunday,14,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,22,sunday,13,7.0,9.0,2.2,4,18.7
+S,0,towards Times Sq-42 St,23,sunday,11,1.5,9.0,0.7,2,27.9
+S,0,towards Times Sq-42 St,24,sunday,8,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,25,sunday,6,8.0,9.0,3.4,4,25.2
+S,0,towards Times Sq-42 St,26,sunday,6,8.0,9.0,3.4,4,25.2
+S,1,towards Grand Central-42 St,3,sunday,6,7.2,8.0,3.4,4,27.8
+S,1,towards Grand Central-42 St,4,sunday,6,7.2,8.0,3.4,4,27.8
+S,1,towards Grand Central-42 St,5,sunday,6,7.2,8.5,3.4,4,27.8
+S,1,towards Grand Central-42 St,6,sunday,15,6.5,9.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,7,sunday,15,6.5,9.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,8,sunday,15,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,9,sunday,15,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,10,sunday,15,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,11,sunday,18,4.0,8.5,1.4,3,21.6
+S,1,towards Grand Central-42 St,12,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,13,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,14,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,15,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,16,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,17,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,18,sunday,21,1.5,8.5,0.7,2,27.9
+S,1,towards Grand Central-42 St,19,sunday,18,4.0,8.5,1.4,3,21.6
+S,1,towards Grand Central-42 St,20,sunday,15,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,21,sunday,14,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,22,sunday,13,6.5,8.5,2.2,4,20.2
+S,1,towards Grand Central-42 St,23,sunday,11,1.5,9.0,0.7,2,27.9
+S,1,towards Grand Central-42 St,24,sunday,7,6.5,9.0,2.2,4,20.2
+S,1,towards Grand Central-42 St,25,sunday,7,8.0,9.0,4.5,5,34.0
+S,1,towards Grand Central-42 St,26,sunday,6,7.2,8.0,3.4,4,27.8

@@ -1,0 +1,257 @@
+line,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+L1,0,towards Los Dominicos,5,15,1,0
+L1,0,towards Los Dominicos,6,33,12,1
+L1,0,towards Los Dominicos,7,35,15,11
+L1,0,towards Los Dominicos,8,35,16,13
+L1,0,towards Los Dominicos,9,28,17,12
+L1,0,towards Los Dominicos,10,26,15,13
+L1,0,towards Los Dominicos,11,23,14,12
+L1,0,towards Los Dominicos,12,24,14,12
+L1,0,towards Los Dominicos,13,23,14,13
+L1,0,towards Los Dominicos,14,24,14,12
+L1,0,towards Los Dominicos,15,24,15,13
+L1,0,towards Los Dominicos,16,30,14,12
+L1,0,towards Los Dominicos,17,34,14,13
+L1,0,towards Los Dominicos,18,34,14,12
+L1,0,towards Los Dominicos,19,26,14,12
+L1,0,towards Los Dominicos,20,22,12,13
+L1,0,towards Los Dominicos,21,14,10,12
+L1,0,towards Los Dominicos,22,12,9,13
+L1,1,towards San Pablo,5,9,1,0
+L1,1,towards San Pablo,6,25,13,1
+L1,1,towards San Pablo,7,36,14,12
+L1,1,towards San Pablo,8,36,16,13
+L1,1,towards San Pablo,9,33,16,12
+L1,1,towards San Pablo,10,26,17,12
+L1,1,towards San Pablo,11,24,15,13
+L1,1,towards San Pablo,12,23,14,12
+L1,1,towards San Pablo,13,24,14,13
+L1,1,towards San Pablo,14,24,14,12
+L1,1,towards San Pablo,15,23,14,13
+L1,1,towards San Pablo,16,26,14,12
+L1,1,towards San Pablo,17,35,14,12
+L1,1,towards San Pablo,18,35,14,13
+L1,1,towards San Pablo,19,32,14,12
+L1,1,towards San Pablo,20,22,13,13
+L1,1,towards San Pablo,21,17,11,12
+L1,1,towards San Pablo,22,13,10,12
+L1,1,towards San Pablo,23,0,0,1
+L2,0,towards Hospital El Pino,5,8,2,0
+L2,0,towards Hospital El Pino,6,18,13,2
+L2,0,towards Hospital El Pino,7,23,12,9
+L2,0,towards Hospital El Pino,8,24,13,9
+L2,0,towards Hospital El Pino,9,18,12,9
+L2,0,towards Hospital El Pino,10,16,13,9
+L2,0,towards Hospital El Pino,11,16,12,10
+L2,0,towards Hospital El Pino,12,16,13,9
+L2,0,towards Hospital El Pino,13,16,12,9
+L2,0,towards Hospital El Pino,14,16,13,9
+L2,0,towards Hospital El Pino,15,16,12,10
+L2,0,towards Hospital El Pino,16,16,13,9
+L2,0,towards Hospital El Pino,17,20,12,9
+L2,0,towards Hospital El Pino,18,21,13,9
+L2,0,towards Hospital El Pino,19,21,12,10
+L2,0,towards Hospital El Pino,20,17,13,9
+L2,0,towards Hospital El Pino,21,14,12,9
+L2,0,towards Hospital El Pino,22,11,10,8
+L2,1,towards Vespucio Norte,5,7,3,0
+L2,1,towards Vespucio Norte,6,19,13,2
+L2,1,towards Vespucio Norte,7,23,12,8
+L2,1,towards Vespucio Norte,8,23,13,9
+L2,1,towards Vespucio Norte,9,17,12,10
+L2,1,towards Vespucio Norte,10,16,13,9
+L2,1,towards Vespucio Norte,11,16,12,9
+L2,1,towards Vespucio Norte,12,16,13,9
+L2,1,towards Vespucio Norte,13,16,12,10
+L2,1,towards Vespucio Norte,14,16,13,9
+L2,1,towards Vespucio Norte,15,16,12,9
+L2,1,towards Vespucio Norte,16,17,13,9
+L2,1,towards Vespucio Norte,17,20,12,10
+L2,1,towards Vespucio Norte,18,21,13,9
+L2,1,towards Vespucio Norte,19,21,12,9
+L2,1,towards Vespucio Norte,20,18,13,9
+L2,1,towards Vespucio Norte,21,13,12,9
+L2,1,towards Vespucio Norte,22,11,10,10
+L3,0,towards Fernando Castillo Velasco,5,8,0,0
+L3,0,towards Fernando Castillo Velasco,6,15,13,0
+L3,0,towards Fernando Castillo Velasco,7,15,11,10
+L3,0,towards Fernando Castillo Velasco,8,15,11,9
+L3,0,towards Fernando Castillo Velasco,9,14,11,9
+L3,0,towards Fernando Castillo Velasco,10,12,11,9
+L3,0,towards Fernando Castillo Velasco,11,12,11,9
+L3,0,towards Fernando Castillo Velasco,12,12,11,9
+L3,0,towards Fernando Castillo Velasco,13,12,11,9
+L3,0,towards Fernando Castillo Velasco,14,12,11,9
+L3,0,towards Fernando Castillo Velasco,15,12,11,9
+L3,0,towards Fernando Castillo Velasco,16,14,11,9
+L3,0,towards Fernando Castillo Velasco,17,14,11,9
+L3,0,towards Fernando Castillo Velasco,18,14,11,9
+L3,0,towards Fernando Castillo Velasco,19,14,11,9
+L3,0,towards Fernando Castillo Velasco,20,11,11,9
+L3,0,towards Fernando Castillo Velasco,21,11,11,9
+L3,0,towards Fernando Castillo Velasco,22,11,11,9
+L3,0,towards Fernando Castillo Velasco,23,1,1,1
+L3,1,towards Plaza Quilicura,5,5,0,0
+L3,1,towards Plaza Quilicura,6,13,13,0
+L3,1,towards Plaza Quilicura,7,16,11,11
+L3,1,towards Plaza Quilicura,8,14,11,9
+L3,1,towards Plaza Quilicura,9,16,11,9
+L3,1,towards Plaza Quilicura,10,13,11,9
+L3,1,towards Plaza Quilicura,11,12,11,9
+L3,1,towards Plaza Quilicura,12,12,11,9
+L3,1,towards Plaza Quilicura,13,12,11,9
+L3,1,towards Plaza Quilicura,14,12,11,9
+L3,1,towards Plaza Quilicura,15,12,11,9
+L3,1,towards Plaza Quilicura,16,13,11,9
+L3,1,towards Plaza Quilicura,17,14,11,9
+L3,1,towards Plaza Quilicura,18,14,11,9
+L3,1,towards Plaza Quilicura,19,14,11,9
+L3,1,towards Plaza Quilicura,20,13,11,9
+L3,1,towards Plaza Quilicura,21,11,11,9
+L3,1,towards Plaza Quilicura,22,10,10,9
+L3,1,towards Plaza Quilicura,23,2,2,0
+L4,0,towards Plaza de Puente Alto,5,6,1,0
+L4,0,towards Plaza de Puente Alto,6,14,9,0
+L4,0,towards Plaza de Puente Alto,7,22,11,7
+L4,0,towards Plaza de Puente Alto,8,22,13,9
+L4,0,towards Plaza de Puente Alto,9,15,13,9
+L4,0,towards Plaza de Puente Alto,10,12,13,8
+L4,0,towards Plaza de Puente Alto,11,12,13,9
+L4,0,towards Plaza de Puente Alto,12,12,13,9
+L4,0,towards Plaza de Puente Alto,13,12,13,9
+L4,0,towards Plaza de Puente Alto,14,12,13,9
+L4,0,towards Plaza de Puente Alto,15,13,13,8
+L4,0,towards Plaza de Puente Alto,16,12,13,9
+L4,0,towards Plaza de Puente Alto,17,17,13,9
+L4,0,towards Plaza de Puente Alto,18,21,13,9
+L4,0,towards Plaza de Puente Alto,19,22,13,8
+L4,0,towards Plaza de Puente Alto,20,18,10,9
+L4,0,towards Plaza de Puente Alto,21,12,10,9
+L4,0,towards Plaza de Puente Alto,22,11,8,8
+L4,1,towards Tobalaba,5,6,0,0
+L4,1,towards Tobalaba,6,17,10,0
+L4,1,towards Tobalaba,7,21,11,7
+L4,1,towards Tobalaba,8,21,13,8
+L4,1,towards Tobalaba,9,13,13,9
+L4,1,towards Tobalaba,10,12,13,9
+L4,1,towards Tobalaba,11,12,13,9
+L4,1,towards Tobalaba,12,12,13,8
+L4,1,towards Tobalaba,13,12,13,9
+L4,1,towards Tobalaba,14,12,13,9
+L4,1,towards Tobalaba,15,12,13,9
+L4,1,towards Tobalaba,16,12,13,9
+L4,1,towards Tobalaba,17,20,13,8
+L4,1,towards Tobalaba,18,21,13,9
+L4,1,towards Tobalaba,19,22,12,9
+L4,1,towards Tobalaba,20,18,10,9
+L4,1,towards Tobalaba,21,12,10,8
+L4,1,towards Tobalaba,22,10,9,9
+L4A,0,towards La Cisterna,5,2,0,0
+L4A,0,towards La Cisterna,6,11,8,0
+L4A,0,towards La Cisterna,7,11,11,7
+L4A,0,towards La Cisterna,8,11,11,11
+L4A,0,towards La Cisterna,9,11,11,11
+L4A,0,towards La Cisterna,10,11,11,11
+L4A,0,towards La Cisterna,11,11,11,11
+L4A,0,towards La Cisterna,12,11,11,11
+L4A,0,towards La Cisterna,13,11,11,11
+L4A,0,towards La Cisterna,14,11,11,11
+L4A,0,towards La Cisterna,15,11,11,11
+L4A,0,towards La Cisterna,16,11,11,11
+L4A,0,towards La Cisterna,17,11,11,11
+L4A,0,towards La Cisterna,18,11,11,11
+L4A,0,towards La Cisterna,19,11,11,11
+L4A,0,towards La Cisterna,20,11,11,11
+L4A,0,towards La Cisterna,21,11,11,11
+L4A,0,towards La Cisterna,22,11,11,11
+L4A,1,towards Vicuña Mackenna,5,2,0,0
+L4A,1,towards Vicuña Mackenna,6,11,8,0
+L4A,1,towards Vicuña Mackenna,7,11,11,7
+L4A,1,towards Vicuña Mackenna,8,11,11,11
+L4A,1,towards Vicuña Mackenna,9,11,11,11
+L4A,1,towards Vicuña Mackenna,10,11,11,11
+L4A,1,towards Vicuña Mackenna,11,11,11,11
+L4A,1,towards Vicuña Mackenna,12,11,11,11
+L4A,1,towards Vicuña Mackenna,13,11,11,11
+L4A,1,towards Vicuña Mackenna,14,11,11,11
+L4A,1,towards Vicuña Mackenna,15,11,11,11
+L4A,1,towards Vicuña Mackenna,16,11,11,11
+L4A,1,towards Vicuña Mackenna,17,11,11,11
+L4A,1,towards Vicuña Mackenna,18,11,11,11
+L4A,1,towards Vicuña Mackenna,19,11,11,11
+L4A,1,towards Vicuña Mackenna,20,11,11,11
+L4A,1,towards Vicuña Mackenna,21,11,11,11
+L4A,1,towards Vicuña Mackenna,22,11,11,11
+L5,0,towards Vicente Valdés,5,12,2,0
+L5,0,towards Vicente Valdés,6,20,10,2
+L5,0,towards Vicente Valdés,7,22,13,9
+L5,0,towards Vicente Valdés,8,23,12,9
+L5,0,towards Vicente Valdés,9,20,13,9
+L5,0,towards Vicente Valdés,10,17,12,9
+L5,0,towards Vicente Valdés,11,17,13,9
+L5,0,towards Vicente Valdés,12,17,12,9
+L5,0,towards Vicente Valdés,13,16,13,9
+L5,0,towards Vicente Valdés,14,17,12,9
+L5,0,towards Vicente Valdés,15,17,13,9
+L5,0,towards Vicente Valdés,16,18,12,9
+L5,0,towards Vicente Valdés,17,21,13,9
+L5,0,towards Vicente Valdés,18,22,12,9
+L5,0,towards Vicente Valdés,19,21,13,9
+L5,0,towards Vicente Valdés,20,15,10,9
+L5,0,towards Vicente Valdés,21,12,10,9
+L5,0,towards Vicente Valdés,22,11,9,9
+L5,1,towards Plaza de Maipú,5,16,2,0
+L5,1,towards Plaza de Maipú,6,21,10,3
+L5,1,towards Plaza de Maipú,7,22,12,8
+L5,1,towards Plaza de Maipú,8,23,13,9
+L5,1,towards Plaza de Maipú,9,18,12,9
+L5,1,towards Plaza de Maipú,10,16,13,9
+L5,1,towards Plaza de Maipú,11,17,12,9
+L5,1,towards Plaza de Maipú,12,17,13,9
+L5,1,towards Plaza de Maipú,13,17,12,9
+L5,1,towards Plaza de Maipú,14,17,13,9
+L5,1,towards Plaza de Maipú,15,17,12,9
+L5,1,towards Plaza de Maipú,16,17,13,9
+L5,1,towards Plaza de Maipú,17,21,12,9
+L5,1,towards Plaza de Maipú,18,22,12,9
+L5,1,towards Plaza de Maipú,19,20,12,9
+L5,1,towards Plaza de Maipú,20,16,10,10
+L5,1,towards Plaza de Maipú,21,11,9,10
+L5,1,towards Plaza de Maipú,22,10,10,10
+L6,0,towards Los Leones,5,3,0,0
+L6,0,towards Los Leones,6,13,8,0
+L6,0,towards Los Leones,7,14,9,8
+L6,0,towards Los Leones,8,14,9,9
+L6,0,towards Los Leones,9,13,9,9
+L6,0,towards Los Leones,10,9,9,8
+L6,0,towards Los Leones,11,9,9,9
+L6,0,towards Los Leones,12,9,9,9
+L6,0,towards Los Leones,13,9,9,9
+L6,0,towards Los Leones,14,9,9,9
+L6,0,towards Los Leones,15,9,9,8
+L6,0,towards Los Leones,16,12,9,9
+L6,0,towards Los Leones,17,14,9,9
+L6,0,towards Los Leones,18,14,9,9
+L6,0,towards Los Leones,19,14,9,9
+L6,0,towards Los Leones,20,14,9,8
+L6,0,towards Los Leones,21,9,9,9
+L6,0,towards Los Leones,22,9,9,9
+L6,0,towards Los Leones,23,1,1,1
+L6,1,towards Cerrillos,5,3,0,0
+L6,1,towards Cerrillos,6,11,8,0
+L6,1,towards Cerrillos,7,14,9,8
+L6,1,towards Cerrillos,8,14,9,8
+L6,1,towards Cerrillos,9,14,9,9
+L6,1,towards Cerrillos,10,10,9,9
+L6,1,towards Cerrillos,11,9,9,9
+L6,1,towards Cerrillos,12,9,9,9
+L6,1,towards Cerrillos,13,9,9,9
+L6,1,towards Cerrillos,14,9,9,8
+L6,1,towards Cerrillos,15,9,9,9
+L6,1,towards Cerrillos,16,11,9,9
+L6,1,towards Cerrillos,17,14,9,9
+L6,1,towards Cerrillos,18,14,9,9
+L6,1,towards Cerrillos,19,14,9,8
+L6,1,towards Cerrillos,20,14,9,9
+L6,1,towards Cerrillos,21,10,9,9
+L6,1,towards Cerrillos,22,9,9,9

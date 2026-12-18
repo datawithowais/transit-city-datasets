@@ -1,0 +1,993 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+ARL,0,towards ARL Suvarnabhumi Airport,5,weekday,2,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,6,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,7,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,8,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,9,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,10,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,11,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,12,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,13,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,14,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,15,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,16,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,17,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,18,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,19,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,20,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,21,weekday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,22,weekday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,23,weekday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,5,weekday,2,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,6,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,7,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,8,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,9,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,10,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,11,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,12,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,13,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,14,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,15,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,16,weekday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,17,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,18,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,19,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,20,weekday,6,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,21,weekday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,22,weekday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,23,weekday,4,35.0,35.0,28.6,8,49.1
+Blue,0,towards MRT lak Song,5,weekday,24,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,6,weekday,48,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,7,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,8,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,9,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,10,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,11,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,12,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,13,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,14,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,15,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,16,weekday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,17,weekday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,18,weekday,64,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,19,weekday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,20,weekday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,21,weekday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,22,weekday,32,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,23,weekday,28,42.0,72.0,20.5,18,29.3
+Blue,1,towards MRT Tao Poon,5,weekday,24,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,6,weekday,48,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,7,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,8,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,9,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,10,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,11,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,12,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,13,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,14,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,15,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,16,weekday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,17,weekday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,18,weekday,64,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,19,weekday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,20,weekday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,21,weekday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,22,weekday,32,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,23,weekday,28,39.6,72.0,20.5,18,31.1
+Gold,0,towards BTS Khrung Thon Buri,6,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,7,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,8,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,9,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,10,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,11,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,12,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,13,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,14,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,15,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,16,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,17,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,18,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,19,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,20,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,21,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,22,weekday,5,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,23,weekday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,6,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,7,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,8,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,9,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,10,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,11,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,12,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,13,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,14,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,15,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,16,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,17,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,18,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,19,weekday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,20,weekday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,21,weekday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,22,weekday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,23,weekday,5,4.8,4.8,1.7,3,20.6
+Pink,0,towards MRT Lake Muang Thong Thani,6,weekday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,7,weekday,24,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,8,weekday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,9,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,10,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,11,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,12,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,13,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,14,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,15,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,16,weekday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,17,weekday,24,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,18,weekday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,19,weekday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,20,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,21,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,22,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,23,weekday,12,35.7,66.4,18.5,16,31.0
+Pink,1,towards MRT Muang Thong Thani,6,weekday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,7,weekday,24,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,8,weekday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,9,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,10,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,11,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,12,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,13,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,14,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,15,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,16,weekday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,17,weekday,24,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,18,weekday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,19,weekday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,20,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,21,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,22,weekday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,23,weekday,12,35.7,66.4,18.4,16,30.9
+Purple,0,towards MRT Khlong Bang Phai,5,weekday,5,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,6,weekday,11,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,7,weekday,12,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,8,weekday,11,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,9,weekday,9,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,10,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,11,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,12,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,13,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,14,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,15,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,16,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,17,weekday,13,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,18,weekday,12,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,19,weekday,13,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,20,weekday,10,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,21,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,22,weekday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,23,weekday,5,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,5,weekday,5,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,6,weekday,11,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,7,weekday,12,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,8,weekday,11,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,9,weekday,9,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,10,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,11,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,12,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,13,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,14,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,15,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,16,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,17,weekday,13,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,18,weekday,12,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,19,weekday,13,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,20,weekday,10,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,21,weekday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,22,weekday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,23,weekday,5,37.0,37.0,20.9,16,34.0
+Red,0,towards SRT Rangsit (Dark Red Line),5,weekday,5,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),6,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),7,weekday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),8,weekday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),9,weekday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),10,weekday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),11,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),12,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),13,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),14,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),15,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),16,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),17,weekday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),18,weekday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),19,weekday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),20,weekday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),21,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),22,weekday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),23,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],5,weekday,5,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],6,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],7,weekday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],8,weekday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],9,weekday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],10,weekday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],11,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],12,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],14,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],15,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],16,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],17,weekday,6,22.0,27.0,18.4,7,50.2
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],18,weekday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],19,weekday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],20,weekday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],21,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],22,weekday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],23,weekday,6,27.0,27.0,22.4,10,49.8
+Silom,0,towards BTS Bang Wa,6,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,7,weekday,18,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,8,weekday,17,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,9,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,10,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,11,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,12,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,13,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,14,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,15,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,16,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,17,weekday,18,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,18,weekday,17,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,19,weekday,18,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,20,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,21,weekday,10,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,22,weekday,8,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,23,weekday,7,30.0,30.0,13.1,14,26.2
+Silom,1,towards BTS National Stadium,6,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,7,weekday,18,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,8,weekday,17,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,9,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,10,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,11,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,12,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,13,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,14,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,15,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,16,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,17,weekday,18,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,18,weekday,17,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,19,weekday,18,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,20,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,21,weekday,10,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,22,weekday,8,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,23,weekday,7,31.0,31.0,13.1,14,25.3
+Sukhumvit,0,towards BTS Kheha,6,weekday,25,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,7,weekday,45,33.5,51.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,8,weekday,45,33.5,51.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,9,weekday,25,109.5,109.5,51.2,47,28.1
+Sukhumvit,0,towards BTS Kheha,10,weekday,17,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,11,weekday,18,71.5,109.5,34.7,32,29.1
+Sukhumvit,0,towards BTS Kheha,12,weekday,17,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,13,weekday,19,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,14,weekday,18,71.5,109.5,34.7,32,29.1
+Sukhumvit,0,towards BTS Kheha,15,weekday,17,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,16,weekday,35,51.5,109.5,23.0,23,26.8
+Sukhumvit,0,towards BTS Kheha,17,weekday,44,33.5,51.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,18,weekday,44,33.5,51.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,19,weekday,45,33.5,51.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,20,weekday,25,109.5,109.5,51.2,47,28.1
+Sukhumvit,0,towards BTS Kheha,21,weekday,19,109.5,109.5,51.2,47,28.1
+Sukhumvit,0,towards BTS Kheha,22,weekday,17,33.5,109.5,18.2,17,32.6
+Sukhumvit,0,towards BTS Kheha,23,weekday,15,33.5,109.5,18.2,17,32.6
+Sukhumvit,1,towards BTS Khu Khot,6,weekday,25,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,7,weekday,45,32.0,51.5,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,8,weekday,45,32.0,51.5,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,9,weekday,25,106.0,106.0,51.2,47,29.0
+Sukhumvit,1,towards BTS Khu Khot,10,weekday,17,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,11,weekday,18,69.0,106.0,34.7,32,30.2
+Sukhumvit,1,towards BTS Khu Khot,12,weekday,17,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,13,weekday,19,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,14,weekday,18,69.0,106.0,34.7,32,30.2
+Sukhumvit,1,towards BTS Khu Khot,15,weekday,17,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,16,weekday,35,51.5,106.0,23.0,23,26.8
+Sukhumvit,1,towards BTS Khu Khot,17,weekday,44,32.0,51.5,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,18,weekday,44,32.0,51.5,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,19,weekday,45,32.0,51.5,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,20,weekday,25,106.0,106.0,51.2,47,29.0
+Sukhumvit,1,towards BTS Khu Khot,21,weekday,19,106.0,106.0,51.2,47,29.0
+Sukhumvit,1,towards BTS Khu Khot,22,weekday,17,32.0,106.0,18.2,17,34.1
+Sukhumvit,1,towards BTS Khu Khot,23,weekday,15,32.0,106.0,18.2,17,34.1
+Yellow,0,towards MRT Samrong,6,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,7,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,8,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,9,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,10,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,11,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,12,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,13,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,14,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,15,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,16,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,17,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,18,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,19,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,20,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,21,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,22,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,23,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,6,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,7,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,8,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,9,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,10,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,11,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,12,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,13,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,14,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,15,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,16,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,17,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,18,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,19,weekday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,20,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,21,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,22,weekday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,23,weekday,6,72.3,72.3,28.7,23,23.8
+ARL,0,towards ARL Suvarnabhumi Airport,5,saturday,2,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,6,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,7,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,8,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,9,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,10,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,11,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,12,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,13,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,14,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,15,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,16,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,17,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,18,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,19,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,20,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,21,saturday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,22,saturday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,23,saturday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,5,saturday,2,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,6,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,7,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,8,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,9,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,10,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,11,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,12,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,13,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,14,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,15,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,16,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,17,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,18,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,19,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,20,saturday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,21,saturday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,22,saturday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,23,saturday,4,35.0,35.0,28.6,8,49.1
+Blue,0,towards MRT lak Song,5,saturday,24,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,6,saturday,48,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,7,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,8,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,9,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,10,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,11,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,12,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,13,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,14,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,15,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,16,saturday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,17,saturday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,18,saturday,64,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,19,saturday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,20,saturday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,21,saturday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,22,saturday,32,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,23,saturday,28,42.0,72.0,20.5,18,29.3
+Blue,1,towards MRT Tao Poon,5,saturday,24,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,6,saturday,48,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,7,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,8,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,9,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,10,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,11,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,12,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,13,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,14,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,15,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,16,saturday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,17,saturday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,18,saturday,64,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,19,saturday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,20,saturday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,21,saturday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,22,saturday,32,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,23,saturday,28,39.6,72.0,20.5,18,31.1
+Gold,0,towards BTS Khrung Thon Buri,6,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,7,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,8,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,9,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,10,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,11,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,12,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,13,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,14,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,15,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,16,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,17,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,18,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,19,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,20,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,21,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,22,saturday,5,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,23,saturday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,6,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,7,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,8,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,9,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,10,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,11,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,12,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,13,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,14,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,15,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,16,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,17,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,18,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,19,saturday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,20,saturday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,21,saturday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,22,saturday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,23,saturday,5,4.8,4.8,1.7,3,20.6
+Pink,0,towards MRT Lake Muang Thong Thani,6,saturday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,7,saturday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,8,saturday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,9,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,10,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,11,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,12,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,13,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,14,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,15,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,16,saturday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,17,saturday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,18,saturday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,19,saturday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,20,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,21,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,22,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,23,saturday,12,35.7,66.4,18.5,16,31.0
+Pink,1,towards MRT Muang Thong Thani,6,saturday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,7,saturday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,8,saturday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,9,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,10,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,11,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,12,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,13,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,14,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,15,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,16,saturday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,17,saturday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,18,saturday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,19,saturday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,20,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,21,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,22,saturday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,23,saturday,12,35.7,66.4,18.4,16,30.9
+Purple,0,towards MRT Khlong Bang Phai,6,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,7,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,8,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,9,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,10,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,11,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,12,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,13,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,14,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,15,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,16,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,17,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,18,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,19,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,20,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,21,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,22,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,23,saturday,5,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,6,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,7,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,8,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,9,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,10,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,11,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,12,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,13,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,14,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,15,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,16,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,17,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,18,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,19,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,20,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,21,saturday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,22,saturday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,23,saturday,5,37.0,37.0,20.9,16,34.0
+Red,0,towards SRT Rangsit (Dark Red Line),5,saturday,5,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),6,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),7,saturday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),8,saturday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),9,saturday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),10,saturday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),11,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),12,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),13,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),14,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),15,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),16,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),17,saturday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),18,saturday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),19,saturday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),20,saturday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),21,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),22,saturday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),23,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],5,saturday,5,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],6,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],7,saturday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],8,saturday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],9,saturday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],10,saturday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],11,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],12,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],14,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],15,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],16,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],17,saturday,6,22.0,27.0,18.4,7,50.2
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],18,saturday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],19,saturday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],20,saturday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],21,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],22,saturday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],23,saturday,6,27.0,27.0,22.4,10,49.8
+Silom,0,towards BTS Bang Wa,6,saturday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,7,saturday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,8,saturday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,9,saturday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,10,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,11,saturday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,12,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,13,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,14,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,15,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,16,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,17,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,18,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,19,saturday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,20,saturday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,21,saturday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,22,saturday,8,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,23,saturday,7,30.0,30.0,13.1,14,26.2
+Silom,1,towards BTS National Stadium,6,saturday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,7,saturday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,8,saturday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,9,saturday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,10,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,11,saturday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,12,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,13,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,14,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,15,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,16,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,17,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,18,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,19,saturday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,20,saturday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,21,saturday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,22,saturday,8,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,23,saturday,7,31.0,31.0,13.1,14,25.3
+Sukhumvit,0,towards BTS Kheha,6,saturday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,7,saturday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,8,saturday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,9,saturday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,10,saturday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,11,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,12,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,13,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,14,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,15,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,16,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,17,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,18,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,19,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,20,saturday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,21,saturday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,22,saturday,8,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,23,saturday,7,103.0,103.0,51.2,47,29.8
+Sukhumvit,1,towards BTS Khu Khot,6,saturday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,7,saturday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,8,saturday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,9,saturday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,10,saturday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,11,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,12,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,13,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,14,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,15,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,16,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,17,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,18,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,19,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,20,saturday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,21,saturday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,22,saturday,8,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,23,saturday,7,104.0,104.0,51.2,47,29.5
+Yellow,0,towards MRT Samrong,6,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,7,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,8,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,9,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,10,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,11,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,12,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,13,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,14,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,15,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,16,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,17,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,18,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,19,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,20,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,21,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,22,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,23,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,6,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,7,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,8,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,9,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,10,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,11,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,12,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,13,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,14,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,15,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,16,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,17,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,18,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,19,saturday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,20,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,21,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,22,saturday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,23,saturday,6,72.3,72.3,28.7,23,23.8
+ARL,0,towards ARL Suvarnabhumi Airport,5,sunday,2,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,6,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,7,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,8,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,9,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,10,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,11,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,12,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,13,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,14,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,15,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,16,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,17,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,18,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,19,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,20,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,21,sunday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,22,sunday,4,35.0,35.0,28.6,8,49.1
+ARL,0,towards ARL Suvarnabhumi Airport,23,sunday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,5,sunday,2,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,6,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,7,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,8,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,9,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,10,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,11,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,12,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,13,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,14,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,15,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,16,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,17,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,18,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,19,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,20,sunday,5,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,21,sunday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,22,sunday,4,35.0,35.0,28.6,8,49.1
+ARL,1,towards ARL Phaya Thai,23,sunday,4,35.0,35.0,28.6,8,49.1
+Blue,0,towards MRT lak Song,5,sunday,24,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,6,sunday,48,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,7,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,8,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,9,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,10,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,11,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,12,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,13,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,14,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,15,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,16,sunday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,17,sunday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,18,sunday,64,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,19,sunday,56,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,20,sunday,44,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,21,sunday,36,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,22,sunday,32,42.0,72.0,20.5,18,29.3
+Blue,0,towards MRT lak Song,23,sunday,28,42.0,72.0,20.5,18,29.3
+Blue,1,towards MRT Tao Poon,5,sunday,24,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,6,sunday,48,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,7,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,8,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,9,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,10,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,11,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,12,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,13,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,14,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,15,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,16,sunday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,17,sunday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,18,sunday,64,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,19,sunday,56,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,20,sunday,44,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,21,sunday,36,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,22,sunday,32,39.6,72.0,20.5,18,31.1
+Blue,1,towards MRT Tao Poon,23,sunday,28,39.6,72.0,20.5,18,31.1
+Gold,0,towards BTS Khrung Thon Buri,6,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,7,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,8,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,9,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,10,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,11,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,12,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,13,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,14,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,15,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,16,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,17,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,18,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,19,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,20,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,21,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,22,sunday,5,4.8,4.8,1.7,3,20.6
+Gold,0,towards BTS Khrung Thon Buri,23,sunday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,6,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,7,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,8,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,9,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,10,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,11,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,12,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,13,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,14,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,15,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,16,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,17,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,18,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,19,sunday,10,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,20,sunday,8,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,21,sunday,7,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,22,sunday,5,4.8,4.8,1.7,3,20.6
+Gold,1,towards BTS Khlong San,23,sunday,5,4.8,4.8,1.7,3,20.6
+Pink,0,towards MRT Lake Muang Thong Thani,6,sunday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,7,sunday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,8,sunday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,9,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,10,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,11,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,12,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,13,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,14,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,15,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,16,sunday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,17,sunday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,18,sunday,18,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,19,sunday,15,66.4,66.4,34.3,30,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,20,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,21,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,22,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,0,towards MRT Lake Muang Thong Thani,23,sunday,12,35.7,66.4,18.5,16,31.0
+Pink,1,towards MRT Muang Thong Thani,6,sunday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,7,sunday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,8,sunday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,9,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,10,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,11,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,12,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,13,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,14,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,15,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,16,sunday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,17,sunday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,18,sunday,18,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,19,sunday,15,66.4,66.4,34.2,30,30.9
+Pink,1,towards MRT Muang Thong Thani,20,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,21,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,22,sunday,12,35.7,66.4,18.4,16,30.9
+Pink,1,towards MRT Muang Thong Thani,23,sunday,12,35.7,66.4,18.4,16,30.9
+Purple,0,towards MRT Khlong Bang Phai,6,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,7,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,8,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,9,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,10,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,11,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,12,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,13,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,14,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,15,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,16,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,17,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,18,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,19,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,20,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,21,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,22,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,0,towards MRT Khlong Bang Phai,23,sunday,5,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,6,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,7,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,8,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,9,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,10,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,11,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,12,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,13,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,14,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,15,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,16,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,17,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,18,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,19,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,20,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,21,sunday,6,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,22,sunday,7,37.0,37.0,20.9,16,34.0
+Purple,1,towards MRT Tao Poon,23,sunday,5,37.0,37.0,20.9,16,34.0
+Red,0,towards SRT Rangsit (Dark Red Line),5,sunday,5,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),6,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),7,sunday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),8,sunday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),9,sunday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),10,sunday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),11,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),12,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),13,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),14,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),15,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),16,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),17,sunday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),18,sunday,9,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),19,sunday,8,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),20,sunday,7,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),21,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),22,sunday,6,27.0,27.0,22.4,10,49.8
+Red,0,towards SRT Rangsit (Dark Red Line),23,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],5,sunday,5,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],6,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],7,sunday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],8,sunday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],9,sunday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],10,sunday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],11,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],12,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],13,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],14,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],15,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],16,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],17,sunday,6,22.0,27.0,18.4,7,50.2
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],18,sunday,9,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],19,sunday,8,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],20,sunday,7,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],21,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],22,sunday,6,27.0,27.0,22.4,10,49.8
+Red,1,towards SRT Krung Thep Aphiwat Central Terminal Station [Red Line],23,sunday,6,27.0,27.0,22.4,10,49.8
+Silom,0,towards BTS Bang Wa,6,sunday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,7,sunday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,8,sunday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,9,sunday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,10,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,11,sunday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,12,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,13,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,14,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,15,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,16,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,17,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,18,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,19,sunday,11,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,20,sunday,12,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,21,sunday,9,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,22,sunday,8,30.0,30.0,13.1,14,26.2
+Silom,0,towards BTS Bang Wa,23,sunday,7,30.0,30.0,13.1,14,26.2
+Silom,1,towards BTS National Stadium,6,sunday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,7,sunday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,8,sunday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,9,sunday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,10,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,11,sunday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,12,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,13,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,14,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,15,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,16,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,17,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,18,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,19,sunday,11,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,20,sunday,12,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,21,sunday,9,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,22,sunday,8,31.0,31.0,13.1,14,25.3
+Silom,1,towards BTS National Stadium,23,sunday,7,31.0,31.0,13.1,14,25.3
+Sukhumvit,0,towards BTS Kheha,6,sunday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,7,sunday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,8,sunday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,9,sunday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,10,sunday,10,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,11,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,12,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,13,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,14,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,15,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,16,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,17,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,18,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,19,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,20,sunday,12,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,21,sunday,9,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,22,sunday,8,103.0,103.0,51.2,47,29.8
+Sukhumvit,0,towards BTS Kheha,23,sunday,7,103.0,103.0,51.2,47,29.8
+Sukhumvit,1,towards BTS Khu Khot,6,sunday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,7,sunday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,8,sunday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,9,sunday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,10,sunday,10,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,11,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,12,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,13,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,14,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,15,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,16,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,17,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,18,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,19,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,20,sunday,12,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,21,sunday,9,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,22,sunday,8,104.0,104.0,51.2,47,29.5
+Sukhumvit,1,towards BTS Khu Khot,23,sunday,7,104.0,104.0,51.2,47,29.5
+Yellow,0,towards MRT Samrong,6,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,7,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,8,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,9,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,10,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,11,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,12,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,13,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,14,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,15,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,16,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,17,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,18,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,19,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,20,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,21,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,22,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,0,towards MRT Samrong,23,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,6,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,7,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,8,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,9,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,10,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,11,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,12,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,13,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,14,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,15,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,16,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,17,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,18,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,19,sunday,12,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,20,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,21,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,22,sunday,6,72.3,72.3,28.7,23,23.8
+Yellow,1,towards MRT Lad Phrao,23,sunday,6,72.3,72.3,28.7,23,23.8

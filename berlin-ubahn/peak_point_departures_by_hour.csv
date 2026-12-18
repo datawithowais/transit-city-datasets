@@ -1,0 +1,217 @@
+line,count_point,count_direction,clock_hour,weekday_departures,saturday_departures,sunday_departures
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),0,6,5,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),1,0,4,0
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),2,0,4,0
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),3,0,4,4
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),4,4,4,4
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),5,6,5,4
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),6,6,6,4
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),7,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),8,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),9,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),10,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),11,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),12,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),13,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),14,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),15,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),16,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),17,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),18,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),19,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),20,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),21,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),22,6,6,6
+U1,U Kurfürstendamm (Berlin),towards U Uhlandstr. (Berlin),23,6,6,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),0,4,5,4
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),1,0,4,0
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),2,0,4,0
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),3,0,4,3
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),4,6,4,4
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),5,8,6,4
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),6,12,6,5
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),7,15,6,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),8,15,6,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),9,14,6,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),10,12,10,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),11,12,12,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),12,12,12,10
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),13,12,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),14,13,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),15,15,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),16,15,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),17,15,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),18,15,12,12
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),19,13,12,10
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),20,12,12,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),21,12,12,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),22,7,12,6
+U2,S+U Alexanderplatz Bhf (Berlin),towards U Klosterstr. (Berlin),23,6,10,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),0,6,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),1,0,4,0
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),2,0,4,0
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),3,1,4,2
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),4,6,4,4
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),5,9,5,4
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),6,12,6,4
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),7,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),8,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),9,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),10,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),11,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),12,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),13,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),14,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),15,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),16,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),17,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),18,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),19,12,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),20,8,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),21,6,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),22,6,6,6
+U3,U Fehrbelliner Platz (Berlin),towards S+U Heidelberger Platz (Berlin),23,6,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),0,4,4,4
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),1,0,0,0
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),2,0,0,0
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),3,0,0,0
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),4,2,0,0
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),5,6,3,2
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),6,7,6,4
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),7,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),8,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),9,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),10,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),11,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),12,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),13,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),14,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),15,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),16,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),17,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),18,9,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),19,8,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),20,6,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),21,6,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),22,6,6,6
+U4,U Rathaus Schöneberg (Berlin),towards S+U Innsbrucker Platz (Berlin),23,6,6,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,0,6,6,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,1,1,4,1
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,2,0,4,0
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,3,0,4,1
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,4,5,4,4
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,5,9,5,4
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,6,13,6,4
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,7,13,6,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,8,12,6,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,9,12,10,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,10,12,12,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,11,12,12,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,12,12,12,10
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,13,12,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,14,12,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,15,13,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,16,13,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,17,12,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,18,13,12,12
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,19,12,12,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,20,12,12,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,21,8,12,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,22,6,10,6
+U5,U Bundestag (Berlin),towards S+U Berlin Hauptbahnhof,23,6,6,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),0,6,6,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),1,0,4,0
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),2,0,4,0
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),3,0,4,2
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),4,4,4,4
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),5,8,4,4
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),6,12,6,4
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),7,13,6,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),8,14,6,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),9,14,9,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),10,12,11,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),11,12,12,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),12,12,12,10
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),13,12,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),14,12,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),15,13,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),16,14,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),17,14,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),18,14,12,12
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),19,12,12,8
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),20,12,12,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),21,8,8,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),22,6,6,6
+U6,U Platz der Luftbrücke (Berlin),towards U Paradestr. (Berlin),23,6,6,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),0,6,6,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),1,2,5,2
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),2,0,4,0
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),3,0,4,1
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),4,5,4,4
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),5,8,4,4
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),6,12,6,4
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),7,12,6,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),8,12,6,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),9,12,10,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),10,12,12,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),11,12,12,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),12,12,12,10
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),13,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),14,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),15,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),16,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),17,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),18,12,12,12
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),19,12,12,7
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),20,12,12,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),21,10,10,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),22,6,6,6
+U7,U Gneisenaustr. (Berlin),towards U Südstern (Berlin),23,6,6,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),0,6,6,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),1,0,5,0
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),2,0,4,0
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),3,0,4,2
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),4,5,4,4
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),5,8,4,4
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),6,12,6,4
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),7,12,6,5
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),8,12,6,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),9,12,9,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),10,12,12,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),11,12,12,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),12,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),13,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),14,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),15,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),16,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),17,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),18,12,12,12
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),19,12,12,8
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),20,12,12,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),21,10,12,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),22,6,12,6
+U8,U Hermannplatz (Berlin),towards U Boddinstr. (Berlin),23,6,7,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),0,6,6,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),1,0,4,0
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),2,0,4,0
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),3,0,4,4
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),4,5,4,4
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),5,7,4,4
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),6,12,6,4
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),7,14,6,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),8,15,6,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),9,15,8,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),10,13,12,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),11,12,12,10
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),12,12,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),13,14,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),14,15,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),15,15,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),16,15,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),17,15,12,12
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),18,15,12,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),19,13,12,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),20,10,10,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),21,6,6,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),22,6,6,6
+U9,S+U Zoologischer Garten Bhf (Berlin),towards U Kurfürstendamm (Berlin),23,6,6,6

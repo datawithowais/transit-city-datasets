@@ -1,0 +1,42 @@
+route,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+1,0,towards Abdullah Chowk,7,15,15,6
+1,0,towards Abdullah Chowk,8,18,18,8
+1,0,towards Abdullah Chowk,9,19,19,8
+1,0,towards Abdullah Chowk,10,14,14,8
+1,0,towards Abdullah Chowk,11,15,15,12
+1,0,towards Abdullah Chowk,12,14,14,12
+1,0,towards Abdullah Chowk,13,14,14,12
+1,0,towards Abdullah Chowk,14,13,13,12
+1,0,towards Abdullah Chowk,15,12,12,12
+1,0,towards Abdullah Chowk,16,14,14,12
+1,0,towards Abdullah Chowk,17,16,16,12
+1,0,towards Abdullah Chowk,18,17,17,12
+1,0,towards Abdullah Chowk,19,12,12,12
+1,0,towards Abdullah Chowk,20,16,16,12
+1,0,towards Abdullah Chowk,21,14,14,12
+1,0,towards Abdullah Chowk,22,11,11,10
+1,0,towards Abdullah Chowk,23,1,1,0
+1,1,towards Numaish,6,6,6,3
+1,1,towards Numaish,7,15,15,8
+1,1,towards Numaish,8,18,18,8
+1,1,towards Numaish,9,14,14,8
+1,1,towards Numaish,10,15,15,12
+1,1,towards Numaish,11,14,14,12
+1,1,towards Numaish,12,13,13,12
+1,1,towards Numaish,13,12,12,12
+1,1,towards Numaish,14,12,12,12
+1,1,towards Numaish,15,13,13,12
+1,1,towards Numaish,16,19,19,12
+1,1,towards Numaish,17,16,16,12
+1,1,towards Numaish,18,14,14,12
+1,1,towards Numaish,19,16,16,12
+1,1,towards Numaish,20,16,16,12
+1,1,towards Numaish,21,12,12,7
+1,1,towards Numaish,22,1,1,0
+3-Exp,0,towards Numaish,7,5,5,0
+3-Exp,0,towards Numaish,8,8,8,0
+3-Exp,0,towards Numaish,9,7,7,0
+3-Exp,0,towards Numaish,10,1,1,0
+3-Exp,1,towards Abdullah Chowk,17,7,7,0
+3-Exp,1,towards Abdullah Chowk,18,8,8,0
+3-Exp,1,towards Abdullah Chowk,19,6,6,0

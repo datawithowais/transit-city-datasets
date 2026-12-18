@@ -1,0 +1,427 @@
+line,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+U1,0,towards U Uhlandstr. (Berlin),3,0,4,4
+U1,0,towards U Uhlandstr. (Berlin),4,5,4,4
+U1,0,towards U Uhlandstr. (Berlin),5,7,6,4
+U1,0,towards U Uhlandstr. (Berlin),6,6,6,5
+U1,0,towards U Uhlandstr. (Berlin),7,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),8,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),9,6,7,7
+U1,0,towards U Uhlandstr. (Berlin),10,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),11,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),12,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),13,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),14,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),15,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),16,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),17,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),18,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),19,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),20,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),21,5,6,5
+U1,0,towards U Uhlandstr. (Berlin),22,6,5,6
+U1,0,towards U Uhlandstr. (Berlin),23,6,6,6
+U1,0,towards U Uhlandstr. (Berlin),24,5,4,5
+U1,0,towards U Uhlandstr. (Berlin),25,0,4,0
+U1,0,towards U Uhlandstr. (Berlin),26,0,4,0
+U1,1,towards S+U Warschauer Str. (Berlin),3,0,4,4
+U1,1,towards S+U Warschauer Str. (Berlin),4,6,4,4
+U1,1,towards S+U Warschauer Str. (Berlin),5,6,5,4
+U1,1,towards S+U Warschauer Str. (Berlin),6,6,6,4
+U1,1,towards S+U Warschauer Str. (Berlin),7,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),8,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),9,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),10,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),11,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),12,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),13,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),14,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),15,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),16,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),17,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),18,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),19,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),20,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),21,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),22,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),23,6,6,6
+U1,1,towards S+U Warschauer Str. (Berlin),24,4,5,4
+U1,1,towards S+U Warschauer Str. (Berlin),25,0,4,0
+U1,1,towards S+U Warschauer Str. (Berlin),26,0,4,0
+U2,0,towards U Ruhleben (Berlin),3,0,4,4
+U2,0,towards U Ruhleben (Berlin),4,9,4,4
+U2,0,towards U Ruhleben (Berlin),5,10,7,4
+U2,0,towards U Ruhleben (Berlin),6,12,6,6
+U2,0,towards U Ruhleben (Berlin),7,16,6,6
+U2,0,towards U Ruhleben (Berlin),8,15,6,6
+U2,0,towards U Ruhleben (Berlin),9,14,7,6
+U2,0,towards U Ruhleben (Berlin),10,12,11,6
+U2,0,towards U Ruhleben (Berlin),11,12,12,7
+U2,0,towards U Ruhleben (Berlin),12,12,12,11
+U2,0,towards U Ruhleben (Berlin),13,12,12,12
+U2,0,towards U Ruhleben (Berlin),14,15,12,12
+U2,0,towards U Ruhleben (Berlin),15,15,12,12
+U2,0,towards U Ruhleben (Berlin),16,15,12,12
+U2,0,towards U Ruhleben (Berlin),17,15,12,12
+U2,0,towards U Ruhleben (Berlin),18,15,12,12
+U2,0,towards U Ruhleben (Berlin),19,13,12,8
+U2,0,towards U Ruhleben (Berlin),20,12,12,6
+U2,0,towards U Ruhleben (Berlin),21,11,12,6
+U2,0,towards U Ruhleben (Berlin),22,6,12,6
+U2,0,towards U Ruhleben (Berlin),23,6,8,6
+U2,0,towards U Ruhleben (Berlin),24,4,6,4
+U2,0,towards U Ruhleben (Berlin),25,0,4,0
+U2,0,towards U Ruhleben (Berlin),26,0,4,0
+U2,1,towards S+U Pankow (Berlin),3,0,4,4
+U2,1,towards S+U Pankow (Berlin),4,7,4,4
+U2,1,towards S+U Pankow (Berlin),5,13,7,4
+U2,1,towards S+U Pankow (Berlin),6,14,6,4
+U2,1,towards S+U Pankow (Berlin),7,15,6,8
+U2,1,towards S+U Pankow (Berlin),8,15,6,6
+U2,1,towards S+U Pankow (Berlin),9,12,10,6
+U2,1,towards S+U Pankow (Berlin),10,12,14,9
+U2,1,towards S+U Pankow (Berlin),11,12,12,7
+U2,1,towards S+U Pankow (Berlin),12,12,12,14
+U2,1,towards S+U Pankow (Berlin),13,12,12,12
+U2,1,towards S+U Pankow (Berlin),14,16,12,12
+U2,1,towards S+U Pankow (Berlin),15,14,12,12
+U2,1,towards S+U Pankow (Berlin),16,15,12,12
+U2,1,towards S+U Pankow (Berlin),17,15,12,12
+U2,1,towards S+U Pankow (Berlin),18,14,12,12
+U2,1,towards S+U Pankow (Berlin),19,12,12,6
+U2,1,towards S+U Pankow (Berlin),20,12,12,6
+U2,1,towards S+U Pankow (Berlin),21,11,12,6
+U2,1,towards S+U Pankow (Berlin),22,7,12,7
+U2,1,towards S+U Pankow (Berlin),23,7,6,7
+U2,1,towards S+U Pankow (Berlin),24,5,6,5
+U2,1,towards S+U Pankow (Berlin),25,0,4,0
+U2,1,towards S+U Pankow (Berlin),26,0,6,0
+U3,0,towards U Krumme Lanke (Berlin),3,3,4,4
+U3,0,towards U Krumme Lanke (Berlin),4,7,4,4
+U3,0,towards U Krumme Lanke (Berlin),5,12,6,4
+U3,0,towards U Krumme Lanke (Berlin),6,12,6,5
+U3,0,towards U Krumme Lanke (Berlin),7,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),8,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),9,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),10,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),11,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),12,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),13,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),14,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),15,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),16,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),17,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),18,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),19,12,6,6
+U3,0,towards U Krumme Lanke (Berlin),20,7,6,6
+U3,0,towards U Krumme Lanke (Berlin),21,6,6,6
+U3,0,towards U Krumme Lanke (Berlin),22,6,6,6
+U3,0,towards U Krumme Lanke (Berlin),23,6,6,6
+U3,0,towards U Krumme Lanke (Berlin),24,4,5,4
+U3,0,towards U Krumme Lanke (Berlin),25,0,4,0
+U3,0,towards U Krumme Lanke (Berlin),26,0,4,0
+U3,1,towards S+U Warschauer Str. (Berlin),3,3,4,4
+U3,1,towards S+U Warschauer Str. (Berlin),4,6,4,4
+U3,1,towards S+U Warschauer Str. (Berlin),5,7,7,4
+U3,1,towards S+U Warschauer Str. (Berlin),6,13,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),7,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),8,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),9,12,5,5
+U3,1,towards S+U Warschauer Str. (Berlin),10,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),11,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),12,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),13,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),14,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),15,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),16,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),17,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),18,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),19,12,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),20,9,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),21,7,6,7
+U3,1,towards S+U Warschauer Str. (Berlin),22,6,7,6
+U3,1,towards S+U Warschauer Str. (Berlin),23,6,6,6
+U3,1,towards S+U Warschauer Str. (Berlin),24,4,4,4
+U3,1,towards S+U Warschauer Str. (Berlin),25,0,4,0
+U3,1,towards S+U Warschauer Str. (Berlin),26,0,4,0
+U4,0,towards S+U Innsbrucker Platz (Berlin),4,3,0,0
+U4,0,towards S+U Innsbrucker Platz (Berlin),5,6,4,3
+U4,0,towards S+U Innsbrucker Platz (Berlin),6,7,6,4
+U4,0,towards S+U Innsbrucker Platz (Berlin),7,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),8,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),9,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),10,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),11,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),12,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),13,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),14,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),15,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),16,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),17,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),18,9,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),19,8,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),20,6,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),21,6,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),22,6,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),23,6,6,6
+U4,0,towards S+U Innsbrucker Platz (Berlin),24,3,3,3
+U4,1,towards U Nollendorfplatz (Berlin),4,2,0,0
+U4,1,towards U Nollendorfplatz (Berlin),5,6,3,2
+U4,1,towards U Nollendorfplatz (Berlin),6,7,6,4
+U4,1,towards U Nollendorfplatz (Berlin),7,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),8,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),9,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),10,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),11,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),12,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),13,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),14,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),15,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),16,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),17,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),18,9,6,6
+U4,1,towards U Nollendorfplatz (Berlin),19,8,6,6
+U4,1,towards U Nollendorfplatz (Berlin),20,6,6,6
+U4,1,towards U Nollendorfplatz (Berlin),21,6,6,6
+U4,1,towards U Nollendorfplatz (Berlin),22,6,6,6
+U4,1,towards U Nollendorfplatz (Berlin),23,6,6,6
+U4,1,towards U Nollendorfplatz (Berlin),24,4,4,4
+U5,0,towards S+U Berlin Hauptbahnhof,3,1,4,4
+U5,0,towards S+U Berlin Hauptbahnhof,4,8,4,4
+U5,0,towards S+U Berlin Hauptbahnhof,5,13,6,4
+U5,0,towards S+U Berlin Hauptbahnhof,6,13,6,5
+U5,0,towards S+U Berlin Hauptbahnhof,7,13,6,6
+U5,0,towards S+U Berlin Hauptbahnhof,8,12,6,6
+U5,0,towards S+U Berlin Hauptbahnhof,9,12,13,6
+U5,0,towards S+U Berlin Hauptbahnhof,10,12,13,6
+U5,0,towards S+U Berlin Hauptbahnhof,11,12,12,6
+U5,0,towards S+U Berlin Hauptbahnhof,12,12,12,14
+U5,0,towards S+U Berlin Hauptbahnhof,13,12,12,12
+U5,0,towards S+U Berlin Hauptbahnhof,14,12,12,12
+U5,0,towards S+U Berlin Hauptbahnhof,15,13,12,12
+U5,0,towards S+U Berlin Hauptbahnhof,16,13,12,12
+U5,0,towards S+U Berlin Hauptbahnhof,17,13,12,12
+U5,0,towards S+U Berlin Hauptbahnhof,18,12,12,10
+U5,0,towards S+U Berlin Hauptbahnhof,19,12,12,6
+U5,0,towards S+U Berlin Hauptbahnhof,20,10,12,6
+U5,0,towards S+U Berlin Hauptbahnhof,21,6,12,6
+U5,0,towards S+U Berlin Hauptbahnhof,22,6,6,6
+U5,0,towards S+U Berlin Hauptbahnhof,23,6,6,6
+U5,0,towards S+U Berlin Hauptbahnhof,24,4,5,4
+U5,0,towards S+U Berlin Hauptbahnhof,25,0,4,0
+U5,0,towards S+U Berlin Hauptbahnhof,26,0,4,0
+U5,1,towards U Hönow (Berlin),3,0,4,4
+U5,1,towards U Hönow (Berlin),4,8,4,4
+U5,1,towards U Hönow (Berlin),5,13,6,4
+U5,1,towards U Hönow (Berlin),6,13,6,5
+U5,1,towards U Hönow (Berlin),7,13,6,6
+U5,1,towards U Hönow (Berlin),8,12,6,6
+U5,1,towards U Hönow (Berlin),9,12,10,6
+U5,1,towards U Hönow (Berlin),10,12,12,6
+U5,1,towards U Hönow (Berlin),11,12,12,6
+U5,1,towards U Hönow (Berlin),12,12,12,13
+U5,1,towards U Hönow (Berlin),13,12,12,12
+U5,1,towards U Hönow (Berlin),14,12,12,12
+U5,1,towards U Hönow (Berlin),15,13,12,12
+U5,1,towards U Hönow (Berlin),16,13,12,12
+U5,1,towards U Hönow (Berlin),17,13,12,12
+U5,1,towards U Hönow (Berlin),18,12,12,12
+U5,1,towards U Hönow (Berlin),19,12,12,6
+U5,1,towards U Hönow (Berlin),20,12,12,6
+U5,1,towards U Hönow (Berlin),21,8,12,6
+U5,1,towards U Hönow (Berlin),22,6,10,6
+U5,1,towards U Hönow (Berlin),23,6,6,6
+U5,1,towards U Hönow (Berlin),24,5,5,5
+U5,1,towards U Hönow (Berlin),25,0,4,0
+U5,1,towards U Hönow (Berlin),26,0,4,0
+U6,0,towards U Alt-Mariendorf (Berlin),3,0,4,4
+U6,0,towards U Alt-Mariendorf (Berlin),4,6,4,4
+U6,0,towards U Alt-Mariendorf (Berlin),5,12,4,4
+U6,0,towards U Alt-Mariendorf (Berlin),6,13,6,4
+U6,0,towards U Alt-Mariendorf (Berlin),7,14,6,6
+U6,0,towards U Alt-Mariendorf (Berlin),8,14,6,6
+U6,0,towards U Alt-Mariendorf (Berlin),9,13,12,6
+U6,0,towards U Alt-Mariendorf (Berlin),10,12,12,6
+U6,0,towards U Alt-Mariendorf (Berlin),11,12,12,6
+U6,0,towards U Alt-Mariendorf (Berlin),12,12,12,15
+U6,0,towards U Alt-Mariendorf (Berlin),13,12,12,12
+U6,0,towards U Alt-Mariendorf (Berlin),14,12,12,12
+U6,0,towards U Alt-Mariendorf (Berlin),15,14,12,12
+U6,0,towards U Alt-Mariendorf (Berlin),16,14,12,12
+U6,0,towards U Alt-Mariendorf (Berlin),17,13,12,12
+U6,0,towards U Alt-Mariendorf (Berlin),18,14,12,11
+U6,0,towards U Alt-Mariendorf (Berlin),19,12,12,7
+U6,0,towards U Alt-Mariendorf (Berlin),20,11,11,6
+U6,0,towards U Alt-Mariendorf (Berlin),21,7,7,6
+U6,0,towards U Alt-Mariendorf (Berlin),22,6,6,6
+U6,0,towards U Alt-Mariendorf (Berlin),23,6,6,6
+U6,0,towards U Alt-Mariendorf (Berlin),24,5,7,5
+U6,0,towards U Alt-Mariendorf (Berlin),25,0,4,0
+U6,0,towards U Alt-Mariendorf (Berlin),26,0,4,0
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),3,0,4,4
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),4,8,4,4
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),5,11,6,4
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),6,13,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),7,14,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),8,14,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),9,12,10,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),10,12,12,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),11,12,12,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),12,12,12,13
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),13,12,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),14,13,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),15,14,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),16,14,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),17,14,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),18,12,12,12
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),19,12,12,8
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),20,10,10,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),21,6,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),22,6,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),23,6,6,6
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),24,4,5,4
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),25,0,4,0
+U6,1,towards U Kurt-Schumacher-Platz (Berlin),26,0,4,0
+U7,0,towards U Rudow (Berlin),3,1,4,4
+U7,0,towards U Rudow (Berlin),4,9,4,4
+U7,0,towards U Rudow (Berlin),5,12,6,4
+U7,0,towards U Rudow (Berlin),6,12,6,6
+U7,0,towards U Rudow (Berlin),7,12,6,6
+U7,0,towards U Rudow (Berlin),8,12,6,6
+U7,0,towards U Rudow (Berlin),9,12,14,6
+U7,0,towards U Rudow (Berlin),10,12,12,6
+U7,0,towards U Rudow (Berlin),11,12,12,6
+U7,0,towards U Rudow (Berlin),12,12,12,13
+U7,0,towards U Rudow (Berlin),13,12,12,12
+U7,0,towards U Rudow (Berlin),14,12,12,12
+U7,0,towards U Rudow (Berlin),15,12,12,12
+U7,0,towards U Rudow (Berlin),16,12,12,12
+U7,0,towards U Rudow (Berlin),17,12,12,12
+U7,0,towards U Rudow (Berlin),18,12,12,12
+U7,0,towards U Rudow (Berlin),19,12,12,7
+U7,0,towards U Rudow (Berlin),20,12,12,6
+U7,0,towards U Rudow (Berlin),21,8,9,6
+U7,0,towards U Rudow (Berlin),22,6,6,6
+U7,0,towards U Rudow (Berlin),23,6,6,6
+U7,0,towards U Rudow (Berlin),24,5,6,5
+U7,0,towards U Rudow (Berlin),25,0,4,0
+U7,0,towards U Rudow (Berlin),26,0,4,0
+U7,1,towards S+U Rathaus Spandau (Berlin),3,3,4,4
+U7,1,towards S+U Rathaus Spandau (Berlin),4,7,4,4
+U7,1,towards S+U Rathaus Spandau (Berlin),5,12,6,4
+U7,1,towards S+U Rathaus Spandau (Berlin),6,12,6,8
+U7,1,towards S+U Rathaus Spandau (Berlin),7,12,6,6
+U7,1,towards S+U Rathaus Spandau (Berlin),8,12,6,6
+U7,1,towards S+U Rathaus Spandau (Berlin),9,12,12,6
+U7,1,towards S+U Rathaus Spandau (Berlin),10,12,12,6
+U7,1,towards S+U Rathaus Spandau (Berlin),11,12,12,6
+U7,1,towards S+U Rathaus Spandau (Berlin),12,12,12,13
+U7,1,towards S+U Rathaus Spandau (Berlin),13,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),14,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),15,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),16,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),17,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),18,12,12,12
+U7,1,towards S+U Rathaus Spandau (Berlin),19,12,12,7
+U7,1,towards S+U Rathaus Spandau (Berlin),20,12,12,6
+U7,1,towards S+U Rathaus Spandau (Berlin),21,8,8,6
+U7,1,towards S+U Rathaus Spandau (Berlin),22,6,6,6
+U7,1,towards S+U Rathaus Spandau (Berlin),23,6,6,6
+U7,1,towards S+U Rathaus Spandau (Berlin),24,4,5,4
+U7,1,towards S+U Rathaus Spandau (Berlin),25,0,4,0
+U7,1,towards S+U Rathaus Spandau (Berlin),26,0,4,0
+U8,0,towards S+U Hermannstr. (Berlin),3,1,4,4
+U8,0,towards S+U Hermannstr. (Berlin),4,8,4,4
+U8,0,towards S+U Hermannstr. (Berlin),5,10,6,4
+U8,0,towards S+U Hermannstr. (Berlin),6,12,6,5
+U8,0,towards S+U Hermannstr. (Berlin),7,12,6,6
+U8,0,towards S+U Hermannstr. (Berlin),8,12,6,6
+U8,0,towards S+U Hermannstr. (Berlin),9,12,11,6
+U8,0,towards S+U Hermannstr. (Berlin),10,12,12,6
+U8,0,towards S+U Hermannstr. (Berlin),11,12,12,6
+U8,0,towards S+U Hermannstr. (Berlin),12,12,12,14
+U8,0,towards S+U Hermannstr. (Berlin),13,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),14,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),15,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),16,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),17,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),18,12,12,12
+U8,0,towards S+U Hermannstr. (Berlin),19,12,12,6
+U8,0,towards S+U Hermannstr. (Berlin),20,12,12,6
+U8,0,towards S+U Hermannstr. (Berlin),21,8,12,6
+U8,0,towards S+U Hermannstr. (Berlin),22,6,11,6
+U8,0,towards S+U Hermannstr. (Berlin),23,6,6,6
+U8,0,towards S+U Hermannstr. (Berlin),24,3,5,3
+U8,0,towards S+U Hermannstr. (Berlin),25,0,4,0
+U8,0,towards S+U Hermannstr. (Berlin),26,0,4,0
+U8,1,towards S+U Wittenau (Berlin),3,0,4,4
+U8,1,towards S+U Wittenau (Berlin),4,7,4,4
+U8,1,towards S+U Wittenau (Berlin),5,7,5,4
+U8,1,towards S+U Wittenau (Berlin),6,14,6,5
+U8,1,towards S+U Wittenau (Berlin),7,12,6,6
+U8,1,towards S+U Wittenau (Berlin),8,12,6,6
+U8,1,towards S+U Wittenau (Berlin),9,12,9,6
+U8,1,towards S+U Wittenau (Berlin),10,12,12,6
+U8,1,towards S+U Wittenau (Berlin),11,12,12,6
+U8,1,towards S+U Wittenau (Berlin),12,12,12,12
+U8,1,towards S+U Wittenau (Berlin),13,12,12,12
+U8,1,towards S+U Wittenau (Berlin),14,12,12,12
+U8,1,towards S+U Wittenau (Berlin),15,12,12,12
+U8,1,towards S+U Wittenau (Berlin),16,12,12,12
+U8,1,towards S+U Wittenau (Berlin),17,12,12,12
+U8,1,towards S+U Wittenau (Berlin),18,12,12,12
+U8,1,towards S+U Wittenau (Berlin),19,12,12,8
+U8,1,towards S+U Wittenau (Berlin),20,12,12,6
+U8,1,towards S+U Wittenau (Berlin),21,10,12,6
+U8,1,towards S+U Wittenau (Berlin),22,6,12,6
+U8,1,towards S+U Wittenau (Berlin),23,6,7,6
+U8,1,towards S+U Wittenau (Berlin),24,5,6,5
+U8,1,towards S+U Wittenau (Berlin),25,0,4,0
+U8,1,towards S+U Wittenau (Berlin),26,0,4,0
+U9,0,towards S+U Rathaus Steglitz (Berlin),3,0,4,4
+U9,0,towards S+U Rathaus Steglitz (Berlin),4,6,4,4
+U9,0,towards S+U Rathaus Steglitz (Berlin),5,8,5,4
+U9,0,towards S+U Rathaus Steglitz (Berlin),6,12,6,5
+U9,0,towards S+U Rathaus Steglitz (Berlin),7,15,6,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),8,15,6,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),9,15,9,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),10,12,12,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),11,12,12,11
+U9,0,towards S+U Rathaus Steglitz (Berlin),12,12,12,12
+U9,0,towards S+U Rathaus Steglitz (Berlin),13,15,12,12
+U9,0,towards S+U Rathaus Steglitz (Berlin),14,15,12,12
+U9,0,towards S+U Rathaus Steglitz (Berlin),15,15,12,12
+U9,0,towards S+U Rathaus Steglitz (Berlin),16,15,12,12
+U9,0,towards S+U Rathaus Steglitz (Berlin),17,15,12,11
+U9,0,towards S+U Rathaus Steglitz (Berlin),18,15,12,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),19,12,12,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),20,9,9,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),21,6,6,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),22,6,6,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),23,6,6,6
+U9,0,towards S+U Rathaus Steglitz (Berlin),24,5,5,5
+U9,0,towards S+U Rathaus Steglitz (Berlin),25,0,4,0
+U9,0,towards S+U Rathaus Steglitz (Berlin),26,0,4,0
+U9,1,towards U Osloer Str. (Berlin),3,0,4,4
+U9,1,towards U Osloer Str. (Berlin),4,5,4,4
+U9,1,towards U Osloer Str. (Berlin),5,8,5,4
+U9,1,towards U Osloer Str. (Berlin),6,13,6,5
+U9,1,towards U Osloer Str. (Berlin),7,15,6,6
+U9,1,towards U Osloer Str. (Berlin),8,15,6,6
+U9,1,towards U Osloer Str. (Berlin),9,15,9,6
+U9,1,towards U Osloer Str. (Berlin),10,12,12,6
+U9,1,towards U Osloer Str. (Berlin),11,12,12,11
+U9,1,towards U Osloer Str. (Berlin),12,12,12,12
+U9,1,towards U Osloer Str. (Berlin),13,15,12,12
+U9,1,towards U Osloer Str. (Berlin),14,15,12,12
+U9,1,towards U Osloer Str. (Berlin),15,15,12,12
+U9,1,towards U Osloer Str. (Berlin),16,15,12,12
+U9,1,towards U Osloer Str. (Berlin),17,15,12,12
+U9,1,towards U Osloer Str. (Berlin),18,15,12,7
+U9,1,towards U Osloer Str. (Berlin),19,12,12,6
+U9,1,towards U Osloer Str. (Berlin),20,11,11,6
+U9,1,towards U Osloer Str. (Berlin),21,6,6,6
+U9,1,towards U Osloer Str. (Berlin),22,6,6,6
+U9,1,towards U Osloer Str. (Berlin),23,6,6,6
+U9,1,towards U Osloer Str. (Berlin),24,5,5,5
+U9,1,towards U Osloer Str. (Berlin),25,0,4,0
+U9,1,towards U Osloer Str. (Berlin),26,0,4,0

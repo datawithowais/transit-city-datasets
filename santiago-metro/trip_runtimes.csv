@@ -1,0 +1,737 @@
+line,direction_id,direction,hour,day_type,trips,median_runtime_min,p90_runtime_min,median_trip_km,median_stops,median_speed_kmh
+L1,0,towards Los Dominicos,5,weekday,15,35.7,38.9,19.1,25,32.1
+L1,0,towards Los Dominicos,6,weekday,33,35.7,38.9,19.1,25,32.1
+L1,0,towards Los Dominicos,7,weekday,35,35.7,38.9,19.1,25,32.1
+L1,0,towards Los Dominicos,8,weekday,35,35.7,38.9,19.1,25,32.1
+L1,0,towards Los Dominicos,9,weekday,28,35.7,38.9,19.1,25,32.1
+L1,0,towards Los Dominicos,10,weekday,26,36.6,38.9,19.1,26,31.4
+L1,0,towards Los Dominicos,11,weekday,23,37.5,37.5,19.1,27,30.6
+L1,0,towards Los Dominicos,12,weekday,24,37.5,37.5,19.1,27,30.6
+L1,0,towards Los Dominicos,13,weekday,23,37.5,37.5,19.1,27,30.6
+L1,0,towards Los Dominicos,14,weekday,24,37.5,37.5,19.1,27,30.6
+L1,0,towards Los Dominicos,15,weekday,24,37.5,37.5,19.1,27,30.6
+L1,0,towards Los Dominicos,16,weekday,30,32.9,35.8,19.1,25,34.9
+L1,0,towards Los Dominicos,17,weekday,34,32.4,32.9,19.1,25,35.5
+L1,0,towards Los Dominicos,18,weekday,34,32.4,32.9,19.1,25,35.5
+L1,0,towards Los Dominicos,19,weekday,26,32.9,35.8,19.1,25,34.9
+L1,0,towards Los Dominicos,20,weekday,22,34.4,35.8,19.1,26,33.4
+L1,0,towards Los Dominicos,21,weekday,14,35.7,35.7,19.1,27,32.2
+L1,0,towards Los Dominicos,22,weekday,12,35.7,35.7,19.1,27,32.2
+L1,1,towards San Pablo,5,weekday,9,33.3,33.3,19.1,27,34.5
+L1,1,towards San Pablo,6,weekday,25,33.3,33.3,19.1,27,34.5
+L1,1,towards San Pablo,7,weekday,36,33.3,37.0,19.1,25,34.5
+L1,1,towards San Pablo,8,weekday,36,32.2,33.3,19.1,25,35.6
+L1,1,towards San Pablo,9,weekday,33,32.8,33.3,19.1,25,35.0
+L1,1,towards San Pablo,10,weekday,26,33.3,36.6,19.1,27,34.5
+L1,1,towards San Pablo,11,weekday,24,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,12,weekday,23,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,13,weekday,24,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,14,weekday,24,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,15,weekday,23,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,16,weekday,26,37.4,37.4,19.1,27,30.7
+L1,1,towards San Pablo,17,weekday,35,34.9,34.9,19.1,25,32.9
+L1,1,towards San Pablo,18,weekday,35,34.6,37.4,19.1,25,33.2
+L1,1,towards San Pablo,19,weekday,32,34.6,37.4,19.1,25,33.2
+L1,1,towards San Pablo,20,weekday,22,37.4,37.4,19.1,27,30.7
+L1,1,towards San Pablo,21,weekday,17,36.6,36.6,19.1,27,31.4
+L1,1,towards San Pablo,22,weekday,13,36.6,36.6,19.1,27,31.4
+L2,0,towards Hospital El Pino,5,weekday,8,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,6,weekday,18,38.3,38.3,24.7,18,38.6
+L2,0,towards Hospital El Pino,7,weekday,23,38.3,38.3,24.7,18,38.6
+L2,0,towards Hospital El Pino,8,weekday,24,38.3,38.3,24.7,18,38.6
+L2,0,towards Hospital El Pino,9,weekday,18,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,10,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,11,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,12,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,13,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,14,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,15,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,16,weekday,16,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,17,weekday,20,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,18,weekday,21,39.2,39.2,24.7,18,37.8
+L2,0,towards Hospital El Pino,19,weekday,21,39.2,39.2,24.7,17,37.8
+L2,0,towards Hospital El Pino,20,weekday,17,39.2,41.5,24.7,18,37.8
+L2,0,towards Hospital El Pino,21,weekday,14,41.5,41.5,24.7,26,35.7
+L2,0,towards Hospital El Pino,22,weekday,11,41.5,41.5,24.7,26,35.7
+L2,1,towards Vespucio Norte,5,weekday,7,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,6,weekday,19,39.9,39.9,24.7,18,37.1
+L2,1,towards Vespucio Norte,7,weekday,23,39.9,39.9,24.7,17,37.1
+L2,1,towards Vespucio Norte,8,weekday,23,39.9,39.9,24.7,18,37.1
+L2,1,towards Vespucio Norte,9,weekday,17,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,10,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,11,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,12,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,13,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,14,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,15,weekday,16,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,16,weekday,17,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,17,weekday,20,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,18,weekday,21,38.9,38.9,24.7,17,38.0
+L2,1,towards Vespucio Norte,19,weekday,21,38.9,38.9,24.7,18,38.0
+L2,1,towards Vespucio Norte,20,weekday,18,38.9,41.8,24.7,18,38.0
+L2,1,towards Vespucio Norte,21,weekday,13,41.8,41.8,24.7,26,35.5
+L2,1,towards Vespucio Norte,22,weekday,11,41.8,41.8,24.7,26,35.5
+L3,0,towards Fernando Castillo Velasco,5,weekday,8,36.9,40.9,23.8,20,38.7
+L3,0,towards Fernando Castillo Velasco,6,weekday,15,39.7,39.7,23.8,21,35.9
+L3,0,towards Fernando Castillo Velasco,7,weekday,15,36.9,39.7,23.8,20,38.7
+L3,0,towards Fernando Castillo Velasco,8,weekday,15,39.7,39.7,23.8,21,35.9
+L3,0,towards Fernando Castillo Velasco,9,weekday,14,38.1,39.7,23.8,20,37.5
+L3,0,towards Fernando Castillo Velasco,10,weekday,12,39.4,41.5,23.8,20,36.2
+L3,0,towards Fernando Castillo Velasco,11,weekday,12,40.3,41.5,23.8,20,35.4
+L3,0,towards Fernando Castillo Velasco,12,weekday,12,40.3,41.5,23.8,20,35.4
+L3,0,towards Fernando Castillo Velasco,13,weekday,12,40.3,41.5,23.8,20,35.4
+L3,0,towards Fernando Castillo Velasco,14,weekday,12,40.3,41.5,23.8,20,35.4
+L3,0,towards Fernando Castillo Velasco,15,weekday,12,39.7,41.5,23.8,20,36.0
+L3,0,towards Fernando Castillo Velasco,16,weekday,14,39.1,40.3,23.8,20,36.5
+L3,0,towards Fernando Castillo Velasco,17,weekday,14,39.1,40.3,23.8,20,36.5
+L3,0,towards Fernando Castillo Velasco,18,weekday,14,39.1,40.3,23.8,20,36.5
+L3,0,towards Fernando Castillo Velasco,19,weekday,14,39.1,40.3,23.8,20,36.5
+L3,0,towards Fernando Castillo Velasco,20,weekday,11,39.1,41.4,23.8,20,36.6
+L3,0,towards Fernando Castillo Velasco,21,weekday,11,41.4,41.4,23.8,21,34.4
+L3,0,towards Fernando Castillo Velasco,22,weekday,11,42.0,42.0,23.8,21,34.0
+L3,0,towards Fernando Castillo Velasco,23,weekday,1,42.0,42.0,23.8,21,34.0
+L3,1,towards Plaza Quilicura,5,weekday,5,30.7,30.7,23.8,17,46.4
+L3,1,towards Plaza Quilicura,6,weekday,13,36.4,39.1,23.8,20,39.3
+L3,1,towards Plaza Quilicura,7,weekday,16,37.7,39.1,23.8,20,37.8
+L3,1,towards Plaza Quilicura,8,weekday,14,37.7,39.1,23.8,20,37.8
+L3,1,towards Plaza Quilicura,9,weekday,16,37.7,39.1,23.8,20,37.8
+L3,1,towards Plaza Quilicura,10,weekday,13,38.2,40.6,23.8,20,37.4
+L3,1,towards Plaza Quilicura,11,weekday,12,39.6,41.0,23.8,20,36.1
+L3,1,towards Plaza Quilicura,12,weekday,12,39.6,41.0,23.8,20,36.1
+L3,1,towards Plaza Quilicura,13,weekday,12,39.6,41.0,23.8,20,36.1
+L3,1,towards Plaza Quilicura,14,weekday,12,39.6,41.0,23.8,20,36.1
+L3,1,towards Plaza Quilicura,15,weekday,12,39.6,41.5,23.8,20,36.1
+L3,1,towards Plaza Quilicura,16,weekday,13,40.0,41.0,23.8,21,35.7
+L3,1,towards Plaza Quilicura,17,weekday,14,38.6,40.0,23.8,20,37.0
+L3,1,towards Plaza Quilicura,18,weekday,14,38.6,40.0,23.8,20,37.0
+L3,1,towards Plaza Quilicura,19,weekday,14,38.6,40.0,23.8,20,37.0
+L3,1,towards Plaza Quilicura,20,weekday,13,37.8,40.0,23.8,20,37.7
+L3,1,towards Plaza Quilicura,21,weekday,11,40.7,40.7,23.8,21,35.1
+L3,1,towards Plaza Quilicura,22,weekday,10,39.3,40.7,23.8,20,36.4
+L3,1,towards Plaza Quilicura,23,weekday,2,39.3,40.4,23.8,20,36.4
+L4,0,towards Plaza de Puente Alto,5,weekday,6,34.7,34.7,23.2,16,40.2
+L4,0,towards Plaza de Puente Alto,6,weekday,14,34.7,34.7,23.2,16,40.2
+L4,0,towards Plaza de Puente Alto,7,weekday,22,34.7,34.7,23.2,16,40.2
+L4,0,towards Plaza de Puente Alto,8,weekday,22,34.7,34.7,23.2,16,40.2
+L4,0,towards Plaza de Puente Alto,9,weekday,15,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,10,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,11,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,12,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,13,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,14,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,15,weekday,13,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,16,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,17,weekday,17,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,18,weekday,21,37.4,37.4,23.2,16,37.3
+L4,0,towards Plaza de Puente Alto,19,weekday,22,37.4,37.4,23.2,16,37.3
+L4,0,towards Plaza de Puente Alto,20,weekday,18,37.4,38.5,23.2,16,37.3
+L4,0,towards Plaza de Puente Alto,21,weekday,12,38.5,38.5,23.2,23,36.2
+L4,0,towards Plaza de Puente Alto,22,weekday,11,38.5,38.5,23.2,23,36.2
+L4,1,towards Tobalaba,5,weekday,6,38.2,38.2,23.2,16,36.5
+L4,1,towards Tobalaba,6,weekday,17,38.2,38.2,23.2,16,36.5
+L4,1,towards Tobalaba,7,weekday,21,38.2,38.2,23.2,16,36.5
+L4,1,towards Tobalaba,8,weekday,21,38.2,38.2,23.2,16,36.5
+L4,1,towards Tobalaba,9,weekday,13,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,10,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,11,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,12,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,13,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,14,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,15,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,16,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,17,weekday,20,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,18,weekday,21,36.1,36.1,23.2,16,38.6
+L4,1,towards Tobalaba,19,weekday,22,36.1,36.1,23.2,16,38.6
+L4,1,towards Tobalaba,20,weekday,18,36.1,38.8,23.2,16,38.6
+L4,1,towards Tobalaba,21,weekday,12,38.8,38.8,23.2,23,35.9
+L4,1,towards Tobalaba,22,weekday,10,38.8,38.8,23.2,23,35.9
+L4A,0,towards La Cisterna,5,weekday,2,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,6,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,7,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,8,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,9,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,10,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,11,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,12,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,13,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,14,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,15,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,16,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,17,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,18,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,19,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,20,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,21,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,0,towards La Cisterna,22,weekday,11,10.4,10.4,7.7,6,44.5
+L4A,1,towards Vicuña Mackenna,5,weekday,2,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,6,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,7,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,8,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,9,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,10,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,11,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,12,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,13,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,14,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,15,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,16,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,17,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,18,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,19,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,20,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,21,weekday,11,10.6,10.6,7.7,6,43.8
+L4A,1,towards Vicuña Mackenna,22,weekday,11,10.6,10.6,7.7,6,43.8
+L5,0,towards Vicente Valdés,5,weekday,12,49.3,49.3,28.8,30,35.1
+L5,0,towards Vicente Valdés,6,weekday,20,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,7,weekday,22,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,8,weekday,23,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,9,weekday,20,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,10,weekday,17,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,11,weekday,17,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,12,weekday,17,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,13,weekday,16,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,14,weekday,17,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,15,weekday,17,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,16,weekday,18,48.6,48.6,28.8,30,35.6
+L5,0,towards Vicente Valdés,17,weekday,21,46.8,48.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,18,weekday,22,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,19,weekday,21,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,20,weekday,15,46.8,46.8,28.8,22,36.9
+L5,0,towards Vicente Valdés,21,weekday,12,46.1,46.1,28.8,30,37.5
+L5,0,towards Vicente Valdés,22,weekday,11,46.1,46.1,28.8,30,37.5
+L5,1,towards Plaza de Maipú,5,weekday,16,49.3,49.3,28.8,30,35.1
+L5,1,towards Plaza de Maipú,6,weekday,21,46.6,46.6,28.8,22,37.1
+L5,1,towards Plaza de Maipú,7,weekday,22,46.6,46.6,28.8,22,37.1
+L5,1,towards Plaza de Maipú,8,weekday,23,46.6,46.6,28.8,21,37.1
+L5,1,towards Plaza de Maipú,9,weekday,18,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,10,weekday,16,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,11,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,12,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,13,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,14,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,15,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,16,weekday,17,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,17,weekday,21,49.3,49.3,28.8,30,35.1
+L5,1,towards Plaza de Maipú,18,weekday,22,46.8,46.8,28.8,22,36.9
+L5,1,towards Plaza de Maipú,19,weekday,20,46.8,46.8,28.8,22,36.9
+L5,1,towards Plaza de Maipú,20,weekday,16,46.8,46.8,28.8,22,36.9
+L5,1,towards Plaza de Maipú,21,weekday,11,46.8,46.8,28.8,30,36.9
+L5,1,towards Plaza de Maipú,22,weekday,10,46.8,46.8,28.8,30,36.9
+L6,0,towards Los Leones,5,weekday,3,14.3,17.7,14.4,6,60.5
+L6,0,towards Los Leones,6,weekday,13,23.5,23.5,14.4,10,36.8
+L6,0,towards Los Leones,7,weekday,14,23.5,23.5,14.4,10,36.8
+L6,0,towards Los Leones,8,weekday,14,23.5,23.5,14.4,10,36.8
+L6,0,towards Los Leones,9,weekday,13,23.5,23.5,14.4,10,36.8
+L6,0,towards Los Leones,10,weekday,9,22.4,23.5,14.4,10,38.6
+L6,0,towards Los Leones,11,weekday,9,22.4,22.4,14.4,10,38.6
+L6,0,towards Los Leones,12,weekday,9,22.4,22.4,14.4,10,38.6
+L6,0,towards Los Leones,13,weekday,9,22.4,22.4,14.4,10,38.6
+L6,0,towards Los Leones,14,weekday,9,22.4,22.4,14.4,10,38.6
+L6,0,towards Los Leones,15,weekday,9,22.4,22.4,14.4,10,38.6
+L6,0,towards Los Leones,16,weekday,12,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,17,weekday,14,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,18,weekday,14,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,19,weekday,14,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,20,weekday,14,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,21,weekday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,22,weekday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,23,weekday,1,22.4,22.4,14.4,10,38.5
+L6,1,towards Cerrillos,5,weekday,3,11.1,16.9,7.0,6,37.6
+L6,1,towards Cerrillos,6,weekday,11,21.6,21.6,14.4,10,40.0
+L6,1,towards Cerrillos,7,weekday,14,21.6,21.6,14.4,10,40.0
+L6,1,towards Cerrillos,8,weekday,14,21.6,21.6,14.4,10,40.0
+L6,1,towards Cerrillos,9,weekday,14,21.6,21.6,14.4,10,40.0
+L6,1,towards Cerrillos,10,weekday,10,21.9,22.2,14.4,10,39.5
+L6,1,towards Cerrillos,11,weekday,9,21.8,21.8,14.4,10,39.5
+L6,1,towards Cerrillos,12,weekday,9,21.8,21.8,14.4,10,39.5
+L6,1,towards Cerrillos,13,weekday,9,21.8,21.8,14.4,10,39.5
+L6,1,towards Cerrillos,14,weekday,9,21.8,21.8,14.4,10,39.5
+L6,1,towards Cerrillos,15,weekday,9,21.8,21.8,14.4,10,39.5
+L6,1,towards Cerrillos,16,weekday,11,22.4,22.8,14.4,10,38.6
+L6,1,towards Cerrillos,17,weekday,14,22.8,22.8,14.4,10,37.9
+L6,1,towards Cerrillos,18,weekday,14,22.8,22.8,14.4,10,37.9
+L6,1,towards Cerrillos,19,weekday,14,22.8,22.8,14.4,10,37.9
+L6,1,towards Cerrillos,20,weekday,14,22.8,22.8,14.4,10,37.9
+L6,1,towards Cerrillos,21,weekday,10,22.9,22.9,14.4,10,37.6
+L6,1,towards Cerrillos,22,weekday,9,22.9,22.9,14.4,10,37.6
+L1,0,towards Los Dominicos,5,saturday,1,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,6,saturday,12,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,7,saturday,15,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,8,saturday,16,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,9,saturday,17,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,10,saturday,15,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,11,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,12,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,13,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,14,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,15,saturday,15,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,16,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,17,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,18,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,19,saturday,14,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,20,saturday,12,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,21,saturday,10,37.7,37.7,19.1,27,30.5
+L1,0,towards Los Dominicos,22,saturday,9,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,5,saturday,1,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,6,saturday,13,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,7,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,8,saturday,16,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,9,saturday,16,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,10,saturday,17,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,11,saturday,15,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,12,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,13,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,14,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,15,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,16,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,17,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,18,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,19,saturday,14,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,20,saturday,13,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,21,saturday,11,37.7,37.7,19.1,27,30.5
+L1,1,towards San Pablo,22,saturday,10,37.7,37.7,19.1,27,30.5
+L2,0,towards Hospital El Pino,5,saturday,2,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,6,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,7,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,8,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,9,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,10,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,11,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,12,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,13,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,14,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,15,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,16,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,17,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,18,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,19,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,20,saturday,13,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,21,saturday,12,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,22,saturday,10,42.3,42.3,24.7,26,35.0
+L2,1,towards Vespucio Norte,5,saturday,3,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,6,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,7,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,8,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,9,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,10,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,11,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,12,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,13,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,14,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,15,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,16,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,17,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,18,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,19,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,20,saturday,13,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,21,saturday,12,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,22,saturday,10,41.9,41.9,24.7,26,35.3
+L3,0,towards Fernando Castillo Velasco,6,saturday,13,33.0,40.9,23.8,17,43.3
+L3,0,towards Fernando Castillo Velasco,7,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,8,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,9,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,10,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,11,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,12,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,13,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,14,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,15,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,16,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,17,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,18,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,19,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,20,saturday,11,38.8,40.9,23.8,20,36.8
+L3,0,towards Fernando Castillo Velasco,21,saturday,11,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,22,saturday,11,41.4,41.4,23.8,21,34.5
+L3,0,towards Fernando Castillo Velasco,23,saturday,1,41.4,41.4,23.8,21,34.5
+L3,1,towards Plaza Quilicura,6,saturday,13,37.3,41.8,23.8,19,38.3
+L3,1,towards Plaza Quilicura,7,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,8,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,9,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,10,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,11,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,12,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,13,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,14,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,15,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,16,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,17,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,18,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,19,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,20,saturday,11,38.9,41.8,23.8,20,36.7
+L3,1,towards Plaza Quilicura,21,saturday,11,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,22,saturday,10,40.6,41.8,23.8,20,35.2
+L3,1,towards Plaza Quilicura,23,saturday,2,40.3,41.5,23.8,20,35.4
+L4,0,towards Plaza de Puente Alto,5,saturday,1,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,6,saturday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,7,saturday,11,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,8,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,9,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,10,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,11,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,12,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,13,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,14,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,15,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,16,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,17,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,18,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,19,saturday,13,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,20,saturday,10,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,21,saturday,10,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,22,saturday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,6,saturday,10,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,7,saturday,11,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,8,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,9,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,10,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,11,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,12,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,13,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,14,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,15,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,16,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,17,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,18,saturday,13,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,19,saturday,12,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,20,saturday,10,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,21,saturday,10,38.7,38.7,23.2,23,36.0
+L4,1,towards Tobalaba,22,saturday,9,38.7,38.7,23.2,23,36.0
+L4A,0,towards La Cisterna,6,saturday,8,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,7,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,8,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,9,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,10,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,11,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,12,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,13,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,14,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,15,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,16,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,17,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,18,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,19,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,20,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,21,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,22,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,6,saturday,8,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,7,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,8,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,9,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,10,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,11,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,12,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,13,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,14,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,15,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,16,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,17,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,18,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,19,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,20,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,21,saturday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,22,saturday,11,10.8,10.8,7.7,6,42.8
+L5,0,towards Vicente Valdés,5,saturday,2,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,6,saturday,10,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,7,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,8,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,9,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,10,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,11,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,12,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,13,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,14,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,15,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,16,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,17,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,18,saturday,12,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,19,saturday,13,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,20,saturday,10,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,21,saturday,10,49.1,49.1,28.8,30,35.2
+L5,0,towards Vicente Valdés,22,saturday,9,49.1,49.1,28.8,30,35.2
+L5,1,towards Plaza de Maipú,5,saturday,2,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,6,saturday,10,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,7,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,8,saturday,13,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,9,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,10,saturday,13,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,11,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,12,saturday,13,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,13,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,14,saturday,13,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,15,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,16,saturday,13,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,17,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,18,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,19,saturday,12,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,20,saturday,10,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,21,saturday,9,48.7,48.7,28.8,30,35.5
+L5,1,towards Plaza de Maipú,22,saturday,10,48.7,48.7,28.8,30,35.5
+L6,0,towards Los Leones,6,saturday,8,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,7,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,8,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,9,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,10,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,11,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,12,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,13,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,14,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,15,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,16,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,17,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,18,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,19,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,20,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,21,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,22,saturday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,23,saturday,1,22.4,22.4,14.4,10,38.5
+L6,1,towards Cerrillos,6,saturday,8,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,7,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,8,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,9,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,10,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,11,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,12,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,13,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,14,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,15,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,16,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,17,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,18,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,19,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,20,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,21,saturday,9,22.2,22.2,14.4,10,38.9
+L6,1,towards Cerrillos,22,saturday,9,22.2,22.2,14.4,10,38.9
+L1,0,towards Los Dominicos,6,sunday,1,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,7,sunday,11,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,8,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,9,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,10,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,11,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,12,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,13,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,14,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,15,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,16,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,17,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,18,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,19,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,20,sunday,13,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,21,sunday,12,34.6,34.6,19.1,25,33.2
+L1,0,towards Los Dominicos,22,sunday,13,34.6,34.6,19.1,25,33.2
+L1,1,towards San Pablo,6,sunday,1,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,7,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,8,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,9,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,10,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,11,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,12,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,13,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,14,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,15,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,16,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,17,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,18,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,19,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,20,sunday,13,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,21,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,22,sunday,12,33.5,33.5,19.1,25,34.3
+L1,1,towards San Pablo,23,sunday,1,33.5,33.5,19.1,25,34.3
+L2,0,towards Hospital El Pino,6,sunday,2,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,7,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,8,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,9,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,10,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,11,sunday,10,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,12,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,13,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,14,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,15,sunday,10,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,16,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,17,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,18,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,19,sunday,10,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,20,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,21,sunday,9,42.3,42.3,24.7,26,35.0
+L2,0,towards Hospital El Pino,22,sunday,8,42.3,42.3,24.7,26,35.0
+L2,1,towards Vespucio Norte,6,sunday,2,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,7,sunday,8,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,8,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,9,sunday,10,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,10,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,11,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,12,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,13,sunday,10,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,14,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,15,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,16,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,17,sunday,10,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,18,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,19,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,20,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,21,sunday,9,41.9,41.9,24.7,26,35.3
+L2,1,towards Vespucio Norte,22,sunday,10,41.9,41.9,24.7,26,35.3
+L3,0,towards Fernando Castillo Velasco,7,sunday,10,38.0,40.9,23.8,20,37.6
+L3,0,towards Fernando Castillo Velasco,8,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,9,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,10,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,11,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,12,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,13,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,14,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,15,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,16,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,17,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,18,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,19,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,20,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,21,sunday,9,40.9,40.9,23.8,21,34.9
+L3,0,towards Fernando Castillo Velasco,22,sunday,9,41.4,41.4,23.8,21,34.5
+L3,0,towards Fernando Castillo Velasco,23,sunday,1,41.4,41.4,23.8,21,34.5
+L3,1,towards Plaza Quilicura,7,sunday,11,37.3,41.8,23.8,19,38.3
+L3,1,towards Plaza Quilicura,8,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,9,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,10,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,11,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,12,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,13,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,14,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,15,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,16,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,17,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,18,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,19,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,20,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,21,sunday,9,41.8,41.8,23.8,21,34.2
+L3,1,towards Plaza Quilicura,22,sunday,9,41.8,41.8,23.8,21,34.2
+L4,0,towards Plaza de Puente Alto,7,sunday,7,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,8,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,9,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,10,sunday,8,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,11,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,12,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,13,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,14,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,15,sunday,8,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,16,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,17,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,18,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,19,sunday,8,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,20,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,21,sunday,9,38.2,38.2,23.2,23,36.5
+L4,0,towards Plaza de Puente Alto,22,sunday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,7,sunday,7,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,8,sunday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,9,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,10,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,11,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,12,sunday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,13,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,14,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,15,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,16,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,17,sunday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,18,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,19,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,20,sunday,9,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,21,sunday,8,38.2,38.2,23.2,23,36.5
+L4,1,towards Tobalaba,22,sunday,9,38.2,38.2,23.2,23,36.5
+L4A,0,towards La Cisterna,7,sunday,7,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,8,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,9,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,10,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,11,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,12,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,13,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,14,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,15,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,16,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,17,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,18,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,19,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,20,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,21,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,0,towards La Cisterna,22,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,7,sunday,7,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,8,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,9,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,10,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,11,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,12,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,13,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,14,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,15,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,16,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,17,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,18,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,19,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,20,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,21,sunday,11,10.8,10.8,7.7,6,42.8
+L4A,1,towards Vicuña Mackenna,22,sunday,11,10.8,10.8,7.7,6,42.8
+L5,0,towards Vicente Valdés,6,sunday,2,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,7,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,8,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,9,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,10,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,11,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,12,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,13,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,14,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,15,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,16,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,17,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,18,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,19,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,20,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,21,sunday,9,48.3,48.3,28.8,30,35.8
+L5,0,towards Vicente Valdés,22,sunday,9,48.3,48.3,28.8,30,35.8
+L5,1,towards Plaza de Maipú,6,sunday,3,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,7,sunday,8,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,8,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,9,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,10,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,11,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,12,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,13,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,14,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,15,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,16,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,17,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,18,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,19,sunday,9,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,20,sunday,10,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,21,sunday,10,48.5,48.5,28.8,30,35.7
+L5,1,towards Plaza de Maipú,22,sunday,10,48.5,48.5,28.8,30,35.7
+L6,0,towards Los Leones,7,sunday,8,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,8,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,9,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,10,sunday,8,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,11,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,12,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,13,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,14,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,15,sunday,8,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,16,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,17,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,18,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,19,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,20,sunday,8,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,21,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,22,sunday,9,22.4,22.4,14.4,10,38.5
+L6,0,towards Los Leones,23,sunday,1,22.4,22.4,14.4,10,38.5
+L6,1,towards Cerrillos,7,sunday,8,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,8,sunday,8,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,9,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,10,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,11,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,12,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,13,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,14,sunday,8,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,15,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,16,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,17,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,18,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,19,sunday,8,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,20,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,21,sunday,9,21.8,21.8,14.4,10,39.6
+L6,1,towards Cerrillos,22,sunday,9,21.8,21.8,14.4,10,39.6

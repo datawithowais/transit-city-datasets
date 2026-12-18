@@ -1,0 +1,625 @@
+line,count_point,count_direction,clock_hour,weekday_departures,saturday_departures,sunday_departures
+1,137 St-City College,towards 125 St,0,3,4,3
+1,137 St-City College,towards 125 St,1,3,3,3
+1,137 St-City College,towards 125 St,2,3,3,3
+1,137 St-City College,towards 125 St,3,3,3,3
+1,137 St-City College,towards 125 St,4,3,3,3
+1,137 St-City College,towards 125 St,5,6,4,3
+1,137 St-City College,towards 125 St,6,8,8,3
+1,137 St-City College,towards 125 St,7,14,7,5
+1,137 St-City College,towards 125 St,8,18,8,6
+1,137 St-City College,towards 125 St,9,12,8,6
+1,137 St-City College,towards 125 St,10,11,10,9
+1,137 St-City College,towards 125 St,11,11,10,10
+1,137 St-City College,towards 125 St,12,10,10,10
+1,137 St-City College,towards 125 St,13,10,10,10
+1,137 St-City College,towards 125 St,14,10,10,10
+1,137 St-City College,towards 125 St,15,12,10,10
+1,137 St-City College,towards 125 St,16,14,10,10
+1,137 St-City College,towards 125 St,17,15,10,8
+1,137 St-City College,towards 125 St,18,15,10,8
+1,137 St-City College,towards 125 St,19,14,10,7
+1,137 St-City College,towards 125 St,20,13,10,8
+1,137 St-City College,towards 125 St,21,10,10,6
+1,137 St-City College,towards 125 St,22,7,8,6
+1,137 St-City College,towards 125 St,23,6,7,4
+2,96 St,towards 110 St-Malcolm X Plaza,0,5,4,3
+2,96 St,towards 110 St-Malcolm X Plaza,1,3,3,3
+2,96 St,towards 110 St-Malcolm X Plaza,2,3,3,3
+2,96 St,towards 110 St-Malcolm X Plaza,3,3,3,3
+2,96 St,towards 110 St-Malcolm X Plaza,4,3,3,3
+2,96 St,towards 110 St-Malcolm X Plaza,5,3,3,3
+2,96 St,towards 110 St-Malcolm X Plaza,6,5,4,4
+2,96 St,towards 110 St-Malcolm X Plaza,7,6,5,4
+2,96 St,towards 110 St-Malcolm X Plaza,8,10,7,4
+2,96 St,towards 110 St-Malcolm X Plaza,9,9,7,5
+2,96 St,towards 110 St-Malcolm X Plaza,10,9,8,5
+2,96 St,towards 110 St-Malcolm X Plaza,11,7,7,5
+2,96 St,towards 110 St-Malcolm X Plaza,12,8,8,7
+2,96 St,towards 110 St-Malcolm X Plaza,13,7,7,8
+2,96 St,towards 110 St-Malcolm X Plaza,14,8,8,7
+2,96 St,towards 110 St-Malcolm X Plaza,15,7,7,8
+2,96 St,towards 110 St-Malcolm X Plaza,16,9,8,7
+2,96 St,towards 110 St-Malcolm X Plaza,17,10,7,8
+2,96 St,towards 110 St-Malcolm X Plaza,18,9,8,7
+2,96 St,towards 110 St-Malcolm X Plaza,19,9,8,6
+2,96 St,towards 110 St-Malcolm X Plaza,20,8,6,5
+2,96 St,towards 110 St-Malcolm X Plaza,21,9,5,5
+2,96 St,towards 110 St-Malcolm X Plaza,22,7,5,5
+2,96 St,towards 110 St-Malcolm X Plaza,23,5,5,5
+3,96 St,towards 72 St,0,3,3,3
+3,96 St,towards 72 St,1,3,3,3
+3,96 St,towards 72 St,2,3,3,3
+3,96 St,towards 72 St,3,3,3,3
+3,96 St,towards 72 St,4,3,3,3
+3,96 St,towards 72 St,5,6,3,3
+3,96 St,towards 72 St,6,6,5,2
+3,96 St,towards 72 St,7,10,5,4
+3,96 St,towards 72 St,8,9,5,5
+3,96 St,towards 72 St,9,8,5,5
+3,96 St,towards 72 St,10,8,6,6
+3,96 St,towards 72 St,11,7,6,6
+3,96 St,towards 72 St,12,8,6,6
+3,96 St,towards 72 St,13,7,6,6
+3,96 St,towards 72 St,14,8,6,6
+3,96 St,towards 72 St,15,8,6,6
+3,96 St,towards 72 St,16,7,6,6
+3,96 St,towards 72 St,17,8,6,6
+3,96 St,towards 72 St,18,9,6,6
+3,96 St,towards 72 St,19,8,6,6
+3,96 St,towards 72 St,20,7,6,6
+3,96 St,towards 72 St,21,5,6,6
+3,96 St,towards 72 St,22,4,4,4
+3,96 St,towards 72 St,23,3,3,3
+4,Kingsbridge Rd,towards Fordham Rd,0,3,4,4
+4,Kingsbridge Rd,towards Fordham Rd,1,3,3,3
+4,Kingsbridge Rd,towards Fordham Rd,2,3,3,3
+4,Kingsbridge Rd,towards Fordham Rd,3,3,3,3
+4,Kingsbridge Rd,towards Fordham Rd,4,5,3,3
+4,Kingsbridge Rd,towards Fordham Rd,5,9,3,3
+4,Kingsbridge Rd,towards Fordham Rd,6,10,8,4
+4,Kingsbridge Rd,towards Fordham Rd,7,13,7,4
+4,Kingsbridge Rd,towards Fordham Rd,8,11,8,5
+4,Kingsbridge Rd,towards Fordham Rd,9,8,7,6
+4,Kingsbridge Rd,towards Fordham Rd,10,8,8,8
+4,Kingsbridge Rd,towards Fordham Rd,11,7,7,7
+4,Kingsbridge Rd,towards Fordham Rd,12,8,8,8
+4,Kingsbridge Rd,towards Fordham Rd,13,8,7,7
+4,Kingsbridge Rd,towards Fordham Rd,14,8,8,8
+4,Kingsbridge Rd,towards Fordham Rd,15,11,7,7
+4,Kingsbridge Rd,towards Fordham Rd,16,14,8,8
+4,Kingsbridge Rd,towards Fordham Rd,17,9,7,7
+4,Kingsbridge Rd,towards Fordham Rd,18,10,7,5
+4,Kingsbridge Rd,towards Fordham Rd,19,9,5,5
+4,Kingsbridge Rd,towards Fordham Rd,20,8,5,5
+4,Kingsbridge Rd,towards Fordham Rd,21,6,5,5
+4,Kingsbridge Rd,towards Fordham Rd,22,6,5,5
+4,Kingsbridge Rd,towards Fordham Rd,23,4,5,3
+5,Eastchester-Dyre Av,towards Baychester Av,0,3,3,3
+5,Eastchester-Dyre Av,towards Baychester Av,1,3,3,3
+5,Eastchester-Dyre Av,towards Baychester Av,2,3,3,3
+5,Eastchester-Dyre Av,towards Baychester Av,3,3,3,3
+5,Eastchester-Dyre Av,towards Baychester Av,4,4,3,3
+5,Eastchester-Dyre Av,towards Baychester Av,5,7,5,3
+5,Eastchester-Dyre Av,towards Baychester Av,6,8,6,4
+5,Eastchester-Dyre Av,towards Baychester Av,7,6,5,4
+5,Eastchester-Dyre Av,towards Baychester Av,8,8,7,5
+5,Eastchester-Dyre Av,towards Baychester Av,9,7,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,10,8,7,6
+5,Eastchester-Dyre Av,towards Baychester Av,11,7,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,12,7,7,6
+5,Eastchester-Dyre Av,towards Baychester Av,13,8,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,14,8,7,6
+5,Eastchester-Dyre Av,towards Baychester Av,15,10,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,16,10,7,6
+5,Eastchester-Dyre Av,towards Baychester Av,17,7,6,6
+5,Eastchester-Dyre Av,towards Baychester Av,18,7,7,6
+5,Eastchester-Dyre Av,towards Baychester Av,19,5,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,20,6,5,6
+5,Eastchester-Dyre Av,towards Baychester Av,21,5,6,5
+5,Eastchester-Dyre Av,towards Baychester Av,22,4,5,4
+5,Eastchester-Dyre Av,towards Baychester Av,23,3,3,3
+6,3 Av-138 St,towards 125 St,0,4,4,4
+6,3 Av-138 St,towards 125 St,1,3,3,3
+6,3 Av-138 St,towards 125 St,2,3,3,3
+6,3 Av-138 St,towards 125 St,3,3,3,3
+6,3 Av-138 St,towards 125 St,4,4,3,3
+6,3 Av-138 St,towards 125 St,5,7,4,3
+6,3 Av-138 St,towards 125 St,6,7,7,4
+6,3 Av-138 St,towards 125 St,7,8,7,5
+6,3 Av-138 St,towards 125 St,8,10,8,6
+6,3 Av-138 St,towards 125 St,9,8,8,6
+6,3 Av-138 St,towards 125 St,10,8,10,8
+6,3 Av-138 St,towards 125 St,11,8,10,10
+6,3 Av-138 St,towards 125 St,12,10,10,10
+6,3 Av-138 St,towards 125 St,13,15,10,10
+6,3 Av-138 St,towards 125 St,14,15,10,10
+6,3 Av-138 St,towards 125 St,15,15,10,10
+6,3 Av-138 St,towards 125 St,16,19,10,10
+6,3 Av-138 St,towards 125 St,17,16,10,9
+6,3 Av-138 St,towards 125 St,18,16,10,8
+6,3 Av-138 St,towards 125 St,19,13,8,7
+6,3 Av-138 St,towards 125 St,20,12,8,8
+6,3 Av-138 St,towards 125 St,21,9,7,6
+6,3 Av-138 St,towards 125 St,22,7,6,4
+6,3 Av-138 St,towards 125 St,23,6,6,4
+6X,Buhre Av,towards Pelham Bay Park,0,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,1,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,2,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,3,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,4,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,5,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,6,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,7,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,8,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,9,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,10,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,11,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,12,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,13,5,0,0
+6X,Buhre Av,towards Pelham Bay Park,14,7,0,0
+6X,Buhre Av,towards Pelham Bay Park,15,8,0,0
+6X,Buhre Av,towards Pelham Bay Park,16,7,0,0
+6X,Buhre Av,towards Pelham Bay Park,17,9,0,0
+6X,Buhre Av,towards Pelham Bay Park,18,11,0,0
+6X,Buhre Av,towards Pelham Bay Park,19,8,0,0
+6X,Buhre Av,towards Pelham Bay Park,20,7,0,0
+6X,Buhre Av,towards Pelham Bay Park,21,2,0,0
+6X,Buhre Av,towards Pelham Bay Park,22,0,0,0
+6X,Buhre Av,towards Pelham Bay Park,23,0,0,0
+7,111 St,towards 103 St-Corona Plaza,0,4,4,4
+7,111 St,towards 103 St-Corona Plaza,1,3,3,3
+7,111 St,towards 103 St-Corona Plaza,2,3,3,3
+7,111 St,towards 103 St-Corona Plaza,3,3,3,3
+7,111 St,towards 103 St-Corona Plaza,4,4,3,3
+7,111 St,towards 103 St-Corona Plaza,5,9,5,4
+7,111 St,towards 103 St-Corona Plaza,6,14,11,7
+7,111 St,towards 103 St-Corona Plaza,7,13,12,8
+7,111 St,towards 103 St-Corona Plaza,8,12,12,10
+7,111 St,towards 103 St-Corona Plaza,9,8,11,10
+7,111 St,towards 103 St-Corona Plaza,10,12,10,9
+7,111 St,towards 103 St-Corona Plaza,11,12,10,8
+7,111 St,towards 103 St-Corona Plaza,12,12,10,8
+7,111 St,towards 103 St-Corona Plaza,13,12,11,8
+7,111 St,towards 103 St-Corona Plaza,14,12,12,9
+7,111 St,towards 103 St-Corona Plaza,15,15,15,10
+7,111 St,towards 103 St-Corona Plaza,16,22,15,12
+7,111 St,towards 103 St-Corona Plaza,17,23,15,12
+7,111 St,towards 103 St-Corona Plaza,18,20,15,12
+7,111 St,towards 103 St-Corona Plaza,19,17,13,12
+7,111 St,towards 103 St-Corona Plaza,20,17,11,8
+7,111 St,towards 103 St-Corona Plaza,21,13,7,7
+7,111 St,towards 103 St-Corona Plaza,22,11,8,6
+7,111 St,towards 103 St-Corona Plaza,23,8,6,5
+7X,Mets-Willets Point,towards Flushing-Main St,0,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,1,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,2,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,3,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,4,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,5,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,6,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,7,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,8,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,9,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,10,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,11,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,12,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,13,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,14,0,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,15,5,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,16,9,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,17,10,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,18,13,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,19,10,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,20,8,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,21,8,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,22,2,0,0
+7X,Mets-Willets Point,towards Flushing-Main St,23,0,0,0
+A,Euclid Av,towards Grant Av,0,5,6,5
+A,Euclid Av,towards Grant Av,1,6,6,6
+A,Euclid Av,towards Grant Av,2,6,6,6
+A,Euclid Av,towards Grant Av,3,6,6,6
+A,Euclid Av,towards Grant Av,4,6,6,6
+A,Euclid Av,towards Grant Av,5,6,6,6
+A,Euclid Av,towards Grant Av,6,8,8,6
+A,Euclid Av,towards Grant Av,7,8,5,8
+A,Euclid Av,towards Grant Av,8,8,6,4
+A,Euclid Av,towards Grant Av,9,10,6,5
+A,Euclid Av,towards Grant Av,10,9,6,5
+A,Euclid Av,towards Grant Av,11,8,6,6
+A,Euclid Av,towards Grant Av,12,7,6,6
+A,Euclid Av,towards Grant Av,13,8,6,6
+A,Euclid Av,towards Grant Av,14,7,6,6
+A,Euclid Av,towards Grant Av,15,8,6,6
+A,Euclid Av,towards Grant Av,16,9,6,6
+A,Euclid Av,towards Grant Av,17,14,6,6
+A,Euclid Av,towards Grant Av,18,11,6,6
+A,Euclid Av,towards Grant Av,19,11,6,6
+A,Euclid Av,towards Grant Av,20,10,6,6
+A,Euclid Av,towards Grant Av,21,7,6,6
+A,Euclid Av,towards Grant Av,22,5,6,5
+A,Euclid Av,towards Grant Av,23,6,5,5
+B,135 St,towards 125 St,0,0,0,0
+B,135 St,towards 125 St,1,0,0,0
+B,135 St,towards 125 St,2,0,0,0
+B,135 St,towards 125 St,3,0,0,0
+B,135 St,towards 125 St,4,0,0,0
+B,135 St,towards 125 St,5,2,0,0
+B,135 St,towards 125 St,6,6,0,0
+B,135 St,towards 125 St,7,6,0,0
+B,135 St,towards 125 St,8,7,0,0
+B,135 St,towards 125 St,9,7,0,0
+B,135 St,towards 125 St,10,8,0,0
+B,135 St,towards 125 St,11,8,0,0
+B,135 St,towards 125 St,12,7,0,0
+B,135 St,towards 125 St,13,7,0,0
+B,135 St,towards 125 St,14,8,0,0
+B,135 St,towards 125 St,15,8,0,0
+B,135 St,towards 125 St,16,6,0,0
+B,135 St,towards 125 St,17,9,0,0
+B,135 St,towards 125 St,18,6,0,0
+B,135 St,towards 125 St,19,7,0,0
+B,135 St,towards 125 St,20,6,0,0
+B,135 St,towards 125 St,21,2,0,0
+B,135 St,towards 125 St,22,0,0,0
+B,135 St,towards 125 St,23,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,0,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,1,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,2,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,3,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,4,0,0,0
+C,168 St,towards 163 St-Amsterdam Av,5,4,2,0
+C,168 St,towards 163 St-Amsterdam Av,6,6,3,1
+C,168 St,towards 163 St-Amsterdam Av,7,6,5,3
+C,168 St,towards 163 St-Amsterdam Av,8,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,9,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,10,8,5,5
+C,168 St,towards 163 St-Amsterdam Av,11,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,12,8,5,5
+C,168 St,towards 163 St-Amsterdam Av,13,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,14,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,15,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,16,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,17,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,18,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,19,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,20,6,5,5
+C,168 St,towards 163 St-Amsterdam Av,21,7,5,5
+C,168 St,towards 163 St-Amsterdam Av,22,1,1,1
+C,168 St,towards 163 St-Amsterdam Av,23,0,0,0
+D,125 St,towards 59 St-Columbus Circle,0,4,4,4
+D,125 St,towards 59 St-Columbus Circle,1,3,3,3
+D,125 St,towards 59 St-Columbus Circle,2,3,3,3
+D,125 St,towards 59 St-Columbus Circle,3,3,3,3
+D,125 St,towards 59 St-Columbus Circle,4,3,3,3
+D,125 St,towards 59 St-Columbus Circle,5,3,3,3
+D,125 St,towards 59 St-Columbus Circle,6,6,4,4
+D,125 St,towards 59 St-Columbus Circle,7,7,5,5
+D,125 St,towards 59 St-Columbus Circle,8,8,5,5
+D,125 St,towards 59 St-Columbus Circle,9,9,5,5
+D,125 St,towards 59 St-Columbus Circle,10,8,5,5
+D,125 St,towards 59 St-Columbus Circle,11,7,5,5
+D,125 St,towards 59 St-Columbus Circle,12,7,5,5
+D,125 St,towards 59 St-Columbus Circle,13,8,5,5
+D,125 St,towards 59 St-Columbus Circle,14,8,5,5
+D,125 St,towards 59 St-Columbus Circle,15,7,5,5
+D,125 St,towards 59 St-Columbus Circle,16,9,5,5
+D,125 St,towards 59 St-Columbus Circle,17,7,5,5
+D,125 St,towards 59 St-Columbus Circle,18,8,5,5
+D,125 St,towards 59 St-Columbus Circle,19,7,5,5
+D,125 St,towards 59 St-Columbus Circle,20,7,5,5
+D,125 St,towards 59 St-Columbus Circle,21,6,5,5
+D,125 St,towards 59 St-Columbus Circle,22,6,5,5
+D,125 St,towards 59 St-Columbus Circle,23,4,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,0,4,5,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,1,3,3,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,2,3,3,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,3,3,3,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,4,3,3,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,5,4,3,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,6,8,4,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,7,13,5,3
+E,50 St,towards 42 St-Port Authority Bus Terminal,8,14,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,9,12,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,10,10,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,11,10,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,12,9,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,13,8,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,14,9,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,15,12,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,16,14,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,17,13,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,18,11,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,19,12,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,20,11,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,21,7,5,5
+E,50 St,towards 42 St-Port Authority Bus Terminal,22,6,5,4
+E,50 St,towards 42 St-Port Authority Bus Terminal,23,6,4,4
+F,Jay St-MetroTech,towards York St,0,5,5,3
+F,Jay St-MetroTech,towards York St,1,3,3,3
+F,Jay St-MetroTech,towards York St,2,3,3,3
+F,Jay St-MetroTech,towards York St,3,3,3,3
+F,Jay St-MetroTech,towards York St,4,3,3,3
+F,Jay St-MetroTech,towards York St,5,4,3,3
+F,Jay St-MetroTech,towards York St,6,7,4,3
+F,Jay St-MetroTech,towards York St,7,9,5,3
+F,Jay St-MetroTech,towards York St,8,11,5,4
+F,Jay St-MetroTech,towards York St,9,10,5,5
+F,Jay St-MetroTech,towards York St,10,9,5,5
+F,Jay St-MetroTech,towards York St,11,8,5,5
+F,Jay St-MetroTech,towards York St,12,10,5,5
+F,Jay St-MetroTech,towards York St,13,9,5,5
+F,Jay St-MetroTech,towards York St,14,9,5,5
+F,Jay St-MetroTech,towards York St,15,11,5,5
+F,Jay St-MetroTech,towards York St,16,13,5,5
+F,Jay St-MetroTech,towards York St,17,14,5,5
+F,Jay St-MetroTech,towards York St,18,11,5,5
+F,Jay St-MetroTech,towards York St,19,11,5,5
+F,Jay St-MetroTech,towards York St,20,10,5,5
+F,Jay St-MetroTech,towards York St,21,9,5,5
+F,Jay St-MetroTech,towards York St,22,7,4,4
+F,Jay St-MetroTech,towards York St,23,5,5,4
+FX,Jay St-MetroTech,towards York St,0,0,0,0
+FX,Jay St-MetroTech,towards York St,1,0,0,0
+FX,Jay St-MetroTech,towards York St,2,0,0,0
+FX,Jay St-MetroTech,towards York St,3,0,0,0
+FX,Jay St-MetroTech,towards York St,4,0,0,0
+FX,Jay St-MetroTech,towards York St,5,0,0,0
+FX,Jay St-MetroTech,towards York St,6,0,0,0
+FX,Jay St-MetroTech,towards York St,7,2,0,0
+FX,Jay St-MetroTech,towards York St,8,0,0,0
+FX,Jay St-MetroTech,towards York St,9,0,0,0
+FX,Jay St-MetroTech,towards York St,10,0,0,0
+FX,Jay St-MetroTech,towards York St,11,0,0,0
+FX,Jay St-MetroTech,towards York St,12,0,0,0
+FX,Jay St-MetroTech,towards York St,13,0,0,0
+FX,Jay St-MetroTech,towards York St,14,0,0,0
+FX,Jay St-MetroTech,towards York St,15,0,0,0
+FX,Jay St-MetroTech,towards York St,16,0,0,0
+FX,Jay St-MetroTech,towards York St,17,0,0,0
+FX,Jay St-MetroTech,towards York St,18,0,0,0
+FX,Jay St-MetroTech,towards York St,19,0,0,0
+FX,Jay St-MetroTech,towards York St,20,0,0,0
+FX,Jay St-MetroTech,towards York St,21,0,0,0
+FX,Jay St-MetroTech,towards York St,22,0,0,0
+FX,Jay St-MetroTech,towards York St,23,0,0,0
+G,Hoyt-Schermerhorn Sts,towards Bergen St,0,4,4,4
+G,Hoyt-Schermerhorn Sts,towards Bergen St,1,3,3,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,2,3,3,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,3,3,3,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,4,3,3,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,5,3,3,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,6,5,4,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,7,8,5,3
+G,Hoyt-Schermerhorn Sts,towards Bergen St,8,8,6,4
+G,Hoyt-Schermerhorn Sts,towards Bergen St,9,8,6,4
+G,Hoyt-Schermerhorn Sts,towards Bergen St,10,7,6,6
+G,Hoyt-Schermerhorn Sts,towards Bergen St,11,7,7,6
+G,Hoyt-Schermerhorn Sts,towards Bergen St,12,8,8,8
+G,Hoyt-Schermerhorn Sts,towards Bergen St,13,8,8,7
+G,Hoyt-Schermerhorn Sts,towards Bergen St,14,8,7,8
+G,Hoyt-Schermerhorn Sts,towards Bergen St,15,7,8,7
+G,Hoyt-Schermerhorn Sts,towards Bergen St,16,7,7,8
+G,Hoyt-Schermerhorn Sts,towards Bergen St,17,8,8,7
+G,Hoyt-Schermerhorn Sts,towards Bergen St,18,7,7,8
+G,Hoyt-Schermerhorn Sts,towards Bergen St,19,8,7,7
+G,Hoyt-Schermerhorn Sts,towards Bergen St,20,8,6,5
+G,Hoyt-Schermerhorn Sts,towards Bergen St,21,7,5,5
+G,Hoyt-Schermerhorn Sts,towards Bergen St,22,6,5,5
+G,Hoyt-Schermerhorn Sts,towards Bergen St,23,5,5,4
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,0,4,5,5
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,1,4,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,2,3,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,3,3,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,4,3,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,5,3,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,6,4,3,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,7,7,5,3
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,8,6,4,4
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,9,10,6,4
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,10,7,6,5
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,11,8,7,5
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,12,7,8,6
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,13,8,7,6
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,14,8,8,6
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,15,7,7,6
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,16,8,8,7
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,17,7,7,7
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,18,6,8,7
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,19,7,6,7
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,20,6,6,6
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,21,6,6,5
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,22,6,4,5
+J,Sutphin Blvd-Archer Av-JFK Airport,towards Jamaica Center-York College,23,5,4,4
+L,8 Av,towards 6 Av,0,6,6,6
+L,8 Av,towards 6 Av,1,4,4,4
+L,8 Av,towards 6 Av,2,3,3,3
+L,8 Av,towards 6 Av,3,3,3,3
+L,8 Av,towards 6 Av,4,3,3,3
+L,8 Av,towards 6 Av,5,4,3,3
+L,8 Av,towards 6 Av,6,10,6,3
+L,8 Av,towards 6 Av,7,14,8,4
+L,8 Av,towards 6 Av,8,20,9,7
+L,8 Av,towards 6 Av,9,18,12,10
+L,8 Av,towards 6 Av,10,17,13,11
+L,8 Av,towards 6 Av,11,15,13,12
+L,8 Av,towards 6 Av,12,12,14,15
+L,8 Av,towards 6 Av,13,12,15,15
+L,8 Av,towards 6 Av,14,12,15,15
+L,8 Av,towards 6 Av,15,12,15,15
+L,8 Av,towards 6 Av,16,15,15,15
+L,8 Av,towards 6 Av,17,17,15,15
+L,8 Av,towards 6 Av,18,17,15,14
+L,8 Av,towards 6 Av,19,15,15,12
+L,8 Av,towards 6 Av,20,15,15,12
+L,8 Av,towards 6 Av,21,15,12,11
+L,8 Av,towards 6 Av,22,11,11,9
+L,8 Av,towards 6 Av,23,7,9,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,0,3,4,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,1,3,3,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,2,3,3,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,3,3,3,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,4,3,3,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,5,8,4,3
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,6,7,8,4
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,7,7,5,4
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,8,9,6,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,9,8,8,5
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,10,7,7,5
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,11,7,8,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,12,8,7,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,13,7,8,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,14,8,7,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,15,7,8,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,16,8,7,8
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,17,8,8,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,18,8,7,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,19,6,6,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,20,6,5,6
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,21,6,4,4
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,22,6,4,4
+M,Middle Village-Metropolitan Av,towards Fresh Pond Rd,23,4,4,4
+N,8 Av,towards 59 St,0,3,3,3
+N,8 Av,towards 59 St,1,3,3,3
+N,8 Av,towards 59 St,2,3,3,3
+N,8 Av,towards 59 St,3,3,3,3
+N,8 Av,towards 59 St,4,3,3,3
+N,8 Av,towards 59 St,5,4,4,4
+N,8 Av,towards 59 St,6,7,4,4
+N,8 Av,towards 59 St,7,8,5,5
+N,8 Av,towards 59 St,8,9,5,5
+N,8 Av,towards 59 St,9,7,5,5
+N,8 Av,towards 59 St,10,8,5,5
+N,8 Av,towards 59 St,11,7,5,5
+N,8 Av,towards 59 St,12,8,5,5
+N,8 Av,towards 59 St,13,7,5,5
+N,8 Av,towards 59 St,14,8,5,5
+N,8 Av,towards 59 St,15,7,5,5
+N,8 Av,towards 59 St,16,10,5,5
+N,8 Av,towards 59 St,17,7,5,5
+N,8 Av,towards 59 St,18,7,5,5
+N,8 Av,towards 59 St,19,5,5,5
+N,8 Av,towards 59 St,20,5,5,5
+N,8 Av,towards 59 St,21,5,5,5
+N,8 Av,towards 59 St,22,5,6,6
+N,8 Av,towards 59 St,23,4,4,4
+Q,Lexington Av/63 St,towards 57 St-7 Av,0,4,4,4
+Q,Lexington Av/63 St,towards 57 St-7 Av,1,3,3,3
+Q,Lexington Av/63 St,towards 57 St-7 Av,2,3,3,3
+Q,Lexington Av/63 St,towards 57 St-7 Av,3,3,3,3
+Q,Lexington Av/63 St,towards 57 St-7 Av,4,3,3,3
+Q,Lexington Av/63 St,towards 57 St-7 Av,5,4,3,3
+Q,Lexington Av/63 St,towards 57 St-7 Av,6,6,5,4
+Q,Lexington Av/63 St,towards 57 St-7 Av,7,7,6,4
+Q,Lexington Av/63 St,towards 57 St-7 Av,8,10,6,6
+Q,Lexington Av/63 St,towards 57 St-7 Av,9,8,6,6
+Q,Lexington Av/63 St,towards 57 St-7 Av,10,8,6,6
+Q,Lexington Av/63 St,towards 57 St-7 Av,11,7,7,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,12,8,7,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,13,7,8,8
+Q,Lexington Av/63 St,towards 57 St-7 Av,14,8,7,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,15,7,8,8
+Q,Lexington Av/63 St,towards 57 St-7 Av,16,8,7,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,17,9,8,8
+Q,Lexington Av/63 St,towards 57 St-7 Av,18,9,7,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,19,9,8,7
+Q,Lexington Av/63 St,towards 57 St-7 Av,20,8,7,6
+Q,Lexington Av/63 St,towards 57 St-7 Av,21,8,7,6
+Q,Lexington Av/63 St,towards 57 St-7 Av,22,6,6,5
+Q,Lexington Av/63 St,towards 57 St-7 Av,23,5,5,4
+R,Court St,towards Whitehall St-South Ferry,0,3,3,3
+R,Court St,towards Whitehall St-South Ferry,1,3,3,3
+R,Court St,towards Whitehall St-South Ferry,2,3,3,3
+R,Court St,towards Whitehall St-South Ferry,3,3,3,3
+R,Court St,towards Whitehall St-South Ferry,4,3,3,3
+R,Court St,towards Whitehall St-South Ferry,5,3,3,3
+R,Court St,towards Whitehall St-South Ferry,6,6,5,5
+R,Court St,towards Whitehall St-South Ferry,7,8,5,5
+R,Court St,towards Whitehall St-South Ferry,8,10,5,5
+R,Court St,towards Whitehall St-South Ferry,9,7,5,5
+R,Court St,towards Whitehall St-South Ferry,10,8,5,5
+R,Court St,towards Whitehall St-South Ferry,11,7,5,5
+R,Court St,towards Whitehall St-South Ferry,12,8,5,5
+R,Court St,towards Whitehall St-South Ferry,13,7,5,5
+R,Court St,towards Whitehall St-South Ferry,14,8,5,5
+R,Court St,towards Whitehall St-South Ferry,15,9,5,5
+R,Court St,towards Whitehall St-South Ferry,16,8,5,5
+R,Court St,towards Whitehall St-South Ferry,17,9,5,5
+R,Court St,towards Whitehall St-South Ferry,18,8,5,5
+R,Court St,towards Whitehall St-South Ferry,19,7,5,5
+R,Court St,towards Whitehall St-South Ferry,20,7,5,5
+R,Court St,towards Whitehall St-South Ferry,21,6,5,5
+R,Court St,towards Whitehall St-South Ferry,22,5,5,5
+R,Court St,towards Whitehall St-South Ferry,23,5,5,5
+S,Grand Central-42 St,towards Times Sq-42 St,0,0,1,1
+S,Grand Central-42 St,towards Times Sq-42 St,1,0,0,0
+S,Grand Central-42 St,towards Times Sq-42 St,2,0,0,0
+S,Grand Central-42 St,towards Times Sq-42 St,3,0,0,0
+S,Grand Central-42 St,towards Times Sq-42 St,4,0,0,0
+S,Grand Central-42 St,towards Times Sq-42 St,5,2,0,0
+S,Grand Central-42 St,towards Times Sq-42 St,6,12,6,6
+S,Grand Central-42 St,towards Times Sq-42 St,7,15,10,6
+S,Grand Central-42 St,towards Times Sq-42 St,8,18,12,6
+S,Grand Central-42 St,towards Times Sq-42 St,9,17,12,6
+S,Grand Central-42 St,towards Times Sq-42 St,10,14,12,6
+S,Grand Central-42 St,towards Times Sq-42 St,11,12,12,9
+S,Grand Central-42 St,towards Times Sq-42 St,12,12,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,13,12,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,14,12,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,15,15,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,16,16,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,17,18,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,18,17,12,12
+S,Grand Central-42 St,towards Times Sq-42 St,19,13,11,9
+S,Grand Central-42 St,towards Times Sq-42 St,20,13,6,6
+S,Grand Central-42 St,towards Times Sq-42 St,21,12,6,6
+S,Grand Central-42 St,towards Times Sq-42 St,22,12,6,6
+S,Grand Central-42 St,towards Times Sq-42 St,23,12,6,6
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,0,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,1,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,2,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,3,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,4,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,5,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,6,4,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,7,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,8,7,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,9,8,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,10,5,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,11,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,12,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,13,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,14,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,15,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,16,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,17,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,18,7,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,19,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,20,6,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,21,3,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,22,0,0,0
+W,Astoria-Ditmars Blvd,towards Astoria Blvd,23,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,0,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,1,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,2,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,3,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,4,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,5,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,6,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,7,4,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,8,2,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,9,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,10,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,11,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,12,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,13,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,14,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,15,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,16,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,17,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,18,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,19,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,20,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,21,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,22,0,0,0
+Z,Jamaica Center-York College,towards Sutphin Blvd-Archer Av-JFK Airport,23,0,0,0

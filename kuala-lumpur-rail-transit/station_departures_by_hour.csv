@@ -1,0 +1,2917 @@
+station_id,station_name,hour,weekday_departures,saturday_departures,sunday_departures
+name:16 sierra,16 SIERRA,6,8,6,6
+name:16 sierra,16 SIERRA,7,21,12,12
+name:16 sierra,16 SIERRA,8,27,12,12
+name:16 sierra,16 SIERRA,9,25,12,12
+name:16 sierra,16 SIERRA,10,15,12,12
+name:16 sierra,16 SIERRA,11,14,12,12
+name:16 sierra,16 SIERRA,12,15,12,12
+name:16 sierra,16 SIERRA,13,14,12,12
+name:16 sierra,16 SIERRA,14,15,12,12
+name:16 sierra,16 SIERRA,15,14,12,12
+name:16 sierra,16 SIERRA,16,15,12,12
+name:16 sierra,16 SIERRA,17,21,12,12
+name:16 sierra,16 SIERRA,18,27,12,12
+name:16 sierra,16 SIERRA,19,25,12,12
+name:16 sierra,16 SIERRA,20,15,12,12
+name:16 sierra,16 SIERRA,21,14,12,12
+name:16 sierra,16 SIERRA,22,11,12,12
+name:16 sierra,16 SIERRA,23,10,6,6
+name:16 sierra,16 SIERRA,24,5,0,0
+name:abdullah hukum,ABDULLAH HUKUM,6,4,4,4
+name:abdullah hukum,ABDULLAH HUKUM,7,21,18,18
+name:abdullah hukum,ABDULLAH HUKUM,8,30,16,16
+name:abdullah hukum,ABDULLAH HUKUM,9,27,18,18
+name:abdullah hukum,ABDULLAH HUKUM,10,18,16,16
+name:abdullah hukum,ABDULLAH HUKUM,11,16,18,18
+name:abdullah hukum,ABDULLAH HUKUM,12,18,17,17
+name:abdullah hukum,ABDULLAH HUKUM,13,16,17,17
+name:abdullah hukum,ABDULLAH HUKUM,14,18,18,18
+name:abdullah hukum,ABDULLAH HUKUM,15,17,16,16
+name:abdullah hukum,ABDULLAH HUKUM,16,17,18,18
+name:abdullah hukum,ABDULLAH HUKUM,17,21,16,16
+name:abdullah hukum,ABDULLAH HUKUM,18,30,18,18
+name:abdullah hukum,ABDULLAH HUKUM,19,27,17,17
+name:abdullah hukum,ABDULLAH HUKUM,20,18,17,17
+name:abdullah hukum,ABDULLAH HUKUM,21,16,18,18
+name:abdullah hukum,ABDULLAH HUKUM,22,18,16,16
+name:abdullah hukum,ABDULLAH HUKUM,23,16,17,17
+name:abdullah hukum,ABDULLAH HUKUM,24,2,1,1
+name:alam megah,ALAM MEGAH,6,8,8,8
+name:alam megah,ALAM MEGAH,7,19,13,13
+name:alam megah,ALAM MEGAH,8,27,17,17
+name:alam megah,ALAM MEGAH,9,24,18,18
+name:alam megah,ALAM MEGAH,10,21,17,17
+name:alam megah,ALAM MEGAH,11,17,17,17
+name:alam megah,ALAM MEGAH,12,18,17,17
+name:alam megah,ALAM MEGAH,13,17,17,17
+name:alam megah,ALAM MEGAH,14,17,17,17
+name:alam megah,ALAM MEGAH,15,17,17,17
+name:alam megah,ALAM MEGAH,16,17,18,18
+name:alam megah,ALAM MEGAH,17,23,17,17
+name:alam megah,ALAM MEGAH,18,27,17,17
+name:alam megah,ALAM MEGAH,19,24,17,17
+name:alam megah,ALAM MEGAH,20,21,17,17
+name:alam megah,ALAM MEGAH,21,17,17,17
+name:alam megah,ALAM MEGAH,22,18,17,17
+name:alam megah,ALAM MEGAH,23,11,12,12
+name:alam megah,ALAM MEGAH,24,7,6,6
+name:alam sutera,ALAM SUTERA,6,21,13,13
+name:alam sutera,ALAM SUTERA,7,40,24,24
+name:alam sutera,ALAM SUTERA,8,40,24,24
+name:alam sutera,ALAM SUTERA,9,32,24,24
+name:alam sutera,ALAM SUTERA,10,24,24,24
+name:alam sutera,ALAM SUTERA,11,24,24,24
+name:alam sutera,ALAM SUTERA,12,24,24,24
+name:alam sutera,ALAM SUTERA,13,24,24,24
+name:alam sutera,ALAM SUTERA,14,24,24,24
+name:alam sutera,ALAM SUTERA,15,24,24,24
+name:alam sutera,ALAM SUTERA,16,24,24,24
+name:alam sutera,ALAM SUTERA,17,32,24,24
+name:alam sutera,ALAM SUTERA,18,40,24,24
+name:alam sutera,ALAM SUTERA,19,32,24,24
+name:alam sutera,ALAM SUTERA,20,24,24,24
+name:alam sutera,ALAM SUTERA,21,24,24,24
+name:alam sutera,ALAM SUTERA,22,24,24,24
+name:alam sutera,ALAM SUTERA,23,24,24,24
+name:alam sutera,ALAM SUTERA,24,11,11,11
+name:ampang,AMPANG,6,20,12,12
+name:ampang,AMPANG,7,20,12,12
+name:ampang,AMPANG,8,20,12,12
+name:ampang,AMPANG,9,12,12,12
+name:ampang,AMPANG,10,12,12,12
+name:ampang,AMPANG,11,12,12,12
+name:ampang,AMPANG,12,12,12,12
+name:ampang,AMPANG,13,12,12,12
+name:ampang,AMPANG,14,12,12,12
+name:ampang,AMPANG,15,12,12,12
+name:ampang,AMPANG,16,12,12,12
+name:ampang,AMPANG,17,20,12,12
+name:ampang,AMPANG,18,20,12,12
+name:ampang,AMPANG,19,12,12,12
+name:ampang,AMPANG,20,12,12,12
+name:ampang,AMPANG,21,12,12,12
+name:ampang,AMPANG,22,12,12,12
+name:ampang,AMPANG,23,5,5,5
+name:ampang park,AMPANG PARK,6,13,12,12
+name:ampang park,AMPANG PARK,7,40,28,28
+name:ampang park,AMPANG PARK,8,55,28,28
+name:ampang park,AMPANG PARK,9,50,30,30
+name:ampang park,AMPANG PARK,10,36,28,28
+name:ampang park,AMPANG PARK,11,31,30,30
+name:ampang park,AMPANG PARK,12,32,28,28
+name:ampang park,AMPANG PARK,13,31,30,30
+name:ampang park,AMPANG PARK,14,32,30,30
+name:ampang park,AMPANG PARK,15,31,28,28
+name:ampang park,AMPANG PARK,16,32,30,30
+name:ampang park,AMPANG PARK,17,43,28,28
+name:ampang park,AMPANG PARK,18,55,30,30
+name:ampang park,AMPANG PARK,19,50,28,28
+name:ampang park,AMPANG PARK,20,36,30,30
+name:ampang park,AMPANG PARK,21,31,30,30
+name:ampang park,AMPANG PARK,22,31,28,28
+name:ampang park,AMPANG PARK,23,22,20,20
+name:ampang park,AMPANG PARK,24,10,4,4
+name:ara damansara,ARA DAMANSARA,6,4,4,4
+name:ara damansara,ARA DAMANSARA,7,20,17,17
+name:ara damansara,ARA DAMANSARA,8,30,17,17
+name:ara damansara,ARA DAMANSARA,9,27,18,18
+name:ara damansara,ARA DAMANSARA,10,18,17,17
+name:ara damansara,ARA DAMANSARA,11,17,17,17
+name:ara damansara,ARA DAMANSARA,12,18,17,17
+name:ara damansara,ARA DAMANSARA,13,17,17,17
+name:ara damansara,ARA DAMANSARA,14,17,17,17
+name:ara damansara,ARA DAMANSARA,15,17,17,17
+name:ara damansara,ARA DAMANSARA,16,17,18,18
+name:ara damansara,ARA DAMANSARA,17,20,17,17
+name:ara damansara,ARA DAMANSARA,18,30,17,17
+name:ara damansara,ARA DAMANSARA,19,27,17,17
+name:ara damansara,ARA DAMANSARA,20,18,17,17
+name:ara damansara,ARA DAMANSARA,21,17,17,17
+name:ara damansara,ARA DAMANSARA,22,18,17,17
+name:ara damansara,ARA DAMANSARA,23,15,16,16
+name:ara damansara,ARA DAMANSARA,24,3,2,2
+name:asia jaya,ASIA JAYA,6,5,5,5
+name:asia jaya,ASIA JAYA,7,20,16,16
+name:asia jaya,ASIA JAYA,8,30,18,18
+name:asia jaya,ASIA JAYA,9,28,16,16
+name:asia jaya,ASIA JAYA,10,16,18,18
+name:asia jaya,ASIA JAYA,11,18,17,17
+name:asia jaya,ASIA JAYA,12,16,17,17
+name:asia jaya,ASIA JAYA,13,18,18,18
+name:asia jaya,ASIA JAYA,14,17,16,16
+name:asia jaya,ASIA JAYA,15,17,18,18
+name:asia jaya,ASIA JAYA,16,18,16,16
+name:asia jaya,ASIA JAYA,17,20,18,18
+name:asia jaya,ASIA JAYA,18,30,17,17
+name:asia jaya,ASIA JAYA,19,28,17,17
+name:asia jaya,ASIA JAYA,20,16,18,18
+name:asia jaya,ASIA JAYA,21,18,16,16
+name:asia jaya,ASIA JAYA,22,16,18,18
+name:asia jaya,ASIA JAYA,23,18,16,16
+name:asia jaya,ASIA JAYA,24,1,1,1
+name:awan besar,AWAN BESAR,6,21,13,13
+name:awan besar,AWAN BESAR,7,40,24,24
+name:awan besar,AWAN BESAR,8,40,24,24
+name:awan besar,AWAN BESAR,9,32,24,24
+name:awan besar,AWAN BESAR,10,24,24,24
+name:awan besar,AWAN BESAR,11,24,24,24
+name:awan besar,AWAN BESAR,12,24,24,24
+name:awan besar,AWAN BESAR,13,24,24,24
+name:awan besar,AWAN BESAR,14,24,24,24
+name:awan besar,AWAN BESAR,15,24,24,24
+name:awan besar,AWAN BESAR,16,24,24,24
+name:awan besar,AWAN BESAR,17,32,24,24
+name:awan besar,AWAN BESAR,18,40,24,24
+name:awan besar,AWAN BESAR,19,32,24,24
+name:awan besar,AWAN BESAR,20,24,24,24
+name:awan besar,AWAN BESAR,21,24,24,24
+name:awan besar,AWAN BESAR,22,24,24,24
+name:awan besar,AWAN BESAR,23,24,24,24
+name:awan besar,AWAN BESAR,24,11,11,11
+name:bandar baru klang,BANDAR BARU KLANG,6,6,6,6
+name:bandar baru klang,BANDAR BARU KLANG,7,14,12,12
+name:bandar baru klang,BANDAR BARU KLANG,8,14,12,12
+name:bandar baru klang,BANDAR BARU KLANG,9,14,12,12
+name:bandar baru klang,BANDAR BARU KLANG,10,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,11,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,12,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,13,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,14,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,15,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,16,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,17,16,12,12
+name:bandar baru klang,BANDAR BARU KLANG,18,14,12,12
+name:bandar baru klang,BANDAR BARU KLANG,19,16,12,12
+name:bandar baru klang,BANDAR BARU KLANG,20,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,21,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,22,12,12,12
+name:bandar baru klang,BANDAR BARU KLANG,23,12,12,9
+name:bandar baru klang,BANDAR BARU KLANG,24,4,4,1
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,6,6,6,6
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,7,13,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,8,16,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,9,13,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,10,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,11,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,12,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,13,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,14,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,15,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,16,13,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,17,14,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,18,16,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,19,14,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,20,13,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,21,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,22,12,12,12
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,23,10,10,7
+name:bandar bukit tinggi,BANDAR BUKIT TINGGI,24,6,6,3
+name:bandar puteri,BANDAR PUTERI,6,21,13,13
+name:bandar puteri,BANDAR PUTERI,7,40,24,24
+name:bandar puteri,BANDAR PUTERI,8,40,24,24
+name:bandar puteri,BANDAR PUTERI,9,32,24,24
+name:bandar puteri,BANDAR PUTERI,10,24,24,24
+name:bandar puteri,BANDAR PUTERI,11,24,24,24
+name:bandar puteri,BANDAR PUTERI,12,24,24,24
+name:bandar puteri,BANDAR PUTERI,13,24,24,24
+name:bandar puteri,BANDAR PUTERI,14,24,24,24
+name:bandar puteri,BANDAR PUTERI,15,24,24,24
+name:bandar puteri,BANDAR PUTERI,16,24,24,24
+name:bandar puteri,BANDAR PUTERI,17,32,24,24
+name:bandar puteri,BANDAR PUTERI,18,40,24,24
+name:bandar puteri,BANDAR PUTERI,19,32,24,24
+name:bandar puteri,BANDAR PUTERI,20,24,24,24
+name:bandar puteri,BANDAR PUTERI,21,24,24,24
+name:bandar puteri,BANDAR PUTERI,22,24,24,24
+name:bandar puteri,BANDAR PUTERI,23,24,24,24
+name:bandar puteri,BANDAR PUTERI,24,11,11,11
+name:bandar tasik selatan,BANDAR TASIK SELATAN,6,21,13,13
+name:bandar tasik selatan,BANDAR TASIK SELATAN,7,40,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,8,40,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,9,32,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,10,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,11,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,12,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,13,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,14,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,15,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,16,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,17,32,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,18,40,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,19,32,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,20,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,21,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,22,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,23,24,24,24
+name:bandar tasik selatan,BANDAR TASIK SELATAN,24,11,11,11
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,6,8,5,5
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,7,18,11,11
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,8,20,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,9,17,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,10,13,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,11,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,12,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,13,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,14,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,15,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,16,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,17,15,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,18,19,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,19,17,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,20,13,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,21,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,22,12,12,12
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,23,12,7,7
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,24,7,1,1
+name:bandar tun hussein onn,BANDAR TUN HUSSEIN ONN,25,1,0,0
+name:bandar tun razak,BANDAR TUN RAZAK,6,21,13,13
+name:bandar tun razak,BANDAR TUN RAZAK,7,40,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,8,40,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,9,32,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,10,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,11,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,12,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,13,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,14,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,15,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,16,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,17,32,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,18,40,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,19,32,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,20,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,21,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,22,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,23,24,24,24
+name:bandar tun razak,BANDAR TUN RAZAK,24,11,11,11
+name:bandar utama,BANDAR UTAMA,6,14,11,11
+name:bandar utama,BANDAR UTAMA,7,26,17,17
+name:bandar utama,BANDAR UTAMA,8,27,18,18
+name:bandar utama,BANDAR UTAMA,9,23,18,18
+name:bandar utama,BANDAR UTAMA,10,19,18,18
+name:bandar utama,BANDAR UTAMA,11,18,18,18
+name:bandar utama,BANDAR UTAMA,12,18,18,18
+name:bandar utama,BANDAR UTAMA,13,18,18,18
+name:bandar utama,BANDAR UTAMA,14,18,18,18
+name:bandar utama,BANDAR UTAMA,15,18,18,18
+name:bandar utama,BANDAR UTAMA,16,19,18,18
+name:bandar utama,BANDAR UTAMA,17,23,18,18
+name:bandar utama,BANDAR UTAMA,18,26,18,18
+name:bandar utama,BANDAR UTAMA,19,24,18,18
+name:bandar utama,BANDAR UTAMA,20,19,18,18
+name:bandar utama,BANDAR UTAMA,21,18,18,18
+name:bandar utama,BANDAR UTAMA,22,18,18,18
+name:bandar utama,BANDAR UTAMA,23,18,13,10
+name:bandar utama,BANDAR UTAMA,24,7,1,1
+name:bandar utama,BANDAR UTAMA,25,1,0,0
+name:bandar utama 11,BANDAR UTAMA 11,6,6,6,6
+name:bandar utama 11,BANDAR UTAMA 11,7,13,12,12
+name:bandar utama 11,BANDAR UTAMA 11,8,16,12,12
+name:bandar utama 11,BANDAR UTAMA 11,9,13,12,12
+name:bandar utama 11,BANDAR UTAMA 11,10,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,11,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,12,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,13,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,14,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,15,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,16,13,12,12
+name:bandar utama 11,BANDAR UTAMA 11,17,14,12,12
+name:bandar utama 11,BANDAR UTAMA 11,18,16,12,12
+name:bandar utama 11,BANDAR UTAMA 11,19,14,12,12
+name:bandar utama 11,BANDAR UTAMA 11,20,13,12,12
+name:bandar utama 11,BANDAR UTAMA 11,21,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,22,12,12,12
+name:bandar utama 11,BANDAR UTAMA 11,23,12,12,9
+name:bandar utama 11,BANDAR UTAMA 11,24,4,4,1
+name:bandaraya - uob,BANDARAYA - UOB,6,53,32,32
+name:bandaraya - uob,BANDARAYA - UOB,7,80,48,48
+name:bandaraya - uob,BANDARAYA - UOB,8,80,48,48
+name:bandaraya - uob,BANDARAYA - UOB,9,59,48,48
+name:bandaraya - uob,BANDARAYA - UOB,10,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,11,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,12,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,13,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,14,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,15,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,16,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,17,69,48,48
+name:bandaraya - uob,BANDARAYA - UOB,18,80,48,48
+name:bandaraya - uob,BANDARAYA - UOB,19,59,48,48
+name:bandaraya - uob,BANDARAYA - UOB,20,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,21,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,22,48,48,48
+name:bandaraya - uob,BANDARAYA - UOB,23,39,39,39
+name:bandaraya - uob,BANDARAYA - UOB,24,11,11,11
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,6,4,4,4
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,7,21,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,8,30,18,18
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,9,27,16,16
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,10,17,18,18
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,11,18,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,12,16,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,13,18,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,14,17,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,15,17,18,18
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,16,17,16,16
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,17,21,18,18
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,18,30,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,19,27,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,20,17,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,21,18,17,17
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,22,16,18,18
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,23,17,15,15
+name:bangsar - bank rakyat,BANGSAR - BANK RAKYAT,24,2,2,2
+name:batu 11 cheras,BATU 11 CHERAS,6,8,5,5
+name:batu 11 cheras,BATU 11 CHERAS,7,18,11,11
+name:batu 11 cheras,BATU 11 CHERAS,8,20,12,12
+name:batu 11 cheras,BATU 11 CHERAS,9,17,12,12
+name:batu 11 cheras,BATU 11 CHERAS,10,13,12,12
+name:batu 11 cheras,BATU 11 CHERAS,11,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,12,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,13,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,14,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,15,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,16,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,17,15,12,12
+name:batu 11 cheras,BATU 11 CHERAS,18,19,12,12
+name:batu 11 cheras,BATU 11 CHERAS,19,17,12,12
+name:batu 11 cheras,BATU 11 CHERAS,20,13,12,12
+name:batu 11 cheras,BATU 11 CHERAS,21,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,22,12,12,12
+name:batu 11 cheras,BATU 11 CHERAS,23,12,7,7
+name:batu 11 cheras,BATU 11 CHERAS,24,7,1,1
+name:batu 11 cheras,BATU 11 CHERAS,25,1,0,0
+name:bukit bintang,BUKIT BINTANG,6,20,12,12
+name:bukit bintang,BUKIT BINTANG,7,38,22,22
+name:bukit bintang,BUKIT BINTANG,8,36,22,22
+name:bukit bintang,BUKIT BINTANG,9,32,22,22
+name:bukit bintang,BUKIT BINTANG,10,24,22,22
+name:bukit bintang,BUKIT BINTANG,11,24,22,22
+name:bukit bintang,BUKIT BINTANG,12,24,22,22
+name:bukit bintang,BUKIT BINTANG,13,24,22,22
+name:bukit bintang,BUKIT BINTANG,14,24,22,22
+name:bukit bintang,BUKIT BINTANG,15,24,22,22
+name:bukit bintang,BUKIT BINTANG,16,24,22,22
+name:bukit bintang,BUKIT BINTANG,17,30,22,22
+name:bukit bintang,BUKIT BINTANG,18,38,22,22
+name:bukit bintang,BUKIT BINTANG,19,32,22,22
+name:bukit bintang,BUKIT BINTANG,20,24,22,22
+name:bukit bintang,BUKIT BINTANG,21,24,22,22
+name:bukit bintang,BUKIT BINTANG,22,24,22,22
+name:bukit bintang,BUKIT BINTANG,23,20,16,16
+name:bukit bintang,BUKIT BINTANG,24,8,0,0
+name:bukit dukung,BUKIT DUKUNG,6,9,6,6
+name:bukit dukung,BUKIT DUKUNG,7,17,11,11
+name:bukit dukung,BUKIT DUKUNG,8,20,12,12
+name:bukit dukung,BUKIT DUKUNG,9,17,12,12
+name:bukit dukung,BUKIT DUKUNG,10,14,12,12
+name:bukit dukung,BUKIT DUKUNG,11,12,12,12
+name:bukit dukung,BUKIT DUKUNG,12,12,12,12
+name:bukit dukung,BUKIT DUKUNG,13,12,12,12
+name:bukit dukung,BUKIT DUKUNG,14,12,12,12
+name:bukit dukung,BUKIT DUKUNG,15,12,12,12
+name:bukit dukung,BUKIT DUKUNG,16,12,12,12
+name:bukit dukung,BUKIT DUKUNG,17,15,12,12
+name:bukit dukung,BUKIT DUKUNG,18,18,12,12
+name:bukit dukung,BUKIT DUKUNG,19,17,12,12
+name:bukit dukung,BUKIT DUKUNG,20,14,12,12
+name:bukit dukung,BUKIT DUKUNG,21,12,12,12
+name:bukit dukung,BUKIT DUKUNG,22,12,12,12
+name:bukit dukung,BUKIT DUKUNG,23,12,6,6
+name:bukit dukung,BUKIT DUKUNG,24,6,1,1
+name:bukit dukung,BUKIT DUKUNG,25,1,0,0
+name:bukit jalil,BUKIT JALIL,6,21,13,13
+name:bukit jalil,BUKIT JALIL,7,40,24,24
+name:bukit jalil,BUKIT JALIL,8,40,24,24
+name:bukit jalil,BUKIT JALIL,9,32,24,24
+name:bukit jalil,BUKIT JALIL,10,24,24,24
+name:bukit jalil,BUKIT JALIL,11,24,24,24
+name:bukit jalil,BUKIT JALIL,12,24,24,24
+name:bukit jalil,BUKIT JALIL,13,24,24,24
+name:bukit jalil,BUKIT JALIL,14,24,24,24
+name:bukit jalil,BUKIT JALIL,15,24,24,24
+name:bukit jalil,BUKIT JALIL,16,24,24,24
+name:bukit jalil,BUKIT JALIL,17,32,24,24
+name:bukit jalil,BUKIT JALIL,18,40,24,24
+name:bukit jalil,BUKIT JALIL,19,32,24,24
+name:bukit jalil,BUKIT JALIL,20,24,24,24
+name:bukit jalil,BUKIT JALIL,21,24,24,24
+name:bukit jalil,BUKIT JALIL,22,24,24,24
+name:bukit jalil,BUKIT JALIL,23,24,24,24
+name:bukit jalil,BUKIT JALIL,24,11,11,11
+name:bukit nanas,BUKIT NANAS,6,14,9,9
+name:bukit nanas,BUKIT NANAS,7,18,10,10
+name:bukit nanas,BUKIT NANAS,8,17,10,10
+name:bukit nanas,BUKIT NANAS,9,14,10,10
+name:bukit nanas,BUKIT NANAS,10,12,10,10
+name:bukit nanas,BUKIT NANAS,11,12,10,10
+name:bukit nanas,BUKIT NANAS,12,12,10,10
+name:bukit nanas,BUKIT NANAS,13,12,10,10
+name:bukit nanas,BUKIT NANAS,14,12,10,10
+name:bukit nanas,BUKIT NANAS,15,12,10,10
+name:bukit nanas,BUKIT NANAS,16,12,10,10
+name:bukit nanas,BUKIT NANAS,17,15,10,10
+name:bukit nanas,BUKIT NANAS,18,18,10,10
+name:bukit nanas,BUKIT NANAS,19,15,10,10
+name:bukit nanas,BUKIT NANAS,20,12,10,10
+name:bukit nanas,BUKIT NANAS,21,12,10,10
+name:bukit nanas,BUKIT NANAS,22,12,10,10
+name:bukit nanas,BUKIT NANAS,23,7,7,7
+name:cahaya,CAHAYA,6,32,19,19
+name:cahaya,CAHAYA,7,40,24,24
+name:cahaya,CAHAYA,8,40,24,24
+name:cahaya,CAHAYA,9,27,24,24
+name:cahaya,CAHAYA,10,24,24,24
+name:cahaya,CAHAYA,11,24,24,24
+name:cahaya,CAHAYA,12,24,24,24
+name:cahaya,CAHAYA,13,24,24,24
+name:cahaya,CAHAYA,14,24,24,24
+name:cahaya,CAHAYA,15,24,24,24
+name:cahaya,CAHAYA,16,24,24,24
+name:cahaya,CAHAYA,17,37,24,24
+name:cahaya,CAHAYA,18,40,24,24
+name:cahaya,CAHAYA,19,27,24,24
+name:cahaya,CAHAYA,20,24,24,24
+name:cahaya,CAHAYA,21,24,24,24
+name:cahaya,CAHAYA,22,24,24,24
+name:cahaya,CAHAYA,23,15,15,15
+name:cempaka,CEMPAKA,6,31,20,20
+name:cempaka,CEMPAKA,7,40,24,24
+name:cempaka,CEMPAKA,8,40,24,24
+name:cempaka,CEMPAKA,9,29,24,24
+name:cempaka,CEMPAKA,10,24,24,24
+name:cempaka,CEMPAKA,11,24,24,24
+name:cempaka,CEMPAKA,12,24,24,24
+name:cempaka,CEMPAKA,13,24,24,24
+name:cempaka,CEMPAKA,14,24,24,24
+name:cempaka,CEMPAKA,15,24,24,24
+name:cempaka,CEMPAKA,16,24,24,24
+name:cempaka,CEMPAKA,17,35,24,24
+name:cempaka,CEMPAKA,18,40,24,24
+name:cempaka,CEMPAKA,19,29,24,24
+name:cempaka,CEMPAKA,20,24,24,24
+name:cempaka,CEMPAKA,21,24,24,24
+name:cempaka,CEMPAKA,22,24,24,24
+name:cempaka,CEMPAKA,23,14,14,14
+name:chan sow lin,CHAN SOW LIN,6,61,38,38
+name:chan sow lin,CHAN SOW LIN,7,100,60,60
+name:chan sow lin,CHAN SOW LIN,8,107,60,60
+name:chan sow lin,CHAN SOW LIN,9,84,60,60
+name:chan sow lin,CHAN SOW LIN,10,63,60,60
+name:chan sow lin,CHAN SOW LIN,11,62,60,60
+name:chan sow lin,CHAN SOW LIN,12,63,60,60
+name:chan sow lin,CHAN SOW LIN,13,63,60,60
+name:chan sow lin,CHAN SOW LIN,14,62,60,60
+name:chan sow lin,CHAN SOW LIN,15,63,60,60
+name:chan sow lin,CHAN SOW LIN,16,62,60,60
+name:chan sow lin,CHAN SOW LIN,17,90,60,60
+name:chan sow lin,CHAN SOW LIN,18,107,60,60
+name:chan sow lin,CHAN SOW LIN,19,84,60,60
+name:chan sow lin,CHAN SOW LIN,20,63,60,60
+name:chan sow lin,CHAN SOW LIN,21,62,60,60
+name:chan sow lin,CHAN SOW LIN,22,61,60,60
+name:chan sow lin,CHAN SOW LIN,23,48,45,45
+name:chan sow lin,CHAN SOW LIN,24,16,11,11
+name:cheras,CHERAS,6,21,13,13
+name:cheras,CHERAS,7,40,24,24
+name:cheras,CHERAS,8,40,24,24
+name:cheras,CHERAS,9,32,24,24
+name:cheras,CHERAS,10,24,24,24
+name:cheras,CHERAS,11,24,24,24
+name:cheras,CHERAS,12,24,24,24
+name:cheras,CHERAS,13,24,24,24
+name:cheras,CHERAS,14,24,24,24
+name:cheras,CHERAS,15,24,24,24
+name:cheras,CHERAS,16,24,24,24
+name:cheras,CHERAS,17,32,24,24
+name:cheras,CHERAS,18,40,24,24
+name:cheras,CHERAS,19,32,24,24
+name:cheras,CHERAS,20,24,24,24
+name:cheras,CHERAS,21,24,24,24
+name:cheras,CHERAS,22,24,24,24
+name:cheras,CHERAS,23,24,24,24
+name:cheras,CHERAS,24,11,11,11
+name:chow kit,CHOW KIT,6,15,9,9
+name:chow kit,CHOW KIT,7,16,10,10
+name:chow kit,CHOW KIT,8,18,10,10
+name:chow kit,CHOW KIT,9,13,10,10
+name:chow kit,CHOW KIT,10,12,10,10
+name:chow kit,CHOW KIT,11,12,10,10
+name:chow kit,CHOW KIT,12,12,10,10
+name:chow kit,CHOW KIT,13,12,10,10
+name:chow kit,CHOW KIT,14,12,10,10
+name:chow kit,CHOW KIT,15,12,10,10
+name:chow kit,CHOW KIT,16,12,10,10
+name:chow kit,CHOW KIT,17,17,10,10
+name:chow kit,CHOW KIT,18,16,10,10
+name:chow kit,CHOW KIT,19,15,10,10
+name:chow kit,CHOW KIT,20,12,10,10
+name:chow kit,CHOW KIT,21,12,10,10
+name:chow kit,CHOW KIT,22,12,10,10
+name:chow kit,CHOW KIT,23,8,7,7
+name:cochrane,COCHRANE,6,6,5,5
+name:cochrane,COCHRANE,7,20,12,12
+name:cochrane,COCHRANE,8,20,12,12
+name:cochrane,COCHRANE,9,19,12,12
+name:cochrane,COCHRANE,10,12,12,12
+name:cochrane,COCHRANE,11,12,12,12
+name:cochrane,COCHRANE,12,12,12,12
+name:cochrane,COCHRANE,13,12,12,12
+name:cochrane,COCHRANE,14,12,12,12
+name:cochrane,COCHRANE,15,12,12,12
+name:cochrane,COCHRANE,16,12,12,12
+name:cochrane,COCHRANE,17,13,12,12
+name:cochrane,COCHRANE,18,20,12,12
+name:cochrane,COCHRANE,19,19,12,12
+name:cochrane,COCHRANE,20,12,12,12
+name:cochrane,COCHRANE,21,12,12,12
+name:cochrane,COCHRANE,22,12,12,12
+name:cochrane,COCHRANE,23,12,7,7
+name:cochrane,COCHRANE,24,7,0,0
+name:conlay,CONLAY,6,7,6,6
+name:conlay,CONLAY,7,21,12,12
+name:conlay,CONLAY,8,27,12,12
+name:conlay,CONLAY,9,24,12,12
+name:conlay,CONLAY,10,15,12,12
+name:conlay,CONLAY,11,15,12,12
+name:conlay,CONLAY,12,15,12,12
+name:conlay,CONLAY,13,14,12,12
+name:conlay,CONLAY,14,15,12,12
+name:conlay,CONLAY,15,14,12,12
+name:conlay,CONLAY,16,15,12,12
+name:conlay,CONLAY,17,21,12,12
+name:conlay,CONLAY,18,27,12,12
+name:conlay,CONLAY,19,24,12,12
+name:conlay,CONLAY,20,15,12,12
+name:conlay,CONLAY,21,15,12,12
+name:conlay,CONLAY,22,13,12,12
+name:conlay,CONLAY,23,10,6,6
+name:conlay,CONLAY,24,4,0,0
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,6,9,6,6
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,7,21,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,8,26,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,9,25,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,10,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,11,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,12,14,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,13,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,14,14,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,15,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,16,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,17,21,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,18,26,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,19,25,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,20,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,21,15,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,22,11,12,12
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,23,9,6,6
+name:cyberjaya city centre,CYBERJAYA CITY CENTRE,24,5,0,0
+name:cyberjaya utara,CYBERJAYA UTARA,6,9,6,6
+name:cyberjaya utara,CYBERJAYA UTARA,7,21,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,8,27,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,9,24,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,10,15,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,11,14,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,12,15,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,13,15,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,14,14,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,15,15,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,16,14,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,17,22,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,18,27,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,19,24,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,20,15,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,21,14,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,22,12,12,12
+name:cyberjaya utara,CYBERJAYA UTARA,23,9,6,6
+name:cyberjaya utara,CYBERJAYA UTARA,24,5,0,0
+name:damai,DAMAI,6,6,6,6
+name:damai,DAMAI,7,20,15,15
+name:damai,DAMAI,8,29,18,18
+name:damai,DAMAI,9,25,16,16
+name:damai,DAMAI,10,19,18,18
+name:damai,DAMAI,11,18,17,17
+name:damai,DAMAI,12,16,17,17
+name:damai,DAMAI,13,18,17,17
+name:damai,DAMAI,14,17,17,17
+name:damai,DAMAI,15,17,18,18
+name:damai,DAMAI,16,17,16,16
+name:damai,DAMAI,17,22,18,18
+name:damai,DAMAI,18,29,17,17
+name:damai,DAMAI,19,25,17,17
+name:damai,DAMAI,20,19,17,17
+name:damai,DAMAI,21,18,17,17
+name:damai,DAMAI,22,16,18,18
+name:damai,DAMAI,23,14,12,12
+name:damai,DAMAI,24,5,5,5
+name:damansara damai,DAMANSARA DAMAI,6,6,6,6
+name:damansara damai,DAMANSARA DAMAI,7,20,12,12
+name:damansara damai,DAMANSARA DAMAI,8,27,12,12
+name:damansara damai,DAMANSARA DAMAI,9,22,12,12
+name:damansara damai,DAMANSARA DAMAI,10,19,12,12
+name:damansara damai,DAMANSARA DAMAI,11,14,12,12
+name:damansara damai,DAMANSARA DAMAI,12,15,12,12
+name:damansara damai,DAMANSARA DAMAI,13,14,12,12
+name:damansara damai,DAMANSARA DAMAI,14,15,12,12
+name:damansara damai,DAMANSARA DAMAI,15,15,12,12
+name:damansara damai,DAMANSARA DAMAI,16,14,12,12
+name:damansara damai,DAMANSARA DAMAI,17,20,12,12
+name:damansara damai,DAMANSARA DAMAI,18,27,12,12
+name:damansara damai,DAMANSARA DAMAI,19,22,12,12
+name:damansara damai,DAMANSARA DAMAI,20,19,12,12
+name:damansara damai,DAMANSARA DAMAI,21,14,12,12
+name:damansara damai,DAMANSARA DAMAI,22,14,12,12
+name:damansara damai,DAMANSARA DAMAI,23,10,6,6
+name:damansara damai,DAMANSARA DAMAI,24,4,0,0
+name:damansara idaman,DAMANSARA IDAMAN,6,7,7,7
+name:damansara idaman,DAMANSARA IDAMAN,7,13,12,12
+name:damansara idaman,DAMANSARA IDAMAN,8,15,12,12
+name:damansara idaman,DAMANSARA IDAMAN,9,14,12,12
+name:damansara idaman,DAMANSARA IDAMAN,10,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,11,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,12,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,13,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,14,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,15,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,16,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,17,15,12,12
+name:damansara idaman,DAMANSARA IDAMAN,18,14,12,12
+name:damansara idaman,DAMANSARA IDAMAN,19,16,12,12
+name:damansara idaman,DAMANSARA IDAMAN,20,13,12,12
+name:damansara idaman,DAMANSARA IDAMAN,21,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,22,12,12,12
+name:damansara idaman,DAMANSARA IDAMAN,23,12,12,9
+name:damansara idaman,DAMANSARA IDAMAN,24,3,3,0
+name:dang wangi,DANG WANGI,6,5,5,5
+name:dang wangi,DANG WANGI,7,20,17,17
+name:dang wangi,DANG WANGI,8,29,16,16
+name:dang wangi,DANG WANGI,9,27,18,18
+name:dang wangi,DANG WANGI,10,19,16,16
+name:dang wangi,DANG WANGI,11,16,18,18
+name:dang wangi,DANG WANGI,12,18,16,16
+name:dang wangi,DANG WANGI,13,16,18,18
+name:dang wangi,DANG WANGI,14,18,18,18
+name:dang wangi,DANG WANGI,15,16,16,16
+name:dang wangi,DANG WANGI,16,18,18,18
+name:dang wangi,DANG WANGI,17,21,16,16
+name:dang wangi,DANG WANGI,18,29,18,18
+name:dang wangi,DANG WANGI,19,27,16,16
+name:dang wangi,DANG WANGI,20,19,18,18
+name:dang wangi,DANG WANGI,21,16,18,18
+name:dang wangi,DANG WANGI,22,18,16,16
+name:dang wangi,DANG WANGI,23,14,15,15
+name:dang wangi,DANG WANGI,24,4,3,3
+name:dato' keramat,DATO' KERAMAT,6,7,7,7
+name:dato' keramat,DATO' KERAMAT,7,19,14,14
+name:dato' keramat,DATO' KERAMAT,8,28,18,18
+name:dato' keramat,DATO' KERAMAT,9,26,16,16
+name:dato' keramat,DATO' KERAMAT,10,19,18,18
+name:dato' keramat,DATO' KERAMAT,11,18,17,17
+name:dato' keramat,DATO' KERAMAT,12,16,17,17
+name:dato' keramat,DATO' KERAMAT,13,18,17,17
+name:dato' keramat,DATO' KERAMAT,14,17,17,17
+name:dato' keramat,DATO' KERAMAT,15,17,18,18
+name:dato' keramat,DATO' KERAMAT,16,17,16,16
+name:dato' keramat,DATO' KERAMAT,17,22,18,18
+name:dato' keramat,DATO' KERAMAT,18,28,17,17
+name:dato' keramat,DATO' KERAMAT,19,26,17,17
+name:dato' keramat,DATO' KERAMAT,20,19,17,17
+name:dato' keramat,DATO' KERAMAT,21,18,17,17
+name:dato' keramat,DATO' KERAMAT,22,16,18,18
+name:dato' keramat,DATO' KERAMAT,23,14,12,12
+name:dato' keramat,DATO' KERAMAT,24,5,5,5
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,6,7,7,7
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,7,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,8,16,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,9,14,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,10,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,11,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,12,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,13,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,14,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,15,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,16,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,17,14,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,18,16,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,19,15,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,20,13,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,21,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,22,12,12,12
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,23,12,12,9
+name:dato' menteri - sa sentral,DATO' MENTERI - SA SENTRAL,24,3,3,0
+name:glenmarie,GLENMARIE,6,11,11,11
+name:glenmarie,GLENMARIE,7,34,28,28
+name:glenmarie,GLENMARIE,8,45,30,30
+name:glenmarie,GLENMARIE,9,40,28,28
+name:glenmarie,GLENMARIE,10,29,30,30
+name:glenmarie,GLENMARIE,11,30,29,29
+name:glenmarie,GLENMARIE,12,28,29,29
+name:glenmarie,GLENMARIE,13,30,29,29
+name:glenmarie,GLENMARIE,14,29,29,29
+name:glenmarie,GLENMARIE,15,29,30,30
+name:glenmarie,GLENMARIE,16,30,28,28
+name:glenmarie,GLENMARIE,17,35,30,30
+name:glenmarie,GLENMARIE,18,46,29,29
+name:glenmarie,GLENMARIE,19,41,29,29
+name:glenmarie,GLENMARIE,20,30,29,29
+name:glenmarie,GLENMARIE,21,30,29,29
+name:glenmarie,GLENMARIE,22,28,30,30
+name:glenmarie,GLENMARIE,23,28,26,24
+name:glenmarie,GLENMARIE,24,7,7,3
+name:gombak,GOMBAK,6,9,9,9
+name:gombak,GOMBAK,7,15,9,9
+name:gombak,GOMBAK,8,15,8,8
+name:gombak,GOMBAK,9,9,9,9
+name:gombak,GOMBAK,10,9,8,8
+name:gombak,GOMBAK,11,8,9,9
+name:gombak,GOMBAK,12,9,8,8
+name:gombak,GOMBAK,13,8,9,9
+name:gombak,GOMBAK,14,9,9,9
+name:gombak,GOMBAK,15,8,8,8
+name:gombak,GOMBAK,16,9,9,9
+name:gombak,GOMBAK,17,15,8,8
+name:gombak,GOMBAK,18,15,9,9
+name:gombak,GOMBAK,19,9,8,8
+name:gombak,GOMBAK,20,9,9,9
+name:gombak,GOMBAK,21,8,9,9
+name:gombak,GOMBAK,22,9,8,8
+name:gombak,GOMBAK,23,2,2,2
+name:hang tuah,HANG TUAH,6,67,41,41
+name:hang tuah,HANG TUAH,7,96,58,58
+name:hang tuah,HANG TUAH,8,98,58,58
+name:hang tuah,HANG TUAH,9,74,58,58
+name:hang tuah,HANG TUAH,10,60,58,58
+name:hang tuah,HANG TUAH,11,60,58,58
+name:hang tuah,HANG TUAH,12,60,58,58
+name:hang tuah,HANG TUAH,13,60,58,58
+name:hang tuah,HANG TUAH,14,60,58,58
+name:hang tuah,HANG TUAH,15,60,58,58
+name:hang tuah,HANG TUAH,16,60,58,58
+name:hang tuah,HANG TUAH,17,84,58,58
+name:hang tuah,HANG TUAH,18,96,58,58
+name:hang tuah,HANG TUAH,19,76,58,58
+name:hang tuah,HANG TUAH,20,60,58,58
+name:hang tuah,HANG TUAH,21,60,58,58
+name:hang tuah,HANG TUAH,22,60,58,58
+name:hang tuah,HANG TUAH,23,46,46,46
+name:hang tuah,HANG TUAH,24,11,11,11
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,6,7,6,6
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,7,20,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,8,27,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,9,24,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,10,17,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,11,14,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,12,15,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,13,14,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,14,15,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,15,14,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,16,15,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,17,20,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,18,27,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,19,24,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,20,17,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,21,14,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,22,13,12,12
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,23,9,6,6
+name:hospital kuala lumpur,HOSPITAL KUALA LUMPUR,24,5,0,0
+name:imbi,IMBI,6,14,9,9
+name:imbi,IMBI,7,18,10,10
+name:imbi,IMBI,8,17,10,10
+name:imbi,IMBI,9,13,10,10
+name:imbi,IMBI,10,12,10,10
+name:imbi,IMBI,11,12,10,10
+name:imbi,IMBI,12,12,10,10
+name:imbi,IMBI,13,12,10,10
+name:imbi,IMBI,14,12,10,10
+name:imbi,IMBI,15,12,10,10
+name:imbi,IMBI,16,12,10,10
+name:imbi,IMBI,17,16,10,10
+name:imbi,IMBI,18,18,10,10
+name:imbi,IMBI,19,14,10,10
+name:imbi,IMBI,20,12,10,10
+name:imbi,IMBI,21,12,10,10
+name:imbi,IMBI,22,12,10,10
+name:imbi,IMBI,23,8,7,7
+name:ioi puchong jaya,IOI PUCHONG JAYA,6,21,13,13
+name:ioi puchong jaya,IOI PUCHONG JAYA,7,40,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,8,40,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,9,32,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,10,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,11,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,12,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,13,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,14,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,15,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,16,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,17,32,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,18,40,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,19,32,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,20,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,21,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,22,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,23,24,24,24
+name:ioi puchong jaya,IOI PUCHONG JAYA,24,11,11,11
+name:jalan ipoh,JALAN IPOH,6,7,6,6
+name:jalan ipoh,JALAN IPOH,7,20,12,12
+name:jalan ipoh,JALAN IPOH,8,27,12,12
+name:jalan ipoh,JALAN IPOH,9,23,12,12
+name:jalan ipoh,JALAN IPOH,10,17,12,12
+name:jalan ipoh,JALAN IPOH,11,14,12,12
+name:jalan ipoh,JALAN IPOH,12,15,12,12
+name:jalan ipoh,JALAN IPOH,13,15,12,12
+name:jalan ipoh,JALAN IPOH,14,14,12,12
+name:jalan ipoh,JALAN IPOH,15,15,12,12
+name:jalan ipoh,JALAN IPOH,16,14,12,12
+name:jalan ipoh,JALAN IPOH,17,21,12,12
+name:jalan ipoh,JALAN IPOH,18,27,12,12
+name:jalan ipoh,JALAN IPOH,19,23,12,12
+name:jalan ipoh,JALAN IPOH,20,17,12,12
+name:jalan ipoh,JALAN IPOH,21,14,12,12
+name:jalan ipoh,JALAN IPOH,22,15,12,12
+name:jalan ipoh,JALAN IPOH,23,9,6,6
+name:jalan ipoh,JALAN IPOH,24,4,0,0
+name:jalan meru,JALAN MERU,6,7,7,7
+name:jalan meru,JALAN MERU,7,13,12,12
+name:jalan meru,JALAN MERU,8,15,12,12
+name:jalan meru,JALAN MERU,9,14,12,12
+name:jalan meru,JALAN MERU,10,12,12,12
+name:jalan meru,JALAN MERU,11,12,12,12
+name:jalan meru,JALAN MERU,12,12,12,12
+name:jalan meru,JALAN MERU,13,12,12,12
+name:jalan meru,JALAN MERU,14,12,12,12
+name:jalan meru,JALAN MERU,15,12,12,12
+name:jalan meru,JALAN MERU,16,12,12,12
+name:jalan meru,JALAN MERU,17,14,12,12
+name:jalan meru,JALAN MERU,18,15,12,12
+name:jalan meru,JALAN MERU,19,16,12,12
+name:jalan meru,JALAN MERU,20,13,12,12
+name:jalan meru,JALAN MERU,21,12,12,12
+name:jalan meru,JALAN MERU,22,12,12,12
+name:jalan meru,JALAN MERU,23,11,11,8
+name:jalan meru,JALAN MERU,24,4,4,1
+name:jambatan kota,JAMBATAN KOTA,6,7,7,7
+name:jambatan kota,JAMBATAN KOTA,7,13,12,12
+name:jambatan kota,JAMBATAN KOTA,8,14,12,12
+name:jambatan kota,JAMBATAN KOTA,9,15,12,12
+name:jambatan kota,JAMBATAN KOTA,10,12,12,12
+name:jambatan kota,JAMBATAN KOTA,11,12,12,12
+name:jambatan kota,JAMBATAN KOTA,12,12,12,12
+name:jambatan kota,JAMBATAN KOTA,13,12,12,12
+name:jambatan kota,JAMBATAN KOTA,14,12,12,12
+name:jambatan kota,JAMBATAN KOTA,15,12,12,12
+name:jambatan kota,JAMBATAN KOTA,16,12,12,12
+name:jambatan kota,JAMBATAN KOTA,17,15,12,12
+name:jambatan kota,JAMBATAN KOTA,18,14,12,12
+name:jambatan kota,JAMBATAN KOTA,19,16,12,12
+name:jambatan kota,JAMBATAN KOTA,20,13,12,12
+name:jambatan kota,JAMBATAN KOTA,21,12,12,12
+name:jambatan kota,JAMBATAN KOTA,22,12,12,12
+name:jambatan kota,JAMBATAN KOTA,23,11,11,8
+name:jambatan kota,JAMBATAN KOTA,24,4,4,1
+name:jelatek,JELATEK,6,7,7,7
+name:jelatek,JELATEK,7,20,15,15
+name:jelatek,JELATEK,8,28,16,16
+name:jelatek,JELATEK,9,25,18,18
+name:jelatek,JELATEK,10,20,16,16
+name:jelatek,JELATEK,11,16,18,18
+name:jelatek,JELATEK,12,18,17,17
+name:jelatek,JELATEK,13,16,17,17
+name:jelatek,JELATEK,14,18,18,18
+name:jelatek,JELATEK,15,17,16,16
+name:jelatek,JELATEK,16,17,18,18
+name:jelatek,JELATEK,17,23,16,16
+name:jelatek,JELATEK,18,28,18,18
+name:jelatek,JELATEK,19,25,17,17
+name:jelatek,JELATEK,20,20,17,17
+name:jelatek,JELATEK,21,16,18,18
+name:jelatek,JELATEK,22,18,16,16
+name:jelatek,JELATEK,23,12,13,13
+name:jelatek,JELATEK,24,6,5,5
+name:jinjang,JINJANG,6,7,6,6
+name:jinjang,JINJANG,7,20,12,12
+name:jinjang,JINJANG,8,27,12,12
+name:jinjang,JINJANG,9,23,12,12
+name:jinjang,JINJANG,10,17,12,12
+name:jinjang,JINJANG,11,15,12,12
+name:jinjang,JINJANG,12,14,12,12
+name:jinjang,JINJANG,13,15,12,12
+name:jinjang,JINJANG,14,14,12,12
+name:jinjang,JINJANG,15,15,12,12
+name:jinjang,JINJANG,16,14,12,12
+name:jinjang,JINJANG,17,21,12,12
+name:jinjang,JINJANG,18,27,12,12
+name:jinjang,JINJANG,19,23,12,12
+name:jinjang,JINJANG,20,17,12,12
+name:jinjang,JINJANG,21,15,12,12
+name:jinjang,JINJANG,22,13,12,12
+name:jinjang,JINJANG,23,9,6,6
+name:jinjang,JINJANG,24,5,0,0
+name:johan setia,JOHAN SETIA,6,6,6,6
+name:johan setia,JOHAN SETIA,7,8,6,6
+name:johan setia,JOHAN SETIA,8,7,6,6
+name:johan setia,JOHAN SETIA,9,6,6,6
+name:johan setia,JOHAN SETIA,10,6,6,6
+name:johan setia,JOHAN SETIA,11,6,6,6
+name:johan setia,JOHAN SETIA,12,6,6,6
+name:johan setia,JOHAN SETIA,13,6,6,6
+name:johan setia,JOHAN SETIA,14,6,6,6
+name:johan setia,JOHAN SETIA,15,6,6,6
+name:johan setia,JOHAN SETIA,16,7,6,6
+name:johan setia,JOHAN SETIA,17,8,6,6
+name:johan setia,JOHAN SETIA,18,7,6,6
+name:johan setia,JOHAN SETIA,19,7,6,6
+name:johan setia,JOHAN SETIA,20,6,6,6
+name:johan setia,JOHAN SETIA,21,6,6,6
+name:johan setia,JOHAN SETIA,22,6,6,6
+name:johan setia,JOHAN SETIA,23,4,4,1
+name:kajang,KAJANG,6,10,6,6
+name:kajang,KAJANG,7,10,6,6
+name:kajang,KAJANG,8,10,6,6
+name:kajang,KAJANG,9,6,6,6
+name:kajang,KAJANG,10,6,6,6
+name:kajang,KAJANG,11,6,6,6
+name:kajang,KAJANG,12,6,6,6
+name:kajang,KAJANG,13,6,6,6
+name:kajang,KAJANG,14,6,6,6
+name:kajang,KAJANG,15,6,6,6
+name:kajang,KAJANG,16,6,6,6
+name:kajang,KAJANG,17,10,6,6
+name:kajang,KAJANG,18,10,6,6
+name:kajang,KAJANG,19,6,6,6
+name:kajang,KAJANG,20,6,6,6
+name:kajang,KAJANG,21,6,6,6
+name:kajang,KAJANG,22,6,6,6
+name:kajang,KAJANG,23,6,0,0
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,6,5,5,5
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,7,20,16,16
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,8,29,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,9,26,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,10,19,18,18
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,11,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,12,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,13,18,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,14,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,15,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,16,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,17,21,18,18
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,18,29,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,19,26,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,20,19,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,21,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,22,17,17,17
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,23,15,14,14
+name:kampung baru - cbp coopbank pertama,KAMPUNG BARU - CBP COOPBANK PERTAMA,24,4,4,4
+name:kampung batu,KAMPUNG BATU,6,7,7,7
+name:kampung batu,KAMPUNG BATU,7,20,12,12
+name:kampung batu,KAMPUNG BATU,8,27,12,12
+name:kampung batu,KAMPUNG BATU,9,23,12,12
+name:kampung batu,KAMPUNG BATU,10,17,12,12
+name:kampung batu,KAMPUNG BATU,11,15,12,12
+name:kampung batu,KAMPUNG BATU,12,15,12,12
+name:kampung batu,KAMPUNG BATU,13,14,12,12
+name:kampung batu,KAMPUNG BATU,14,15,12,12
+name:kampung batu,KAMPUNG BATU,15,14,12,12
+name:kampung batu,KAMPUNG BATU,16,15,12,12
+name:kampung batu,KAMPUNG BATU,17,20,12,12
+name:kampung batu,KAMPUNG BATU,18,27,12,12
+name:kampung batu,KAMPUNG BATU,19,23,12,12
+name:kampung batu,KAMPUNG BATU,20,17,12,12
+name:kampung batu,KAMPUNG BATU,21,15,12,12
+name:kampung batu,KAMPUNG BATU,22,13,12,12
+name:kampung batu,KAMPUNG BATU,23,10,5,5
+name:kampung batu,KAMPUNG BATU,24,4,0,0
+name:kampung selamat,KAMPUNG SELAMAT,6,6,6,6
+name:kampung selamat,KAMPUNG SELAMAT,7,20,12,12
+name:kampung selamat,KAMPUNG SELAMAT,8,27,12,12
+name:kampung selamat,KAMPUNG SELAMAT,9,21,12,12
+name:kampung selamat,KAMPUNG SELAMAT,10,19,12,12
+name:kampung selamat,KAMPUNG SELAMAT,11,15,12,12
+name:kampung selamat,KAMPUNG SELAMAT,12,14,12,12
+name:kampung selamat,KAMPUNG SELAMAT,13,15,12,12
+name:kampung selamat,KAMPUNG SELAMAT,14,14,12,12
+name:kampung selamat,KAMPUNG SELAMAT,15,15,12,12
+name:kampung selamat,KAMPUNG SELAMAT,16,15,12,12
+name:kampung selamat,KAMPUNG SELAMAT,17,20,12,12
+name:kampung selamat,KAMPUNG SELAMAT,18,27,12,12
+name:kampung selamat,KAMPUNG SELAMAT,19,21,12,12
+name:kampung selamat,KAMPUNG SELAMAT,20,19,12,12
+name:kampung selamat,KAMPUNG SELAMAT,21,15,12,12
+name:kampung selamat,KAMPUNG SELAMAT,22,13,12,12
+name:kampung selamat,KAMPUNG SELAMAT,23,10,6,6
+name:kampung selamat,KAMPUNG SELAMAT,24,5,0,0
+name:kayu ara,KAYU ARA,6,6,6,6
+name:kayu ara,KAYU ARA,7,14,12,12
+name:kayu ara,KAYU ARA,8,15,12,12
+name:kayu ara,KAYU ARA,9,13,12,12
+name:kayu ara,KAYU ARA,10,12,12,12
+name:kayu ara,KAYU ARA,11,12,12,12
+name:kayu ara,KAYU ARA,12,12,12,12
+name:kayu ara,KAYU ARA,13,12,12,12
+name:kayu ara,KAYU ARA,14,12,12,12
+name:kayu ara,KAYU ARA,15,12,12,12
+name:kayu ara,KAYU ARA,16,13,12,12
+name:kayu ara,KAYU ARA,17,14,12,12
+name:kayu ara,KAYU ARA,18,15,12,12
+name:kayu ara,KAYU ARA,19,15,12,12
+name:kayu ara,KAYU ARA,20,13,12,12
+name:kayu ara,KAYU ARA,21,12,12,12
+name:kayu ara,KAYU ARA,22,12,12,12
+name:kayu ara,KAYU ARA,23,12,12,9
+name:kayu ara,KAYU ARA,24,4,4,1
+name:kelana jaya,KELANA JAYA,6,4,4,4
+name:kelana jaya,KELANA JAYA,7,20,17,17
+name:kelana jaya,KELANA JAYA,8,30,18,18
+name:kelana jaya,KELANA JAYA,9,28,16,16
+name:kelana jaya,KELANA JAYA,10,17,18,18
+name:kelana jaya,KELANA JAYA,11,18,16,16
+name:kelana jaya,KELANA JAYA,12,16,18,18
+name:kelana jaya,KELANA JAYA,13,18,17,17
+name:kelana jaya,KELANA JAYA,14,16,17,17
+name:kelana jaya,KELANA JAYA,15,18,18,18
+name:kelana jaya,KELANA JAYA,16,17,16,16
+name:kelana jaya,KELANA JAYA,17,20,18,18
+name:kelana jaya,KELANA JAYA,18,30,16,16
+name:kelana jaya,KELANA JAYA,19,28,18,18
+name:kelana jaya,KELANA JAYA,20,17,17,17
+name:kelana jaya,KELANA JAYA,21,18,17,17
+name:kelana jaya,KELANA JAYA,22,16,18,18
+name:kelana jaya,KELANA JAYA,23,17,15,15
+name:kelana jaya,KELANA JAYA,24,2,2,2
+name:kentomen,KENTOMEN,6,6,6,6
+name:kentomen,KENTOMEN,7,21,12,12
+name:kentomen,KENTOMEN,8,27,12,12
+name:kentomen,KENTOMEN,9,23,12,12
+name:kentomen,KENTOMEN,10,17,12,12
+name:kentomen,KENTOMEN,11,14,12,12
+name:kentomen,KENTOMEN,12,15,12,12
+name:kentomen,KENTOMEN,13,14,12,12
+name:kentomen,KENTOMEN,14,15,12,12
+name:kentomen,KENTOMEN,15,15,12,12
+name:kentomen,KENTOMEN,16,14,12,12
+name:kentomen,KENTOMEN,17,21,12,12
+name:kentomen,KENTOMEN,18,27,12,12
+name:kentomen,KENTOMEN,19,23,12,12
+name:kentomen,KENTOMEN,20,17,12,12
+name:kentomen,KENTOMEN,21,14,12,12
+name:kentomen,KENTOMEN,22,14,12,12
+name:kentomen,KENTOMEN,23,10,6,6
+name:kentomen,KENTOMEN,24,4,0,0
+name:kepong baru,KEPONG BARU,6,7,6,6
+name:kepong baru,KEPONG BARU,7,19,12,12
+name:kepong baru,KEPONG BARU,8,27,12,12
+name:kepong baru,KEPONG BARU,9,23,12,12
+name:kepong baru,KEPONG BARU,10,18,12,12
+name:kepong baru,KEPONG BARU,11,14,12,12
+name:kepong baru,KEPONG BARU,12,15,12,12
+name:kepong baru,KEPONG BARU,13,15,12,12
+name:kepong baru,KEPONG BARU,14,14,12,12
+name:kepong baru,KEPONG BARU,15,15,12,12
+name:kepong baru,KEPONG BARU,16,14,12,12
+name:kepong baru,KEPONG BARU,17,20,12,12
+name:kepong baru,KEPONG BARU,18,27,12,12
+name:kepong baru,KEPONG BARU,19,23,12,12
+name:kepong baru,KEPONG BARU,20,18,12,12
+name:kepong baru,KEPONG BARU,21,14,12,12
+name:kepong baru,KEPONG BARU,22,14,12,12
+name:kepong baru,KEPONG BARU,23,9,6,6
+name:kepong baru,KEPONG BARU,24,5,0,0
+name:kerinchi,KERINCHI,6,4,4,4
+name:kerinchi,KERINCHI,7,20,17,17
+name:kerinchi,KERINCHI,8,30,18,18
+name:kerinchi,KERINCHI,9,28,16,16
+name:kerinchi,KERINCHI,10,17,18,18
+name:kerinchi,KERINCHI,11,18,17,17
+name:kerinchi,KERINCHI,12,16,17,17
+name:kerinchi,KERINCHI,13,18,17,17
+name:kerinchi,KERINCHI,14,17,17,17
+name:kerinchi,KERINCHI,15,17,18,18
+name:kerinchi,KERINCHI,16,17,16,16
+name:kerinchi,KERINCHI,17,20,18,18
+name:kerinchi,KERINCHI,18,30,17,17
+name:kerinchi,KERINCHI,19,28,17,17
+name:kerinchi,KERINCHI,20,17,17,17
+name:kerinchi,KERINCHI,21,18,17,17
+name:kerinchi,KERINCHI,22,16,18,18
+name:kerinchi,KERINCHI,23,18,16,16
+name:kerinchi,KERINCHI,24,1,1,1
+name:kerjaya,KERJAYA,6,6,6,6
+name:kerjaya,KERJAYA,7,13,12,12
+name:kerjaya,KERJAYA,8,16,12,12
+name:kerjaya,KERJAYA,9,13,12,12
+name:kerjaya,KERJAYA,10,12,12,12
+name:kerjaya,KERJAYA,11,12,12,12
+name:kerjaya,KERJAYA,12,12,12,12
+name:kerjaya,KERJAYA,13,12,12,12
+name:kerjaya,KERJAYA,14,12,12,12
+name:kerjaya,KERJAYA,15,12,12,12
+name:kerjaya,KERJAYA,16,13,12,12
+name:kerjaya,KERJAYA,17,14,12,12
+name:kerjaya,KERJAYA,18,16,12,12
+name:kerjaya,KERJAYA,19,14,12,12
+name:kerjaya,KERJAYA,20,13,12,12
+name:kerjaya,KERJAYA,21,12,12,12
+name:kerjaya,KERJAYA,22,12,12,12
+name:kerjaya,KERJAYA,23,12,12,10
+name:kerjaya,KERJAYA,24,4,4,0
+name:kinrara bk5,KINRARA BK5,6,21,13,13
+name:kinrara bk5,KINRARA BK5,7,40,24,24
+name:kinrara bk5,KINRARA BK5,8,40,24,24
+name:kinrara bk5,KINRARA BK5,9,32,24,24
+name:kinrara bk5,KINRARA BK5,10,24,24,24
+name:kinrara bk5,KINRARA BK5,11,24,24,24
+name:kinrara bk5,KINRARA BK5,12,24,24,24
+name:kinrara bk5,KINRARA BK5,13,24,24,24
+name:kinrara bk5,KINRARA BK5,14,24,24,24
+name:kinrara bk5,KINRARA BK5,15,24,24,24
+name:kinrara bk5,KINRARA BK5,16,24,24,24
+name:kinrara bk5,KINRARA BK5,17,32,24,24
+name:kinrara bk5,KINRARA BK5,18,40,24,24
+name:kinrara bk5,KINRARA BK5,19,32,24,24
+name:kinrara bk5,KINRARA BK5,20,24,24,24
+name:kinrara bk5,KINRARA BK5,21,24,24,24
+name:kinrara bk5,KINRARA BK5,22,24,24,24
+name:kinrara bk5,KINRARA BK5,23,24,24,24
+name:kinrara bk5,KINRARA BK5,24,11,11,11
+name:kl sentral,KL SENTRAL,6,9,5,5
+name:kl sentral,KL SENTRAL,7,9,5,5
+name:kl sentral,KL SENTRAL,8,8,5,5
+name:kl sentral,KL SENTRAL,9,6,5,5
+name:kl sentral,KL SENTRAL,10,6,5,5
+name:kl sentral,KL SENTRAL,11,6,5,5
+name:kl sentral,KL SENTRAL,12,6,5,5
+name:kl sentral,KL SENTRAL,13,6,5,5
+name:kl sentral,KL SENTRAL,14,6,5,5
+name:kl sentral,KL SENTRAL,15,6,5,5
+name:kl sentral,KL SENTRAL,16,6,5,5
+name:kl sentral,KL SENTRAL,17,9,5,5
+name:kl sentral,KL SENTRAL,18,9,5,5
+name:kl sentral,KL SENTRAL,19,6,5,5
+name:kl sentral,KL SENTRAL,20,6,5,5
+name:kl sentral,KL SENTRAL,21,6,5,5
+name:kl sentral,KL SENTRAL,22,6,5,5
+name:kl sentral,KL SENTRAL,23,3,3,3
+name:kl sentral - redone,KL SENTRAL - REDONE,6,4,4,4
+name:kl sentral - redone,KL SENTRAL - REDONE,7,20,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,8,30,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,9,28,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,10,17,18,18
+name:kl sentral - redone,KL SENTRAL - REDONE,11,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,12,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,13,18,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,14,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,15,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,16,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,17,20,18,18
+name:kl sentral - redone,KL SENTRAL - REDONE,18,30,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,19,28,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,20,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,21,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,22,17,17,17
+name:kl sentral - redone,KL SENTRAL - REDONE,23,17,16,16
+name:kl sentral - redone,KL SENTRAL - REDONE,24,2,2,2
+name:klang jaya,KLANG JAYA,6,7,7,7
+name:klang jaya,KLANG JAYA,7,13,12,12
+name:klang jaya,KLANG JAYA,8,15,12,12
+name:klang jaya,KLANG JAYA,9,14,12,12
+name:klang jaya,KLANG JAYA,10,12,12,12
+name:klang jaya,KLANG JAYA,11,12,12,12
+name:klang jaya,KLANG JAYA,12,12,12,12
+name:klang jaya,KLANG JAYA,13,12,12,12
+name:klang jaya,KLANG JAYA,14,12,12,12
+name:klang jaya,KLANG JAYA,15,12,12,12
+name:klang jaya,KLANG JAYA,16,12,12,12
+name:klang jaya,KLANG JAYA,17,14,12,12
+name:klang jaya,KLANG JAYA,18,15,12,12
+name:klang jaya,KLANG JAYA,19,15,12,12
+name:klang jaya,KLANG JAYA,20,14,12,12
+name:klang jaya,KLANG JAYA,21,12,12,12
+name:klang jaya,KLANG JAYA,22,12,12,12
+name:klang jaya,KLANG JAYA,23,10,10,7
+name:klang jaya,KLANG JAYA,24,5,5,2
+name:klcc,KLCC,6,6,6,6
+name:klcc,KLCC,7,20,15,15
+name:klcc,KLCC,8,29,18,18
+name:klcc,KLCC,9,26,16,16
+name:klcc,KLCC,10,18,18,18
+name:klcc,KLCC,11,18,17,17
+name:klcc,KLCC,12,16,17,17
+name:klcc,KLCC,13,18,17,17
+name:klcc,KLCC,14,17,17,17
+name:klcc,KLCC,15,17,18,18
+name:klcc,KLCC,16,17,16,16
+name:klcc,KLCC,17,22,18,18
+name:klcc,KLCC,18,29,17,17
+name:klcc,KLCC,19,26,17,17
+name:klcc,KLCC,20,18,17,17
+name:klcc,KLCC,21,18,17,17
+name:klcc,KLCC,22,16,18,18
+name:klcc,KLCC,23,15,13,13
+name:klcc,KLCC,24,4,4,4
+name:kota damansara,KOTA DAMANSARA,6,10,6,6
+name:kota damansara,KOTA DAMANSARA,7,17,10,10
+name:kota damansara,KOTA DAMANSARA,8,20,12,12
+name:kota damansara,KOTA DAMANSARA,9,16,12,12
+name:kota damansara,KOTA DAMANSARA,10,13,12,12
+name:kota damansara,KOTA DAMANSARA,11,12,12,12
+name:kota damansara,KOTA DAMANSARA,12,12,12,12
+name:kota damansara,KOTA DAMANSARA,13,12,12,12
+name:kota damansara,KOTA DAMANSARA,14,12,12,12
+name:kota damansara,KOTA DAMANSARA,15,12,12,12
+name:kota damansara,KOTA DAMANSARA,16,12,12,12
+name:kota damansara,KOTA DAMANSARA,17,16,12,12
+name:kota damansara,KOTA DAMANSARA,18,19,12,12
+name:kota damansara,KOTA DAMANSARA,19,16,12,12
+name:kota damansara,KOTA DAMANSARA,20,13,12,12
+name:kota damansara,KOTA DAMANSARA,21,12,12,12
+name:kota damansara,KOTA DAMANSARA,22,12,12,12
+name:kota damansara,KOTA DAMANSARA,23,12,6,6
+name:kota damansara,KOTA DAMANSARA,24,6,2,2
+name:kota damansara,KOTA DAMANSARA,25,2,0,0
+name:kuchai,KUCHAI,6,7,6,6
+name:kuchai,KUCHAI,7,21,12,12
+name:kuchai,KUCHAI,8,27,12,12
+name:kuchai,KUCHAI,9,25,12,12
+name:kuchai,KUCHAI,10,15,12,12
+name:kuchai,KUCHAI,11,14,12,12
+name:kuchai,KUCHAI,12,15,12,12
+name:kuchai,KUCHAI,13,14,12,12
+name:kuchai,KUCHAI,14,15,12,12
+name:kuchai,KUCHAI,15,15,12,12
+name:kuchai,KUCHAI,16,14,12,12
+name:kuchai,KUCHAI,17,21,12,12
+name:kuchai,KUCHAI,18,27,12,12
+name:kuchai,KUCHAI,19,25,12,12
+name:kuchai,KUCHAI,20,15,12,12
+name:kuchai,KUCHAI,21,14,12,12
+name:kuchai,KUCHAI,22,13,12,12
+name:kuchai,KUCHAI,23,9,6,6
+name:kuchai,KUCHAI,24,5,0,0
+name:kwasa damansara,KWASA DAMANSARA,6,16,12,12
+name:kwasa damansara,KWASA DAMANSARA,7,22,12,12
+name:kwasa damansara,KWASA DAMANSARA,8,22,12,12
+name:kwasa damansara,KWASA DAMANSARA,9,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,10,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,11,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,12,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,13,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,14,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,15,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,16,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,17,22,12,12
+name:kwasa damansara,KWASA DAMANSARA,18,22,12,12
+name:kwasa damansara,KWASA DAMANSARA,19,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,20,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,21,12,12,12
+name:kwasa damansara,KWASA DAMANSARA,22,11,12,12
+name:kwasa damansara,KWASA DAMANSARA,23,11,0,0
+name:kwasa sentral,KWASA SENTRAL,6,10,6,6
+name:kwasa sentral,KWASA SENTRAL,7,16,10,10
+name:kwasa sentral,KWASA SENTRAL,8,20,12,12
+name:kwasa sentral,KWASA SENTRAL,9,16,12,12
+name:kwasa sentral,KWASA SENTRAL,10,14,12,12
+name:kwasa sentral,KWASA SENTRAL,11,12,12,12
+name:kwasa sentral,KWASA SENTRAL,12,12,12,12
+name:kwasa sentral,KWASA SENTRAL,13,12,12,12
+name:kwasa sentral,KWASA SENTRAL,14,12,12,12
+name:kwasa sentral,KWASA SENTRAL,15,12,12,12
+name:kwasa sentral,KWASA SENTRAL,16,12,12,12
+name:kwasa sentral,KWASA SENTRAL,17,16,12,12
+name:kwasa sentral,KWASA SENTRAL,18,18,12,12
+name:kwasa sentral,KWASA SENTRAL,19,16,12,12
+name:kwasa sentral,KWASA SENTRAL,20,14,12,12
+name:kwasa sentral,KWASA SENTRAL,21,12,12,12
+name:kwasa sentral,KWASA SENTRAL,22,12,12,12
+name:kwasa sentral,KWASA SENTRAL,23,12,6,6
+name:kwasa sentral,KWASA SENTRAL,24,6,2,2
+name:kwasa sentral,KWASA SENTRAL,25,2,0,0
+name:lembah subang,LEMBAH SUBANG,6,4,4,4
+name:lembah subang,LEMBAH SUBANG,7,21,18,18
+name:lembah subang,LEMBAH SUBANG,8,30,16,16
+name:lembah subang,LEMBAH SUBANG,9,27,18,18
+name:lembah subang,LEMBAH SUBANG,10,18,16,16
+name:lembah subang,LEMBAH SUBANG,11,16,18,18
+name:lembah subang,LEMBAH SUBANG,12,18,16,16
+name:lembah subang,LEMBAH SUBANG,13,16,18,18
+name:lembah subang,LEMBAH SUBANG,14,18,18,18
+name:lembah subang,LEMBAH SUBANG,15,16,16,16
+name:lembah subang,LEMBAH SUBANG,16,18,18,18
+name:lembah subang,LEMBAH SUBANG,17,21,16,16
+name:lembah subang,LEMBAH SUBANG,18,30,18,18
+name:lembah subang,LEMBAH SUBANG,19,27,16,16
+name:lembah subang,LEMBAH SUBANG,20,18,18,18
+name:lembah subang,LEMBAH SUBANG,21,16,18,18
+name:lembah subang,LEMBAH SUBANG,22,18,16,16
+name:lembah subang,LEMBAH SUBANG,23,15,16,16
+name:lembah subang,LEMBAH SUBANG,24,3,2,2
+name:maharajalela,MAHARAJALELA,6,14,9,9
+name:maharajalela,MAHARAJALELA,7,18,10,10
+name:maharajalela,MAHARAJALELA,8,16,10,10
+name:maharajalela,MAHARAJALELA,9,15,10,10
+name:maharajalela,MAHARAJALELA,10,12,10,10
+name:maharajalela,MAHARAJALELA,11,12,10,10
+name:maharajalela,MAHARAJALELA,12,12,10,10
+name:maharajalela,MAHARAJALELA,13,12,10,10
+name:maharajalela,MAHARAJALELA,14,12,10,10
+name:maharajalela,MAHARAJALELA,15,12,10,10
+name:maharajalela,MAHARAJALELA,16,12,10,10
+name:maharajalela,MAHARAJALELA,17,15,10,10
+name:maharajalela,MAHARAJALELA,18,18,10,10
+name:maharajalela,MAHARAJALELA,19,15,10,10
+name:maharajalela,MAHARAJALELA,20,12,10,10
+name:maharajalela,MAHARAJALELA,21,12,10,10
+name:maharajalela,MAHARAJALELA,22,12,10,10
+name:maharajalela,MAHARAJALELA,23,7,7,7
+name:maluri,MALURI,6,38,24,24
+name:maluri,MALURI,7,60,36,36
+name:maluri,MALURI,8,60,36,36
+name:maluri,MALURI,9,46,36,36
+name:maluri,MALURI,10,36,36,36
+name:maluri,MALURI,11,36,36,36
+name:maluri,MALURI,12,36,36,36
+name:maluri,MALURI,13,36,36,36
+name:maluri,MALURI,14,36,36,36
+name:maluri,MALURI,15,36,36,36
+name:maluri,MALURI,16,36,36,36
+name:maluri,MALURI,17,50,36,36
+name:maluri,MALURI,18,60,36,36
+name:maluri,MALURI,19,46,36,36
+name:maluri,MALURI,20,36,36,36
+name:maluri,MALURI,21,36,36,36
+name:maluri,MALURI,22,36,36,36
+name:maluri,MALURI,23,26,22,22
+name:maluri,MALURI,24,8,0,0
+name:masjid jamek,MASJID JAMEK,6,57,38,38
+name:masjid jamek,MASJID JAMEK,7,100,64,64
+name:masjid jamek,MASJID JAMEK,8,109,65,65
+name:masjid jamek,MASJID JAMEK,9,88,65,65
+name:masjid jamek,MASJID JAMEK,10,66,66,66
+name:masjid jamek,MASJID JAMEK,11,65,64,64
+name:masjid jamek,MASJID JAMEK,12,65,66,66
+name:masjid jamek,MASJID JAMEK,13,66,65,65
+name:masjid jamek,MASJID JAMEK,14,64,65,65
+name:masjid jamek,MASJID JAMEK,15,66,65,65
+name:masjid jamek,MASJID JAMEK,16,65,65,65
+name:masjid jamek,MASJID JAMEK,17,88,66,66
+name:masjid jamek,MASJID JAMEK,18,109,64,64
+name:masjid jamek,MASJID JAMEK,19,88,66,66
+name:masjid jamek,MASJID JAMEK,20,66,65,65
+name:masjid jamek,MASJID JAMEK,21,65,65,65
+name:masjid jamek,MASJID JAMEK,22,65,65,65
+name:masjid jamek,MASJID JAMEK,23,54,53,53
+name:masjid jamek,MASJID JAMEK,24,14,14,14
+name:medan tuanku,MEDAN TUANKU,6,14,9,9
+name:medan tuanku,MEDAN TUANKU,7,18,10,10
+name:medan tuanku,MEDAN TUANKU,8,16,10,10
+name:medan tuanku,MEDAN TUANKU,9,14,10,10
+name:medan tuanku,MEDAN TUANKU,10,12,10,10
+name:medan tuanku,MEDAN TUANKU,11,12,10,10
+name:medan tuanku,MEDAN TUANKU,12,12,10,10
+name:medan tuanku,MEDAN TUANKU,13,12,10,10
+name:medan tuanku,MEDAN TUANKU,14,12,10,10
+name:medan tuanku,MEDAN TUANKU,15,12,10,10
+name:medan tuanku,MEDAN TUANKU,16,12,10,10
+name:medan tuanku,MEDAN TUANKU,17,16,10,10
+name:medan tuanku,MEDAN TUANKU,18,18,10,10
+name:medan tuanku,MEDAN TUANKU,19,14,10,10
+name:medan tuanku,MEDAN TUANKU,20,12,10,10
+name:medan tuanku,MEDAN TUANKU,21,12,10,10
+name:medan tuanku,MEDAN TUANKU,22,12,10,10
+name:medan tuanku,MEDAN TUANKU,23,8,7,7
+name:merdeka,MERDEKA,6,6,5,5
+name:merdeka,MERDEKA,7,20,12,12
+name:merdeka,MERDEKA,8,20,12,12
+name:merdeka,MERDEKA,9,19,12,12
+name:merdeka,MERDEKA,10,12,12,12
+name:merdeka,MERDEKA,11,12,12,12
+name:merdeka,MERDEKA,12,12,12,12
+name:merdeka,MERDEKA,13,12,12,12
+name:merdeka,MERDEKA,14,12,12,12
+name:merdeka,MERDEKA,15,12,12,12
+name:merdeka,MERDEKA,16,12,12,12
+name:merdeka,MERDEKA,17,13,12,12
+name:merdeka,MERDEKA,18,20,12,12
+name:merdeka,MERDEKA,19,19,12,12
+name:merdeka,MERDEKA,20,12,12,12
+name:merdeka,MERDEKA,21,12,12,12
+name:merdeka,MERDEKA,22,12,12,12
+name:merdeka,MERDEKA,23,12,7,7
+name:merdeka,MERDEKA,24,7,0,0
+name:metro prima,METRO PRIMA,6,6,6,6
+name:metro prima,METRO PRIMA,7,21,12,12
+name:metro prima,METRO PRIMA,8,27,12,12
+name:metro prima,METRO PRIMA,9,22,12,12
+name:metro prima,METRO PRIMA,10,18,12,12
+name:metro prima,METRO PRIMA,11,14,12,12
+name:metro prima,METRO PRIMA,12,15,12,12
+name:metro prima,METRO PRIMA,13,14,12,12
+name:metro prima,METRO PRIMA,14,15,12,12
+name:metro prima,METRO PRIMA,15,15,12,12
+name:metro prima,METRO PRIMA,16,14,12,12
+name:metro prima,METRO PRIMA,17,21,12,12
+name:metro prima,METRO PRIMA,18,27,12,12
+name:metro prima,METRO PRIMA,19,22,12,12
+name:metro prima,METRO PRIMA,20,18,12,12
+name:metro prima,METRO PRIMA,21,14,12,12
+name:metro prima,METRO PRIMA,22,14,12,12
+name:metro prima,METRO PRIMA,23,9,6,6
+name:metro prima,METRO PRIMA,24,5,0,0
+name:miharja,MIHARJA,6,32,19,19
+name:miharja,MIHARJA,7,40,24,24
+name:miharja,MIHARJA,8,40,24,24
+name:miharja,MIHARJA,9,27,24,24
+name:miharja,MIHARJA,10,24,24,24
+name:miharja,MIHARJA,11,24,24,24
+name:miharja,MIHARJA,12,24,24,24
+name:miharja,MIHARJA,13,24,24,24
+name:miharja,MIHARJA,14,24,24,24
+name:miharja,MIHARJA,15,24,24,24
+name:miharja,MIHARJA,16,24,24,24
+name:miharja,MIHARJA,17,37,24,24
+name:miharja,MIHARJA,18,40,24,24
+name:miharja,MIHARJA,19,27,24,24
+name:miharja,MIHARJA,20,24,24,24
+name:miharja,MIHARJA,21,24,24,24
+name:miharja,MIHARJA,22,24,24,24
+name:miharja,MIHARJA,23,15,15,15
+name:muhibbah,MUHIBBAH,6,21,13,13
+name:muhibbah,MUHIBBAH,7,40,24,24
+name:muhibbah,MUHIBBAH,8,40,24,24
+name:muhibbah,MUHIBBAH,9,32,24,24
+name:muhibbah,MUHIBBAH,10,24,24,24
+name:muhibbah,MUHIBBAH,11,24,24,24
+name:muhibbah,MUHIBBAH,12,24,24,24
+name:muhibbah,MUHIBBAH,13,24,24,24
+name:muhibbah,MUHIBBAH,14,24,24,24
+name:muhibbah,MUHIBBAH,15,24,24,24
+name:muhibbah,MUHIBBAH,16,24,24,24
+name:muhibbah,MUHIBBAH,17,32,24,24
+name:muhibbah,MUHIBBAH,18,40,24,24
+name:muhibbah,MUHIBBAH,19,32,24,24
+name:muhibbah,MUHIBBAH,20,24,24,24
+name:muhibbah,MUHIBBAH,21,24,24,24
+name:muhibbah,MUHIBBAH,22,24,24,24
+name:muhibbah,MUHIBBAH,23,24,24,24
+name:muhibbah,MUHIBBAH,24,11,11,11
+name:mutiara damansara,MUTIARA DAMANSARA,6,9,5,5
+name:mutiara damansara,MUTIARA DAMANSARA,7,18,11,11
+name:mutiara damansara,MUTIARA DAMANSARA,8,20,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,9,16,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,10,13,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,11,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,12,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,13,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,14,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,15,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,16,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,17,16,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,18,19,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,19,16,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,20,13,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,21,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,22,12,12,12
+name:mutiara damansara,MUTIARA DAMANSARA,23,12,7,7
+name:mutiara damansara,MUTIARA DAMANSARA,24,7,1,1
+name:mutiara damansara,MUTIARA DAMANSARA,25,1,0,0
+name:muzium negara,MUZIUM NEGARA,6,6,4,4
+name:muzium negara,MUZIUM NEGARA,7,20,12,12
+name:muzium negara,MUZIUM NEGARA,8,20,12,12
+name:muzium negara,MUZIUM NEGARA,9,18,12,12
+name:muzium negara,MUZIUM NEGARA,10,12,12,12
+name:muzium negara,MUZIUM NEGARA,11,12,12,12
+name:muzium negara,MUZIUM NEGARA,12,12,12,12
+name:muzium negara,MUZIUM NEGARA,13,12,12,12
+name:muzium negara,MUZIUM NEGARA,14,12,12,12
+name:muzium negara,MUZIUM NEGARA,15,12,12,12
+name:muzium negara,MUZIUM NEGARA,16,12,12,12
+name:muzium negara,MUZIUM NEGARA,17,14,12,12
+name:muzium negara,MUZIUM NEGARA,18,20,12,12
+name:muzium negara,MUZIUM NEGARA,19,18,12,12
+name:muzium negara,MUZIUM NEGARA,20,12,12,12
+name:muzium negara,MUZIUM NEGARA,21,12,12,12
+name:muzium negara,MUZIUM NEGARA,22,12,12,12
+name:muzium negara,MUZIUM NEGARA,23,12,8,8
+name:muzium negara,MUZIUM NEGARA,24,8,0,0
+name:pandan indah,PANDAN INDAH,6,32,20,20
+name:pandan indah,PANDAN INDAH,7,40,24,24
+name:pandan indah,PANDAN INDAH,8,40,24,24
+name:pandan indah,PANDAN INDAH,9,28,24,24
+name:pandan indah,PANDAN INDAH,10,24,24,24
+name:pandan indah,PANDAN INDAH,11,24,24,24
+name:pandan indah,PANDAN INDAH,12,24,24,24
+name:pandan indah,PANDAN INDAH,13,24,24,24
+name:pandan indah,PANDAN INDAH,14,24,24,24
+name:pandan indah,PANDAN INDAH,15,24,24,24
+name:pandan indah,PANDAN INDAH,16,24,24,24
+name:pandan indah,PANDAN INDAH,17,36,24,24
+name:pandan indah,PANDAN INDAH,18,40,24,24
+name:pandan indah,PANDAN INDAH,19,28,24,24
+name:pandan indah,PANDAN INDAH,20,24,24,24
+name:pandan indah,PANDAN INDAH,21,24,24,24
+name:pandan indah,PANDAN INDAH,22,24,24,24
+name:pandan indah,PANDAN INDAH,23,14,14,14
+name:pandan jaya,PANDAN JAYA,6,31,19,19
+name:pandan jaya,PANDAN JAYA,7,40,24,24
+name:pandan jaya,PANDAN JAYA,8,40,24,24
+name:pandan jaya,PANDAN JAYA,9,28,24,24
+name:pandan jaya,PANDAN JAYA,10,24,24,24
+name:pandan jaya,PANDAN JAYA,11,24,24,24
+name:pandan jaya,PANDAN JAYA,12,24,24,24
+name:pandan jaya,PANDAN JAYA,13,24,24,24
+name:pandan jaya,PANDAN JAYA,14,24,24,24
+name:pandan jaya,PANDAN JAYA,15,24,24,24
+name:pandan jaya,PANDAN JAYA,16,24,24,24
+name:pandan jaya,PANDAN JAYA,17,36,24,24
+name:pandan jaya,PANDAN JAYA,18,40,24,24
+name:pandan jaya,PANDAN JAYA,19,28,24,24
+name:pandan jaya,PANDAN JAYA,20,24,24,24
+name:pandan jaya,PANDAN JAYA,21,24,24,24
+name:pandan jaya,PANDAN JAYA,22,24,24,24
+name:pandan jaya,PANDAN JAYA,23,15,15,15
+name:pasar klang,PASAR KLANG,6,6,6,6
+name:pasar klang,PASAR KLANG,7,13,12,12
+name:pasar klang,PASAR KLANG,8,16,12,12
+name:pasar klang,PASAR KLANG,9,13,12,12
+name:pasar klang,PASAR KLANG,10,12,12,12
+name:pasar klang,PASAR KLANG,11,12,12,12
+name:pasar klang,PASAR KLANG,12,12,12,12
+name:pasar klang,PASAR KLANG,13,12,12,12
+name:pasar klang,PASAR KLANG,14,12,12,12
+name:pasar klang,PASAR KLANG,15,12,12,12
+name:pasar klang,PASAR KLANG,16,13,12,12
+name:pasar klang,PASAR KLANG,17,14,12,12
+name:pasar klang,PASAR KLANG,18,16,12,12
+name:pasar klang,PASAR KLANG,19,14,12,12
+name:pasar klang,PASAR KLANG,20,13,12,12
+name:pasar klang,PASAR KLANG,21,12,12,12
+name:pasar klang,PASAR KLANG,22,12,12,12
+name:pasar klang,PASAR KLANG,23,12,12,9
+name:pasar klang,PASAR KLANG,24,4,4,1
+name:pasar seni,PASAR SENI,6,10,8,8
+name:pasar seni,PASAR SENI,7,40,29,29
+name:pasar seni,PASAR SENI,8,50,29,29
+name:pasar seni,PASAR SENI,9,45,30,30
+name:pasar seni,PASAR SENI,10,30,28,28
+name:pasar seni,PASAR SENI,11,29,30,30
+name:pasar seni,PASAR SENI,12,30,29,29
+name:pasar seni,PASAR SENI,13,28,29,29
+name:pasar seni,PASAR SENI,14,30,29,29
+name:pasar seni,PASAR SENI,15,29,29,29
+name:pasar seni,PASAR SENI,16,29,30,30
+name:pasar seni,PASAR SENI,17,34,28,28
+name:pasar seni,PASAR SENI,18,50,30,30
+name:pasar seni,PASAR SENI,19,45,29,29
+name:pasar seni,PASAR SENI,20,30,29,29
+name:pasar seni,PASAR SENI,21,29,29,29
+name:pasar seni,PASAR SENI,22,30,29,29
+name:pasar seni,PASAR SENI,23,27,24,24
+name:pasar seni,PASAR SENI,24,11,2,2
+name:persiaran klcc,PERSIARAN KLCC,6,7,6,6
+name:persiaran klcc,PERSIARAN KLCC,7,20,12,12
+name:persiaran klcc,PERSIARAN KLCC,8,27,12,12
+name:persiaran klcc,PERSIARAN KLCC,9,24,12,12
+name:persiaran klcc,PERSIARAN KLCC,10,16,12,12
+name:persiaran klcc,PERSIARAN KLCC,11,15,12,12
+name:persiaran klcc,PERSIARAN KLCC,12,14,12,12
+name:persiaran klcc,PERSIARAN KLCC,13,15,12,12
+name:persiaran klcc,PERSIARAN KLCC,14,14,12,12
+name:persiaran klcc,PERSIARAN KLCC,15,15,12,12
+name:persiaran klcc,PERSIARAN KLCC,16,15,12,12
+name:persiaran klcc,PERSIARAN KLCC,17,20,12,12
+name:persiaran klcc,PERSIARAN KLCC,18,27,12,12
+name:persiaran klcc,PERSIARAN KLCC,19,24,12,12
+name:persiaran klcc,PERSIARAN KLCC,20,16,12,12
+name:persiaran klcc,PERSIARAN KLCC,21,15,12,12
+name:persiaran klcc,PERSIARAN KLCC,22,13,12,12
+name:persiaran klcc,PERSIARAN KLCC,23,9,6,6
+name:persiaran klcc,PERSIARAN KLCC,24,5,0,0
+name:phileo damansara,PHILEO DAMANSARA,6,7,4,4
+name:phileo damansara,PHILEO DAMANSARA,7,19,12,12
+name:phileo damansara,PHILEO DAMANSARA,8,20,12,12
+name:phileo damansara,PHILEO DAMANSARA,9,17,12,12
+name:phileo damansara,PHILEO DAMANSARA,10,13,12,12
+name:phileo damansara,PHILEO DAMANSARA,11,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,12,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,13,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,14,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,15,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,16,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,17,15,12,12
+name:phileo damansara,PHILEO DAMANSARA,18,19,12,12
+name:phileo damansara,PHILEO DAMANSARA,19,17,12,12
+name:phileo damansara,PHILEO DAMANSARA,20,13,12,12
+name:phileo damansara,PHILEO DAMANSARA,21,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,22,12,12,12
+name:phileo damansara,PHILEO DAMANSARA,23,12,8,8
+name:phileo damansara,PHILEO DAMANSARA,24,8,0,0
+name:plaza rakyat,PLAZA RAKYAT,6,53,32,32
+name:plaza rakyat,PLAZA RAKYAT,7,80,48,48
+name:plaza rakyat,PLAZA RAKYAT,8,80,48,48
+name:plaza rakyat,PLAZA RAKYAT,9,59,48,48
+name:plaza rakyat,PLAZA RAKYAT,10,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,11,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,12,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,13,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,14,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,15,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,16,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,17,69,48,48
+name:plaza rakyat,PLAZA RAKYAT,18,80,48,48
+name:plaza rakyat,PLAZA RAKYAT,19,59,48,48
+name:plaza rakyat,PLAZA RAKYAT,20,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,21,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,22,48,48,48
+name:plaza rakyat,PLAZA RAKYAT,23,39,39,39
+name:plaza rakyat,PLAZA RAKYAT,24,11,11,11
+name:puchong perdana,PUCHONG PERDANA,6,21,13,13
+name:puchong perdana,PUCHONG PERDANA,7,40,24,24
+name:puchong perdana,PUCHONG PERDANA,8,40,24,24
+name:puchong perdana,PUCHONG PERDANA,9,32,24,24
+name:puchong perdana,PUCHONG PERDANA,10,24,24,24
+name:puchong perdana,PUCHONG PERDANA,11,24,24,24
+name:puchong perdana,PUCHONG PERDANA,12,24,24,24
+name:puchong perdana,PUCHONG PERDANA,13,24,24,24
+name:puchong perdana,PUCHONG PERDANA,14,24,24,24
+name:puchong perdana,PUCHONG PERDANA,15,24,24,24
+name:puchong perdana,PUCHONG PERDANA,16,24,24,24
+name:puchong perdana,PUCHONG PERDANA,17,32,24,24
+name:puchong perdana,PUCHONG PERDANA,18,40,24,24
+name:puchong perdana,PUCHONG PERDANA,19,32,24,24
+name:puchong perdana,PUCHONG PERDANA,20,24,24,24
+name:puchong perdana,PUCHONG PERDANA,21,24,24,24
+name:puchong perdana,PUCHONG PERDANA,22,24,24,24
+name:puchong perdana,PUCHONG PERDANA,23,24,24,24
+name:puchong perdana,PUCHONG PERDANA,24,11,11,11
+name:puchong prima,PUCHONG PRIMA,6,21,13,13
+name:puchong prima,PUCHONG PRIMA,7,40,24,24
+name:puchong prima,PUCHONG PRIMA,8,40,24,24
+name:puchong prima,PUCHONG PRIMA,9,32,24,24
+name:puchong prima,PUCHONG PRIMA,10,24,24,24
+name:puchong prima,PUCHONG PRIMA,11,24,24,24
+name:puchong prima,PUCHONG PRIMA,12,24,24,24
+name:puchong prima,PUCHONG PRIMA,13,24,24,24
+name:puchong prima,PUCHONG PRIMA,14,24,24,24
+name:puchong prima,PUCHONG PRIMA,15,24,24,24
+name:puchong prima,PUCHONG PRIMA,16,24,24,24
+name:puchong prima,PUCHONG PRIMA,17,32,24,24
+name:puchong prima,PUCHONG PRIMA,18,40,24,24
+name:puchong prima,PUCHONG PRIMA,19,32,24,24
+name:puchong prima,PUCHONG PRIMA,20,24,24,24
+name:puchong prima,PUCHONG PRIMA,21,24,24,24
+name:puchong prima,PUCHONG PRIMA,22,24,24,24
+name:puchong prima,PUCHONG PRIMA,23,24,24,24
+name:puchong prima,PUCHONG PRIMA,24,11,11,11
+name:pudu,PUDU,6,53,33,33
+name:pudu,PUDU,7,80,48,48
+name:pudu,PUDU,8,80,48,48
+name:pudu,PUDU,9,60,48,48
+name:pudu,PUDU,10,48,48,48
+name:pudu,PUDU,11,48,48,48
+name:pudu,PUDU,12,48,48,48
+name:pudu,PUDU,13,48,48,48
+name:pudu,PUDU,14,48,48,48
+name:pudu,PUDU,15,48,48,48
+name:pudu,PUDU,16,48,48,48
+name:pudu,PUDU,17,68,48,48
+name:pudu,PUDU,18,80,48,48
+name:pudu,PUDU,19,60,48,48
+name:pudu,PUDU,20,48,48,48
+name:pudu,PUDU,21,48,48,48
+name:pudu,PUDU,22,48,48,48
+name:pudu,PUDU,23,38,38,38
+name:pudu,PUDU,24,11,11,11
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,6,6,4,4
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,7,20,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,8,20,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,9,18,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,10,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,11,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,12,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,13,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,14,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,15,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,16,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,17,14,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,18,20,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,19,18,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,20,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,21,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,22,12,12,12
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,23,12,8,8
+name:pusat bandar damansara,PUSAT BANDAR DAMANSARA,24,8,0,0
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,6,21,13,13
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,7,40,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,8,40,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,9,32,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,10,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,11,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,12,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,13,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,14,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,15,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,16,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,17,32,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,18,40,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,19,32,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,20,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,21,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,22,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,23,24,24,24
+name:pusat bandar puchong,PUSAT BANDAR PUCHONG,24,11,11,11
+name:putra heights,PUTRA HEIGHTS,6,29,21,21
+name:putra heights,PUTRA HEIGHTS,7,35,21,21
+name:putra heights,PUTRA HEIGHTS,8,35,20,20
+name:putra heights,PUTRA HEIGHTS,9,21,21,21
+name:putra heights,PUTRA HEIGHTS,10,21,20,20
+name:putra heights,PUTRA HEIGHTS,11,20,21,21
+name:putra heights,PUTRA HEIGHTS,12,21,20,20
+name:putra heights,PUTRA HEIGHTS,13,20,21,21
+name:putra heights,PUTRA HEIGHTS,14,21,21,21
+name:putra heights,PUTRA HEIGHTS,15,20,20,20
+name:putra heights,PUTRA HEIGHTS,16,21,21,21
+name:putra heights,PUTRA HEIGHTS,17,35,20,20
+name:putra heights,PUTRA HEIGHTS,18,35,21,21
+name:putra heights,PUTRA HEIGHTS,19,21,20,20
+name:putra heights,PUTRA HEIGHTS,20,21,21,21
+name:putra heights,PUTRA HEIGHTS,21,20,21,21
+name:putra heights,PUTRA HEIGHTS,22,21,20,20
+name:putra heights,PUTRA HEIGHTS,23,14,14,14
+name:putra permai,PUTRA PERMAI,6,9,7,7
+name:putra permai,PUTRA PERMAI,7,20,12,12
+name:putra permai,PUTRA PERMAI,8,27,12,12
+name:putra permai,PUTRA PERMAI,9,26,12,12
+name:putra permai,PUTRA PERMAI,10,14,12,12
+name:putra permai,PUTRA PERMAI,11,15,12,12
+name:putra permai,PUTRA PERMAI,12,14,12,12
+name:putra permai,PUTRA PERMAI,13,15,12,12
+name:putra permai,PUTRA PERMAI,14,14,12,12
+name:putra permai,PUTRA PERMAI,15,15,12,12
+name:putra permai,PUTRA PERMAI,16,15,12,12
+name:putra permai,PUTRA PERMAI,17,20,12,12
+name:putra permai,PUTRA PERMAI,18,27,12,12
+name:putra permai,PUTRA PERMAI,19,26,12,12
+name:putra permai,PUTRA PERMAI,20,14,12,12
+name:putra permai,PUTRA PERMAI,21,15,12,12
+name:putra permai,PUTRA PERMAI,22,11,12,12
+name:putra permai,PUTRA PERMAI,23,9,5,5
+name:putra permai,PUTRA PERMAI,24,5,0,0
+name:putrajaya sentral,PUTRAJAYA SENTRAL,6,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,7,15,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,8,15,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,9,13,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,10,8,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,11,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,12,8,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,13,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,14,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,15,8,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,16,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,17,15,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,18,15,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,19,13,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,20,8,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,21,9,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,22,5,6,6
+name:putrajaya sentral,PUTRAJAYA SENTRAL,23,4,0,0
+name:pwtc,PWTC,6,53,33,33
+name:pwtc,PWTC,7,80,48,48
+name:pwtc,PWTC,8,80,48,48
+name:pwtc,PWTC,9,60,48,48
+name:pwtc,PWTC,10,48,48,48
+name:pwtc,PWTC,11,48,48,48
+name:pwtc,PWTC,12,48,48,48
+name:pwtc,PWTC,13,48,48,48
+name:pwtc,PWTC,14,48,48,48
+name:pwtc,PWTC,15,48,48,48
+name:pwtc,PWTC,16,48,48,48
+name:pwtc,PWTC,17,68,48,48
+name:pwtc,PWTC,18,80,48,48
+name:pwtc,PWTC,19,60,48,48
+name:pwtc,PWTC,20,48,48,48
+name:pwtc,PWTC,21,48,48,48
+name:pwtc,PWTC,22,48,48,48
+name:pwtc,PWTC,23,38,38,38
+name:pwtc,PWTC,24,11,11,11
+name:raja chulan,RAJA CHULAN,6,15,9,9
+name:raja chulan,RAJA CHULAN,7,16,10,10
+name:raja chulan,RAJA CHULAN,8,18,10,10
+name:raja chulan,RAJA CHULAN,9,13,10,10
+name:raja chulan,RAJA CHULAN,10,12,10,10
+name:raja chulan,RAJA CHULAN,11,12,10,10
+name:raja chulan,RAJA CHULAN,12,12,10,10
+name:raja chulan,RAJA CHULAN,13,12,10,10
+name:raja chulan,RAJA CHULAN,14,12,10,10
+name:raja chulan,RAJA CHULAN,15,12,10,10
+name:raja chulan,RAJA CHULAN,16,12,10,10
+name:raja chulan,RAJA CHULAN,17,17,10,10
+name:raja chulan,RAJA CHULAN,18,16,10,10
+name:raja chulan,RAJA CHULAN,19,15,10,10
+name:raja chulan,RAJA CHULAN,20,12,10,10
+name:raja chulan,RAJA CHULAN,21,12,10,10
+name:raja chulan,RAJA CHULAN,22,12,10,10
+name:raja chulan,RAJA CHULAN,23,8,7,7
+name:raja uda,RAJA UDA,6,8,7,7
+name:raja uda,RAJA UDA,7,20,12,12
+name:raja uda,RAJA UDA,8,27,12,12
+name:raja uda,RAJA UDA,9,24,12,12
+name:raja uda,RAJA UDA,10,16,12,12
+name:raja uda,RAJA UDA,11,14,12,12
+name:raja uda,RAJA UDA,12,15,12,12
+name:raja uda,RAJA UDA,13,15,12,12
+name:raja uda,RAJA UDA,14,14,12,12
+name:raja uda,RAJA UDA,15,15,12,12
+name:raja uda,RAJA UDA,16,14,12,12
+name:raja uda,RAJA UDA,17,21,12,12
+name:raja uda,RAJA UDA,18,27,12,12
+name:raja uda,RAJA UDA,19,24,12,12
+name:raja uda,RAJA UDA,20,16,12,12
+name:raja uda,RAJA UDA,21,14,12,12
+name:raja uda,RAJA UDA,22,13,12,12
+name:raja uda,RAJA UDA,23,9,5,5
+name:raja uda,RAJA UDA,24,5,0,0
+name:salak selatan,SALAK SELATAN,6,22,13,13
+name:salak selatan,SALAK SELATAN,7,40,24,24
+name:salak selatan,SALAK SELATAN,8,40,24,24
+name:salak selatan,SALAK SELATAN,9,31,24,24
+name:salak selatan,SALAK SELATAN,10,24,24,24
+name:salak selatan,SALAK SELATAN,11,24,24,24
+name:salak selatan,SALAK SELATAN,12,24,24,24
+name:salak selatan,SALAK SELATAN,13,24,24,24
+name:salak selatan,SALAK SELATAN,14,24,24,24
+name:salak selatan,SALAK SELATAN,15,24,24,24
+name:salak selatan,SALAK SELATAN,16,24,24,24
+name:salak selatan,SALAK SELATAN,17,33,24,24
+name:salak selatan,SALAK SELATAN,18,40,24,24
+name:salak selatan,SALAK SELATAN,19,31,24,24
+name:salak selatan,SALAK SELATAN,20,24,24,24
+name:salak selatan,SALAK SELATAN,21,24,24,24
+name:salak selatan,SALAK SELATAN,22,24,24,24
+name:salak selatan,SALAK SELATAN,23,24,24,24
+name:salak selatan,SALAK SELATAN,24,11,11,11
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,6,7,7,7
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,7,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,8,16,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,9,14,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,10,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,11,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,12,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,13,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,14,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,15,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,16,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,17,14,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,18,16,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,19,15,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,20,13,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,21,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,22,12,12,12
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,23,12,12,9
+name:seksyen 7 - petworld,SEKSYEN 7 - PETWORLD,24,3,3,0
+name:semantan,SEMANTAN,6,6,4,4
+name:semantan,SEMANTAN,7,20,12,12
+name:semantan,SEMANTAN,8,20,12,12
+name:semantan,SEMANTAN,9,18,12,12
+name:semantan,SEMANTAN,10,12,12,12
+name:semantan,SEMANTAN,11,12,12,12
+name:semantan,SEMANTAN,12,12,12,12
+name:semantan,SEMANTAN,13,12,12,12
+name:semantan,SEMANTAN,14,12,12,12
+name:semantan,SEMANTAN,15,12,12,12
+name:semantan,SEMANTAN,16,12,12,12
+name:semantan,SEMANTAN,17,14,12,12
+name:semantan,SEMANTAN,18,20,12,12
+name:semantan,SEMANTAN,19,18,12,12
+name:semantan,SEMANTAN,20,12,12,12
+name:semantan,SEMANTAN,21,12,12,12
+name:semantan,SEMANTAN,22,12,12,12
+name:semantan,SEMANTAN,23,12,8,8
+name:semantan,SEMANTAN,24,8,0,0
+name:sentul,SENTUL,6,53,32,32
+name:sentul,SENTUL,7,80,48,48
+name:sentul,SENTUL,8,80,48,48
+name:sentul,SENTUL,9,59,48,48
+name:sentul,SENTUL,10,48,48,48
+name:sentul,SENTUL,11,48,48,48
+name:sentul,SENTUL,12,48,48,48
+name:sentul,SENTUL,13,48,48,48
+name:sentul,SENTUL,14,48,48,48
+name:sentul,SENTUL,15,48,48,48
+name:sentul,SENTUL,16,48,48,48
+name:sentul,SENTUL,17,69,48,48
+name:sentul,SENTUL,18,80,48,48
+name:sentul,SENTUL,19,59,48,48
+name:sentul,SENTUL,20,48,48,48
+name:sentul,SENTUL,21,48,48,48
+name:sentul,SENTUL,22,48,48,48
+name:sentul,SENTUL,23,39,39,39
+name:sentul,SENTUL,24,11,11,11
+name:sentul barat,SENTUL BARAT,6,7,6,6
+name:sentul barat,SENTUL BARAT,7,21,12,12
+name:sentul barat,SENTUL BARAT,8,27,12,12
+name:sentul barat,SENTUL BARAT,9,23,12,12
+name:sentul barat,SENTUL BARAT,10,16,12,12
+name:sentul barat,SENTUL BARAT,11,15,12,12
+name:sentul barat,SENTUL BARAT,12,14,12,12
+name:sentul barat,SENTUL BARAT,13,15,12,12
+name:sentul barat,SENTUL BARAT,14,14,12,12
+name:sentul barat,SENTUL BARAT,15,15,12,12
+name:sentul barat,SENTUL BARAT,16,15,12,12
+name:sentul barat,SENTUL BARAT,17,21,12,12
+name:sentul barat,SENTUL BARAT,18,27,12,12
+name:sentul barat,SENTUL BARAT,19,23,12,12
+name:sentul barat,SENTUL BARAT,20,16,12,12
+name:sentul barat,SENTUL BARAT,21,15,12,12
+name:sentul barat,SENTUL BARAT,22,13,12,12
+name:sentul barat,SENTUL BARAT,23,9,6,6
+name:sentul barat,SENTUL BARAT,24,5,0,0
+name:sentul timur,SENTUL TIMUR,6,40,24,24
+name:sentul timur,SENTUL TIMUR,7,40,24,24
+name:sentul timur,SENTUL TIMUR,8,40,24,24
+name:sentul timur,SENTUL TIMUR,9,24,24,24
+name:sentul timur,SENTUL TIMUR,10,24,24,24
+name:sentul timur,SENTUL TIMUR,11,24,24,24
+name:sentul timur,SENTUL TIMUR,12,24,24,24
+name:sentul timur,SENTUL TIMUR,13,24,24,24
+name:sentul timur,SENTUL TIMUR,14,24,24,24
+name:sentul timur,SENTUL TIMUR,15,24,24,24
+name:sentul timur,SENTUL TIMUR,16,24,24,24
+name:sentul timur,SENTUL TIMUR,17,40,24,24
+name:sentul timur,SENTUL TIMUR,18,40,24,24
+name:sentul timur,SENTUL TIMUR,19,24,24,24
+name:sentul timur,SENTUL TIMUR,20,24,24,24
+name:sentul timur,SENTUL TIMUR,21,24,24,24
+name:sentul timur,SENTUL TIMUR,22,24,24,24
+name:sentul timur,SENTUL TIMUR,23,17,17,17
+name:serdang jaya,SERDANG JAYA,6,8,6,6
+name:serdang jaya,SERDANG JAYA,7,21,12,12
+name:serdang jaya,SERDANG JAYA,8,27,12,12
+name:serdang jaya,SERDANG JAYA,9,25,12,12
+name:serdang jaya,SERDANG JAYA,10,14,12,12
+name:serdang jaya,SERDANG JAYA,11,15,12,12
+name:serdang jaya,SERDANG JAYA,12,14,12,12
+name:serdang jaya,SERDANG JAYA,13,15,12,12
+name:serdang jaya,SERDANG JAYA,14,14,12,12
+name:serdang jaya,SERDANG JAYA,15,15,12,12
+name:serdang jaya,SERDANG JAYA,16,15,12,12
+name:serdang jaya,SERDANG JAYA,17,21,12,12
+name:serdang jaya,SERDANG JAYA,18,27,12,12
+name:serdang jaya,SERDANG JAYA,19,25,12,12
+name:serdang jaya,SERDANG JAYA,20,14,12,12
+name:serdang jaya,SERDANG JAYA,21,15,12,12
+name:serdang jaya,SERDANG JAYA,22,12,12,12
+name:serdang jaya,SERDANG JAYA,23,9,6,6
+name:serdang jaya,SERDANG JAYA,24,5,0,0
+name:serdang raya selatan,SERDANG RAYA SELATAN,6,8,6,6
+name:serdang raya selatan,SERDANG RAYA SELATAN,7,20,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,8,27,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,9,25,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,10,15,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,11,14,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,12,15,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,13,15,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,14,14,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,15,15,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,16,14,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,17,21,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,18,27,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,19,25,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,20,15,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,21,14,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,22,13,12,12
+name:serdang raya selatan,SERDANG RAYA SELATAN,23,9,6,6
+name:serdang raya selatan,SERDANG RAYA SELATAN,24,5,0,0
+name:serdang raya utara,SERDANG RAYA UTARA,6,8,7,7
+name:serdang raya utara,SERDANG RAYA UTARA,7,21,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,8,27,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,9,25,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,10,15,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,11,14,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,12,15,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,13,14,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,14,15,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,15,15,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,16,14,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,17,21,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,18,27,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,19,25,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,20,15,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,21,14,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,22,11,12,12
+name:serdang raya utara,SERDANG RAYA UTARA,23,10,5,5
+name:serdang raya utara,SERDANG RAYA UTARA,24,5,0,0
+name:seri andalas,SERI ANDALAS,6,7,7,7
+name:seri andalas,SERI ANDALAS,7,13,12,12
+name:seri andalas,SERI ANDALAS,8,14,12,12
+name:seri andalas,SERI ANDALAS,9,15,12,12
+name:seri andalas,SERI ANDALAS,10,12,12,12
+name:seri andalas,SERI ANDALAS,11,12,12,12
+name:seri andalas,SERI ANDALAS,12,12,12,12
+name:seri andalas,SERI ANDALAS,13,12,12,12
+name:seri andalas,SERI ANDALAS,14,12,12,12
+name:seri andalas,SERI ANDALAS,15,12,12,12
+name:seri andalas,SERI ANDALAS,16,12,12,12
+name:seri andalas,SERI ANDALAS,17,15,12,12
+name:seri andalas,SERI ANDALAS,18,14,12,12
+name:seri andalas,SERI ANDALAS,19,16,12,12
+name:seri andalas,SERI ANDALAS,20,13,12,12
+name:seri andalas,SERI ANDALAS,21,12,12,12
+name:seri andalas,SERI ANDALAS,22,12,12,12
+name:seri andalas,SERI ANDALAS,23,10,10,7
+name:seri andalas,SERI ANDALAS,24,5,5,2
+name:setiawangsa,SETIAWANGSA,6,7,7,7
+name:setiawangsa,SETIAWANGSA,7,19,14,14
+name:setiawangsa,SETIAWANGSA,8,28,17,17
+name:setiawangsa,SETIAWANGSA,9,25,18,18
+name:setiawangsa,SETIAWANGSA,10,20,17,17
+name:setiawangsa,SETIAWANGSA,11,17,17,17
+name:setiawangsa,SETIAWANGSA,12,18,17,17
+name:setiawangsa,SETIAWANGSA,13,17,17,17
+name:setiawangsa,SETIAWANGSA,14,17,17,17
+name:setiawangsa,SETIAWANGSA,15,17,17,17
+name:setiawangsa,SETIAWANGSA,16,17,18,18
+name:setiawangsa,SETIAWANGSA,17,22,17,17
+name:setiawangsa,SETIAWANGSA,18,28,17,17
+name:setiawangsa,SETIAWANGSA,19,25,17,17
+name:setiawangsa,SETIAWANGSA,20,20,17,17
+name:setiawangsa,SETIAWANGSA,21,17,17,17
+name:setiawangsa,SETIAWANGSA,22,18,17,17
+name:setiawangsa,SETIAWANGSA,23,12,13,13
+name:setiawangsa,SETIAWANGSA,24,6,5,5
+name:sri damansara barat,SRI DAMANSARA BARAT,6,7,7,7
+name:sri damansara barat,SRI DAMANSARA BARAT,7,20,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,8,27,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,9,22,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,10,18,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,11,14,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,12,15,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,13,15,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,14,14,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,15,15,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,16,14,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,17,21,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,18,27,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,19,22,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,20,18,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,21,14,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,22,15,12,12
+name:sri damansara barat,SRI DAMANSARA BARAT,23,9,5,5
+name:sri damansara barat,SRI DAMANSARA BARAT,24,4,0,0
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,6,6,6,6
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,7,20,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,8,27,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,9,22,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,10,18,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,11,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,12,14,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,13,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,14,14,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,15,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,16,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,17,20,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,18,27,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,19,22,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,20,18,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,21,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,22,15,12,12
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,23,9,6,6
+name:sri damansara sentral,SRI DAMANSARA SENTRAL,24,4,0,0
+name:sri damansara timur,SRI DAMANSARA TIMUR,6,6,6,6
+name:sri damansara timur,SRI DAMANSARA TIMUR,7,21,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,8,27,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,9,22,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,10,17,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,11,15,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,12,15,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,13,14,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,14,15,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,15,14,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,16,15,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,17,21,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,18,27,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,19,22,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,20,17,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,21,15,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,22,14,12,12
+name:sri damansara timur,SRI DAMANSARA TIMUR,23,9,6,6
+name:sri damansara timur,SRI DAMANSARA TIMUR,24,5,0,0
+name:sri delima,SRI DELIMA,6,7,7,7
+name:sri delima,SRI DELIMA,7,20,12,12
+name:sri delima,SRI DELIMA,8,27,12,12
+name:sri delima,SRI DELIMA,9,23,12,12
+name:sri delima,SRI DELIMA,10,17,12,12
+name:sri delima,SRI DELIMA,11,15,12,12
+name:sri delima,SRI DELIMA,12,14,12,12
+name:sri delima,SRI DELIMA,13,15,12,12
+name:sri delima,SRI DELIMA,14,15,12,12
+name:sri delima,SRI DELIMA,15,14,12,12
+name:sri delima,SRI DELIMA,16,15,12,12
+name:sri delima,SRI DELIMA,17,20,12,12
+name:sri delima,SRI DELIMA,18,27,12,12
+name:sri delima,SRI DELIMA,19,23,12,12
+name:sri delima,SRI DELIMA,20,17,12,12
+name:sri delima,SRI DELIMA,21,15,12,12
+name:sri delima,SRI DELIMA,22,13,12,12
+name:sri delima,SRI DELIMA,23,10,5,5
+name:sri delima,SRI DELIMA,24,4,0,0
+name:sri petaling,SRI PETALING,6,21,13,13
+name:sri petaling,SRI PETALING,7,40,24,24
+name:sri petaling,SRI PETALING,8,40,24,24
+name:sri petaling,SRI PETALING,9,32,24,24
+name:sri petaling,SRI PETALING,10,24,24,24
+name:sri petaling,SRI PETALING,11,24,24,24
+name:sri petaling,SRI PETALING,12,24,24,24
+name:sri petaling,SRI PETALING,13,24,24,24
+name:sri petaling,SRI PETALING,14,24,24,24
+name:sri petaling,SRI PETALING,15,24,24,24
+name:sri petaling,SRI PETALING,16,24,24,24
+name:sri petaling,SRI PETALING,17,32,24,24
+name:sri petaling,SRI PETALING,18,40,24,24
+name:sri petaling,SRI PETALING,19,32,24,24
+name:sri petaling,SRI PETALING,20,24,24,24
+name:sri petaling,SRI PETALING,21,24,24,24
+name:sri petaling,SRI PETALING,22,24,24,24
+name:sri petaling,SRI PETALING,23,24,24,24
+name:sri petaling,SRI PETALING,24,11,11,11
+name:sri rampai,SRI RAMPAI,6,8,8,8
+name:sri rampai,SRI RAMPAI,7,20,14,14
+name:sri rampai,SRI RAMPAI,8,27,16,16
+name:sri rampai,SRI RAMPAI,9,24,18,18
+name:sri rampai,SRI RAMPAI,10,21,16,16
+name:sri rampai,SRI RAMPAI,11,16,18,18
+name:sri rampai,SRI RAMPAI,12,18,17,17
+name:sri rampai,SRI RAMPAI,13,16,17,17
+name:sri rampai,SRI RAMPAI,14,18,18,18
+name:sri rampai,SRI RAMPAI,15,17,16,16
+name:sri rampai,SRI RAMPAI,16,17,18,18
+name:sri rampai,SRI RAMPAI,17,24,16,16
+name:sri rampai,SRI RAMPAI,18,27,18,18
+name:sri rampai,SRI RAMPAI,19,24,17,17
+name:sri rampai,SRI RAMPAI,20,21,17,17
+name:sri rampai,SRI RAMPAI,21,16,18,18
+name:sri rampai,SRI RAMPAI,22,18,16,16
+name:sri rampai,SRI RAMPAI,23,11,12,12
+name:sri rampai,SRI RAMPAI,24,7,6,6
+name:sri raya,SRI RAYA,6,7,5,5
+name:sri raya,SRI RAYA,7,19,12,12
+name:sri raya,SRI RAYA,8,20,12,12
+name:sri raya,SRI RAYA,9,18,12,12
+name:sri raya,SRI RAYA,10,13,12,12
+name:sri raya,SRI RAYA,11,12,12,12
+name:sri raya,SRI RAYA,12,12,12,12
+name:sri raya,SRI RAYA,13,12,12,12
+name:sri raya,SRI RAYA,14,12,12,12
+name:sri raya,SRI RAYA,15,12,12,12
+name:sri raya,SRI RAYA,16,12,12,12
+name:sri raya,SRI RAYA,17,14,12,12
+name:sri raya,SRI RAYA,18,19,12,12
+name:sri raya,SRI RAYA,19,18,12,12
+name:sri raya,SRI RAYA,20,13,12,12
+name:sri raya,SRI RAYA,21,12,12,12
+name:sri raya,SRI RAYA,22,12,12,12
+name:sri raya,SRI RAYA,23,12,7,7
+name:sri raya,SRI RAYA,24,7,0,0
+name:ss 15,SS 15,6,6,6,6
+name:ss 15,SS 15,7,20,15,15
+name:ss 15,SS 15,8,29,18,18
+name:ss 15,SS 15,9,26,16,16
+name:ss 15,SS 15,10,18,18,18
+name:ss 15,SS 15,11,18,17,17
+name:ss 15,SS 15,12,16,17,17
+name:ss 15,SS 15,13,18,18,18
+name:ss 15,SS 15,14,17,16,16
+name:ss 15,SS 15,15,17,18,18
+name:ss 15,SS 15,16,18,16,16
+name:ss 15,SS 15,17,21,18,18
+name:ss 15,SS 15,18,29,17,17
+name:ss 15,SS 15,19,26,17,17
+name:ss 15,SS 15,20,18,18,18
+name:ss 15,SS 15,21,18,16,16
+name:ss 15,SS 15,22,16,18,18
+name:ss 15,SS 15,23,15,13,13
+name:ss 15,SS 15,24,4,4,4
+name:ss 18,SS 18,6,6,6,6
+name:ss 18,SS 18,7,20,16,16
+name:ss 18,SS 18,8,28,16,16
+name:ss 18,SS 18,9,26,18,18
+name:ss 18,SS 18,10,20,16,16
+name:ss 18,SS 18,11,16,18,18
+name:ss 18,SS 18,12,18,17,17
+name:ss 18,SS 18,13,16,17,17
+name:ss 18,SS 18,14,18,18,18
+name:ss 18,SS 18,15,17,16,16
+name:ss 18,SS 18,16,17,18,18
+name:ss 18,SS 18,17,22,16,16
+name:ss 18,SS 18,18,28,18,18
+name:ss 18,SS 18,19,26,17,17
+name:ss 18,SS 18,20,20,17,17
+name:ss 18,SS 18,21,16,18,18
+name:ss 18,SS 18,22,18,16,16
+name:ss 18,SS 18,23,13,14,14
+name:ss 18,SS 18,24,5,4,4
+name:stadium kajang,STADIUM KAJANG,6,10,6,6
+name:stadium kajang,STADIUM KAJANG,7,16,10,10
+name:stadium kajang,STADIUM KAJANG,8,20,12,12
+name:stadium kajang,STADIUM KAJANG,9,16,12,12
+name:stadium kajang,STADIUM KAJANG,10,14,12,12
+name:stadium kajang,STADIUM KAJANG,11,12,12,12
+name:stadium kajang,STADIUM KAJANG,12,12,12,12
+name:stadium kajang,STADIUM KAJANG,13,12,12,12
+name:stadium kajang,STADIUM KAJANG,14,12,12,12
+name:stadium kajang,STADIUM KAJANG,15,12,12,12
+name:stadium kajang,STADIUM KAJANG,16,12,12,12
+name:stadium kajang,STADIUM KAJANG,17,16,12,12
+name:stadium kajang,STADIUM KAJANG,18,18,12,12
+name:stadium kajang,STADIUM KAJANG,19,16,12,12
+name:stadium kajang,STADIUM KAJANG,20,14,12,12
+name:stadium kajang,STADIUM KAJANG,21,12,12,12
+name:stadium kajang,STADIUM KAJANG,22,12,12,12
+name:stadium kajang,STADIUM KAJANG,23,12,6,6
+name:stadium kajang,STADIUM KAJANG,24,6,2,2
+name:stadium kajang,STADIUM KAJANG,25,2,0,0
+name:stadium shah alam,STADIUM SHAH ALAM,6,6,6,6
+name:stadium shah alam,STADIUM SHAH ALAM,7,14,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,8,15,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,9,13,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,10,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,11,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,12,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,13,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,14,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,15,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,16,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,17,15,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,18,15,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,19,15,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,20,13,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,21,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,22,12,12,12
+name:stadium shah alam,STADIUM SHAH ALAM,23,12,12,10
+name:stadium shah alam,STADIUM SHAH ALAM,24,4,4,0
+name:subang,SUBANG,6,6,6,6
+name:subang,SUBANG,7,14,12,12
+name:subang,SUBANG,8,15,12,12
+name:subang,SUBANG,9,13,12,12
+name:subang,SUBANG,10,12,12,12
+name:subang,SUBANG,11,12,12,12
+name:subang,SUBANG,12,12,12,12
+name:subang,SUBANG,13,12,12,12
+name:subang,SUBANG,14,12,12,12
+name:subang,SUBANG,15,12,12,12
+name:subang,SUBANG,16,13,12,12
+name:subang,SUBANG,17,14,12,12
+name:subang,SUBANG,18,15,12,12
+name:subang,SUBANG,19,15,12,12
+name:subang,SUBANG,20,13,12,12
+name:subang,SUBANG,21,12,12,12
+name:subang,SUBANG,22,12,12,12
+name:subang,SUBANG,23,12,12,10
+name:subang,SUBANG,24,4,4,0
+name:subang alam,SUBANG ALAM,6,9,9,9
+name:subang alam,SUBANG ALAM,7,19,12,12
+name:subang alam,SUBANG ALAM,8,27,18,18
+name:subang alam,SUBANG ALAM,9,24,16,16
+name:subang alam,SUBANG ALAM,10,20,18,18
+name:subang alam,SUBANG ALAM,11,18,16,16
+name:subang alam,SUBANG ALAM,12,16,18,18
+name:subang alam,SUBANG ALAM,13,18,18,18
+name:subang alam,SUBANG ALAM,14,16,16,16
+name:subang alam,SUBANG ALAM,15,18,18,18
+name:subang alam,SUBANG ALAM,16,18,16,16
+name:subang alam,SUBANG ALAM,17,23,18,18
+name:subang alam,SUBANG ALAM,18,27,16,16
+name:subang alam,SUBANG ALAM,19,24,18,18
+name:subang alam,SUBANG ALAM,20,20,18,18
+name:subang alam,SUBANG ALAM,21,18,16,16
+name:subang alam,SUBANG ALAM,22,16,18,18
+name:subang alam,SUBANG ALAM,23,12,10,10
+name:subang alam,SUBANG ALAM,24,7,7,7
+name:subang jaya,SUBANG JAYA,6,5,5,5
+name:subang jaya,SUBANG JAYA,7,21,17,17
+name:subang jaya,SUBANG JAYA,8,29,16,16
+name:subang jaya,SUBANG JAYA,9,26,18,18
+name:subang jaya,SUBANG JAYA,10,19,16,16
+name:subang jaya,SUBANG JAYA,11,16,18,18
+name:subang jaya,SUBANG JAYA,12,18,17,17
+name:subang jaya,SUBANG JAYA,13,16,17,17
+name:subang jaya,SUBANG JAYA,14,18,18,18
+name:subang jaya,SUBANG JAYA,15,17,16,16
+name:subang jaya,SUBANG JAYA,16,17,18,18
+name:subang jaya,SUBANG JAYA,17,22,16,16
+name:subang jaya,SUBANG JAYA,18,29,18,18
+name:subang jaya,SUBANG JAYA,19,26,17,17
+name:subang jaya,SUBANG JAYA,20,19,17,17
+name:subang jaya,SUBANG JAYA,21,16,18,18
+name:subang jaya,SUBANG JAYA,22,18,16,16
+name:subang jaya,SUBANG JAYA,23,14,15,15
+name:subang jaya,SUBANG JAYA,24,4,3,3
+name:sultan ismail,SULTAN ISMAIL,6,52,32,32
+name:sultan ismail,SULTAN ISMAIL,7,80,48,48
+name:sultan ismail,SULTAN ISMAIL,8,80,48,48
+name:sultan ismail,SULTAN ISMAIL,9,60,48,48
+name:sultan ismail,SULTAN ISMAIL,10,48,48,48
+name:sultan ismail,SULTAN ISMAIL,11,48,48,48
+name:sultan ismail,SULTAN ISMAIL,12,48,48,48
+name:sultan ismail,SULTAN ISMAIL,13,48,48,48
+name:sultan ismail,SULTAN ISMAIL,14,48,48,48
+name:sultan ismail,SULTAN ISMAIL,15,48,48,48
+name:sultan ismail,SULTAN ISMAIL,16,48,48,48
+name:sultan ismail,SULTAN ISMAIL,17,68,48,48
+name:sultan ismail,SULTAN ISMAIL,18,80,48,48
+name:sultan ismail,SULTAN ISMAIL,19,60,48,48
+name:sultan ismail,SULTAN ISMAIL,20,48,48,48
+name:sultan ismail,SULTAN ISMAIL,21,48,48,48
+name:sultan ismail,SULTAN ISMAIL,22,48,48,48
+name:sultan ismail,SULTAN ISMAIL,23,39,39,39
+name:sultan ismail,SULTAN ISMAIL,24,11,11,11
+name:sungai besi,SUNGAI BESI,6,29,19,19
+name:sungai besi,SUNGAI BESI,7,60,36,36
+name:sungai besi,SUNGAI BESI,8,67,36,36
+name:sungai besi,SUNGAI BESI,9,58,36,36
+name:sungai besi,SUNGAI BESI,10,38,36,36
+name:sungai besi,SUNGAI BESI,11,39,36,36
+name:sungai besi,SUNGAI BESI,12,38,36,36
+name:sungai besi,SUNGAI BESI,13,39,36,36
+name:sungai besi,SUNGAI BESI,14,39,36,36
+name:sungai besi,SUNGAI BESI,15,38,36,36
+name:sungai besi,SUNGAI BESI,16,39,36,36
+name:sungai besi,SUNGAI BESI,17,52,36,36
+name:sungai besi,SUNGAI BESI,18,67,36,36
+name:sungai besi,SUNGAI BESI,19,58,36,36
+name:sungai besi,SUNGAI BESI,20,38,36,36
+name:sungai besi,SUNGAI BESI,21,39,36,36
+name:sungai besi,SUNGAI BESI,22,36,36,36
+name:sungai besi,SUNGAI BESI,23,34,30,30
+name:sungai besi,SUNGAI BESI,24,15,11,11
+name:sungai buloh,SUNGAI BULOH,6,6,6,6
+name:sungai buloh,SUNGAI BULOH,7,21,12,12
+name:sungai buloh,SUNGAI BULOH,8,27,12,12
+name:sungai buloh,SUNGAI BULOH,9,21,12,12
+name:sungai buloh,SUNGAI BULOH,10,18,12,12
+name:sungai buloh,SUNGAI BULOH,11,15,12,12
+name:sungai buloh,SUNGAI BULOH,12,15,12,12
+name:sungai buloh,SUNGAI BULOH,13,14,12,12
+name:sungai buloh,SUNGAI BULOH,14,15,12,12
+name:sungai buloh,SUNGAI BULOH,15,14,12,12
+name:sungai buloh,SUNGAI BULOH,16,15,12,12
+name:sungai buloh,SUNGAI BULOH,17,20,12,12
+name:sungai buloh,SUNGAI BULOH,18,28,12,12
+name:sungai buloh,SUNGAI BULOH,19,21,12,12
+name:sungai buloh,SUNGAI BULOH,20,18,12,12
+name:sungai buloh,SUNGAI BULOH,21,15,12,12
+name:sungai buloh,SUNGAI BULOH,22,14,12,12
+name:sungai buloh,SUNGAI BULOH,23,10,6,6
+name:sungai buloh,SUNGAI BULOH,24,4,0,0
+name:sungai jernih,SUNGAI JERNIH,6,10,6,6
+name:sungai jernih,SUNGAI JERNIH,7,17,10,10
+name:sungai jernih,SUNGAI JERNIH,8,20,12,12
+name:sungai jernih,SUNGAI JERNIH,9,16,12,12
+name:sungai jernih,SUNGAI JERNIH,10,13,12,12
+name:sungai jernih,SUNGAI JERNIH,11,12,12,12
+name:sungai jernih,SUNGAI JERNIH,12,12,12,12
+name:sungai jernih,SUNGAI JERNIH,13,12,12,12
+name:sungai jernih,SUNGAI JERNIH,14,12,12,12
+name:sungai jernih,SUNGAI JERNIH,15,12,12,12
+name:sungai jernih,SUNGAI JERNIH,16,12,12,12
+name:sungai jernih,SUNGAI JERNIH,17,16,12,12
+name:sungai jernih,SUNGAI JERNIH,18,19,12,12
+name:sungai jernih,SUNGAI JERNIH,19,16,12,12
+name:sungai jernih,SUNGAI JERNIH,20,13,12,12
+name:sungai jernih,SUNGAI JERNIH,21,12,12,12
+name:sungai jernih,SUNGAI JERNIH,22,12,12,12
+name:sungai jernih,SUNGAI JERNIH,23,12,6,6
+name:sungai jernih,SUNGAI JERNIH,24,6,2,2
+name:sungai jernih,SUNGAI JERNIH,25,2,0,0
+name:surian,SURIAN,6,9,6,6
+name:surian,SURIAN,7,17,10,10
+name:surian,SURIAN,8,20,12,12
+name:surian,SURIAN,9,17,12,12
+name:surian,SURIAN,10,13,12,12
+name:surian,SURIAN,11,12,12,12
+name:surian,SURIAN,12,12,12,12
+name:surian,SURIAN,13,12,12,12
+name:surian,SURIAN,14,12,12,12
+name:surian,SURIAN,15,12,12,12
+name:surian,SURIAN,16,12,12,12
+name:surian,SURIAN,17,15,12,12
+name:surian,SURIAN,18,19,12,12
+name:surian,SURIAN,19,17,12,12
+name:surian,SURIAN,20,13,12,12
+name:surian,SURIAN,21,12,12,12
+name:surian,SURIAN,22,12,12,12
+name:surian,SURIAN,23,12,6,6
+name:surian,SURIAN,24,6,2,2
+name:surian,SURIAN,25,2,0,0
+name:taipan,TAIPAN,6,7,7,7
+name:taipan,TAIPAN,7,20,14,14
+name:taipan,TAIPAN,8,28,17,17
+name:taipan,TAIPAN,9,25,18,18
+name:taipan,TAIPAN,10,19,17,17
+name:taipan,TAIPAN,11,17,17,17
+name:taipan,TAIPAN,12,18,17,17
+name:taipan,TAIPAN,13,17,17,17
+name:taipan,TAIPAN,14,17,17,17
+name:taipan,TAIPAN,15,17,17,17
+name:taipan,TAIPAN,16,17,18,18
+name:taipan,TAIPAN,17,23,17,17
+name:taipan,TAIPAN,18,28,17,17
+name:taipan,TAIPAN,19,25,17,17
+name:taipan,TAIPAN,20,19,17,17
+name:taipan,TAIPAN,21,17,17,17
+name:taipan,TAIPAN,22,18,17,17
+name:taipan,TAIPAN,23,13,13,13
+name:taipan,TAIPAN,24,5,5,5
+name:taman bahagia,TAMAN BAHAGIA,6,4,4,4
+name:taman bahagia,TAMAN BAHAGIA,7,20,17,17
+name:taman bahagia,TAMAN BAHAGIA,8,30,17,17
+name:taman bahagia,TAMAN BAHAGIA,9,28,18,18
+name:taman bahagia,TAMAN BAHAGIA,10,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,11,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,12,18,17,17
+name:taman bahagia,TAMAN BAHAGIA,13,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,14,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,15,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,16,17,18,18
+name:taman bahagia,TAMAN BAHAGIA,17,20,17,17
+name:taman bahagia,TAMAN BAHAGIA,18,30,17,17
+name:taman bahagia,TAMAN BAHAGIA,19,28,17,17
+name:taman bahagia,TAMAN BAHAGIA,20,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,21,17,17,17
+name:taman bahagia,TAMAN BAHAGIA,22,18,17,17
+name:taman bahagia,TAMAN BAHAGIA,23,16,17,17
+name:taman bahagia,TAMAN BAHAGIA,24,2,1,1
+name:taman connaught,TAMAN CONNAUGHT,6,6,4,4
+name:taman connaught,TAMAN CONNAUGHT,7,20,12,12
+name:taman connaught,TAMAN CONNAUGHT,8,20,12,12
+name:taman connaught,TAMAN CONNAUGHT,9,18,12,12
+name:taman connaught,TAMAN CONNAUGHT,10,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,11,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,12,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,13,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,14,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,15,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,16,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,17,14,12,12
+name:taman connaught,TAMAN CONNAUGHT,18,20,12,12
+name:taman connaught,TAMAN CONNAUGHT,19,18,12,12
+name:taman connaught,TAMAN CONNAUGHT,20,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,21,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,22,12,12,12
+name:taman connaught,TAMAN CONNAUGHT,23,12,8,8
+name:taman connaught,TAMAN CONNAUGHT,24,8,0,0
+name:taman equine,TAMAN EQUINE,6,9,7,7
+name:taman equine,TAMAN EQUINE,7,20,12,12
+name:taman equine,TAMAN EQUINE,8,27,12,12
+name:taman equine,TAMAN EQUINE,9,25,12,12
+name:taman equine,TAMAN EQUINE,10,15,12,12
+name:taman equine,TAMAN EQUINE,11,15,12,12
+name:taman equine,TAMAN EQUINE,12,14,12,12
+name:taman equine,TAMAN EQUINE,13,15,12,12
+name:taman equine,TAMAN EQUINE,14,14,12,12
+name:taman equine,TAMAN EQUINE,15,15,12,12
+name:taman equine,TAMAN EQUINE,16,14,12,12
+name:taman equine,TAMAN EQUINE,17,21,12,12
+name:taman equine,TAMAN EQUINE,18,27,12,12
+name:taman equine,TAMAN EQUINE,19,25,12,12
+name:taman equine,TAMAN EQUINE,20,15,12,12
+name:taman equine,TAMAN EQUINE,21,15,12,12
+name:taman equine,TAMAN EQUINE,22,11,12,12
+name:taman equine,TAMAN EQUINE,23,9,5,5
+name:taman equine,TAMAN EQUINE,24,5,0,0
+name:taman jaya,TAMAN JAYA,6,4,4,4
+name:taman jaya,TAMAN JAYA,7,21,17,17
+name:taman jaya,TAMAN JAYA,8,30,17,17
+name:taman jaya,TAMAN JAYA,9,27,18,18
+name:taman jaya,TAMAN JAYA,10,17,17,17
+name:taman jaya,TAMAN JAYA,11,17,17,17
+name:taman jaya,TAMAN JAYA,12,18,17,17
+name:taman jaya,TAMAN JAYA,13,17,17,17
+name:taman jaya,TAMAN JAYA,14,17,17,17
+name:taman jaya,TAMAN JAYA,15,17,17,17
+name:taman jaya,TAMAN JAYA,16,17,18,18
+name:taman jaya,TAMAN JAYA,17,21,17,17
+name:taman jaya,TAMAN JAYA,18,30,17,17
+name:taman jaya,TAMAN JAYA,19,27,17,17
+name:taman jaya,TAMAN JAYA,20,17,17,17
+name:taman jaya,TAMAN JAYA,21,17,17,17
+name:taman jaya,TAMAN JAYA,22,18,17,17
+name:taman jaya,TAMAN JAYA,23,17,18,18
+name:taman jaya,TAMAN JAYA,24,1,0,0
+name:taman melati,TAMAN MELATI,6,9,9,9
+name:taman melati,TAMAN MELATI,7,19,12,12
+name:taman melati,TAMAN MELATI,8,27,18,18
+name:taman melati,TAMAN MELATI,9,24,16,16
+name:taman melati,TAMAN MELATI,10,20,18,18
+name:taman melati,TAMAN MELATI,11,18,17,17
+name:taman melati,TAMAN MELATI,12,16,17,17
+name:taman melati,TAMAN MELATI,13,18,17,17
+name:taman melati,TAMAN MELATI,14,17,17,17
+name:taman melati,TAMAN MELATI,15,17,18,18
+name:taman melati,TAMAN MELATI,16,17,16,16
+name:taman melati,TAMAN MELATI,17,24,18,18
+name:taman melati,TAMAN MELATI,18,27,17,17
+name:taman melati,TAMAN MELATI,19,24,17,17
+name:taman melati,TAMAN MELATI,20,20,17,17
+name:taman melati,TAMAN MELATI,21,18,17,17
+name:taman melati,TAMAN MELATI,22,16,18,18
+name:taman melati,TAMAN MELATI,23,12,10,10
+name:taman melati,TAMAN MELATI,24,7,7,7
+name:taman midah,TAMAN MIDAH,6,6,4,4
+name:taman midah,TAMAN MIDAH,7,20,12,12
+name:taman midah,TAMAN MIDAH,8,20,12,12
+name:taman midah,TAMAN MIDAH,9,18,12,12
+name:taman midah,TAMAN MIDAH,10,12,12,12
+name:taman midah,TAMAN MIDAH,11,12,12,12
+name:taman midah,TAMAN MIDAH,12,12,12,12
+name:taman midah,TAMAN MIDAH,13,12,12,12
+name:taman midah,TAMAN MIDAH,14,12,12,12
+name:taman midah,TAMAN MIDAH,15,12,12,12
+name:taman midah,TAMAN MIDAH,16,12,12,12
+name:taman midah,TAMAN MIDAH,17,14,12,12
+name:taman midah,TAMAN MIDAH,18,20,12,12
+name:taman midah,TAMAN MIDAH,19,18,12,12
+name:taman midah,TAMAN MIDAH,20,12,12,12
+name:taman midah,TAMAN MIDAH,21,12,12,12
+name:taman midah,TAMAN MIDAH,22,12,12,12
+name:taman midah,TAMAN MIDAH,23,12,8,8
+name:taman midah,TAMAN MIDAH,24,8,0,0
+name:taman mutiara,TAMAN MUTIARA,6,6,4,4
+name:taman mutiara,TAMAN MUTIARA,7,20,12,12
+name:taman mutiara,TAMAN MUTIARA,8,20,12,12
+name:taman mutiara,TAMAN MUTIARA,9,18,12,12
+name:taman mutiara,TAMAN MUTIARA,10,12,12,12
+name:taman mutiara,TAMAN MUTIARA,11,12,12,12
+name:taman mutiara,TAMAN MUTIARA,12,12,12,12
+name:taman mutiara,TAMAN MUTIARA,13,12,12,12
+name:taman mutiara,TAMAN MUTIARA,14,12,12,12
+name:taman mutiara,TAMAN MUTIARA,15,12,12,12
+name:taman mutiara,TAMAN MUTIARA,16,12,12,12
+name:taman mutiara,TAMAN MUTIARA,17,14,12,12
+name:taman mutiara,TAMAN MUTIARA,18,20,12,12
+name:taman mutiara,TAMAN MUTIARA,19,18,12,12
+name:taman mutiara,TAMAN MUTIARA,20,12,12,12
+name:taman mutiara,TAMAN MUTIARA,21,12,12,12
+name:taman mutiara,TAMAN MUTIARA,22,12,12,12
+name:taman mutiara,TAMAN MUTIARA,23,12,8,8
+name:taman mutiara,TAMAN MUTIARA,24,8,0,0
+name:taman naga emas,TAMAN NAGA EMAS,6,8,6,6
+name:taman naga emas,TAMAN NAGA EMAS,7,21,12,12
+name:taman naga emas,TAMAN NAGA EMAS,8,27,12,12
+name:taman naga emas,TAMAN NAGA EMAS,9,24,12,12
+name:taman naga emas,TAMAN NAGA EMAS,10,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,11,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,12,14,12,12
+name:taman naga emas,TAMAN NAGA EMAS,13,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,14,14,12,12
+name:taman naga emas,TAMAN NAGA EMAS,15,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,16,14,12,12
+name:taman naga emas,TAMAN NAGA EMAS,17,22,12,12
+name:taman naga emas,TAMAN NAGA EMAS,18,27,12,12
+name:taman naga emas,TAMAN NAGA EMAS,19,24,12,12
+name:taman naga emas,TAMAN NAGA EMAS,20,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,21,15,12,12
+name:taman naga emas,TAMAN NAGA EMAS,22,12,12,12
+name:taman naga emas,TAMAN NAGA EMAS,23,9,6,6
+name:taman naga emas,TAMAN NAGA EMAS,24,5,0,0
+name:taman paramount,TAMAN PARAMOUNT,6,4,4,4
+name:taman paramount,TAMAN PARAMOUNT,7,21,17,17
+name:taman paramount,TAMAN PARAMOUNT,8,30,17,17
+name:taman paramount,TAMAN PARAMOUNT,9,27,18,18
+name:taman paramount,TAMAN PARAMOUNT,10,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,11,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,12,18,17,17
+name:taman paramount,TAMAN PARAMOUNT,13,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,14,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,15,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,16,17,18,18
+name:taman paramount,TAMAN PARAMOUNT,17,21,17,17
+name:taman paramount,TAMAN PARAMOUNT,18,30,17,17
+name:taman paramount,TAMAN PARAMOUNT,19,27,17,17
+name:taman paramount,TAMAN PARAMOUNT,20,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,21,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,22,18,17,17
+name:taman paramount,TAMAN PARAMOUNT,23,17,17,17
+name:taman paramount,TAMAN PARAMOUNT,24,1,1,1
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,6,21,13,13
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,7,40,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,8,40,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,9,32,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,10,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,11,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,12,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,13,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,14,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,15,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,16,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,17,32,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,18,40,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,19,32,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,20,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,21,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,22,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,23,24,24,24
+name:taman perindustrian puchong,TAMAN PERINDUSTRIAN PUCHONG,24,11,11,11
+name:taman pertama,TAMAN PERTAMA,6,6,4,4
+name:taman pertama,TAMAN PERTAMA,7,20,12,12
+name:taman pertama,TAMAN PERTAMA,8,20,12,12
+name:taman pertama,TAMAN PERTAMA,9,18,12,12
+name:taman pertama,TAMAN PERTAMA,10,12,12,12
+name:taman pertama,TAMAN PERTAMA,11,12,12,12
+name:taman pertama,TAMAN PERTAMA,12,12,12,12
+name:taman pertama,TAMAN PERTAMA,13,12,12,12
+name:taman pertama,TAMAN PERTAMA,14,12,12,12
+name:taman pertama,TAMAN PERTAMA,15,12,12,12
+name:taman pertama,TAMAN PERTAMA,16,12,12,12
+name:taman pertama,TAMAN PERTAMA,17,14,12,12
+name:taman pertama,TAMAN PERTAMA,18,20,12,12
+name:taman pertama,TAMAN PERTAMA,19,18,12,12
+name:taman pertama,TAMAN PERTAMA,20,12,12,12
+name:taman pertama,TAMAN PERTAMA,21,12,12,12
+name:taman pertama,TAMAN PERTAMA,22,12,12,12
+name:taman pertama,TAMAN PERTAMA,23,12,8,8
+name:taman pertama,TAMAN PERTAMA,24,8,0,0
+name:taman selatan,TAMAN SELATAN,6,6,6,6
+name:taman selatan,TAMAN SELATAN,7,13,12,12
+name:taman selatan,TAMAN SELATAN,8,16,12,12
+name:taman selatan,TAMAN SELATAN,9,13,12,12
+name:taman selatan,TAMAN SELATAN,10,12,12,12
+name:taman selatan,TAMAN SELATAN,11,12,12,12
+name:taman selatan,TAMAN SELATAN,12,12,12,12
+name:taman selatan,TAMAN SELATAN,13,12,12,12
+name:taman selatan,TAMAN SELATAN,14,12,12,12
+name:taman selatan,TAMAN SELATAN,15,12,12,12
+name:taman selatan,TAMAN SELATAN,16,13,12,12
+name:taman selatan,TAMAN SELATAN,17,14,12,12
+name:taman selatan,TAMAN SELATAN,18,16,12,12
+name:taman selatan,TAMAN SELATAN,19,14,12,12
+name:taman selatan,TAMAN SELATAN,20,13,12,12
+name:taman selatan,TAMAN SELATAN,21,12,12,12
+name:taman selatan,TAMAN SELATAN,22,12,12,12
+name:taman selatan,TAMAN SELATAN,23,11,11,8
+name:taman selatan,TAMAN SELATAN,24,5,5,2
+name:taman suntex,TAMAN SUNTEX,6,7,4,4
+name:taman suntex,TAMAN SUNTEX,7,19,12,12
+name:taman suntex,TAMAN SUNTEX,8,20,12,12
+name:taman suntex,TAMAN SUNTEX,9,17,12,12
+name:taman suntex,TAMAN SUNTEX,10,13,12,12
+name:taman suntex,TAMAN SUNTEX,11,12,12,12
+name:taman suntex,TAMAN SUNTEX,12,12,12,12
+name:taman suntex,TAMAN SUNTEX,13,12,12,12
+name:taman suntex,TAMAN SUNTEX,14,12,12,12
+name:taman suntex,TAMAN SUNTEX,15,12,12,12
+name:taman suntex,TAMAN SUNTEX,16,12,12,12
+name:taman suntex,TAMAN SUNTEX,17,15,12,12
+name:taman suntex,TAMAN SUNTEX,18,19,12,12
+name:taman suntex,TAMAN SUNTEX,19,17,12,12
+name:taman suntex,TAMAN SUNTEX,20,13,12,12
+name:taman suntex,TAMAN SUNTEX,21,12,12,12
+name:taman suntex,TAMAN SUNTEX,22,12,12,12
+name:taman suntex,TAMAN SUNTEX,23,12,8,8
+name:taman suntex,TAMAN SUNTEX,24,8,0,0
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,6,8,5,5
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,7,19,11,11
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,8,20,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,9,17,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,10,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,11,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,12,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,13,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,14,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,15,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,16,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,17,15,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,18,20,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,19,17,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,20,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,21,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,22,12,12,12
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,23,12,7,7
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,24,7,1,1
+name:taman tun dr ismail,TAMAN TUN DR ISMAIL,25,1,0,0
+name:titiwangsa,TITIWANGSA,6,70,44,44
+name:titiwangsa,TITIWANGSA,7,109,65,65
+name:titiwangsa,TITIWANGSA,8,115,65,65
+name:titiwangsa,TITIWANGSA,9,89,65,65
+name:titiwangsa,TITIWANGSA,10,70,65,65
+name:titiwangsa,TITIWANGSA,11,69,65,65
+name:titiwangsa,TITIWANGSA,12,69,65,65
+name:titiwangsa,TITIWANGSA,13,68,65,65
+name:titiwangsa,TITIWANGSA,14,69,65,65
+name:titiwangsa,TITIWANGSA,15,68,65,65
+name:titiwangsa,TITIWANGSA,16,69,65,65
+name:titiwangsa,TITIWANGSA,17,98,65,65
+name:titiwangsa,TITIWANGSA,18,116,65,65
+name:titiwangsa,TITIWANGSA,19,89,65,65
+name:titiwangsa,TITIWANGSA,20,70,65,65
+name:titiwangsa,TITIWANGSA,21,69,65,65
+name:titiwangsa,TITIWANGSA,22,67,65,65
+name:titiwangsa,TITIWANGSA,23,50,47,47
+name:titiwangsa,TITIWANGSA,24,16,11,11
+name:tun razak exchange,TUN RAZAK EXCHANGE,6,13,10,10
+name:tun razak exchange,TUN RAZAK EXCHANGE,7,41,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,8,47,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,9,42,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,10,28,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,11,26,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,12,27,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,13,26,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,14,27,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,15,26,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,16,27,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,17,35,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,18,47,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,19,42,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,20,28,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,21,26,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,22,25,24,24
+name:tun razak exchange,TUN RAZAK EXCHANGE,23,22,14,14
+name:tun razak exchange,TUN RAZAK EXCHANGE,24,12,0,0
+name:tun sambanthan,TUN SAMBANTHAN,6,15,9,9
+name:tun sambanthan,TUN SAMBANTHAN,7,16,10,10
+name:tun sambanthan,TUN SAMBANTHAN,8,18,10,10
+name:tun sambanthan,TUN SAMBANTHAN,9,13,10,10
+name:tun sambanthan,TUN SAMBANTHAN,10,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,11,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,12,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,13,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,14,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,15,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,16,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,17,17,10,10
+name:tun sambanthan,TUN SAMBANTHAN,18,16,10,10
+name:tun sambanthan,TUN SAMBANTHAN,19,15,10,10
+name:tun sambanthan,TUN SAMBANTHAN,20,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,21,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,22,12,10,10
+name:tun sambanthan,TUN SAMBANTHAN,23,8,7,7
+name:uitm shah alam,UITM SHAH ALAM,6,6,6,6
+name:uitm shah alam,UITM SHAH ALAM,7,14,12,12
+name:uitm shah alam,UITM SHAH ALAM,8,14,12,12
+name:uitm shah alam,UITM SHAH ALAM,9,14,12,12
+name:uitm shah alam,UITM SHAH ALAM,10,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,11,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,12,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,13,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,14,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,15,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,16,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,17,16,12,12
+name:uitm shah alam,UITM SHAH ALAM,18,14,12,12
+name:uitm shah alam,UITM SHAH ALAM,19,16,12,12
+name:uitm shah alam,UITM SHAH ALAM,20,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,21,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,22,12,12,12
+name:uitm shah alam,UITM SHAH ALAM,23,12,12,10
+name:uitm shah alam,UITM SHAH ALAM,24,4,4,0
+name:universiti,UNIVERSITI,6,4,4,4
+name:universiti,UNIVERSITI,7,21,17,17
+name:universiti,UNIVERSITI,8,30,18,18
+name:universiti,UNIVERSITI,9,27,16,16
+name:universiti,UNIVERSITI,10,17,18,18
+name:universiti,UNIVERSITI,11,18,17,17
+name:universiti,UNIVERSITI,12,16,17,17
+name:universiti,UNIVERSITI,13,18,17,17
+name:universiti,UNIVERSITI,14,17,17,17
+name:universiti,UNIVERSITI,15,17,18,18
+name:universiti,UNIVERSITI,16,17,16,16
+name:universiti,UNIVERSITI,17,21,18,18
+name:universiti,UNIVERSITI,18,30,17,17
+name:universiti,UNIVERSITI,19,27,17,17
+name:universiti,UNIVERSITI,20,17,17,17
+name:universiti,UNIVERSITI,21,18,17,17
+name:universiti,UNIVERSITI,22,16,18,18
+name:universiti,UNIVERSITI,23,18,16,16
+name:universiti,UNIVERSITI,24,1,1,1
+name:upm,UPM,6,8,6,6
+name:upm,UPM,7,21,12,12
+name:upm,UPM,8,27,12,12
+name:upm,UPM,9,25,12,12
+name:upm,UPM,10,14,12,12
+name:upm,UPM,11,15,12,12
+name:upm,UPM,12,15,12,12
+name:upm,UPM,13,14,12,12
+name:upm,UPM,14,15,12,12
+name:upm,UPM,15,14,12,12
+name:upm,UPM,16,15,12,12
+name:upm,UPM,17,21,12,12
+name:upm,UPM,18,27,12,12
+name:upm,UPM,19,25,12,12
+name:upm,UPM,20,14,12,12
+name:upm,UPM,21,15,12,12
+name:upm,UPM,22,12,12,12
+name:upm,UPM,23,9,6,6
+name:upm,UPM,24,5,0,0
+name:usj 21,USJ 21,6,8,8,8
+name:usj 21,USJ 21,7,19,13,13
+name:usj 21,USJ 21,8,27,18,18
+name:usj 21,USJ 21,9,25,16,16
+name:usj 21,USJ 21,10,20,18,18
+name:usj 21,USJ 21,11,18,17,17
+name:usj 21,USJ 21,12,16,17,17
+name:usj 21,USJ 21,13,18,17,17
+name:usj 21,USJ 21,14,17,17,17
+name:usj 21,USJ 21,15,17,18,18
+name:usj 21,USJ 21,16,17,16,16
+name:usj 21,USJ 21,17,23,18,18
+name:usj 21,USJ 21,18,27,17,17
+name:usj 21,USJ 21,19,25,17,17
+name:usj 21,USJ 21,20,20,17,17
+name:usj 21,USJ 21,21,18,17,17
+name:usj 21,USJ 21,22,16,18,18
+name:usj 21,USJ 21,23,13,11,11
+name:usj 21,USJ 21,24,6,6,6
+name:usj 7,USJ 7,6,7,7,7
+name:usj 7,USJ 7,7,19,14,14
+name:usj 7,USJ 7,8,28,18,18
+name:usj 7,USJ 7,9,26,16,16
+name:usj 7,USJ 7,10,19,18,18
+name:usj 7,USJ 7,11,18,16,16
+name:usj 7,USJ 7,12,16,18,18
+name:usj 7,USJ 7,13,18,18,18
+name:usj 7,USJ 7,14,16,16,16
+name:usj 7,USJ 7,15,18,18,18
+name:usj 7,USJ 7,16,18,16,16
+name:usj 7,USJ 7,17,21,18,18
+name:usj 7,USJ 7,18,28,16,16
+name:usj 7,USJ 7,19,26,18,18
+name:usj 7,USJ 7,20,19,18,18
+name:usj 7,USJ 7,21,18,16,16
+name:usj 7,USJ 7,22,16,18,18
+name:usj 7,USJ 7,23,14,12,12
+name:usj 7,USJ 7,24,5,5,5
+name:wangsa maju,WANGSA MAJU,6,8,8,8
+name:wangsa maju,WANGSA MAJU,7,19,13,13
+name:wangsa maju,WANGSA MAJU,8,27,17,17
+name:wangsa maju,WANGSA MAJU,9,24,18,18
+name:wangsa maju,WANGSA MAJU,10,21,17,17
+name:wangsa maju,WANGSA MAJU,11,17,17,17
+name:wangsa maju,WANGSA MAJU,12,18,17,17
+name:wangsa maju,WANGSA MAJU,13,17,17,17
+name:wangsa maju,WANGSA MAJU,14,17,17,17
+name:wangsa maju,WANGSA MAJU,15,17,17,17
+name:wangsa maju,WANGSA MAJU,16,17,18,18
+name:wangsa maju,WANGSA MAJU,17,23,17,17
+name:wangsa maju,WANGSA MAJU,18,27,17,17
+name:wangsa maju,WANGSA MAJU,19,24,17,17
+name:wangsa maju,WANGSA MAJU,20,21,17,17
+name:wangsa maju,WANGSA MAJU,21,17,17,17
+name:wangsa maju,WANGSA MAJU,22,18,17,17
+name:wangsa maju,WANGSA MAJU,23,11,12,12
+name:wangsa maju,WANGSA MAJU,24,7,6,6
+name:wawasan,WAWASAN,6,7,7,7
+name:wawasan,WAWASAN,7,19,14,14
+name:wawasan,WAWASAN,8,28,17,17
+name:wawasan,WAWASAN,9,25,18,18
+name:wawasan,WAWASAN,10,20,17,17
+name:wawasan,WAWASAN,11,17,17,17
+name:wawasan,WAWASAN,12,18,17,17
+name:wawasan,WAWASAN,13,17,17,17
+name:wawasan,WAWASAN,14,17,17,17
+name:wawasan,WAWASAN,15,17,17,17
+name:wawasan,WAWASAN,16,17,18,18
+name:wawasan,WAWASAN,17,22,17,17
+name:wawasan,WAWASAN,18,28,17,17
+name:wawasan,WAWASAN,19,25,17,17
+name:wawasan,WAWASAN,20,20,17,17
+name:wawasan,WAWASAN,21,17,17,17
+name:wawasan,WAWASAN,22,18,17,17
+name:wawasan,WAWASAN,23,12,13,13
+name:wawasan,WAWASAN,24,6,5,5

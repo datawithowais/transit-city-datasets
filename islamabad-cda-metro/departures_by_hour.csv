@@ -1,0 +1,507 @@
+route,direction_id,direction,hour,weekday_trips_started,saturday_trips_started,sunday_trips_started
+FR-01,0,towards Khanna Pul Terminal,6,1,1,1
+FR-01,0,towards Khanna Pul Terminal,7,2,2,2
+FR-01,0,towards Khanna Pul Terminal,8,2,2,2
+FR-01,0,towards Khanna Pul Terminal,9,2,2,2
+FR-01,0,towards Khanna Pul Terminal,10,1,1,1
+FR-01,0,towards Khanna Pul Terminal,11,1,1,1
+FR-01,0,towards Khanna Pul Terminal,12,1,1,1
+FR-01,0,towards Khanna Pul Terminal,13,1,1,1
+FR-01,0,towards Khanna Pul Terminal,14,1,1,1
+FR-01,0,towards Khanna Pul Terminal,15,2,2,2
+FR-01,0,towards Khanna Pul Terminal,16,2,2,2
+FR-01,0,towards Khanna Pul Terminal,17,1,1,1
+FR-01,0,towards Khanna Pul Terminal,18,1,1,1
+FR-01,0,towards Khanna Pul Terminal,19,2,2,2
+FR-01,0,towards Khanna Pul Terminal,20,2,2,2
+FR-01,0,towards Khanna Pul Terminal,21,1,1,1
+FR-01,0,towards Khanna Pul Terminal,22,1,1,1
+FR-01,1,towards Nust Metro,6,1,1,1
+FR-01,1,towards Nust Metro,7,2,2,2
+FR-01,1,towards Nust Metro,8,2,2,2
+FR-01,1,towards Nust Metro,9,2,2,2
+FR-01,1,towards Nust Metro,10,1,1,1
+FR-01,1,towards Nust Metro,11,1,1,1
+FR-01,1,towards Nust Metro,12,1,1,1
+FR-01,1,towards Nust Metro,13,1,1,1
+FR-01,1,towards Nust Metro,14,1,1,1
+FR-01,1,towards Nust Metro,15,2,2,2
+FR-01,1,towards Nust Metro,16,2,2,2
+FR-01,1,towards Nust Metro,17,1,1,1
+FR-01,1,towards Nust Metro,18,1,1,1
+FR-01,1,towards Nust Metro,19,2,2,2
+FR-01,1,towards Nust Metro,20,2,2,2
+FR-01,1,towards Nust Metro,21,1,1,1
+FR-01,1,towards Nust Metro,22,1,1,1
+FR-03A,0,towards PIMS Hospital,6,1,1,1
+FR-03A,0,towards PIMS Hospital,7,1,1,1
+FR-03A,0,towards PIMS Hospital,8,1,1,1
+FR-03A,0,towards PIMS Hospital,9,1,1,1
+FR-03A,0,towards PIMS Hospital,10,1,1,1
+FR-03A,0,towards PIMS Hospital,11,1,1,1
+FR-03A,0,towards PIMS Hospital,12,1,1,1
+FR-03A,0,towards PIMS Hospital,13,1,1,1
+FR-03A,0,towards PIMS Hospital,14,1,1,1
+FR-03A,0,towards PIMS Hospital,15,1,1,1
+FR-03A,0,towards PIMS Hospital,16,1,1,1
+FR-03A,0,towards PIMS Hospital,17,1,1,1
+FR-03A,0,towards PIMS Hospital,18,1,1,1
+FR-03A,0,towards PIMS Hospital,19,1,1,1
+FR-03A,0,towards PIMS Hospital,20,1,1,1
+FR-03A,0,towards PIMS Hospital,21,1,1,1
+FR-03A,1,towards Said Pur Village,6,1,1,1
+FR-03A,1,towards Said Pur Village,7,1,1,1
+FR-03A,1,towards Said Pur Village,8,1,1,1
+FR-03A,1,towards Said Pur Village,9,1,1,1
+FR-03A,1,towards Said Pur Village,10,1,1,1
+FR-03A,1,towards Said Pur Village,11,1,1,1
+FR-03A,1,towards Said Pur Village,12,1,1,1
+FR-03A,1,towards Said Pur Village,13,1,1,1
+FR-03A,1,towards Said Pur Village,14,1,1,1
+FR-03A,1,towards Said Pur Village,15,1,1,1
+FR-03A,1,towards Said Pur Village,16,1,1,1
+FR-03A,1,towards Said Pur Village,17,1,1,1
+FR-03A,1,towards Said Pur Village,18,1,1,1
+FR-03A,1,towards Said Pur Village,19,1,1,1
+FR-03A,1,towards Said Pur Village,20,1,1,1
+FR-03A,1,towards Said Pur Village,21,1,1,1
+FR-03A,1,towards Said Pur Village,22,1,1,1
+FR-04A,0,towards Bari Imam,6,3,3,3
+FR-04A,0,towards Bari Imam,7,3,3,3
+FR-04A,0,towards Bari Imam,8,3,3,3
+FR-04A,0,towards Bari Imam,9,3,3,3
+FR-04A,0,towards Bari Imam,10,3,3,3
+FR-04A,0,towards Bari Imam,11,3,3,3
+FR-04A,0,towards Bari Imam,12,3,3,3
+FR-04A,0,towards Bari Imam,13,3,3,3
+FR-04A,0,towards Bari Imam,14,3,3,3
+FR-04A,0,towards Bari Imam,15,3,3,3
+FR-04A,0,towards Bari Imam,16,3,3,3
+FR-04A,0,towards Bari Imam,17,3,3,3
+FR-04A,0,towards Bari Imam,18,3,3,3
+FR-04A,0,towards Bari Imam,19,3,3,3
+FR-04A,0,towards Bari Imam,20,3,3,3
+FR-04A,0,towards Bari Imam,21,3,3,3
+FR-04A,1,towards Barakahu,6,2,2,2
+FR-04A,1,towards Barakahu,7,3,3,3
+FR-04A,1,towards Barakahu,8,3,3,3
+FR-04A,1,towards Barakahu,9,3,3,3
+FR-04A,1,towards Barakahu,10,3,3,3
+FR-04A,1,towards Barakahu,11,3,3,3
+FR-04A,1,towards Barakahu,12,3,3,3
+FR-04A,1,towards Barakahu,13,3,3,3
+FR-04A,1,towards Barakahu,14,3,3,3
+FR-04A,1,towards Barakahu,15,3,3,3
+FR-04A,1,towards Barakahu,16,3,3,3
+FR-04A,1,towards Barakahu,17,3,3,3
+FR-04A,1,towards Barakahu,18,3,3,3
+FR-04A,1,towards Barakahu,19,3,3,3
+FR-04A,1,towards Barakahu,20,3,3,3
+FR-04A,1,towards Barakahu,21,3,3,3
+FR-04A,1,towards Barakahu,22,1,1,1
+FR-06,0,towards PIMS Hospital,7,2,2,2
+FR-06,0,towards PIMS Hospital,8,2,2,2
+FR-06,0,towards PIMS Hospital,9,2,2,2
+FR-06,0,towards PIMS Hospital,10,2,2,2
+FR-06,0,towards PIMS Hospital,11,2,2,2
+FR-06,0,towards PIMS Hospital,12,2,2,2
+FR-06,0,towards PIMS Hospital,13,2,2,2
+FR-06,0,towards PIMS Hospital,14,2,2,2
+FR-06,0,towards PIMS Hospital,15,2,2,2
+FR-06,0,towards PIMS Hospital,16,2,2,2
+FR-06,0,towards PIMS Hospital,17,2,2,2
+FR-06,0,towards PIMS Hospital,18,2,2,2
+FR-06,0,towards PIMS Hospital,19,2,2,2
+FR-06,0,towards PIMS Hospital,20,2,2,2
+FR-06,0,towards PIMS Hospital,21,2,2,2
+FR-06,0,towards PIMS Hospital,22,1,1,1
+FR-06,1,towards E-11 Markaz,6,2,2,2
+FR-06,1,towards E-11 Markaz,7,2,2,2
+FR-06,1,towards E-11 Markaz,8,2,2,2
+FR-06,1,towards E-11 Markaz,9,2,2,2
+FR-06,1,towards E-11 Markaz,10,2,2,2
+FR-06,1,towards E-11 Markaz,11,2,2,2
+FR-06,1,towards E-11 Markaz,12,2,2,2
+FR-06,1,towards E-11 Markaz,13,2,2,2
+FR-06,1,towards E-11 Markaz,14,2,2,2
+FR-06,1,towards E-11 Markaz,15,2,2,2
+FR-06,1,towards E-11 Markaz,16,2,2,2
+FR-06,1,towards E-11 Markaz,17,2,2,2
+FR-06,1,towards E-11 Markaz,18,2,2,2
+FR-06,1,towards E-11 Markaz,19,2,2,2
+FR-06,1,towards E-11 Markaz,20,2,2,2
+FR-06,1,towards E-11 Markaz,21,1,1,1
+FR-07,0,towards PIMS Hospital,6,6,6,6
+FR-07,0,towards PIMS Hospital,7,6,6,6
+FR-07,0,towards PIMS Hospital,8,6,6,6
+FR-07,0,towards PIMS Hospital,9,6,6,6
+FR-07,0,towards PIMS Hospital,10,6,6,6
+FR-07,0,towards PIMS Hospital,11,6,6,6
+FR-07,0,towards PIMS Hospital,12,6,6,6
+FR-07,0,towards PIMS Hospital,13,6,6,6
+FR-07,0,towards PIMS Hospital,14,6,6,6
+FR-07,0,towards PIMS Hospital,15,6,6,6
+FR-07,0,towards PIMS Hospital,16,6,6,6
+FR-07,0,towards PIMS Hospital,17,6,6,6
+FR-07,0,towards PIMS Hospital,18,6,6,6
+FR-07,0,towards PIMS Hospital,19,6,6,6
+FR-07,0,towards PIMS Hospital,20,6,6,6
+FR-07,0,towards PIMS Hospital,21,6,6,6
+FR-07,0,towards PIMS Hospital,22,1,1,1
+FR-07,1,towards G-10 Metro,6,6,6,6
+FR-07,1,towards G-10 Metro,7,6,6,6
+FR-07,1,towards G-10 Metro,8,6,6,6
+FR-07,1,towards G-10 Metro,9,6,6,6
+FR-07,1,towards G-10 Metro,10,6,6,6
+FR-07,1,towards G-10 Metro,11,6,6,6
+FR-07,1,towards G-10 Metro,12,6,6,6
+FR-07,1,towards G-10 Metro,13,6,6,6
+FR-07,1,towards G-10 Metro,14,6,6,6
+FR-07,1,towards G-10 Metro,15,6,6,6
+FR-07,1,towards G-10 Metro,16,6,6,6
+FR-07,1,towards G-10 Metro,17,6,6,6
+FR-07,1,towards G-10 Metro,18,6,6,6
+FR-07,1,towards G-10 Metro,19,6,6,6
+FR-07,1,towards G-10 Metro,20,6,6,6
+FR-07,1,towards G-10 Metro,21,6,6,6
+FR-07,1,towards G-10 Metro,22,1,1,1
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,6,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,7,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,8,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,9,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,10,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,11,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,12,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,13,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,14,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,15,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,16,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,17,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,18,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,19,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,20,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,21,3,3,3
+FR-08A,0,towards Capt. Naeem Tufail Shaheed Chowk,22,1,1,1
+FR-08A,1,towards PIMS Hospital,7,3,3,3
+FR-08A,1,towards PIMS Hospital,8,3,3,3
+FR-08A,1,towards PIMS Hospital,9,3,3,3
+FR-08A,1,towards PIMS Hospital,10,3,3,3
+FR-08A,1,towards PIMS Hospital,11,3,3,3
+FR-08A,1,towards PIMS Hospital,12,3,3,3
+FR-08A,1,towards PIMS Hospital,13,3,3,3
+FR-08A,1,towards PIMS Hospital,14,3,3,3
+FR-08A,1,towards PIMS Hospital,15,3,3,3
+FR-08A,1,towards PIMS Hospital,16,3,3,3
+FR-08A,1,towards PIMS Hospital,17,3,3,3
+FR-08A,1,towards PIMS Hospital,18,3,3,3
+FR-08A,1,towards PIMS Hospital,19,3,3,3
+FR-08A,1,towards PIMS Hospital,20,3,3,3
+FR-08A,1,towards PIMS Hospital,21,3,3,3
+FR-08A,1,towards PIMS Hospital,22,1,1,1
+FR-08B,0,towards Khanna Pul Terminal,7,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,8,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,9,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,10,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,11,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,12,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,13,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,14,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,15,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,16,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,17,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,18,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,19,5,5,5
+FR-08B,0,towards Khanna Pul Terminal,20,1,1,1
+FR-08B,1,towards Nilore,6,5,5,5
+FR-08B,1,towards Nilore,7,5,5,5
+FR-08B,1,towards Nilore,8,5,5,5
+FR-08B,1,towards Nilore,9,5,5,5
+FR-08B,1,towards Nilore,10,5,5,5
+FR-08B,1,towards Nilore,11,5,5,5
+FR-08B,1,towards Nilore,12,5,5,5
+FR-08B,1,towards Nilore,13,5,5,5
+FR-08B,1,towards Nilore,14,5,5,5
+FR-08B,1,towards Nilore,15,5,5,5
+FR-08B,1,towards Nilore,16,5,5,5
+FR-08B,1,towards Nilore,17,5,5,5
+FR-08B,1,towards Nilore,18,5,5,5
+FR-08B,1,towards Nilore,19,1,1,1
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,6,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,7,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,8,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,9,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,10,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,11,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,12,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,13,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,14,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,15,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,16,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,17,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,18,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,19,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,20,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,21,6,6,6
+FR-08C,0,towards Capt. Naeem Tufail Shaheed Chowk,22,1,1,1
+FR-08C,1,towards PIMS Hospital,7,6,6,6
+FR-08C,1,towards PIMS Hospital,8,6,6,6
+FR-08C,1,towards PIMS Hospital,9,6,6,6
+FR-08C,1,towards PIMS Hospital,10,6,6,6
+FR-08C,1,towards PIMS Hospital,11,6,6,6
+FR-08C,1,towards PIMS Hospital,12,6,6,6
+FR-08C,1,towards PIMS Hospital,13,6,6,6
+FR-08C,1,towards PIMS Hospital,14,6,6,6
+FR-08C,1,towards PIMS Hospital,15,6,6,6
+FR-08C,1,towards PIMS Hospital,16,6,6,6
+FR-08C,1,towards PIMS Hospital,17,6,6,6
+FR-08C,1,towards PIMS Hospital,18,6,6,6
+FR-08C,1,towards PIMS Hospital,19,6,6,6
+FR-08C,1,towards PIMS Hospital,20,6,6,6
+FR-08C,1,towards PIMS Hospital,21,6,6,6
+FR-08C,1,towards PIMS Hospital,22,1,1,1
+FR-11,0,towards I-16/4,6,2,2,2
+FR-11,0,towards I-16/4,7,2,2,2
+FR-11,0,towards I-16/4,8,2,2,2
+FR-11,0,towards I-16/4,9,1,1,1
+FR-11,0,towards I-16/4,10,1,1,1
+FR-11,0,towards I-16/4,11,1,1,1
+FR-11,0,towards I-16/4,12,2,2,2
+FR-11,0,towards I-16/4,13,2,2,2
+FR-11,0,towards I-16/4,14,2,2,2
+FR-11,0,towards I-16/4,15,2,2,2
+FR-11,0,towards I-16/4,16,2,2,2
+FR-11,0,towards I-16/4,17,2,2,2
+FR-11,0,towards I-16/4,18,1,1,1
+FR-11,0,towards I-16/4,19,1,1,1
+FR-11,0,towards I-16/4,20,1,1,1
+FR-11,1,towards Golra Morh Metro,7,3,3,3
+FR-11,1,towards Golra Morh Metro,8,2,2,2
+FR-11,1,towards Golra Morh Metro,9,2,2,2
+FR-11,1,towards Golra Morh Metro,10,1,1,1
+FR-11,1,towards Golra Morh Metro,11,1,1,1
+FR-11,1,towards Golra Morh Metro,12,1,1,1
+FR-11,1,towards Golra Morh Metro,13,2,2,2
+FR-11,1,towards Golra Morh Metro,14,2,2,2
+FR-11,1,towards Golra Morh Metro,15,2,2,2
+FR-11,1,towards Golra Morh Metro,16,2,2,2
+FR-11,1,towards Golra Morh Metro,17,2,2,2
+FR-11,1,towards Golra Morh Metro,18,2,2,2
+FR-11,1,towards Golra Morh Metro,19,1,1,1
+FR-11,1,towards Golra Morh Metro,20,1,1,1
+FR-14,0,towards Barahkahu,7,5,5,5
+FR-14,0,towards Barahkahu,8,5,5,5
+FR-14,0,towards Barahkahu,9,5,5,5
+FR-14,0,towards Barahkahu,10,5,5,5
+FR-14,0,towards Barahkahu,11,5,5,5
+FR-14,0,towards Barahkahu,12,5,5,5
+FR-14,0,towards Barahkahu,13,5,5,5
+FR-14,0,towards Barahkahu,14,5,5,5
+FR-14,0,towards Barahkahu,15,5,5,5
+FR-14,0,towards Barahkahu,16,5,5,5
+FR-14,0,towards Barahkahu,17,5,5,5
+FR-14,0,towards Barahkahu,18,5,5,5
+FR-14,0,towards Barahkahu,19,5,5,5
+FR-14,0,towards Barahkahu,20,5,5,5
+FR-14,0,towards Barahkahu,21,5,5,5
+FR-14,0,towards Barahkahu,22,1,1,1
+FR-14,1,towards Mandi Morh,6,5,5,5
+FR-14,1,towards Mandi Morh,7,5,5,5
+FR-14,1,towards Mandi Morh,8,5,5,5
+FR-14,1,towards Mandi Morh,9,5,5,5
+FR-14,1,towards Mandi Morh,10,5,5,5
+FR-14,1,towards Mandi Morh,11,5,5,5
+FR-14,1,towards Mandi Morh,12,5,5,5
+FR-14,1,towards Mandi Morh,13,5,5,5
+FR-14,1,towards Mandi Morh,14,5,5,5
+FR-14,1,towards Mandi Morh,15,5,5,5
+FR-14,1,towards Mandi Morh,16,5,5,5
+FR-14,1,towards Mandi Morh,17,5,5,5
+FR-14,1,towards Mandi Morh,18,5,5,5
+FR-14,1,towards Mandi Morh,19,5,5,5
+FR-14,1,towards Mandi Morh,20,5,5,5
+FR-14,1,towards Mandi Morh,21,5,5,5
+FR-14,1,towards Mandi Morh,22,1,1,1
+FR-14A,0,towards Satra Meel,6,3,3,3
+FR-14A,0,towards Satra Meel,7,3,3,3
+FR-14A,0,towards Satra Meel,8,3,3,3
+FR-14A,0,towards Satra Meel,9,3,3,3
+FR-14A,0,towards Satra Meel,10,3,3,3
+FR-14A,0,towards Satra Meel,11,3,3,3
+FR-14A,0,towards Satra Meel,12,3,3,3
+FR-14A,0,towards Satra Meel,13,3,3,3
+FR-14A,0,towards Satra Meel,14,3,3,3
+FR-14A,0,towards Satra Meel,15,3,3,3
+FR-14A,0,towards Satra Meel,16,3,3,3
+FR-14A,0,towards Satra Meel,17,3,3,3
+FR-14A,0,towards Satra Meel,18,3,3,3
+FR-14A,0,towards Satra Meel,19,3,3,3
+FR-14A,0,towards Satra Meel,20,3,3,3
+FR-14A,0,towards Satra Meel,21,3,3,3
+FR-14A,0,towards Satra Meel,22,1,1,1
+FR-14A,1,towards Barakahu Terminal,6,2,2,2
+FR-14A,1,towards Barakahu Terminal,7,3,3,3
+FR-14A,1,towards Barakahu Terminal,8,3,3,3
+FR-14A,1,towards Barakahu Terminal,9,3,3,3
+FR-14A,1,towards Barakahu Terminal,10,3,3,3
+FR-14A,1,towards Barakahu Terminal,11,3,3,3
+FR-14A,1,towards Barakahu Terminal,12,3,3,3
+FR-14A,1,towards Barakahu Terminal,13,3,3,3
+FR-14A,1,towards Barakahu Terminal,14,3,3,3
+FR-14A,1,towards Barakahu Terminal,15,3,3,3
+FR-14A,1,towards Barakahu Terminal,16,3,3,3
+FR-14A,1,towards Barakahu Terminal,17,3,3,3
+FR-14A,1,towards Barakahu Terminal,18,3,3,3
+FR-14A,1,towards Barakahu Terminal,19,3,3,3
+FR-14A,1,towards Barakahu Terminal,20,3,3,3
+FR-14A,1,towards Barakahu Terminal,21,3,3,3
+FR-14A,1,towards Barakahu Terminal,22,1,1,1
+FR-15,0,towards Gulberg,6,3,3,3
+FR-15,0,towards Gulberg,7,3,3,3
+FR-15,0,towards Gulberg,8,3,3,3
+FR-15,0,towards Gulberg,9,3,3,3
+FR-15,0,towards Gulberg,10,3,3,3
+FR-15,0,towards Gulberg,11,3,3,3
+FR-15,0,towards Gulberg,12,3,3,3
+FR-15,0,towards Gulberg,13,3,3,3
+FR-15,0,towards Gulberg,14,3,3,3
+FR-15,0,towards Gulberg,15,3,3,3
+FR-15,0,towards Gulberg,16,3,3,3
+FR-15,0,towards Gulberg,17,3,3,3
+FR-15,0,towards Gulberg,18,3,3,3
+FR-15,0,towards Gulberg,19,3,3,3
+FR-15,0,towards Gulberg,20,3,3,3
+FR-15,0,towards Gulberg,21,3,3,3
+FR-15,0,towards Gulberg,22,3,3,3
+FR-15,0,towards Gulberg,23,1,1,1
+FR-15,1,towards Rawat,6,3,3,3
+FR-15,1,towards Rawat,7,3,3,3
+FR-15,1,towards Rawat,8,3,3,3
+FR-15,1,towards Rawat,9,3,3,3
+FR-15,1,towards Rawat,10,3,3,3
+FR-15,1,towards Rawat,11,3,3,3
+FR-15,1,towards Rawat,12,3,3,3
+FR-15,1,towards Rawat,13,3,3,3
+FR-15,1,towards Rawat,14,3,3,3
+FR-15,1,towards Rawat,15,3,3,3
+FR-15,1,towards Rawat,16,3,3,3
+FR-15,1,towards Rawat,17,3,3,3
+FR-15,1,towards Rawat,18,3,3,3
+FR-15,1,towards Rawat,19,3,3,3
+FR-15,1,towards Rawat,20,3,3,3
+FR-15,1,towards Rawat,21,3,3,3
+FR-15,1,towards Rawat,22,3,3,3
+FR-15,1,towards Rawat,23,1,1,1
+FR-17,0,towards Humak Road,7,1,1,1
+FR-17,0,towards Humak Road,8,1,1,1
+FR-17,0,towards Humak Road,9,1,1,1
+FR-17,0,towards Humak Road,10,1,1,1
+FR-17,0,towards Humak Road,11,1,1,1
+FR-17,0,towards Humak Road,12,1,1,1
+FR-17,0,towards Humak Road,13,1,1,1
+FR-17,0,towards Humak Road,14,1,1,1
+FR-17,0,towards Humak Road,15,1,1,1
+FR-17,0,towards Humak Road,16,1,1,1
+FR-17,0,towards Humak Road,17,1,1,1
+FR-17,0,towards Humak Road,18,1,1,1
+FR-17,0,towards Humak Road,19,1,1,1
+FR-17,0,towards Humak Road,20,1,1,1
+FR-17,1,towards Aari Syedan Terminal,6,1,1,1
+FR-17,1,towards Aari Syedan Terminal,7,1,1,1
+FR-17,1,towards Aari Syedan Terminal,8,1,1,1
+FR-17,1,towards Aari Syedan Terminal,9,1,1,1
+FR-17,1,towards Aari Syedan Terminal,10,1,1,1
+FR-17,1,towards Aari Syedan Terminal,11,1,1,1
+FR-17,1,towards Aari Syedan Terminal,12,1,1,1
+FR-17,1,towards Aari Syedan Terminal,13,1,1,1
+FR-17,1,towards Aari Syedan Terminal,14,1,1,1
+FR-17,1,towards Aari Syedan Terminal,15,1,1,1
+FR-17,1,towards Aari Syedan Terminal,16,1,1,1
+FR-17,1,towards Aari Syedan Terminal,17,1,1,1
+FR-17,1,towards Aari Syedan Terminal,18,1,1,1
+FR-17,1,towards Aari Syedan Terminal,19,1,1,1
+FRB-1,0,towards Gulberg,6,5,5,5
+FRB-1,0,towards Gulberg,7,8,8,8
+FRB-1,0,towards Gulberg,8,7,7,7
+FRB-1,0,towards Gulberg,9,8,8,8
+FRB-1,0,towards Gulberg,10,7,7,7
+FRB-1,0,towards Gulberg,11,8,8,8
+FRB-1,0,towards Gulberg,12,7,7,7
+FRB-1,0,towards Gulberg,13,8,8,8
+FRB-1,0,towards Gulberg,14,7,7,7
+FRB-1,0,towards Gulberg,15,8,8,8
+FRB-1,0,towards Gulberg,16,7,7,7
+FRB-1,0,towards Gulberg,17,8,8,8
+FRB-1,0,towards Gulberg,18,7,7,7
+FRB-1,0,towards Gulberg,19,8,8,8
+FRB-1,0,towards Gulberg,20,7,7,7
+FRB-1,0,towards Gulberg,21,6,6,6
+FRB-1,0,towards Gulberg,22,1,1,1
+FRB-1,1,towards PIMS,6,5,5,5
+FRB-1,1,towards PIMS,7,8,8,8
+FRB-1,1,towards PIMS,8,7,7,7
+FRB-1,1,towards PIMS,9,8,8,8
+FRB-1,1,towards PIMS,10,7,7,7
+FRB-1,1,towards PIMS,11,8,8,8
+FRB-1,1,towards PIMS,12,7,7,7
+FRB-1,1,towards PIMS,13,8,8,8
+FRB-1,1,towards PIMS,14,7,7,7
+FRB-1,1,towards PIMS,15,8,8,8
+FRB-1,1,towards PIMS,16,7,7,7
+FRB-1,1,towards PIMS,17,8,8,8
+FRB-1,1,towards PIMS,18,7,7,7
+FRB-1,1,towards PIMS,19,8,8,8
+FRB-1,1,towards PIMS,20,7,7,7
+FRB-1,1,towards PIMS,21,6,6,6
+FRB-1,1,towards PIMS,22,1,1,1
+FRG-1,0,towards PIMS,6,4,4,4
+FRG-1,0,towards PIMS,7,8,8,8
+FRG-1,0,towards PIMS,8,12,12,12
+FRG-1,0,towards PIMS,9,11,11,11
+FRG-1,0,towards PIMS,10,9,9,9
+FRG-1,0,towards PIMS,11,9,9,9
+FRG-1,0,towards PIMS,12,8,8,8
+FRG-1,0,towards PIMS,13,9,9,9
+FRG-1,0,towards PIMS,14,8,8,8
+FRG-1,0,towards PIMS,15,9,9,9
+FRG-1,0,towards PIMS,16,8,8,8
+FRG-1,0,towards PIMS,17,9,9,9
+FRG-1,0,towards PIMS,18,9,9,9
+FRG-1,0,towards PIMS,19,8,8,8
+FRG-1,0,towards PIMS,20,7,7,7
+FRG-1,0,towards PIMS,21,4,4,4
+FRG-1,0,towards PIMS,22,1,1,1
+FRG-1,1,towards Barakahu,6,4,4,4
+FRG-1,1,towards Barakahu,7,8,8,8
+FRG-1,1,towards Barakahu,8,12,12,12
+FRG-1,1,towards Barakahu,9,11,11,11
+FRG-1,1,towards Barakahu,10,9,9,9
+FRG-1,1,towards Barakahu,11,9,9,9
+FRG-1,1,towards Barakahu,12,8,8,8
+FRG-1,1,towards Barakahu,13,9,9,9
+FRG-1,1,towards Barakahu,14,8,8,8
+FRG-1,1,towards Barakahu,15,9,9,9
+FRG-1,1,towards Barakahu,16,8,8,8
+FRG-1,1,towards Barakahu,17,9,9,9
+FRG-1,1,towards Barakahu,18,9,9,9
+FRG-1,1,towards Barakahu,19,8,8,8
+FRG-1,1,towards Barakahu,20,7,7,7
+FRG-1,1,towards Barakahu,21,4,4,4
+FRG-1,1,towards Barakahu,22,1,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,9,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,10,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,11,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,12,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,13,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,14,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,15,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,16,0,1,1
+ST-02,0,towards Capt. Naeem Tufail Shaheed Chowk,17,0,1,1
+ST-02,1,towards PIMS,10,0,1,1
+ST-02,1,towards PIMS,11,0,1,1
+ST-02,1,towards PIMS,12,0,1,1
+ST-02,1,towards PIMS,13,0,1,1
+ST-02,1,towards PIMS,14,0,1,1
+ST-02,1,towards PIMS,15,0,1,1
+ST-02,1,towards PIMS,16,0,1,1
+ST-02,1,towards PIMS,17,0,1,1
+ST-02,1,towards PIMS,18,0,1,1

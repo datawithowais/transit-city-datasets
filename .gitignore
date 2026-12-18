@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.work/
+.work_build.log
+.ipynb_checkpoints/
+.venv/
+# Raw feeds are kept outside the repository.
+*.zip
