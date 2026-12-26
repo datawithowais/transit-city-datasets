@@ -2,11 +2,11 @@ Subtitle: Routes, frequency and coverage of the Islamabad CDA Metro bus network
 
 # Islamabad CDA Metro GTFS Service Data
 
-Route, stop-spacing, coverage and timetable tables for the Islamabad CDA Metro: the bus routes the feed lists under the Capital Development Authority whose stops all lie inside Islamabad Capital Territory (250 m tolerance for boundary roads), that is the Green Line and Blue Line Metro Bus routes and the CDA feeder routes. Four listed routes with stops outside the territory are left out (see excluded_routes.csv). Services of any other operator, and any route in a neighbouring province, are not included.
+Route, stop-spacing, coverage and schedule tables for the Islamabad CDA Metro: the bus routes the feed lists under the Capital Development Authority whose stops all lie inside Islamabad Capital Territory (250 m tolerance for boundary roads), that is the Green Line and Blue Line Metro Bus routes and the CDA feeder routes. Four listed routes with stops outside the territory are left out (see excluded_routes.csv). Services of any other operator, and any route in a neighbouring province, are not included.
 
 Built from the PakBus GTFS feed. The publisher's terms allow non-commercial use, so this dataset holds aggregates only: **no stop coordinates, no stop-level tables and no copy of the raw feed.**
 
-15 of 18 routes have a weekday timetable in the feed. Only about 5% of stop times are marked as exact timepoints, so running times are the feed's estimates.
+15 of 18 routes have a weekday schedule in the feed. Only about 5% of stop times are marked as exact timepoints, so running times are the feed's estimates.
 
 Analysis by Muhammad Owais, transportation data scientist.
 
@@ -25,10 +25,10 @@ The feed calendar runs from Wed 16 Dec 2026 to Fri 15 Jan 2027 with the same pat
 | Median gap between stops | 540 m |
 | Stop locations served by 2 or more routes | 18.2% |
 | People within 500 m of a stop | 572,400 (24.3% of Islamabad Capital Territory) |
-| Routes with a timetable in the feed | 15 |
+| Routes with a schedule in the feed | 15 |
 | Women-only routes | 0 |
 
-Added in this pack (routes with a timetable only):
+Added in this pack (routes with a schedule only):
 
 - Trips: 1782 on a weekday, 1800 on Saturday, 1800 on Sunday
 - First and last weekday departure: 06:00 to 23:00
@@ -38,7 +38,7 @@ Added in this pack (routes with a timetable only):
 
 ### lines.csv (4 KB)
 
-One row per route, as on the study page, plus timetable figures where the feed has trips.
+One row per route, as on the study page, plus schedule figures where the feed has trips.
 
 | Column | Meaning |
 |---|---|
@@ -68,7 +68,7 @@ Trips leaving their first stop, per route, direction and clock hour.
 
 ### buses_in_service_5min.csv (4 KB)
 
-Buses running at each moment, every 5 minutes, routes with a timetable only.
+Buses running at each moment, every 5 minutes, routes with a schedule only.
 
 | Column | Meaning |
 |---|---|
@@ -92,7 +92,7 @@ One row per network (service brand) in the feed for this city.
 |---|---|
 | network_name, routes, women_only_routes | Network and its routes |
 | total_route_km, median_route_km, route_km_distinct_alignments | Route-km, with routes on the same alignment counted once in the last column |
-| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and timetable coverage |
+| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and schedule coverage |
 
 ### catchment.csv (0 KB)
 
@@ -135,7 +135,7 @@ Headline numbers.
 |---|---|
 | study_numbers | Exactly the figures on the study page and in its city_summary.csv |
 | source | Publisher, feed id, download URL and date, SHA-256, feed calendar, licences |
-| added_in_this_pack | Timetable figures that are in this pack but not on the study page |
+| added_in_this_pack | Schedule figures that are in this pack but not on the study page |
 
 ### islamabad-cda-metro-overview.png
 
@@ -143,14 +143,14 @@ Overview chart, used as the cover image.
 
 ## Ideas for analysis
 
-- Compare morning headways across routes and find the ones where riders most need a timetable.
+- Compare morning headways across routes and find the ones where riders most need a schedule.
 - Join the catchment table to census data for the same area.
 - Compare the three Pakistan packs (Karachi, Islamabad CDA Metro, Peshawar BRT), built the same way.
 - Check the feed against observed departures at one stop.
 
 ## Source and licence
 
-- Routes, stops, timetables: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
+- Routes, stops, schedules: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
 - Licence of the feed: No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.
 - Population: Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0. Boundaries: Kontur Boundaries / OpenStreetMap, ODbL 1.0.
 - These tables are derived from the PakBus feed and are shared for non-commercial use only. Ask PakBus (https://pakbus.app/data) before any revenue-generating use.

@@ -90,7 +90,7 @@ PAK_PACKS = [
     {"slug": "karachi-bus-network", "key": "karachi", "network": "Karachi bus network", "city": "Karachi",
      "page": "karachi.html",
      "kaggle_title": "Karachi Bus Network GTFS Service Data",
-     "notebook_title": "Karachi bus network in 8 charts: routes, stops and timetable coverage"},
+     "notebook_title": "Karachi bus network in 8 charts: routes, stops and schedule coverage"},
     {"slug": "islamabad-cda-metro", "key": "islamabad", "network": "Islamabad CDA Metro", "city": "Islamabad",
      "page": "islamabad.html",
      "kaggle_title": "Islamabad CDA Metro GTFS Service Data",

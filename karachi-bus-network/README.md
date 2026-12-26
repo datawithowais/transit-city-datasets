@@ -1,12 +1,12 @@
-Subtitle: Routes, stops and timetable coverage of Karachi buses and BRT, from GTFS
+Subtitle: Routes, stops and schedule coverage of Karachi buses and BRT, from GTFS
 
 # Karachi Bus Network GTFS Service Data
 
-Route, stop-spacing, coverage and timetable tables for the Karachi routes listed under the Sindh Mass Transit Authority agency entry in the feed: the People's Bus Service and the routes the feed groups as Karachi Breeze (Green Line, Orange Line, 3-Exp, 4-PB). The feed's grouping is kept; it does not establish which public body operates each line.
+Route, stop-spacing, coverage and schedule tables for the Karachi routes listed under the Sindh Mass Transit Authority agency entry in the feed: the People's Bus Service and the routes the feed groups as Karachi Breeze (Green Line, Orange Line, 3-Exp, 4-PB). The feed's grouping is kept; it does not establish which public body operates each line.
 
 Built from the PakBus GTFS feed. The publisher's terms allow non-commercial use, so this dataset holds aggregates only: **no stop coordinates, no stop-level tables and no copy of the raw feed.**
 
-Only 2 of 20 routes (the Green Line and 3-Exp) have a timetable in the feed; the timetable tables cover those two.
+Only 2 of 20 routes (the Green Line and 3-Exp) have a schedule in the feed; the schedule tables cover those two.
 
 Analysis by Muhammad Owais, transportation data scientist.
 
@@ -25,10 +25,10 @@ The feed calendar runs from Wed 16 Dec 2026 to Fri 15 Jan 2027 with the same pat
 | Median gap between stops | 673 m |
 | Stop locations served by 2 or more routes | 63.4% |
 | People within 500 m of a stop | 4,417,400 (26.5% of Karachi Division) |
-| Routes with a timetable in the feed | 2 |
+| Routes with a schedule in the feed | 2 |
 | Women-only routes | 6 |
 
-Added in this pack (routes with a timetable only):
+Added in this pack (routes with a schedule only):
 
 - Trips: 503 on a weekday, 503 on Saturday, 338 on Sunday
 - First and last weekday departure: 06:30 to 23:00
@@ -38,7 +38,7 @@ Added in this pack (routes with a timetable only):
 
 ### lines.csv (3 KB)
 
-One row per route, as on the study page, plus timetable figures where the feed has trips.
+One row per route, as on the study page, plus schedule figures where the feed has trips.
 
 | Column | Meaning |
 |---|---|
@@ -68,7 +68,7 @@ Trips leaving their first stop, per route, direction and clock hour.
 
 ### buses_in_service_5min.csv (4 KB)
 
-Buses running at each moment, every 5 minutes, routes with a timetable only.
+Buses running at each moment, every 5 minutes, routes with a schedule only.
 
 | Column | Meaning |
 |---|---|
@@ -92,7 +92,7 @@ One row per network (service brand) in the feed for this city.
 |---|---|
 | network_name, routes, women_only_routes | Network and its routes |
 | total_route_km, median_route_km, route_km_distinct_alignments | Route-km, with routes on the same alignment counted once in the last column |
-| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and timetable coverage |
+| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and schedule coverage |
 
 ### catchment.csv (0 KB)
 
@@ -127,7 +127,7 @@ Headline numbers.
 |---|---|
 | study_numbers | Exactly the figures on the study page and in its city_summary.csv |
 | source | Publisher, feed id, download URL and date, SHA-256, feed calendar, licences |
-| added_in_this_pack | Timetable figures that are in this pack but not on the study page |
+| added_in_this_pack | Schedule figures that are in this pack but not on the study page |
 
 ### karachi-bus-network-overview.png
 
@@ -135,14 +135,14 @@ Overview chart, used as the cover image.
 
 ## Ideas for analysis
 
-- Compare morning headways across routes and find the ones where riders most need a timetable.
+- Compare morning headways across routes and find the ones where riders most need a schedule.
 - Join the catchment table to census data for the same area.
 - Compare the three Pakistan packs (Karachi, Islamabad CDA Metro, Peshawar BRT), built the same way.
 - Check the feed against observed departures at one stop.
 
 ## Source and licence
 
-- Routes, stops, timetables: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
+- Routes, stops, schedules: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
 - Licence of the feed: No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.
 - Population: Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0. Boundaries: Kontur Boundaries / OpenStreetMap, ODbL 1.0.
 - These tables are derived from the PakBus feed and are shared for non-commercial use only. Ask PakBus (https://pakbus.app/data) before any revenue-generating use.
@@ -152,4 +152,4 @@ Overview chart, used as the cover image.
 
 - Web page with the same numbers: https://datawithowais.github.io/pakistan-transit-open-data/karachi.html
 - Code that builds this dataset: https://github.com/datawithowais/transit-city-datasets
-- Notebook: Karachi bus network in 8 charts: routes, stops and timetable coverage
+- Notebook: Karachi bus network in 8 charts: routes, stops and schedule coverage

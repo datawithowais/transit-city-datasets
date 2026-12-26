@@ -7,6 +7,6 @@ berlin-ubahn,Berlin U-Bahn GTFS Service Data,"Berlin U-Bahn in 10 charts: freque
 santiago-metro,Santiago Metro GTFS Service Data,"Santiago metro in 10 charts: frequency, service hours and busiest stations",/kaggle/input/santiago-metro-gtfs-service-data/
 bangkok-rail-transit,Bangkok Rail Transit GTFS Service Data,"Bangkok rail transit in 10 charts: frequency, service hours and busiest stations",/kaggle/input/bangkok-rail-transit-gtfs-service-data/
 kuala-lumpur-rail-transit,Kuala Lumpur Rail Transit GTFS Service Data,"Kuala Lumpur rail transit in 10 charts: frequency, service hours and busiest stations",/kaggle/input/kuala-lumpur-rail-transit-gtfs-service-data/
-karachi-bus-network,Karachi Bus Network GTFS Service Data,"Karachi bus network in 8 charts: routes, stops and timetable coverage",/kaggle/input/karachi-bus-network-gtfs-service-data/
+karachi-bus-network,Karachi Bus Network GTFS Service Data,"Karachi bus network in 8 charts: routes, stops and schedule coverage",/kaggle/input/karachi-bus-network-gtfs-service-data/
 islamabad-cda-metro,Islamabad CDA Metro GTFS Service Data,"Islamabad CDA Metro in 9 charts: frequency, service hours and coverage",/kaggle/input/islamabad-cda-metro-gtfs-service-data/
 peshawar-brt,Peshawar BRT GTFS Service Data,"Peshawar BRT in 8 charts: routes, stated frequency and coverage",/kaggle/input/peshawar-brt-gtfs-service-data/

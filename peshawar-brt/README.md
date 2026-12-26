@@ -2,7 +2,7 @@ Subtitle: Routes, stated frequency and coverage of the Peshawar BRT, from GTFS
 
 # Peshawar BRT GTFS Service Data
 
-Route, stop-spacing, coverage and timetable tables for the Peshawar BRT routes listed under TransPeshawar in the feed.
+Route, stop-spacing, coverage and schedule tables for the Peshawar BRT routes listed under TransPeshawar in the feed.
 
 Built from the PakBus GTFS feed. The publisher's terms allow non-commercial use, so this dataset holds aggregates only: **no stop coordinates, no stop-level tables and no copy of the raw feed.**
 
@@ -25,14 +25,14 @@ The feed calendar runs from Wed 16 Dec 2026 to Fri 15 Jan 2027 with the same pat
 | Median gap between stops | 638 m |
 | Stop locations served by 2 or more routes | 40% |
 | People within 500 m of a stop | 419,000 (11% of Peshawar District) |
-| Routes with a timetable in the feed | 0 |
+| Routes with a schedule in the feed | 0 |
 | Women-only routes | 0 |
 
 ## Files and columns
 
 ### lines.csv (1 KB)
 
-One row per route, as on the study page, plus timetable figures where the feed has trips.
+One row per route, as on the study page, plus schedule figures where the feed has trips.
 
 | Column | Meaning |
 |---|---|
@@ -52,7 +52,7 @@ One row per route, as on the study page, plus timetable figures where the feed h
 
 ### stated_service_by_hour.csv (8 KB)
 
-Service implied by the stated frequency and hours. An estimate, not a timetable.
+Service implied by the stated frequency and hours. An estimate, not a schedule.
 
 | Column | Meaning |
 |---|---|
@@ -69,7 +69,7 @@ One row per network (service brand) in the feed for this city.
 |---|---|
 | network_name, routes, women_only_routes | Network and its routes |
 | total_route_km, median_route_km, route_km_distinct_alignments | Route-km, with routes on the same alignment counted once in the last column |
-| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and timetable coverage |
+| median_stop_spacing_m, stop_locations, routes_with_timetable | Stop spacing, stop locations (records within 60 m merged) and schedule coverage |
 
 ### catchment.csv (0 KB)
 
@@ -104,7 +104,7 @@ Headline numbers.
 |---|---|
 | study_numbers | Exactly the figures on the study page and in its city_summary.csv |
 | source | Publisher, feed id, download URL and date, SHA-256, feed calendar, licences |
-| added_in_this_pack | Timetable figures that are in this pack but not on the study page |
+| added_in_this_pack | Schedule figures that are in this pack but not on the study page |
 
 ### peshawar-brt-overview.png
 
@@ -112,14 +112,14 @@ Overview chart, used as the cover image.
 
 ## Ideas for analysis
 
-- Compare morning headways across routes and find the ones where riders most need a timetable.
+- Compare morning headways across routes and find the ones where riders most need a schedule.
 - Join the catchment table to census data for the same area.
 - Compare the three Pakistan packs (Karachi, Islamabad CDA Metro, Peshawar BRT), built the same way.
 - Check the feed against observed departures at one stop.
 
 ## Source and licence
 
-- Routes, stops, timetables: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
+- Routes, stops, schedules: PakBus GTFS feed, `mdb-3638` in the Mobility Database, https://pakbus.app/gtfs/pakbus.zip, downloaded 2026-12-18 (SHA-256 `10677193a36cc65d...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.
 - Licence of the feed: No open licence named. The publisher's data-use terms allow non-commercial use; revenue-generating use needs the publisher's permission. The raw feed is not redistributed in this repository.
 - Population: Kontur Population: Pakistan, release 2026-12-01, CC BY 4.0. Boundaries: Kontur Boundaries / OpenStreetMap, ODbL 1.0.
 - These tables are derived from the PakBus feed and are shared for non-commercial use only. Ask PakBus (https://pakbus.app/data) before any revenue-generating use.

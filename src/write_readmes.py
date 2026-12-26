@@ -80,7 +80,7 @@ ATLAS_COLUMNS = {
 }
 
 PAK_COLUMNS = {
-    "lines.csv": ("One row per route, as on the study page, plus timetable figures where the feed has trips.", [
+    "lines.csv": ("One row per route, as on the study page, plus schedule figures where the feed has trips.", [
         ("city, route, route_name, network_in_feed", "Route short and long name and the network (brand) the feed lists it under"),
         ("women_only", "True when the feed marks the route as women-only"),
         ("stated_headway_min, stated_first, stated_last", "Frequency and hours stated in the route description (Peshawar)"),
@@ -100,7 +100,7 @@ PAK_COLUMNS = {
         ("hour", "Clock hour"),
         ("weekday_trips_started, saturday_trips_started, sunday_trips_started", "Trips starting in that hour"),
     ]),
-    "buses_in_service_5min.csv": ("Buses running at each moment, every 5 minutes, routes with a timetable only.", [
+    "buses_in_service_5min.csv": ("Buses running at each moment, every 5 minutes, routes with a schedule only.", [
         ("time", "HH:MM"),
         ("weekday_buses, saturday_buses, sunday_buses", "Trips between first departure and last arrival at that moment"),
     ]),
@@ -108,7 +108,7 @@ PAK_COLUMNS = {
         ("route, direction_id, direction, hour, day_type", "Group"),
         ("trips, median_runtime_min, p90_runtime_min", "Trips in the group and their median and 90th percentile running time"),
     ]),
-    "stated_service_by_hour.csv": ("Service implied by the stated frequency and hours. An estimate, not a timetable.", [
+    "stated_service_by_hour.csv": ("Service implied by the stated frequency and hours. An estimate, not a schedule.", [
         ("route, route_name, hour", "Route and clock hour"),
         ("minutes_of_service", "Minutes of that hour inside the stated hours"),
         ("stated_headway_min", "Stated gap between buses"),
@@ -117,7 +117,7 @@ PAK_COLUMNS = {
     "networks.csv": ("One row per network (service brand) in the feed for this city.", [
         ("network_name, routes, women_only_routes", "Network and its routes"),
         ("total_route_km, median_route_km, route_km_distinct_alignments", "Route-km, with routes on the same alignment counted once in the last column"),
-        ("median_stop_spacing_m, stop_locations, routes_with_timetable", "Stop spacing, stop locations (records within 60 m merged) and timetable coverage"),
+        ("median_stop_spacing_m, stop_locations, routes_with_timetable", "Stop spacing, stop locations (records within 60 m merged) and schedule coverage"),
     ]),
     "catchment.csv": ("Population within 500 m (straight line) of a stop, by network.", [
         ("network, stops_in_area", "Network and its stop records inside the study area"),
@@ -135,7 +135,7 @@ PAK_COLUMNS = {
     "summary.json": ("Headline numbers.", [
         ("study_numbers", "Exactly the figures on the study page and in its city_summary.csv"),
         ("source", "Publisher, feed id, download URL and date, SHA-256, feed calendar, licences"),
-        ("added_in_this_pack", "Timetable figures that are in this pack but not on the study page"),
+        ("added_in_this_pack", "Schedule figures that are in this pack but not on the study page"),
     ]),
 }
 
@@ -169,7 +169,7 @@ def atlas_readme(p):
     L = [f"Subtitle: {sub}", "",
          f"# {p['kaggle_title']}", "",
          f"Scheduled service of the **{p['network']}** ({p['city']}, {A['country']}), read from the operator's "
-         f"official GTFS timetable with the World Metro Atlas method. The tables describe {A['lines']} lines and "
+         f"official GTFS schedule with the World Metro Atlas method. The tables describe {A['lines']} lines and "
          f"{A['stations']} stations on three sample days: how often trains run, when service starts and ends, how "
          "many trains are out at each moment, how long trips take and which stations have the most departures.", "",
          "All figures are scheduled service. They are not ridership and not what actually ran on the day.", "",
@@ -178,7 +178,7 @@ def atlas_readme(p):
          f"- Weekday: {d(A['weekday_date'])}",
          f"- Saturday: {d(A['saturday_date'])}",
          f"- Sunday: {d(A['sunday_date'])}", "",
-         "Each is the most common timetable of its kind (Tuesday to Thursday for the weekday) in an eight-week "
+         "Each is the most common schedule of its kind (Tuesday to Thursday for the weekday) in an eight-week "
          "window from 18 Dec 2026, or in the weeks the feed covers, so one-off holidays are avoided.", "",
          "## Key numbers", "",
          "| Measure | Value |", "|---|---|",
@@ -231,7 +231,7 @@ def pak_readme(p):
     folder = os.path.join(REPO_ROOT, p["slug"])
     S = json.load(open(os.path.join(folder, "summary.json"), encoding="utf-8"))
     st, src, ad = S["study_numbers"], S["source"], S["added_in_this_pack"]
-    subs = {"karachi": "Routes, stops and timetable coverage of Karachi buses and BRT, from GTFS",
+    subs = {"karachi": "Routes, stops and schedule coverage of Karachi buses and BRT, from GTFS",
             "islamabad": "Routes, frequency and coverage of the Islamabad CDA Metro bus network",
             "peshawar": "Routes, stated frequency and coverage of the Peshawar BRT, from GTFS"}
     scope = {
@@ -245,13 +245,13 @@ def pak_readme(p):
                      "other operator, and any route in a neighbouring province, are not included.",
         "peshawar": "the Peshawar BRT routes listed under TransPeshawar in the feed."}
     tt = {
-        "karachi": f"Only {st['routes_with_timetable']} of {st['routes']} routes (the Green Line and 3-Exp) have a timetable in the feed; the timetable tables cover those two.",
-        "islamabad": f"{st['routes_with_timetable']} of {st['routes']} routes have a weekday timetable in the feed. Only about {ad.get('share_of_stop_times_marked_timepoint', 0):.0%} of stop times are marked as exact timepoints, so running times are the feed's estimates.",
+        "karachi": f"Only {st['routes_with_timetable']} of {st['routes']} routes (the Green Line and 3-Exp) have a schedule in the feed; the schedule tables cover those two.",
+        "islamabad": f"{st['routes_with_timetable']} of {st['routes']} routes have a weekday schedule in the feed. Only about {ad.get('share_of_stop_times_marked_timepoint', 0):.0%} of stop times are marked as exact timepoints, so running times are the feed's estimates.",
         "peshawar": "The feed has no trips for Peshawar. Frequency and hours are the values stated in each route description, so they are approximate; stated_service_by_hour.csv is an estimate built from them."}
     sub = subs[p["key"]]
     assert len(sub) <= 80, sub
     L = [f"Subtitle: {sub}", "", f"# {p['kaggle_title']}", "",
-         f"Route, stop-spacing, coverage and timetable tables for {scope[p['key']]}", "",
+         f"Route, stop-spacing, coverage and schedule tables for {scope[p['key']]}", "",
          "Built from the PakBus GTFS feed. The publisher's terms allow non-commercial use, so this dataset holds "
          "aggregates only: **no stop coordinates, no stop-level tables and no copy of the raw feed.**", "",
          tt[p["key"]], "", f"Analysis by {AUTHOR}.", "",
@@ -267,21 +267,21 @@ def pak_readme(p):
          f"| Median gap between stops | {st['median_stop_spacing_m']:g} m |",
          f"| Stop locations served by 2 or more routes | {st['stop_locations_2plus_routes_pct']:g}% |",
          f"| People within 500 m of a stop | {st['population_within_500m']:,} ({st['share_within_500m_pct']:g}% of {st['study_area']}) |",
-         f"| Routes with a timetable in the feed | {st['routes_with_timetable']} |",
+         f"| Routes with a schedule in the feed | {st['routes_with_timetable']} |",
          f"| Women-only routes | {st['women_only_routes']} |", ""]
     if ad:
-        L += ["Added in this pack (routes with a timetable only):", "",
+        L += ["Added in this pack (routes with a schedule only):", "",
               f"- Trips: {ad['weekday_trips_both_directions']} on a weekday, {ad['saturday_trips_both_directions']} on Saturday, {ad['sunday_trips_both_directions']} on Sunday",
               f"- First and last weekday departure: {ad['weekday_first_departure']} to {ad['weekday_last_departure']}",
               f"- Buses in service at the busiest moment: {ad['peak_buses_in_service_weekday']} at {ad['peak_in_service_time']}", ""]
     L += files_section(folder, PAK_COLUMNS)
     L += ["## Ideas for analysis", "",
-          "- Compare morning headways across routes and find the ones where riders most need a timetable.",
+          "- Compare morning headways across routes and find the ones where riders most need a schedule.",
           "- Join the catchment table to census data for the same area.",
           "- Compare the three Pakistan packs (Karachi, Islamabad CDA Metro, Peshawar BRT), built the same way.",
           "- Check the feed against observed departures at one stop.", "",
           "## Source and licence", "",
-          f"- Routes, stops, timetables: PakBus GTFS feed, `{src['feed_id']}` in the Mobility Database, {src['download_url']}, downloaded {src['downloaded_on']} (SHA-256 `{src['sha256'][:16]}...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.",
+          f"- Routes, stops, schedules: PakBus GTFS feed, `{src['feed_id']}` in the Mobility Database, {src['download_url']}, downloaded {src['downloaded_on']} (SHA-256 `{src['sha256'][:16]}...`). The feed is compiled by PakBus and is marked as unofficial in the catalogue; it has not been checked against agency records.",
           f"- Licence of the feed: {src['licence']}",
           f"- Population: {src['population']}. Boundaries: {src['boundaries']}.",
           "- These tables are derived from the PakBus feed and are shared for non-commercial use only. Ask PakBus (https://pakbus.app/data) before any revenue-generating use.",
@@ -313,7 +313,7 @@ def top_readme():
     L = ["# Transit city datasets", "",
          "Ready-to-use tables of scheduled public transport service for eleven cities, one folder per city, each "
          "with a Kaggle-style description and a notebook that charts it. Every number comes from an open GTFS "
-         "timetable and matches the web page it was first published on.", "",
+         "schedule and matches the web page it was first published on.", "",
          f"By {AUTHOR}.", "",
          "| Folder | Network | Kaggle dataset title | Size | Suggested Kaggle licence | Web page | Notebook |",
          "|---|---|---|---|---|---|---|", *rows, "",

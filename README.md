@@ -1,6 +1,6 @@
 # Transit city datasets
 
-Ready-to-use tables of scheduled public transport service for eleven cities, one folder per city, each with a Kaggle-style description and a notebook that charts it. Every number comes from an open GTFS timetable and matches the web page it was first published on.
+Ready-to-use tables of scheduled public transport service for eleven cities, one folder per city, each with a Kaggle-style description and a notebook that charts it. Every number comes from an open GTFS schedule and matches the web page it was first published on.
 
 By Muhammad Owais, transportation data scientist.
 

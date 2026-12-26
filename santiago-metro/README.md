@@ -2,7 +2,7 @@ Subtitle: Lines, stations and hourly service of the Metro de Santiago, from offi
 
 # Santiago Metro GTFS Service Data
 
-Scheduled service of the **Metro de Santiago** (Santiago, Chile), read from the operator's official GTFS timetable with the World Metro Atlas method. The tables describe 7 lines and 126 stations on three sample days: how often trains run, when service starts and ends, how many trains are out at each moment, how long trips take and which stations have the most departures.
+Scheduled service of the **Metro de Santiago** (Santiago, Chile), read from the operator's official GTFS schedule with the World Metro Atlas method. The tables describe 7 lines and 126 stations on three sample days: how often trains run, when service starts and ends, how many trains are out at each moment, how long trips take and which stations have the most departures.
 
 All figures are scheduled service. They are not ridership and not what actually ran on the day.
 
@@ -14,7 +14,7 @@ Analysis by Muhammad Owais, transportation data scientist.
 - Saturday: Sat 28 Nov 2026
 - Sunday: Sun 29 Nov 2026
 
-Each is the most common timetable of its kind (Tuesday to Thursday for the weekday) in an eight-week window from 18 Dec 2026, or in the weeks the feed covers, so one-off holidays are avoided.
+Each is the most common schedule of its kind (Tuesday to Thursday for the weekday) in an eight-week window from 18 Dec 2026, or in the weeks the feed covers, so one-off holidays are avoided.
 
 ## Key numbers
 

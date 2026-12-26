@@ -159,8 +159,8 @@ def atlas_notebook(p):
     cells = [md(f"""
 # {p['notebook_title']}
 
-This notebook reads the **{p['kaggle_title']}** dataset: tables built from the official GTFS timetable of the
-{net} ({p['city']}). A GTFS timetable lists every scheduled trip and the time it calls at each station. From it we can
+This notebook reads the **{p['kaggle_title']}** dataset: tables built from the official GTFS schedule of the
+{net} ({p['city']}). A GTFS schedule lists every scheduled trip and the time it calls at each station. From it we can
 see how often trains run, when service starts and ends, how many trains are out at once and which stations have the most
 departures.
 
@@ -376,7 +376,7 @@ Sunday departures peak at {su_peak_h % 24:02d}:00 with {su_peak_n:,}.
 - Join `stations.csv` to census or population grids to estimate how many people live near frequent service.
 - Use `trip_runtimes.csv` to compare morning, midday and evening running times by direction.
 - Compare this city with another pack in the same series (same method, same columns).
-- Add real-time data (GTFS-Realtime) to measure how closely the timetable is kept.
+- Add real-time data (GTFS-Realtime) to measure how closely the schedule is kept.
 - Build a simple station network from `lines` and `stations` to find stations served by only one line.
 """),
              ]
@@ -497,7 +497,7 @@ def islamabad_nb(p):
               f"stops all lie inside Islamabad Capital Territory ({st['routes']} routes: the Green and Blue Metro Bus lines "
               f"and {st['routes'] - 2} feeder routes). {len(ex)} listed routes with stops outside the territory "
               f"({', '.join(ex)}) are left out, and so are services of any other operator",
-        timetable_note=f"The feed has a timetable for {st['routes_with_timetable']} of the {st['routes']} routes. Every "
+        timetable_note=f"The feed has a schedule for {st['routes_with_timetable']} of the {st['routes']} routes. Every "
                        f"week in the feed calendar ({S['source']['feed_calendar_from']} to "
                        f"{S['source']['feed_calendar_to']}) is the same, so 'weekday' means any Monday to Friday. Only "
                        f"about {ad['share_of_stop_times_marked_timepoint']:.0%} of stop times are marked as exact "
@@ -517,13 +517,13 @@ for day, c in DAY_COLOURS.items():
 ticks = list(range(0, len(in_service), 24))
 ax.set_xticks(ticks, in_service.time.iloc[ticks])
 ax.set_ylabel("Buses in service")
-ax.set_title("Buses running at each moment (routes with a timetable)")
+ax.set_title("Buses running at each moment (routes with a schedule)")
 ax.legend(frameon=False)
 plt.show()'''),
         md(f"""
 **Takeaway:** at most {ad['peak_buses_in_service_weekday']} buses are scheduled to be running at once
 ({ad['peak_in_service_time']}). Service runs from {ad['weekday_first_departure']} to {ad['weekday_last_departure']}.
-Weekday and weekend timetables are almost the same
+Weekday and weekend schedules are almost the same
 ({ad['weekday_trips_both_directions']:,} weekday trips, {ad['sunday_trips_both_directions']:,} on Sunday).
 """),
         md("## 3. Weekday departures by route"),
@@ -556,7 +556,7 @@ plt.show()'''),
         md(f"""
 **Takeaway:** the Green Line runs every {g.loc['FRG-1', 'median_headway_07_10_min']:g} minutes and the Blue Line every
 {g.loc['FRB-1', 'median_headway_07_10_min']:g} minutes in the morning. Of the {len(feeders)} feeder routes with a
-timetable, {good} run every 12 minutes or better and {poor} every 30 minutes or less often.
+schedule, {good} run every 12 minutes or better and {poor} every 30 minutes or less often.
 """),
         md("## 5. Departures per hour, route by route"),
         code('''
@@ -573,7 +573,7 @@ fig.colorbar(im, ax=ax, label="trips")
 plt.show()'''),
         md(f"""
 **Takeaway:** most feeder routes keep the same frequency from about 07:00 to 21:00, with little extra service at the
-peaks; this looks like a planned headway rather than a detailed operating timetable. The Green Line is the exception:
+peaks; this looks like a planned headway rather than a detailed operating schedule. The Green Line is the exception:
 it rises to {gl_max} trips (both directions) in the {gl_h:02d}:00 hour, against {gl_mid} at 13:00.
 """),
         md("## 6. Service hours"),
@@ -625,13 +625,13 @@ no shape in the feed its length is a straight-line estimate, which lowers its sp
             "of the Metro Bus lines.",
             f"{poor} feeder routes run every 30 minutes or less often in the morning. Published departure times at "
             "stops would cut waiting time on these routes without adding buses.",
-            f"{len(no_tt)} routes ({', '.join(no_tt)}) have no weekday timetable in the feed"
+            f"{len(no_tt)} routes ({', '.join(no_tt)}) have no weekday schedule in the feed"
             + (f", and {', '.join(weekend_only.route)} runs only at weekends" if len(weekend_only) else "")
             + ". An official feed from the operator would close these gaps.",
             "Most stop locations serve one route, so the few shared stops are where transfer information helps most.",
         ], [
             "Combine `departures_by_hour.csv` with the catchment table to estimate service per resident by network.",
-            "Compare the stated morning headway with the timetable to see where the two disagree.",
+            "Compare the stated morning headway with the schedule to see where the two disagree.",
             "Compare this pack with the Karachi and Peshawar packs, built the same way from the same feed.",
             "Collect a week of real departure times at one stop and compare them with the feed's pattern.",
         ]),
@@ -658,7 +658,7 @@ def karachi_nb(p):
               f"entry for Karachi ({st['routes']} routes: the People's Bus Service and the routes the feed groups as "
               "Karachi Breeze, including the Green Line and Orange Line). The feed's grouping is kept; it does not "
               "establish which public body operates each line",
-        timetable_note=f"Only {st['routes_with_timetable']} of the {st['routes']} routes have a timetable in the feed "
+        timetable_note=f"Only {st['routes_with_timetable']} of the {st['routes']} routes have a schedule in the feed "
                        "(the Green Line and route 3-Exp). For the others the dataset has route length, stops and "
                        "spacing, but no frequency.")),
         md("## 1. Load the data"),
@@ -726,7 +726,7 @@ t = t.groupby(["route", "hour"]).weekday_trips_started.sum().unstack(0, fill_val
 ax = t.plot.bar(figsize=(10, 3.8), color=["#1f5f8b", "#d08c2a"], width=0.8)
 ax.set_xlabel("Hour (weekday)")
 ax.set_ylabel("Trips started, both directions")
-ax.set_title("The two Karachi routes with a timetable in the feed")
+ax.set_title("The two Karachi routes with a schedule in the feed")
 ax.legend(["Green Line (1)", "3-Exp"], frameon=False)
 plt.xticks(rotation=0)
 plt.show()'''),
@@ -737,7 +737,7 @@ weekday departures from {g.loc['1', 'first_departure_busier_direction']} to
 {g.loc['1', 'median_headway_07_10_min']:g} minutes and {int(gl_peak.max())} departures in its busiest hour
 ({int(gl_peak.idxmax()):02d}:00). Route 3-Exp runs only in the morning.
 """),
-        md("## 7. Buses running through the day (timetabled routes only)"),
+        md("## 7. Buses running through the day (scheduled routes only)"),
         code('''
 fig, ax = plt.subplots()
 x = range(len(in_service))
@@ -750,7 +750,7 @@ ax.set_title("Green Line and 3-Exp buses running at each moment")
 ax.legend(frameon=False)
 plt.show()'''),
         md(f"""
-**Takeaway:** up to {ad['peak_buses_in_service_weekday']} buses run at once on the two timetabled routes
+**Takeaway:** up to {ad['peak_buses_in_service_weekday']} buses run at once on the two scheduled routes
 ({ad['peak_in_service_time']}). Sunday has {ad['sunday_trips_both_directions']} trips against
 {ad['weekday_trips_both_directions']} on a weekday. The rest of the network cannot be drawn this way because the
 feed has no times for it.
@@ -762,7 +762,7 @@ feed has no times for it.
             "few corridors. Good connections between the two matter more than either alone.",
             "Women-only services follow general routes, so riders can use the same stops and route knowledge. Clear "
             "women-only departure information would make that choice easy.",
-            f"Only {st['routes_with_timetable']} of {st['routes']} routes have departure times in the feed. A timetable "
+            f"Only {st['routes_with_timetable']} of {st['routes']} routes have departure times in the feed. A schedule "
             "for the whole network is the main data gap for frequency and access analysis.",
             f"{st['stop_locations_2plus_routes_pct']:.1f}% of stop locations are shared by several routes: natural "
             "places for maps, shelters and transfer information.",
@@ -771,7 +771,7 @@ feed has no times for it.
             "observed headways.",
             "Join the catchment table to district-level census data.",
             "Compare this pack with the Islamabad CDA Metro and Peshawar BRT packs from the same feed.",
-            "Track the feed over time to see when timetables are added for more routes.",
+            "Track the feed over time to see when schedules are added for more routes.",
         ]),
     ]
     save(p["slug"], cells, p["notebook_title"])
@@ -792,10 +792,10 @@ def peshawar_nb(p):
         title=p["notebook_title"], kt=p["kaggle_title"], dl=S["source"]["downloaded_on"], city="Peshawar",
         page=S["web_page"],
         scope=f"the **Peshawar BRT**: the {st['routes']} routes the feed lists under TransPeshawar",
-        timetable_note="The feed has routes and stops for Peshawar but no trips, so there is no timetable. Frequency "
+        timetable_note="The feed has routes and stops for Peshawar but no trips, so there is no schedule. Frequency "
                        "and hours come from the text of each route description in the feed (\"About every N min\"), so "
                        "they are approximate. `stated_service_by_hour.csv` turns these statements into an estimated "
-                       "number of buses per hour; it is an estimate, not a timetable. The feed has no route shapes for "
+                       "number of buses per hour; it is an estimate, not a schedule. The feed has no route shapes for "
                        "Peshawar, so route lengths are straight lines between stops and understate road distance.")),
         md("## 1. Load the data"),
         code(LOADER.format(slug=p["slug"]) + PAK_LOAD_EXTRA + '''
@@ -838,7 +838,7 @@ t = stated.groupby(["hour", "route"]).estimated_buses_per_hour_one_direction.sum
 ax = t.plot.bar(stacked=True, figsize=(11, 4.2), width=0.85, colormap="tab20")
 ax.set_xlabel("Hour")
 ax.set_ylabel("Estimated buses per hour, one direction")
-ax.set_title("Service implied by the stated frequency and hours (an estimate, not a timetable)")
+ax.set_title("Service implied by the stated frequency and hours (an estimate, not a schedule)")
 ax.legend(ncol=10, fontsize=7, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.14))
 plt.xticks(rotation=0)
 plt.show()'''),
@@ -892,11 +892,11 @@ plt.show()'''),
 whole corridor; the express routes serve {int(ex.unique_stops.min())} to {int(ex.unique_stops.max())}.
 """),
         *pak_common_end([
-            "Frequent service is concentrated on the main corridor, where most riders should not need a timetable. "
+            "Frequent service is concentrated on the main corridor, where most riders should not need a schedule. "
             "Waiting time matters more on the branch routes, which run every 10 to 15 minutes.",
             "Three express routes stop running before 20:00. Clear evening information at stations helps people plan "
             "the trip home.",
-            "A published GTFS timetable with trips and shapes would allow proper frequency, running-time and access "
+            "A published GTFS schedule with trips and shapes would allow proper frequency, running-time and access "
             "analysis; at present only stated values are available.",
             "Extending direct routes into dense neighbourhoods without a stop is the clearest way to widen coverage.",
         ], [

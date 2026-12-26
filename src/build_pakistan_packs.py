@@ -6,7 +6,7 @@ pakistan-transit-open-data/output), so each pack covers exactly the routes on th
 - Islamabad: routes listed under the Capital Development Authority whose stops all lie inside
   Islamabad Capital Territory. No route of any other agency is included.
 - Peshawar: Peshawar BRT routes listed under TransPeshawar.
-Timetable tables are computed from the PakBus GTFS feed for those route ids only.
+Schedule tables are computed from the PakBus GTFS feed for those route ids only.
 
 The PakBus terms ask for non-commercial use, so the packs hold aggregates only: no stop
 coordinates, no stop-level tables and no copy of the raw feed.
@@ -141,7 +141,7 @@ def build(pack, feed):
             .sort_values("n", ascending=False).drop_duplicates("route_id")
     chk = routes.dropna(subset=["weekday_departures"]).merge(busy, on="route_id")
     assert (chk.weekday_departures.astype(int) == chk.n).all(), "weekday departures differ from the study"
-    assert len(chk) == int(city_sum["routes_with_timetable"]), "routes with timetable differ from the study"
+    assert len(chk) == int(city_sum["routes_with_timetable"]), "routes with schedule differ from the study"
 
     # ---------------------------------------------------------------- lines.csv
     L = routes.drop(columns=["route_id", "alignment_group"]).copy()
@@ -274,7 +274,7 @@ def overview(out, pack, routes, t, profile):
         ax.set_xticks(ticks)
         ax.set_xticklabels([profile["time"].iloc[i] for i in ticks])
         ax.set_ylabel("Buses in service", color=INK)
-        ax.set_title("Buses running at each moment (routes with a timetable)", loc="left", fontsize=11, color=INK)
+        ax.set_title("Buses running at each moment (routes with a schedule)", loc="left", fontsize=11, color=INK)
         ax.legend(frameon=False, fontsize=9)
     else:
         r = routes.sort_values("stated_first")
